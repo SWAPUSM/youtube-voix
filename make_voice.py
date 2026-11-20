@@ -9,6 +9,7 @@ avec la voix Kokoro (open source, licence Apache 2.0).
 """
 
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -22,7 +23,27 @@ SPEED = float(os.environ.get("SPEED", "1.0"))
 SAMPLE_RATE = 24000
 PAUSE_SECONDS = 0.45                             # pause entre deux paragraphes
 
+# Prononciation des noms que la voix risque de mal lire (syntaxe Kokoro : [mot](/phonemes/)).
+PRONUNCIATIONS = {
+    "Shein's": "ʃˈiɪnz",
+    "Shein": "ʃˈiɪn",
+    "Xu": "ʃˈu",
+    "Guangzhou": "ɡwˈɑŋʤˈO",
+    "Nanjing": "nˈænʤˈɪŋ",
+    "Yangtian": "jˈɑŋtjˈɛn",
+}
+
 ROOT = Path(__file__).parent
+
+
+def apply_pronunciations(text: str) -> str:
+    for word in sorted(PRONUNCIATIONS, key=len, reverse=True):
+        text = re.sub(
+            rf"(?<![\w\[]){re.escape(word)}(?![\w\]])",
+            f"[{word}](/{PRONUNCIATIONS[word]}/)",
+            text,
+        )
+    return text
 SCRIPTS = ROOT / "scripts"
 AUDIO = ROOT / "audio"
 
@@ -49,9 +70,16 @@ def make_audio(pipeline: KPipeline, script: Path) -> Path:
     pieces = []
     for i, paragraph in enumerate(paragraphs, 1):
         print(f"  paragraphe {i}/{len(paragraphs)}")
+        plain = paragraph.replace("\n", " ")
         # Kokoro decoupe lui-meme les paragraphes trop longs.
-        for _, _, audio in pipeline(paragraph.replace("\n", " "), voice=VOICE, speed=SPEED):
-            pieces.append(np.asarray(audio, dtype=np.float32))
+        try:
+            chunks = [np.asarray(a, dtype=np.float32)
+                      for _, _, a in pipeline(apply_pronunciations(plain), voice=VOICE, speed=SPEED)]
+        except Exception as err:  # prononciation refusee : on relit le texte tel quel
+            print(f"    prononciation ignoree ({err})")
+            chunks = [np.asarray(a, dtype=np.float32)
+                      for _, _, a in pipeline(plain, voice=VOICE, speed=SPEED)]
+        pieces.extend(chunks)
         pieces.append(pause)
 
     wav_path = AUDIO / f"{script.stem}.wav"
