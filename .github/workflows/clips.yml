@@ -1,0 +1,62 @@
+name: Chercher les videos
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "videos/*/clip_queries.json"
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Nom de la video (ex. shein)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clips
+  cancel-in-progress: false
+
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+
+      - name: Choisir les videos
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.video }}" ]; then
+            names="${{ github.event.inputs.video }}"
+          else
+            names=$(git diff --name-only HEAD~1 HEAD | grep -E '^videos/[^/]+/clip_queries.json$' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+          fi
+          echo "names=$names" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Chercher les videos libres
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q pillow
+          for n in ${{ steps.pick.outputs.names }}; do
+            python clips.py "$n"
+          done
+
+      - name: Enregistrer les planches
+        run: |
+          git config user.name "clips-bot"
+          git config user.email "clips-bot@users.noreply.github.com"
+          git add videos/
+          if ! git diff --cached --quiet; then
+            git commit -m "Videos proposees : ${{ steps.pick.outputs.names }}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
