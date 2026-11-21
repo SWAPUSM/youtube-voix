@@ -444,7 +444,7 @@ P[1] = P[1][:3] + [news(**SUSPEND, at="moved to", cue="suspend")]
 P[2][0]["source"] = "Reuters, 2022"
 P[3] = [crash_line({"p0": "When", "p1": "went public,", "p2": "barely a quarter"}, title_txt="Shein's value",
                    drop=True)]
-P[4] = [pclip("design:4", 1)] + P[4][1:]
+P[4] = [pclip("design:4", 1, big="No famous designers", cues={"big": "famous"})] + P[4][1:]
 P[5][0]["glow"] = True
 # naissance du nom
 P[12] = [title("SHEIN", kicker="2015", size=300, glow=True, drop=True)]
@@ -455,7 +455,9 @@ P[31] = P[31] + [pclip("chart:5", 0, at="But it was about")]
 P[33] = [(pclip("sewing:2", 0, at="to talk") if x.get("at") == "to talk" else
           pclip("sewing:4", 0, at="Workers described") if x.get("at") == "Workers described" else x) for x in P[33]]
 P[34] = [pclip("workers:1", 0, big="Promised to improve", cues={"big": "promised"})] + P[34][1:]
-P[35] = [words(["Only 13 people,", "*said Shein*"], cues=["only thirteen", "people,"], size=140)] + P[35][1:3] + \
+P[35] = [pclip("workers:2", 0, label="Shein's answer"),
+         words(["Only 13 people,", "*said Shein*"], at="the report", cues=["only thirteen", "people,"], size=140)] + \
+        P[35][1:3] + \
         [pclip("workers:5", 0, at="had found",
                big="2 CASES", sub="of child labor among suppliers", cues={"big": "two cases"})] + \
         [pclip("sewing:3", 0, at="It said it")]
@@ -483,6 +485,12 @@ P[50] = [pclip("hongkong:5", 0, big="*SEPTEMBER 1, 2026*", sub="Shein goes publi
          crash_line({"p0": "About", "p1": "a quarter", "p2": "four years"}, at="About a quarter")] + P[50][3:]
 P[55][0]["count"]["to"] = 26
 P[56] = [dict(P[56][0], drop=True)]
+
+P[36][2] = pclip("money:1", 0, at="and selling", big="A few dollars", cues={"big": "a few dollars."})
+P[53][0]["at"] = "no factories,"
+P[54][0]["at"] = "cheap always"
+P[54] = [(pclip("sewing:2", 2, at="paid by workers.", label="Workers") if x.get("at") == "paid by workers." else x)
+         for x in P[54]]
 
 PALETTE = [[1, [60, 110, 220]], [14, [40, 170, 120]], [28, [235, 175, 40]], [32, [220, 40, 60]],
            [38, [240, 120, 40]], [43, [220, 40, 60]], [46, [150, 160, 185]], [51, [60, 110, 220]]]

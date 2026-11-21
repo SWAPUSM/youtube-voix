@@ -299,7 +299,11 @@
    "shots": [
     {
      "clip": "clips:design:4",
-     "start": 1
+     "start": 1,
+     "big": "No famous designers",
+     "cues": {
+      "big": "famous"
+     }
     },
     {
      "clip": "clips_old:sewing:2",
@@ -1447,11 +1451,17 @@
    "p": 35,
    "shots": [
     {
+     "clip": "clips:workers:2",
+     "start": 0,
+     "label": "Shein's answer"
+    },
+    {
      "words": [
       "Only 13 people,",
       "*said Shein*"
      ],
      "size": 140,
+     "at": "the report",
      "cues": {
       "w0": "only thirteen",
       "w1": "people,"
@@ -1512,8 +1522,8 @@
      "at": "Independent"
     },
     {
-     "img": true,
-     "pick": "pool1:37.0:5",
+     "clip": "clips:money:1",
+     "start": 0,
      "big": "A few dollars",
      "cues": {
       "big": "a few dollars."
@@ -2124,7 +2134,8 @@
       "w0": "no factories,",
       "w1": "no stores",
       "w2": "no famous"
-     }
+     },
+     "at": "no factories,"
     },
     {
      "words": [
@@ -2158,11 +2169,12 @@
      "size": 160,
      "cues": {
       "w1": "always has"
-     }
+     },
+     "at": "cheap always"
     },
     {
-     "img": true,
-     "pick": "pool1:55.0:1",
+     "clip": "clips:sewing:2",
+     "start": 2,
      "label": "Workers",
      "at": "paid by workers."
     },

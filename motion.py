@@ -519,11 +519,14 @@ class WordsShot(Shot):
         lh = [r[0][0].shape[0] - 30 for r in rows]
         total = sum(lh)
         y = H / 2 - total / 2
-        for (sps, gap, wid, col, times), h in zip(rows, lh):
+        ghost = rows and rows[0][4][0] > 0.45   # premier mot dit tard : la ligne attend en transparence
+        for r, ((sps, gap, wid, col, times), h) in enumerate(zip(rows, lh)):
             x = W / 2 - wid / 2
             key = col != WHITE
             for sp, tw in zip(sps, times):
                 p = prog(t, tw, 0.2 if not key else 0.26)
+                if p <= 0 and ghost and r == 0:
+                    blit(f, sp, x + sp.shape[1] / 2, y + h / 2, alpha=0.28 * ease_out(prog(t, 0, 0.25)))
                 if p > 0:
                     sc = (1.0 + 0.35 * (1 - back_out(p))) if key else (0.92 + 0.08 * ease_out(p))
                     blit(f, sp, x + sp.shape[1] / 2, y + h / 2 + (0 if key else 26 * (1 - ease_out(p))),
