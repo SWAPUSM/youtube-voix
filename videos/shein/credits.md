@@ -70,9 +70,11 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "fabric, sewing machine, seamstress, workshop, cutting table, tool, work, woman, " by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115791/
 - "sewing machine, seamstress, dressmaker, female hands, thread, needle, fabric, cl" by chayka1270 (Pixabay License), Pixabay: https://pixabay.com/videos/id-9398/
 - "textile, worker, factory worker" by EqualStock (Pixabay License), Pixabay: https://pixabay.com/videos/id-271463/
+- "textile, worker, factory worker, indian blue-collar workers, blue collar workers" by EqualStock (Pixabay License), Pixabay: https://pixabay.com/videos/id-267359/
 - "textile, worker, factory worker" by EqualStock (Pixabay License), Pixabay: https://pixabay.com/videos/id-271466/
 - "fabric, sewing machine, seamstress, workshop, cutting table, tool, work, woman, " by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115792/
 - "fashion show, models, clothing, fashion, design, catwalk, designer clothes, vogu" by dianakuehn30010 (Pixabay License), Pixabay: https://pixabay.com/videos/id-25245/
+- "money, income, salary, dollars, counting cash, payment, counting, finance, pay, " by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-50628/
 - "judgment, justice, judge, courthouse, tribunal" by Eaktas06 (Pixabay License), Pixabay: https://pixabay.com/videos/id-162047/
 - "Articulated hauler dump truck.webm" by Wikideas1 (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Articulated_hauler_dump_truck.webm
 - "clothes, clothing, house, fashion, pants, shopping, clothing store" by livesmart (Pixabay License), Pixabay: https://pixabay.com/videos/id-163117/
@@ -98,7 +100,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Electronic stock board in Yaesu, Tokyo 2007" by nappa (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=33488290
 - "File:Why they call it Crossroads, PA.jpg" by Smallbones (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=41469437
 - "Walking China, Guangzhou Metro Station, GuangZhou Underground Station Shopping Mall at Rush Hour.webm" by Walking China (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Walking_China,_Guangzhou_Metro_Station,_GuangZhou_Underground_Station_Shopping_Mall_at_Rush_Hour.webm
-- "Seamstresses at their stations in the Consolidated Garment Company sewing workshop.jpg" by Unknown authorUnknown author (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Seamstresses_at_their_stations_in_the_Consolidated_Garment_Company_sewing_workshop.jpg
 - "THE SEWING WORKSHOP AT KIBBUTZ YAGUR. המתפרה בקיבוץ יגור.D403-182.jpg" by Zoltan Kluger (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:THE_SEWING_WORKSHOP_AT_KIBBUTZ_YAGUR._%D7%94%D7%9E%D7%AA%D7%A4%D7%A8%D7%94_%D7%91%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%99%D7%92%D7%95%D7%A8.D403-182.jpg
 - "Interior of Catholic Church Genocide Memorial Site with Piled Clothes of Victims - Nyamata - Rwanda.jpg" by Adam Jones from Kelowna, BC, Canada (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Interior_of_Catholic_Church_Genocide_Memorial_Site_with_Piled_Clothes_of_Victims_-_Nyamata_-_Rwanda.jpg
 - "Guangzhou at night - 2017.jpg" by Dairui Chen tallnut (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Guangzhou_at_night_-_2017.jpg
