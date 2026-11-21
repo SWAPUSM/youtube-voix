@@ -125,6 +125,7 @@ jobs:
             files="work/$n/$n.mp4"
             [ -f "videos/$n/thumbnail.png" ] && files="$files videos/$n/thumbnail.png"
             [ -f "videos/$n/$n.srt" ] && files="$files videos/$n/$n.srt"
+            for f in videos/$n/thumbnail_*.png videos/$n/youtube.md; do [ -f "$f" ] && files="$files $f"; done
             notes="videos/$n/description.md"
             [ -f "$notes" ] || { echo "Video $n" > /tmp/notes.md; notes=/tmp/notes.md; }
             gh release create "$tag" $files --title "Video $n ($tag)" --notes-file "$notes" --target main

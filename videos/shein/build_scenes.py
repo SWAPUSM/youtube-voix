@@ -357,6 +357,56 @@ P[58] = [words(["What do you think?"], size=150),
          img("50.0:7", at="And if you", label="Asian Business Empires"),
          title("Subscribe", kicker="Asian Business Empires", at="subscribe,")]
 
+# ---- version 3 : accroche "Paris" + vraies videos (Wikimedia Commons)
+def clip(ref, start=0, at=None, **kw):
+    s = {"clip": "clips:" + ref, "start": start, **kw}
+    if at:
+        s["at"] = at
+    return s
+
+
+P[1] = [clip("paris:2", 20, label="Paris · November 2025"),
+        img("45.0:0", at="its first permanent", big="First permanent store", cues={"big": "first permanent"}),
+        img("46.0:7", at="the French government", label="French government"),
+        words(["*Suspend its website?*"], at="moved to", cues=["suspend"], size=170)]
+P[2] = [count(100000000000, prefix="$", kicker="Valued at", cue="one hundred", bg=bg("4.0:6"), time=1.6),
+        {"split": ["pool1:5.0:4", "pool1:5.1:6"], "labels": ["Zara", "H&M"], "at": "More than"}]
+P[3] = [count(27, **{"from": 100}, prefix="$", suffix="B", color=RED, kicker="When it went public",
+              cue="barely a quarter", sub="barely a quarter of its value", time=1.4)]
+P[4] = [img("37.0:1", big="No famous designers", cues={"big": "No famous"}),
+        clip("sewing:2", 5, at="No factories", big="No factories", cues={"big": "No factories"}),
+        img("12.0:2", at="not a single", big="No stores", cues={"big": "not a single"})]
+P[5] = [title("SHEIN", size=280),
+        img("10.2:2", at="wedding dress"),
+        {"map": {"from": [-160, -50, 190, 75], "to": [72, 15, 140, 52], "highlight": CHINA, "move_time": 1.4},
+         "at": "from China", "label": "China"},
+        clip("times_square:2", 30, at="giants of"),
+        clip("protest:1", 60, at="And why")]
+P[9] = P[9][:3] + [clip("nanjing:0", 30, at="that sold")] + P[9][3:]
+P[13] = [P[13][0], clip("china_night:3", 5, at="And that move")]
+P[15] = [(clip("port:0", 70, at="Then the clothes") if s.get("at") == "Then the clothes" else s) for s in P[15]]
+P[19] = [clip("computer:0", 2)] + P[19][1:]
+P[20] = [P[20][0], clip("parcels:3", 2, at="According to")] + P[20][2:]
+P[22] = [(clip("sewing:3", 30, at="sewing workshops") if s.get("at") == "sewing workshops" else s) for s in P[22]]
+P[27] = [P[27][0], clip("lockdown:5", 30, at="Stores closed."), clip("lockdown:1", 50, at="Everyone was")] + P[27][3:]
+P[31] = [clip("nanjing:1", 500)]
+P[32] = [clip("shopping:5", 900),
+         img("58.0:3", at="How can", big="How is it this cheap?", cues={"big": "How can"})]
+P[33] = [title("The hidden cost", kicker="Chapter 4")] + P[33]
+P[37] = [clip("waste:4", 5, label="The environment")] + P[37][1:]
+P[40] = [(clip("port:4", 10, at="Instead of") if s.get("at") == "Instead of" else s) for s in P[40]]
+P[41] = [P[41][0], clip("parcels:4", 2, at="many of them")]
+P[42] = [(clip("plane:2", 120, at="Suddenly", big="Heavy tariffs", cues={"big": "heavy tariffs."})
+          if s.get("at") == "Suddenly" else s) for s in P[42]]
+P[43] = [clip("paris:5", 5, label="France"),
+         img("44.0:7", at="And the day", big="The day this story started", cues={"big": "started with."})]
+P[46] = [title("The fall", kicker="Chapter 6")]
+P[53] = P[53][:2] + [clip("shopping:4", 200, at="Rivals across")]
+P[56] = [clip("hongkong:0", 10)]
+P[58] = [words(["What do you think?"], size=150),
+         clip("hongkong:4", 5, at="And if you", label="Asian Business Empires"),
+         title("Subscribe", kicker="Asian Business Empires", at="subscribe,")]
+
 MUSIC = [{"p": 1, "mood": "tense"}, {"p": 7, "mood": "calm"}, {"p": 14, "mood": "build"},
          {"p": 28, "mood": "peak"}, {"p": 32, "mood": "dark"}, {"p": 38, "mood": "tense"},
          {"p": 46, "mood": "dark"}, {"p": 51, "mood": "calm"}, {"p": 58, "mood": "build"}]
@@ -384,8 +434,29 @@ def check(scenes, script):
 if __name__ == "__main__":
     scenes = [{"p": k, "shots": P[k]} for k in sorted(P)]
     data = {"engine": "motion", "ready": True, "crf": 22, "music": MUSIC,
+            "outro": 16, "channel": "Asian Business Empires",
             "title": "How Shein Beat Zara and H&M (And Why the World Turned Against It)",
+            "titles": ["How Shein Beat Zara and H&M (And Why the World Turned Against It)",
+                       "Shein: From $100 Billion to a Quarter of That",
+                       "The Day France Turned Against Shein"],
+            "description": ("In 2022, investors valued Shein at 100 billion dollars, more than Zara and H&M combined. "
+                            "When it finally went public in 2026, it was worth barely a quarter of that.\n\n"
+                            "How did a wedding dress website from Nanjing beat the giants of fashion, with no famous "
+                            "designers, no factories of its own and no stores? And why did the world turn against it? "
+                            "Small batches, real-time data, TikTok hauls, a customs loophole, labor investigations, "
+                            "a scandal in Paris and a disappointing IPO in Hong Kong."),
+            "tags": ["Shein", "Shein IPO", "fast fashion", "Zara", "H&M", "Temu", "business documentary",
+                     "Chinese companies", "de minimis", "Shein Paris", "Xu Yangtian", "Asian business"],
             "thumbnail": {"pick": "pool1:12.0:2", "top": "SHEIN", "line1": "$100B", "line2": "→ $27B"},
+            "thumbnails": [
+                {"style": "crash", "lines": [
+                    {"text": "SHEIN", "x": 60, "y": 20, "size": 190, "color": [232, 36, 66]},
+                    {"text": "$100B", "x": 60, "y": 250, "size": 150},
+                    {"text": "*$27B*", "x": 700, "y": 430, "size": 200}]},
+                {"style": "photo", "pick": "pool1:45.0:0", "dark": 0.45, "lines": [
+                    {"text": "FRANCE", "x": 60, "y": 40, "size": 160},
+                    {"text": "*VS*", "x": 60, "y": 230, "size": 120},
+                    {"text": "SHEIN", "x": 60, "y": 360, "size": 230, "color": [232, 36, 66]}]}],
             "scenes": scenes}
     script = (HERE.parent.parent / "scripts" / "shein.txt").read_text(encoding="utf-8")
     script = "\n".join(l for l in script.splitlines() if not l.startswith("#"))

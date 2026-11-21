@@ -13,6 +13,7 @@ Usage : python motion.py <nom> [--offline] [--only 0-20] [--preview]
 """
 
 import functools
+import hashlib
 import json
 import math
 import os
@@ -20,6 +21,7 @@ import random
 import re
 import subprocess
 import sys
+import urllib.parse
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -775,8 +777,74 @@ class TimelineShot(Shot):
         return f
 
 
+
+class ClipShot(Shot):
+    """Vraie video (libre de droits), ralentie si elle est trop courte, avec un leger zoom."""
+
+    def setup(self):
+        self.cap = None
+        src = self.assets.get("clip")
+        if not src or not Path(src).exists():
+            return
+        avail = max(0.5, float(self.s.get("_clipdur", 10)) - self.s.get("start", 0))
+        need = self.dur + 0.3
+        speed = min(1.0, avail / need)                       # ralenti si la video est trop courte
+        tmp = Path(src).with_name(f"seg_{self.seed:04d}.mp4")
+        vf = (f"setpts=PTS/{speed:.4f},scale={W}:{H}:force_original_aspect_ratio=increase,"
+              f"crop={W}:{H},fps={FPS},eq=contrast=1.06:saturation=0.95")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{self.s.get('start', 0):.2f}", "-i", src,
+                        "-t", f"{need / speed + 0.2:.2f}", "-vf", vf, "-an", "-c:v", "libx264", "-preset", "ultrafast",
+                        "-crf", "14", str(tmp)], check=False)
+        if tmp.exists():
+            self.cap = cv2.VideoCapture(str(tmp))
+            self.tmp = tmp
+        self.last = None
+
+    def frame(self, t):
+        f = None
+        if self.cap is not None:
+            ok, bgr = self.cap.read()
+            if ok:
+                f = bgr[..., ::-1].astype(np.float32) / 255
+                self.last = f
+            elif self.last is not None:
+                f = self.last.copy()
+        if f is None:
+            f = dark_bg(t, self.seed)
+        z = 1.0 + 0.05 * t / max(self.dur, 0.1)
+        M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, z)
+        f = cv2.warpAffine(np.ascontiguousarray(f), M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        if self.s.get("dim"):
+            f *= 1 - self.s["dim"]
+        if self.s.get("label"):
+            draw_label(f, self.s["label"], t, self.cue("label", 0.15))
+        if self.s.get("big"):
+            draw_big(f, self.s["big"], self.s.get("sub"), t, self.cue("big", 0.25))
+        return f
+
+
+class EndShot(Shot):
+    """Ecran de fin : place pour les elements YouTube (video suivante + s'abonner)."""
+
+    def frame(self, t):
+        f = dark_bg(t, 2)
+        p = ease_out(prog(t, 0.1, 0.6))
+        x0, y0, w, h = 170, 300, 960, 540
+        rect(f, x0 - 6, y0 - 6 + 40 * (1 - p), x0 + w + 6, y0 + h + 6 + 40 * (1 - p), (232, 36, 66), 0.9 * p)
+        rect(f, x0, y0 + 40 * (1 - p), x0 + w, y0 + h + 40 * (1 - p), (10, 14, 24), 1 * p)
+        t1 = text_sprite("WATCH NEXT", R.FONT_ANTON, 96, WHITE)
+        blit(f, t1, x0 + t1.shape[1] / 2 - 20, 210, alpha=p)
+        cx, cy = 1520, y0 + h / 2
+        cv2.circle(f, (cx, int(cy)), int(170 * back_out(prog(t, 0.4, 0.5))), (0.91, 0.14, 0.26), -1, cv2.LINE_AA)
+        sub = text_sprite("SUBSCRIBE", R.FONT_ANTON, 64, WHITE)
+        blit(f, sub, cx, cy + 250, alpha=ease_out(prog(t, 0.6, 0.4)))
+        if self.s.get("channel"):
+            ch = text_sprite(self.s["channel"].upper(), R.FONT_BOLD, 40, GREY)
+            blit(f, ch, cx, cy + 320, alpha=ease_out(prog(t, 0.8, 0.4)))
+        return f
+
 # ordre important : un plan "boxes" peut aussi avoir un "count", un plan "bars" un "title"...
-KINDS = [("boxes", BoxesShot), ("bars", BarsShot), ("cols", ColsShot), ("map", MapShot),
+KINDS = [("endscreen", EndShot), ("clip", ClipShot), ("boxes", BoxesShot), ("bars", BarsShot), ("cols", ColsShot), ("map", MapShot),
          ("phone", PhoneShot), ("timeline", TimelineShot), ("split", SplitShot), ("words", WordsShot),
          ("count", CountShot), ("title", TitleShot), ("img", ImgShot)]
 
@@ -927,6 +995,12 @@ def main():
     scenes = json.loads((vdir / "scenes.json").read_text(encoding="utf-8"))
     timing = json.loads((ROOT / "audio" / f"{name}.json").read_text(encoding="utf-8"))
     shots, missing = plan_shots(scenes, timing)
+    outro = scenes.get("outro", 0)
+    if outro:  # ecran de fin apres la voix (pour les elements "video suivante" de YouTube)
+        end = timing["duration"]
+        shots.append({"spec": {"endscreen": True, "channel": scenes.get("channel", "")}, "t0": end,
+                      "t1": end + outro, "p": shots[-1]["p"], "key": "end", "cues": {}})
+        timing["duration"] = end + outro
     if missing:
         print("ATTENTION, reperes introuvables :", "; ".join(missing))
     pools = load_pools(vdir)
@@ -954,6 +1028,18 @@ def main():
                 credits[cand["id"]] = cand
             else:
                 print(f"   photo manquante pour le plan {i} ({ref})")
+        if isinstance(spec.get("clip"), str):
+            cand = resolve(pools, spec["clip"])
+            if cand:
+                f = work / "clips" / (hashlib.md5(cand["url"].encode()).hexdigest()
+                                      + Path(urllib.parse.urlparse(cand["url"]).path).suffix)
+                f.parent.mkdir(parents=True, exist_ok=True)
+                if f.exists() or R.download(cand["url"], f):
+                    assets["clip"] = str(f)
+                    spec["_clipdur"] = cand.get("duration", 10)
+                    credits[cand["id"]] = cand
+            if "clip" not in assets:
+                print(f"   video manquante pour le plan {i} ({spec['clip']})")
         if "split" in spec:
             spec.setdefault("pick0", spec["split"][0])
             spec.setdefault("pick1", spec["split"][1])
@@ -991,7 +1077,7 @@ def main():
     audio_fx.build_bed(scenes, shots, timing["duration"], bed)
     voice = ROOT / "audio" / f"{name}.mp3"
     final = work / f"{name}.mp4"
-    mix = ("[0:a]asplit=2[v1][v2];"
+    mix = ("[0:a]apad,asplit=2[v1][v2];"
            "[1:a]aformat=channel_layouts=stereo,volume=1.0[m];"
            "[m][v1]sidechaincompress=threshold=0.025:ratio=5:attack=25:release=450[md];"
            "[v2]aformat=channel_layouts=stereo[vs];"
@@ -1016,7 +1102,74 @@ def main():
         cand = resolve(pools, spec["pick"]) if spec.get("pick") else None
         pic = finder.fetch(cand) if cand else None
         R.make_thumbnail(spec, finder, vdir / "thumbnail.png", pic=pic)
+    for k, spec in enumerate(scenes.get("thumbnails", []), 1):
+        cand = resolve(pools, spec["pick"]) if spec.get("pick") else None
+        pic = finder.fetch(cand) if cand else None
+        make_thumb(spec, pic["file"] if pic else None, vdir / f"thumbnail_{k}.png")
+    write_youtube_text(scenes, shots, vdir)
     print(f"Video prete : {final}")
+
+
+def make_thumb(spec, photo, out):
+    """Miniatures 1280x720 : "crash" (fleche qui chute) ou "photo" (photo + gros texte)."""
+    tw, th = 1280, 720
+    img = Image.new("RGB", (tw, th), (11, 15, 26))
+    d = ImageDraw.Draw(img)
+    if photo:
+        p = R.cover(Image.open(photo).convert("RGB"), tw, th)
+        p = Image.blend(p, Image.new("RGB", p.size, (0, 0, 0)), spec.get("dark", 0.35))
+        img.paste(p, (0, 0))
+        d = ImageDraw.Draw(img)
+    if spec.get("style") == "crash":
+        pts = [tuple(p) for p in spec.get("path", [(470, 270), (640, 300), (790, 250), (980, 470), (1130, 590)])]
+        d.line(pts, fill=(232, 36, 66), width=30, joint="curve")
+        (xa, ya), (xb, yb) = pts[-2], pts[-1]
+        ang = math.atan2(yb - ya, xb - xa)
+        tip = (xb + 40 * math.cos(ang), yb + 40 * math.sin(ang))
+        left = (xb + 50 * math.cos(ang + 2.4), yb + 50 * math.sin(ang + 2.4))
+        right = (xb + 50 * math.cos(ang - 2.4), yb + 50 * math.sin(ang - 2.4))
+        d.polygon([tip, left, right], fill=(232, 36, 66))
+    big = ImageFont.truetype(R.FONT_ANTON, spec.get("size", 170))
+    for line in spec.get("lines", []):
+        txt, col = rich_color(line["text"])
+        x, y = line.get("x", 60), line.get("y", 60)
+        f = ImageFont.truetype(R.FONT_ANTON, line.get("size", spec.get("size", 170)))
+        d.text((x + 6, y + 8), txt, font=f, fill=(0, 0, 0))
+        d.text((x, y), txt, font=f, fill=tuple(line.get("color", col)), stroke_width=line.get("stroke", 0),
+               stroke_fill=(0, 0, 0))
+    img.save(out)
+
+
+def write_youtube_text(scenes, shots, vdir):
+    """Chapitres YouTube + description complete, a copier-coller."""
+    def stamp(x):
+        x = int(x)
+        return f"{x // 60:02d}:{x % 60:02d}"
+
+    chapters = [(0.0, "Intro")]
+    for sh in shots:
+        s = sh["spec"]
+        name = s.get("chapter") or (s.get("title") if "chapter" in str(s.get("kicker", "")).lower() else None)
+        if name and "bars" not in s and sh["t0"] - chapters[-1][0] >= 10:
+            chapters.append((sh["t0"], name))
+    lines = ["# Pour YouTube", "", "## Titres possibles", ""]
+    lines += [f"- {t}" for t in scenes.get("titles", [scenes.get("title", "")])]
+    lines += ["", "## Description (a copier-coller)", "", scenes.get("description", "").strip(), "",
+              "Chapters:"]
+    lines += [f"{stamp(t)} {n}" for t, n in chapters]
+    src = vdir / "description.md"
+    if src.exists():
+        txt = src.read_text(encoding="utf-8")
+        if "Sources:" in txt:
+            part = txt.split("Sources:", 1)[1].split("\n## ", 1)[0].strip()
+            lines += ["", "Sources:", part]
+    lines += ["", "Images and footage: free licenses (public domain, CC0, CC BY). Full credits:"]
+    cred = vdir / "credits.md"
+    if cred.exists():
+        lines += [l for l in cred.read_text(encoding="utf-8").splitlines() if l.startswith("- ")]
+    lines += ["", "Narration: AI voice (Kokoro). Music and sound effects: original.", "",
+              "## Tags", "", ", ".join(scenes.get("tags", []))]
+    (vdir / "youtube.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def write_srt(words, out):
