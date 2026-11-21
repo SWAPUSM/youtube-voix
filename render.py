@@ -476,10 +476,11 @@ def bottom_shade(out: Path):
 
 # ---------------------------------------------------------------- miniature
 
-def make_thumbnail(spec, finder, out: Path, seed=7):
+def make_thumbnail(spec, finder, out: Path, seed=7, pic=None):
     tw, th = 1280, 720
     img = Image.new("RGB", (tw, th), NAVY)
-    pic = finder.find(spec.get("img", "clothing store"), seed) if spec.get("img") else None
+    if pic is None and spec.get("img"):
+        pic = finder.find(spec["img"], seed)
     if pic:
         p = cover(Image.open(pic["file"]).convert("RGB"), 760, th)
         p = Image.blend(p, Image.new("RGB", p.size, (0, 0, 0)), 0.25)
@@ -537,9 +538,19 @@ def main():
     finder = ImageFinder(work / "cache", offline)
     cand_file = vdir / "candidates" / "candidates.json"
     candidates = json.loads(cand_file.read_text(encoding="utf-8")) if cand_file.exists() else {}
+    def chosen(s):
+        """Photo choisie : "pick": 3 (ce plan) ou "pick": "8.1:0" (photo proposee pour un autre plan)."""
+        if "pick" not in s:
+            return None
+        key, idx = s["key"], s["pick"]
+        if isinstance(idx, str) and ":" in idx:
+            key, idx = idx.split(":")
+        lst = candidates.get(key) or []
+        return lst[int(idx)] if int(idx) < len(lst) else None
+
     for s in shots:  # les photos choisies a la main ne sont pas reprises ailleurs
-        if "pick" in s and candidates.get(s["key"]):
-            finder.used.add(candidates[s["key"]][s["pick"]]["id"])
+        if chosen(s):
+            finder.used.add(chosen(s)["id"])
     credits, report, files = [], [], []
     for i, s in enumerate(shots):
         f0, f1 = round(s["t0"] * FPS), round(s["t1"] * FPS)
@@ -558,8 +569,8 @@ def main():
             render_still(make_bars(s, i), None, frames, out, "in", work, tag)
         else:
             pic = None
-            if "pick" in s and candidates.get(s["key"]) and s["pick"] < len(candidates[s["key"]]):
-                pic = finder.fetch(candidates[s["key"]][s["pick"]])
+            if chosen(s):
+                pic = finder.fetch(chosen(s))
             if pic is None:
                 pic = finder.find(s["img"], i)
             if pic:
@@ -600,7 +611,9 @@ def main():
 
     # 4. miniature, credits, rapport
     if scenes.get("thumbnail"):
-        make_thumbnail(scenes["thumbnail"], finder, vdir / "thumbnail.png")
+        spec = scenes["thumbnail"]
+        tpic = finder.fetch(chosen({"key": "thumb", "pick": spec["pick"]})) if spec.get("pick") else None
+        make_thumbnail(spec, finder, vdir / "thumbnail.png", pic=tpic)
     lines = ["# Credits images", "",
              "Toutes les images sont sous licence libre (domaine public, CC0 ou CC BY).", ""]
     for c in credits:

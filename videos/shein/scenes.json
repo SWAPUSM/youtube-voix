@@ -9,7 +9,8 @@
   ],
   "top": "SHEIN",
   "line1": "$100B",
-  "line2": "→ $27B"
+  "line2": "→ $27B",
+  "pick": "12.0:2"
  },
  "scenes": [
   {
@@ -20,14 +21,16 @@
       "Nanjing skyline",
       "Nanjing city"
      ],
-     "label": "Nanjing, China · 2008"
+     "label": "Nanjing, China · 2008",
+     "pick": 3
     },
     {
      "img": [
       "wedding dresses shop window",
       "bridal shop",
       "wedding dress"
-     ]
+     ],
+     "pick": 7
     },
     {
      "card": "$100,000,000,000",
@@ -43,7 +46,8 @@
      "img": [
       "clothing store interior racks",
       "clothes rack shop"
-     ]
+     ],
+     "pick": 1
     }
    ]
   },
@@ -58,13 +62,15 @@
      "img": [
       "garment factory China",
       "sewing factory workers"
-     ]
+     ],
+     "pick": 0
     },
     {
      "img": [
       "online shopping smartphone",
       "smartphone shopping app"
-     ]
+     ],
+     "pick": "8.1:0"
     }
    ]
   },
@@ -75,7 +81,8 @@
      "img": [
       "Hong Kong Exchanges Square",
       "Hong Kong Central skyline"
-     ]
+     ],
+     "pick": 6
     },
     {
      "bars": [
@@ -102,13 +109,15 @@
      "img": [
       "Zara store",
       "Zara shop"
-     ]
+     ],
+     "pick": 4
     },
     {
      "img": [
       "H&M store",
       "H&M shop"
-     ]
+     ],
+     "pick": 6
     }
    ]
   },
@@ -141,7 +150,8 @@
      "img": [
       "smartphone apps screen",
       "smartphone home screen apps"
-     ]
+     ],
+     "pick": 5
     }
    ]
   },
@@ -154,7 +164,8 @@
       "computer search engine"
      ],
      "big": "Search engine expert",
-     "sub": "Not a fashion designer"
+     "sub": "Not a fashion designer",
+     "pick": 0
     }
    ]
   },
@@ -167,19 +178,22 @@
       "Wall Street 2008 financial crisis",
       "stock market crash"
      ],
-     "label": "October 2008"
+     "label": "October 2008",
+     "pick": 1
     },
     {
      "img": [
       "Nanjing street",
       "Nanjing old town"
-     ]
+     ],
+     "pick": 5
     },
     {
      "img": [
       "wedding dress",
       "bridal gown"
-     ]
+     ],
+     "pick": 2
     }
    ]
   },
@@ -190,19 +204,22 @@
      "img": [
       "wedding dress shop",
       "bridal shop"
-     ]
+     ],
+     "pick": 7
     },
     {
      "img": [
       "sewing machine textile factory",
       "garment workers sewing"
-     ]
+     ],
+     "pick": 2
     },
     {
      "img": [
       "laptop online shopping",
       "e-commerce laptop"
-     ]
+     ],
+     "pick": 3
     }
    ]
   },
@@ -214,13 +231,15 @@
       "clothing store",
       "fashion boutique"
      ],
-     "label": "SheInside"
+     "label": "SheInside",
+     "pick": 2
     },
     {
      "img": [
       "dresses on hangers",
       "clothing rack"
-     ]
+     ],
+     "pick": 7
     }
    ]
   },
@@ -241,7 +260,8 @@
       "Guangzhou skyline",
       "Guangzhou Pearl River night"
      ],
-     "label": "Guangzhou · 2015"
+     "label": "Guangzhou · 2015",
+     "pick": 0
     }
    ]
   },
@@ -261,25 +281,29 @@
      "img": [
       "fashion designer drawing",
       "fashion sketch"
-     ]
+     ],
+     "pick": 5
     },
     {
      "img": [
       "garment factory",
       "textile factory workers"
-     ]
+     ],
+     "pick": 1
     },
     {
      "img": [
       "container ship port",
       "shipping containers port"
-     ]
+     ],
+     "pick": 7
     },
     {
      "img": [
       "clearance sale clothing",
       "sale sign shop window"
-     ]
+     ],
+     "pick": 0
     }
    ]
   },
@@ -292,7 +316,8 @@
       "Zara Madrid"
      ],
      "big": "Fast fashion",
-     "sub": "Zara, 1990s"
+     "sub": "Zara, 1990s",
+     "pick": 0
     }
    ]
   },
@@ -311,7 +336,8 @@
      "img": [
       "sewing workshop",
       "tailor workshop sewing"
-     ]
+     ],
+     "pick": 1
     },
     {
      "bars": [
@@ -344,13 +370,15 @@
      "img": [
       "computer monitor graphs",
       "data dashboard screen"
-     ]
+     ],
+     "pick": 3
     },
     {
      "img": [
       "warehouse shelves",
       "logistics warehouse"
-     ]
+     ],
+     "pick": 1
     }
    ]
   },
@@ -394,26 +422,30 @@
      "img": [
       "Guangzhou fabric market",
       "textile market China"
-     ]
+     ],
+     "pick": "23.1:0"
     },
     {
      "img": [
       "fabric rolls textile",
       "textile rolls"
-     ]
+     ],
+     "pick": 2
     },
     {
      "img": [
       "sewing workshop China",
       "garment workers sewing machines"
-     ]
+     ],
+     "pick": 2
     },
     {
      "img": [
       "Guangzhou urban village",
       "Guangzhou alley"
      ],
-     "label": "\"Shein Village\""
+     "label": "\"Shein Village\"",
+     "pick": "14.0:5"
     }
    ]
   },
@@ -433,7 +465,8 @@
      "img": [
       "smartphone social media",
       "people using smartphones"
-     ]
+     ],
+     "pick": 6
     }
    ]
   },
@@ -444,19 +477,22 @@
      "img": [
       "Times Square billboards",
       "billboards city"
-     ]
+     ],
+     "pick": 0
     },
     {
      "img": [
       "young women smartphones",
       "woman using smartphone"
-     ]
+     ],
+     "pick": 5
     },
     {
      "img": [
       "fashion photo shoot",
       "fashion blogger"
-     ]
+     ],
+     "pick": 6
     }
    ]
   },
@@ -468,19 +504,22 @@
       "filming with smartphone",
       "smartphone camera recording"
      ],
-     "big": "#SheinHaul"
+     "big": "#SheinHaul",
+     "pick": 3
     },
     {
      "img": [
       "shopping bags",
       "shopping bags woman"
-     ]
+     ],
+     "pick": 0
     },
     {
      "img": [
       "pile of clothes",
       "clothes on bed"
-     ]
+     ],
+     "pick": 2
     }
    ]
   },
@@ -492,19 +531,22 @@
       "empty street lockdown 2020",
       "deserted city street COVID-19"
      ],
-     "label": "2020"
+     "label": "2020",
+     "pick": 2
     },
     {
      "img": [
       "closed shop COVID-19",
       "store closed sign"
-     ]
+     ],
+     "pick": 7
     },
     {
      "img": [
       "parcels delivery doorstep",
       "package delivery"
-     ]
+     ],
+     "pick": 3
     }
    ]
   },
@@ -553,7 +595,8 @@
      "img": [
       "Nanjing night",
       "Nanjing city night"
-     ]
+     ],
+     "pick": 5
     }
    ]
   },
@@ -574,7 +617,7 @@
       "garment workers sewing China",
       "garment factory workers"
      ],
-     "label": "Guangzhou · 2021"
+     "pick": 5
     },
     {
      "img": [
@@ -582,13 +625,15 @@
       "industrial sewing machine"
      ],
      "big": "~75 hours a week",
-     "sub": "Workers interviewed by Public Eye"
+     "sub": "Workers interviewed by Public Eye",
+     "pick": 2
     },
     {
      "img": [
       "Guangzhou night street",
       "factory at night"
-     ]
+     ],
+     "pick": 1
     }
    ]
   },
@@ -608,7 +653,8 @@
      "img": [
       "textile factory interior",
       "garment factory interior"
-     ]
+     ],
+     "pick": 4
     },
     {
      "card": "2 cases of child labor",
@@ -624,13 +670,15 @@
       "fashion sketch",
       "fashion designer drawing"
      ],
-     "label": "Copying accusations"
+     "label": "Copying accusations",
+     "pick": 1
     },
     {
      "img": [
       "courthouse",
       "court building"
-     ]
+     ],
+     "pick": 6
     }
    ]
   },
@@ -641,13 +689,15 @@
      "img": [
       "textile waste",
       "clothes dump Atacama"
-     ]
+     ],
+     "pick": "38.1:5"
     },
     {
      "img": [
       "used clothes pile",
       "second hand clothes market"
-     ]
+     ],
+     "pick": 0
     }
    ]
   },
@@ -658,7 +708,8 @@
      "img": [
       "customs inspection parcels",
       "customs officer packages"
-     ]
+     ],
+     "pick": 3
     }
    ]
   },
@@ -679,13 +730,15 @@
      "img": [
       "container ship",
       "cargo ship sea"
-     ]
+     ],
+     "pick": 0
     },
     {
      "img": [
       "parcel sorting center",
       "parcel sorting"
-     ]
+     ],
+     "pick": 5
     }
    ]
   },
@@ -696,7 +749,8 @@
      "img": [
       "air cargo airport",
       "cargo plane loading"
-     ]
+     ],
+     "pick": 0
     },
     {
      "card": "~4,000,000",
@@ -715,7 +769,8 @@
      "img": [
       "price tag",
       "price tags shop"
-     ]
+     ],
+     "pick": 7
     }
    ]
   },
@@ -727,7 +782,8 @@
       "Paris rooftops Eiffel Tower",
       "Paris skyline"
      ],
-     "label": "France"
+     "label": "France",
+     "pick": 7
     }
    ]
   },
@@ -739,19 +795,22 @@
       "BHV Marais",
       "Paris department store"
      ],
-     "label": "Paris · November 2025"
+     "label": "Paris · November 2025",
+     "pick": 0
     },
     {
      "img": [
       "queue outside store",
       "people queuing shop"
-     ]
+     ],
+     "pick": 3
     },
     {
      "img": [
       "manifestation Paris",
       "protest Paris"
-     ]
+     ],
+     "pick": 2
     }
    ]
   },
@@ -762,7 +821,8 @@
      "img": [
       "Bercy ministry Paris",
       "French government building"
-     ]
+     ],
+     "pick": 7
     },
     {
      "card": "Procedure to suspend Shein's website",
@@ -827,14 +887,16 @@
       "New York Stock Exchange",
       "Wall Street NYSE"
      ],
-     "label": "New York"
+     "label": "New York",
+     "pick": 6
     },
     {
      "img": [
       "London Stock Exchange",
       "City of London skyline"
      ],
-     "label": "London"
+     "label": "London",
+     "pick": 0
     }
    ]
   },
@@ -846,7 +908,8 @@
       "Hong Kong skyline Victoria Harbour",
       "Hong Kong skyline"
      ],
-     "label": "Hong Kong"
+     "label": "Hong Kong",
+     "pick": 7
     }
    ]
   },
@@ -884,7 +947,8 @@
       "stock exchange board"
      ],
      "big": "Up to −10%",
-     "sub": "on its first day of trading"
+     "sub": "on its first day of trading",
+     "pick": 4
     }
    ]
   },
@@ -903,7 +967,8 @@
      "img": [
       "crossroads",
       "fork in the road"
-     ]
+     ],
+     "pick": 7
     }
    ]
   },
@@ -918,7 +983,8 @@
      "img": [
       "woman using smartphone",
       "smartphone shopping"
-     ]
+     ],
+     "pick": 3
     }
    ]
   },
@@ -929,13 +995,12 @@
      "img": [
       "garment worker sewing",
       "seamstress factory"
-     ]
+     ],
+     "pick": 1
     },
     {
-     "img": [
-      "clothing landfill",
-      "textile waste"
-     ]
+     "card": "Workers · Designers · The planet",
+     "sub": "Who really paid for cheap?"
     }
    ]
   },
@@ -950,7 +1015,8 @@
      "img": [
       "Earth at night city lights",
       "Earth from space night"
-     ]
+     ],
+     "pick": 0
     }
    ]
   },
@@ -961,7 +1027,8 @@
      "img": [
       "Guangzhou skyline night",
       "Canton Tower night"
-     ]
+     ],
+     "pick": 0
     }
    ]
   },
@@ -974,7 +1041,8 @@
       "dress shop window"
      ],
      "big": "$5 dress?",
-     "sub": "Now you know the full story"
+     "sub": "Now you know the full story",
+     "pick": 0
     }
    ]
   },
@@ -988,5 +1056,5 @@
    ]
   }
  ],
- "ready": false
+ "ready": true
 }
