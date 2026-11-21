@@ -1163,10 +1163,17 @@ def write_youtube_text(scenes, shots, vdir):
         if "Sources:" in txt:
             part = txt.split("Sources:", 1)[1].split("\n## ", 1)[0].strip()
             lines += ["", "Sources:", part]
-    lines += ["", "Images and footage: free licenses (public domain, CC0, CC BY). Full credits:"]
     cred = vdir / "credits.md"
-    if cred.exists():
-        lines += [l for l in cred.read_text(encoding="utf-8").splitlines() if l.startswith("- ")]
+    authors = []
+    if cred.exists():  # version courte des credits (la description YouTube est limitee a 5000 caracteres)
+        for l in cred.read_text(encoding="utf-8").splitlines():
+            m = re.match(r'- ".*" by (.*) \((.*?)\), ', l)
+            if m:
+                a = re.sub(r"\s+", " ", m.group(1)).strip()[:40]
+                if a and a.lower() not in ("unknown", "") and a not in authors:
+                    authors.append(a)
+    lines += ["", "Photos and footage (CC BY, CC0, public domain) via Wikimedia Commons and Flickr, by: "
+              + ", ".join(authors) + ". Map: Natural Earth."]
     lines += ["", "Narration: AI voice (Kokoro). Music and sound effects: original.", "",
               "## Tags", "", ", ".join(scenes.get("tags", []))]
     (vdir / "youtube.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
