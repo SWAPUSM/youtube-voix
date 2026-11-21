@@ -74,7 +74,7 @@ def prog(t, start, dur):
 
 # ================================================================ texte -> image
 
-@functools.lru_cache(maxsize=512)
+@functools.lru_cache(maxsize=256)
 def text_sprite(text, font_path, size, color=WHITE, max_w=1600, align="center",
                 line_gap=1.06, shadow=True):
     """Dessine un texte (plusieurs lignes possibles) et renvoie une image RGBA (numpy)."""
@@ -191,9 +191,8 @@ def grain_frames():
 
 
 def finish(frame, i):
+    # (pas de grain : il rend les fichiers video enormes)
     frame *= vignette()
-    g = grain_frames()[i % 6]
-    frame += cv2.resize(g, (W, H), interpolation=cv2.INTER_NEAREST)[..., None]
     return np.clip(frame, 0, 1)
 
 
@@ -380,7 +379,7 @@ class CountShot(Shot):
         txt = fmt_number(v, c)
         col = tuple(c.get("color", YELLOW if c["to"] >= c.get("from", 0) else RED))
         size = c.get("size", 200 if len(txt) < 10 else 150 if len(txt) < 15 else 120)
-        spr = text_sprite(txt, R.FONT_ANTON, size, col, max_w=1800)
+        spr = text_sprite.__wrapped__(txt, R.FONT_ANTON, size, col, max_w=1800)  # chiffre qui change : pas de cache
         bump = 1 + 0.06 * math.exp(-max(0, t - start - length) * 9) if t > start + length else 1
         appear = ease_out(prog(t, start - 0.05, 0.25))
         blit(f, spr, W / 2, H / 2 - 10, scale=bump, alpha=appear)
@@ -484,7 +483,7 @@ class BarsShot(Shot):
                 txt, cnum = b.get("text", str(b["value"])), b.get("count")
                 if cnum is not None:  # le chiffre defile avec la barre
                     txt = re.sub(r"[\d,.]+", lambda m: f"{cnum * p:,.0f}", txt, count=1)
-                v = text_sprite(txt, R.FONT_ANTON, fv, YELLOW if b.get("highlight") else WHITE)
+                v = text_sprite.__wrapped__(txt, R.FONT_ANTON, fv, YELLOW if b.get("highlight") else WHITE)
                 blit(f, v, left + bw + 24 + v.shape[1] / 2, y + row / 2 - 6, alpha=clamp(p * 2))
             y += row
         return f
@@ -738,7 +737,7 @@ class BoxesShot(Shot):
         if self.s.get("count"):
             c = self.s["count"]
             p = ease_out_expo(prog(t, self.cue("count", 0.2), c.get("time", self.dur * 0.7)))
-            spr = text_sprite(fmt_number(c["to"] * p, c), R.FONT_ANTON, 180, YELLOW)
+            spr = text_sprite.__wrapped__(fmt_number(c["to"] * p, c), R.FONT_ANTON, 180, YELLOW)
             rect(f, 0, 170, W, 170 + spr.shape[0] + (80 if self.s.get("sub") else 0), (5, 8, 16), 0.55)
             blit(f, spr, W / 2, 170 + spr.shape[0] / 2)
             if self.s.get("sub"):
@@ -800,7 +799,7 @@ def render_shot(job):
     proc = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
          "-s", f"{ow}x{oh}", "-r", str(FPS), "-i", "-", "-frames:v", str(n),
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", str(out)],
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", str(out)],
         stdin=subprocess.PIPE)
     strength = spec.get("punch", 1.0 if kind in ("img", "split", "map") else 0.6)
     for i in range(n):

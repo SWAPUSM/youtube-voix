@@ -65,6 +65,12 @@ jobs:
           python-version: "3.11"
           cache: pip
 
+      - name: Faire de la place sur le disque
+        if: steps.pick.outputs.names != ''
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          df -h /
+
       - name: Installer les outils
         if: steps.pick.outputs.names != ''
         run: |
@@ -74,7 +80,16 @@ jobs:
 
       - name: Fabriquer la voix si besoin
         if: steps.pick.outputs.names != ''
-        run: python make_voice.py   # refait seulement les voix nouvelles ou dont le script a change
+        run: |
+          python make_voice.py   # refait seulement les voix nouvelles ou dont le script a change
+          git config user.name "voix-bot"
+          git config user.email "voix-bot@users.noreply.github.com"
+          git add audio/
+          if ! git diff --cached --quiet; then
+            git commit -m "Nouvelle voix off"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
 
       - name: Monter les videos
         if: steps.pick.outputs.names != ''
