@@ -1,0 +1,1039 @@
+"""
+Moteur de montage anime (version 2).
+
+Chaque plan est dessine image par image (30 images/seconde) :
+photos qui bougent, chiffres qui defilent, barres qui montent, cartes du monde,
+textes qui apparaissent au moment ou la voix les dit, transitions, grain.
+Musique et bruitages sont fabriques par le programme lui-meme (aucun droit d'auteur).
+
+Usage : python motion.py <nom> [--offline] [--only 0-20] [--preview]
+  --offline : sans internet (photos et carte remplacees), pour tester
+  --only    : ne fabriquer que certains plans (ex. 0-20)
+  --preview : petite resolution, pour tester vite
+"""
+
+import functools
+import json
+import math
+import os
+import random
+import re
+import subprocess
+import sys
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+import audio_fx
+import render as R
+
+ROOT = Path(__file__).parent
+W, H, FPS = 1920, 1080, 30
+NAVY = np.array([11, 15, 26], np.float32) / 255
+RED = (232, 36, 66)
+YELLOW = (255, 204, 41)
+WHITE = (255, 255, 255)
+GREY = (196, 204, 220)
+MAP_URL = ("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/"
+           "geojson/ne_50m_admin_0_countries.geojson")
+
+
+# ================================================================ courbes d'animation
+
+def clamp(x, a=0.0, b=1.0):
+    return max(a, min(b, x))
+
+
+def ease_out(x):
+    x = clamp(x)
+    return 1 - (1 - x) ** 3
+
+
+def ease_in_out(x):
+    x = clamp(x)
+    return 3 * x * x - 2 * x * x * x
+
+
+def ease_out_expo(x):
+    x = clamp(x)
+    return 1.0 if x >= 0.985 else (1 - 2 ** (-10 * x)) / (1 - 2 ** -10)
+
+
+def back_out(x, s=1.70158):
+    x = clamp(x)
+    x -= 1
+    return x * x * ((s + 1) * x + s) + 1
+
+
+def prog(t, start, dur):
+    return clamp((t - start) / max(dur, 1e-6))
+
+
+# ================================================================ texte -> image
+
+@functools.lru_cache(maxsize=512)
+def text_sprite(text, font_path, size, color=WHITE, max_w=1600, align="center",
+                line_gap=1.06, shadow=True):
+    """Dessine un texte (plusieurs lignes possibles) et renvoie une image RGBA (numpy)."""
+    f = ImageFont.truetype(font_path, size)
+    probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    lines = []
+    for para in text.split("\n"):
+        lines += R.wrap(probe, para, f, max_w) or [""]
+    boxes = [probe.textbbox((0, 0), ln, font=f) for ln in lines]
+    lh = int(size * line_gap)
+    wmax = max(b[2] - b[0] for b in boxes) if boxes else 1
+    pad = 24
+    img = Image.new("RGBA", (wmax + pad * 2, lh * len(lines) + pad * 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    for i, (ln, b) in enumerate(zip(lines, boxes)):
+        w = b[2] - b[0]
+        x = pad + ((wmax - w) / 2 if align == "center" else 0) - b[0]
+        y = pad + i * lh - b[1] + (lh - size) * 0.3
+        if shadow:
+            d.text((x + 3, y + 5), ln, font=f, fill=(0, 0, 0, 150))
+        d.text((x, y), ln, font=f, fill=tuple(color) + (255,))
+    return np.array(img)
+
+
+def rich_color(text):
+    """'*mot*' = mot en jaune. Renvoie la couleur de la ligne."""
+    if text.startswith("*") and text.endswith("*"):
+        return text.strip("*"), YELLOW
+    if text.startswith("!") and text.endswith("!"):
+        return text.strip("!"), RED
+    return text, WHITE
+
+
+# ================================================================ collage d'images
+
+def blit(frame, sprite, cx, cy, scale=1.0, alpha=1.0):
+    """Colle une image RGBA (numpy uint8) centree en (cx, cy) sur l'image en cours (float 0-1)."""
+    if alpha <= 0.002 or scale <= 0.01:
+        return
+    if abs(scale - 1) > 0.002:
+        h, w = sprite.shape[:2]
+        sprite = cv2.resize(sprite, (max(1, int(w * scale)), max(1, int(h * scale))),
+                            interpolation=cv2.INTER_LINEAR)
+    h, w = sprite.shape[:2]
+    x0, y0 = int(round(cx - w / 2)), int(round(cy - h / 2))
+    fx0, fy0 = max(0, x0), max(0, y0)
+    fx1, fy1 = min(frame.shape[1], x0 + w), min(frame.shape[0], y0 + h)
+    if fx1 <= fx0 or fy1 <= fy0:
+        return
+    sp = sprite[fy0 - y0:fy1 - y0, fx0 - x0:fx1 - x0].astype(np.float32) / 255
+    a = sp[..., 3:4] * alpha
+    roi = frame[fy0:fy1, fx0:fx1]
+    roi *= (1 - a)
+    roi += sp[..., :3] * a
+
+
+def rect(frame, x0, y0, x1, y1, color, alpha=1.0):
+    x0, y0 = int(max(0, x0)), int(max(0, y0))
+    x1, y1 = int(min(frame.shape[1], x1)), int(min(frame.shape[0], y1))
+    if x1 <= x0 or y1 <= y0 or alpha <= 0:
+        return
+    c = np.array(color, np.float32)[:3] / 255
+    roi = frame[y0:y1, x0:x1]
+    roi *= (1 - alpha)
+    roi += c * alpha
+
+
+# ================================================================ fonds
+
+@functools.lru_cache(maxsize=4)
+def _bg_base(seed):
+    rnd = random.Random(seed)
+    big = np.zeros((int(H * 1.3), int(W * 1.3), 3), np.float32)
+    big[:] = NAVY
+    glow = np.zeros_like(big)
+    for _ in range(3):
+        cx, cy = rnd.uniform(0.1, 0.9) * big.shape[1], rnd.uniform(0.1, 0.9) * big.shape[0]
+        col = rnd.choice([(0.27, 0.07, 0.16), (0.08, 0.12, 0.27), (0.20, 0.06, 0.10)])
+        cv2.circle(glow, (int(cx), int(cy)), rnd.randint(380, 620), col, -1)
+    small = cv2.resize(glow, (glow.shape[1] // 8, glow.shape[0] // 8), interpolation=cv2.INTER_AREA)
+    glow = cv2.resize(cv2.GaussianBlur(small, (0, 0), 21), (glow.shape[1], glow.shape[0]))
+    return np.clip(big + glow, 0, 1)
+
+
+def dark_bg(t, seed=0):
+    base = _bg_base(seed % 4)
+    dx = 0.15 * W * (0.5 + 0.5 * math.sin(t * 0.25 + seed))
+    dy = 0.15 * H * (0.5 + 0.5 * math.cos(t * 0.2 + seed))
+    M = np.float32([[1, 0, -dx], [0, 1, -dy]])
+    frame = cv2.warpAffine(base, M, (W, H), flags=cv2.INTER_LINEAR)
+    # poussieres qui flottent
+    rnd = random.Random(seed * 31 + 7)
+    for _ in range(26):
+        x = (rnd.uniform(0, W) + t * rnd.uniform(-12, 12)) % W
+        y = (rnd.uniform(0, H) - t * rnd.uniform(6, 22)) % H
+        r = rnd.choice([1, 1, 2, 2, 3])
+        a = rnd.uniform(0.08, 0.25)
+        cv2.circle(frame, (int(x), int(y)), r, (a, a, a + 0.03), -1, cv2.LINE_AA)
+    return frame
+
+
+@functools.lru_cache(maxsize=1)
+def vignette():
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    d = np.sqrt(((x - W / 2) / (W / 2)) ** 2 + ((y - H / 2) / (H / 2)) ** 2)
+    v = 1 - 0.38 * np.clip(d - 0.45, 0, 1) ** 1.4
+    return v[..., None]
+
+
+@functools.lru_cache(maxsize=1)
+def grain_frames():
+    rnd = np.random.default_rng(3)
+    return [rnd.normal(0, 0.012, (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
+
+
+def finish(frame, i):
+    frame *= vignette()
+    g = grain_frames()[i % 6]
+    frame += cv2.resize(g, (W, H), interpolation=cv2.INTER_NEAREST)[..., None]
+    return np.clip(frame, 0, 1)
+
+
+# ================================================================ photos
+
+class Photo:
+    """Une photo prete a bouger (zoom / panoramique doux)."""
+
+    def __init__(self, path, blur=False):
+        if path and Path(path).exists():
+            img = cv2.imread(str(path), cv2.IMREAD_COLOR)
+        else:
+            img = None
+        if img is None:
+            img = (np.ones((1350, 2400, 3), np.uint8) * np.array([60, 45, 40], np.uint8))
+        img = img[..., ::-1]  # BGR -> RGB
+        img = np.array(R.cover(Image.fromarray(img), 2400, 1350)).astype(np.float32) / 255
+        # petite mise en couleur "documentaire"
+        img = np.clip((img - 0.5) * 1.08 + 0.5, 0, 1)
+        gray = img.mean(axis=2, keepdims=True)
+        img = np.clip(gray + (img - gray) * 0.92, 0, 1)
+        if blur:
+            img = cv2.GaussianBlur(cv2.resize(img, (960, 540)), (0, 0), 14)
+            img = cv2.resize(img, (2400, 1350)) * 0.45
+        self.img = img
+
+    def view(self, zoom, fx, fy, out_w=W, out_h=H):
+        """zoom >= 1 ; fx, fy = centre du cadrage (0-1) dans la photo."""
+        sh, sw = self.img.shape[:2]
+        scale = (out_w / sw) * zoom
+        vw, vh = out_w / scale, out_h / scale
+        cx = clamp(fx * sw, vw / 2, sw - vw / 2)
+        cy = clamp(fy * sh, vh / 2, sh - vh / 2)
+        M = np.float32([[scale, 0, out_w / 2 - scale * cx], [0, scale, out_h / 2 - scale * cy]])
+        return cv2.warpAffine(self.img, M, (out_w, out_h), flags=cv2.INTER_LINEAR,
+                              borderMode=cv2.BORDER_REFLECT)
+
+
+MOVES = {
+    "in": ((1.0, 0.5, 0.5), (1.16, 0.5, 0.5)),
+    "out": ((1.18, 0.5, 0.5), (1.0, 0.5, 0.5)),
+    "left": ((1.14, 0.7, 0.5), (1.14, 0.3, 0.5)),
+    "right": ((1.14, 0.3, 0.5), (1.14, 0.7, 0.5)),
+    "up": ((1.14, 0.5, 0.7), (1.14, 0.5, 0.3)),
+    "down": ((1.14, 0.5, 0.3), (1.14, 0.5, 0.7)),
+    "push": ((1.0, 0.5, 0.5), (1.3, 0.5, 0.45)),
+}
+
+
+def kenburns(photo, move, p):
+    (z0, x0, y0), (z1, x1, y1) = MOVES.get(move, MOVES["in"])
+    e = ease_in_out(p) * 0.85 + p * 0.15
+    return photo.view(z0 + (z1 - z0) * e, x0 + (x1 - x0) * e, y0 + (y1 - y0) * e)
+
+
+# ================================================================ elements reutilisables
+
+def draw_label(frame, text, t, start=0.15):
+    p = ease_out(prog(t, start, 0.35))
+    if p <= 0:
+        return
+    spr = text_sprite(text.upper(), R.FONT_BOLD, 40, WHITE, shadow=False)
+    h, w = spr.shape[:2]
+    x = -w + (90 + w) * p
+    rect(frame, x - 6, 90, x + w - 18, 90 + h - 10, RED, 1.0)
+    blit(frame, spr, x + w / 2 - 12, 90 + h / 2 - 5)
+
+
+def draw_big(frame, big, sub, t, start, color=None):
+    p = prog(t, start, 0.45)
+    if p <= 0:
+        return
+    text, col = rich_color(big)
+    col = color or (YELLOW if R.number_like(text) else col)
+    spr = text_sprite(text, R.FONT_ANTON, 190 if len(text) < 16 else 140, col, max_w=1600)
+    sh = spr.shape[0]
+    sub_spr = text_sprite(sub, R.FONT_SEMI, 54, (230, 234, 242), max_w=1400) if sub else None
+    total = sh + (sub_spr.shape[0] if sub_spr is not None else 0)
+    top = (H - total) / 2
+    rect(frame, 0, top - 40, W, top + total + 40, (5, 8, 16), 0.62 * ease_out(p))
+    blit(frame, spr, W / 2, top + sh / 2, scale=0.75 + 0.25 * back_out(p), alpha=ease_out(p * 1.6))
+    if sub_spr is not None:
+        ps = prog(t, start + 0.25, 0.4)
+        blit(frame, sub_spr, W / 2, top + sh + sub_spr.shape[0] / 2 - 10 + 20 * (1 - ease_out(ps)),
+             alpha=ease_out(ps))
+
+
+def punch(frame, t, strength=1.0):
+    """Petit flash + zoom au debut d'un plan (donne de l'energie aux coupes)."""
+    if t > 0.2 or strength <= 0:
+        return frame
+    p = ease_out(t / 0.2)
+    z = 1 + 0.07 * (1 - p) * strength
+    if z > 1.001:
+        M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, z)
+        frame = cv2.warpAffine(frame, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    frame += 0.18 * (1 - p) * strength
+    return frame
+
+
+# ================================================================ les modeles de plans
+
+class Shot:
+    def __init__(self, spec, dur, cues, assets):
+        self.s, self.dur, self.cues, self.assets = spec, dur, cues, assets
+        self.seed = spec.get("_i", 0)
+        self.setup()
+
+    def cue(self, name, default=0.0):
+        return self.cues.get(name, default)
+
+    def setup(self):
+        pass
+
+    def bg(self, t):
+        if self.s.get("bg"):
+            if not hasattr(self, "_bgp"):
+                self._bgp = Photo(self.assets.get("bg"), blur=True)
+            return kenburns(self._bgp, "in", t / max(self.dur, 0.1))
+        return dark_bg(t + self.seed * 3.1, self.seed)
+
+
+class ImgShot(Shot):
+    def setup(self):
+        self.photo = Photo(self.assets.get("img"))
+        self.move = self.s.get("move") or ["in", "left", "out", "right", "up", "push"][self.seed % 6]
+
+    def frame(self, t):
+        f = kenburns(self.photo, self.move, t / max(self.dur, 0.1))
+        if self.s.get("dim"):
+            f *= 1 - self.s["dim"]
+        if self.s.get("label"):
+            draw_label(f, self.s["label"], t, self.cue("label", 0.15))
+        if self.s.get("big"):
+            draw_big(f, self.s["big"], self.s.get("sub"), t, self.cue("big", 0.25))
+        if self.s.get("x"):
+            px = back_out(prog(t, self.cue("x", 0.3), 0.3))
+            if px > 0:
+                spr = text_sprite("✕", R.FONT_BOLD, 420, RED, shadow=True)
+                blit(f, spr, W / 2, H / 2, scale=0.6 + 0.4 * px, alpha=min(1, px * 1.5) * 0.9)
+        return f
+
+
+class SplitShot(Shot):
+    def setup(self):
+        self.photos = [Photo(self.assets.get("img0")), Photo(self.assets.get("img1"))]
+
+    def frame(self, t):
+        f = np.zeros((H, W, 3), np.float32)
+        half = W // 2
+        for k, ph in enumerate(self.photos):
+            p = ease_out(prog(t, 0.0 + 0.12 * k, 0.45))
+            view = ph.view(1.08 + 0.08 * t / max(self.dur, 0.1), 0.5, 0.5, half, H)
+            off = int((1 - p) * half * (-1 if k == 0 else 1))
+            x0 = k * half + off
+            xs0, xs1 = max(0, x0), min(W, x0 + half)
+            if xs1 > xs0:
+                f[:, xs0:xs1] = view[:, xs0 - x0:xs1 - x0]
+            lab = (self.s.get("labels") or [None, None])[k]
+            if lab:
+                pl = ease_out(prog(t, 0.35 + 0.15 * k, 0.3))
+                spr = text_sprite(lab.upper(), R.FONT_ANTON, 96, WHITE)
+                blit(f, spr, k * half + half / 2, H - 170 + 40 * (1 - pl), alpha=pl)
+        rect(f, half - 4, 0, half + 4, H, (255, 255, 255), 0.9)
+        return f
+
+
+def fmt_number(v, spec):
+    pre, suf = spec.get("prefix", ""), spec.get("suffix", "")
+    dec = spec.get("dec", 0)
+    if spec.get("short"):
+        return f"{pre}{v:,.{dec}f}{suf}"
+    return f"{pre}{v:,.{dec}f}{suf}"
+
+
+class CountShot(Shot):
+    def frame(self, t):
+        f = self.bg(t)
+        c = self.s["count"]
+        start = self.cue("count", 0.2)
+        length = min(c.get("time", 1.8), max(0.3, self.dur * 0.85 - start))  # fini avant la fin du plan
+        p = ease_out_expo(prog(t, start, length))
+        v = c.get("from", 0) + (c["to"] - c.get("from", 0)) * p
+        txt = fmt_number(v, c)
+        col = tuple(c.get("color", YELLOW if c["to"] >= c.get("from", 0) else RED))
+        size = c.get("size", 200 if len(txt) < 10 else 150 if len(txt) < 15 else 120)
+        spr = text_sprite(txt, R.FONT_ANTON, size, col, max_w=1800)
+        bump = 1 + 0.06 * math.exp(-max(0, t - start - length) * 9) if t > start + length else 1
+        appear = ease_out(prog(t, start - 0.05, 0.25))
+        blit(f, spr, W / 2, H / 2 - 10, scale=bump, alpha=appear)
+        if self.s.get("kicker"):
+            pk = ease_out(prog(t, 0.05, 0.3))
+            k = text_sprite(self.s["kicker"].upper(), R.FONT_BOLD, 44, WHITE, shadow=False)
+            rect(f, W / 2 - k.shape[1] / 2 + 6, H / 2 - size * 0.75 - 70 - 10 * (1 - pk),
+                 W / 2 + k.shape[1] / 2 - 6, H / 2 - size * 0.75 - 70 + k.shape[0] - 24 - 10 * (1 - pk), RED, pk)
+            blit(f, k, W / 2, H / 2 - size * 0.75 - 70 + k.shape[0] / 2 - 12 - 10 * (1 - pk), alpha=pk)
+        if self.s.get("sub"):
+            ps = ease_out(prog(t, start + length * 0.6, 0.4))
+            s = text_sprite(self.s["sub"], R.FONT_SEMI, 56, GREY, max_w=1400)
+            blit(f, s, W / 2, H / 2 + size * 0.62 + 30 + 20 * (1 - ps), alpha=ps)
+        return f
+
+
+class TitleShot(Shot):
+    """Carte de chapitre : les mots montent un par un."""
+
+    def frame(self, t):
+        f = self.bg(t)
+        title = self.s["title"]
+        words = title.split()
+        sprites = [text_sprite(w, R.FONT_ANTON, self.s.get("size", 170), WHITE, shadow=True) for w in words]
+        gap = 36
+        total = sum(s.shape[1] for s in sprites) + gap * (len(sprites) - 1)
+        if total > W - 200:  # trop long : sur deux lignes
+            spr = text_sprite(title, R.FONT_ANTON, 150, WHITE, max_w=W - 300)
+            p = ease_out(prog(t, 0.1, 0.5))
+            blit(f, spr, W / 2, H / 2 + 50 * (1 - p), alpha=p)
+            line_y = H / 2 + spr.shape[0] / 2 + 10
+        else:
+            x = W / 2 - total / 2
+            for k, s in enumerate(sprites):
+                p = ease_out(prog(t, 0.12 + 0.09 * k, 0.45))
+                blit(f, s, x + s.shape[1] / 2, H / 2 + 70 * (1 - p), alpha=p)
+                x += s.shape[1] + gap
+            line_y = H / 2 + sprites[0].shape[0] / 2 + 10
+        pl = ease_in_out(prog(t, 0.35, 0.6))
+        rect(f, W / 2 - 260 * pl, line_y, W / 2 + 260 * pl, line_y + 8, RED, 1)
+        if self.s.get("kicker"):
+            pk = ease_out(prog(t, 0.0, 0.35))
+            k = text_sprite(self.s["kicker"].upper(), R.FONT_BOLD, 46, RED, shadow=False)
+            blit(f, k, W / 2, H / 2 - 150 - 20 * (1 - pk), alpha=pk)
+        # lente poussee vers l'avant
+        z = 1 + 0.04 * t / max(self.dur, 0.1)
+        M = cv2.getRotationMatrix2D((W / 2, H / 2), 0, z)
+        return cv2.warpAffine(f, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
+
+class WordsShot(Shot):
+    """Lignes de texte qui apparaissent quand la voix les prononce."""
+
+    def frame(self, t):
+        f = self.bg(t)
+        lines = self.s["words"]
+        size = self.s.get("size", 120)
+        sprites = []
+        for ln in lines:
+            text, col = rich_color(ln["text"] if isinstance(ln, dict) else ln)
+            sprites.append(text_sprite(text, R.FONT_ANTON, size, col, max_w=1700))
+        gap = 10
+        total = sum(s.shape[0] for s in sprites) + gap * (len(sprites) - 1)
+        y = H / 2 - total / 2
+        for k, s in enumerate(sprites):
+            st = self.cue(f"w{k}", 0.15 + 0.5 * k)
+            p = prog(t, st, 0.35)
+            blit(f, s, W / 2, y + s.shape[0] / 2 + 40 * (1 - ease_out(p)),
+                 scale=0.9 + 0.1 * back_out(p), alpha=ease_out(p * 1.4))
+            y += s.shape[0] + gap
+        return f
+
+
+class BarsShot(Shot):
+    def frame(self, t):
+        f = self.bg(t)
+        bars = self.s["bars"]
+        title = text_sprite(self.s.get("title", "").upper(), R.FONT_BOLD, 58, WHITE, align="left", max_w=1600)
+        pt = ease_out(prog(t, 0.05, 0.4))
+        blit(f, title, 160 + title.shape[1] / 2, 170, alpha=pt)
+        if self.s.get("note"):
+            n = text_sprite(self.s["note"], R.FONT_SEMI, 34, (140, 150, 170), shadow=False)
+            blit(f, n, 160 + n.shape[1] / 2, 240, alpha=pt)
+        fl, fv = 52, 92
+        labels = [text_sprite(b["label"], R.FONT_SEMI, fl, GREY, shadow=False) for b in bars]
+        lw = max(l.shape[1] for l in labels)
+        vmax = max(b["value"] for b in bars)
+        vals = [text_sprite(b.get("text", str(b["value"])), R.FONT_ANTON, fv, WHITE) for b in bars]
+        vw = max(v.shape[1] for v in vals)
+        left, right = 160 + lw + 20, W - 160 - vw
+        row = min(190, 600 / len(bars))
+        y = 330 + (600 - row * len(bars)) / 2
+        for k, b in enumerate(bars):
+            st = self.cue(f"b{k}", 0.35 + 0.35 * k)
+            p = ease_out(prog(t, st, 0.8))
+            blit(f, labels[k], left - 24 - labels[k].shape[1] / 2, y + row / 2, alpha=ease_out(prog(t, st - 0.1, 0.3)))
+            bw = max(10, (right - left) * b["value"] / vmax) * p
+            col = RED if b.get("highlight") else (96, 108, 138)
+            rect(f, left, y + 22, left + bw, y + row - 30, col, 1)
+            if p > 0.05:
+                txt, cnum = b.get("text", str(b["value"])), b.get("count")
+                if cnum is not None:  # le chiffre defile avec la barre
+                    txt = re.sub(r"[\d,.]+", lambda m: f"{cnum * p:,.0f}", txt, count=1)
+                v = text_sprite(txt, R.FONT_ANTON, fv, YELLOW if b.get("highlight") else WHITE)
+                blit(f, v, left + bw + 24 + v.shape[1] / 2, y + row / 2 - 6, alpha=clamp(p * 2))
+            y += row
+        return f
+
+
+class ColsShot(Shot):
+    def frame(self, t):
+        f = self.bg(t)
+        cols = self.s["cols"]
+        if self.s.get("title"):
+            tt = text_sprite(self.s["title"].upper(), R.FONT_BOLD, 54, GREY)
+            blit(f, tt, W / 2, 160, alpha=ease_out(prog(t, 0.05, 0.3)))
+        cw = W / len(cols)
+        for k, c in enumerate(cols):
+            st = self.cue(f"c{k}", 0.2 + 0.35 * k)
+            p = prog(t, st, 0.45)
+            cx = cw * k + cw / 2
+            col = RED if c.get("highlight") else (YELLOW if R.number_like(c["big"]) else WHITE)
+            big = text_sprite(c["big"], R.FONT_ANTON, c.get("size", 170), col, max_w=int(cw - 80))
+            blit(f, big, cx, H / 2 - 40, scale=0.7 + 0.3 * back_out(p), alpha=ease_out(p * 1.5))
+            sub = text_sprite(c.get("sub", ""), R.FONT_SEMI, 48, GREY, max_w=int(cw - 120))
+            ps = ease_out(prog(t, st + 0.2, 0.35))
+            blit(f, sub, cx, H / 2 + big.shape[0] / 2 + 10 + 20 * (1 - ps), alpha=ps)
+            if k:
+                pl = ease_out(prog(t, st, 0.4))
+                rect(f, cw * k - 2, H / 2 - 190 * pl, cw * k + 2, H / 2 + 190 * pl, (80, 90, 115), 1)
+        if self.s.get("note"):
+            n = text_sprite(self.s["note"], R.FONT_SEMI, 32, (140, 150, 170), shadow=False)
+            blit(f, n, W / 2, H - 120, alpha=ease_out(prog(t, 0.6, 0.4)))
+        return f
+
+
+# ---------------------------------------------------------------- carte du monde
+
+@functools.lru_cache(maxsize=1)
+def world_polys():
+    path = ROOT / "work" / "ne_50m_countries.geojson"
+    if not path.exists():
+        R.download(MAP_URL, path)
+    out = []
+    if not path.exists():
+        return out
+    data = json.loads(path.read_text(encoding="utf-8"))
+    for feat in data["features"]:
+        props = feat["properties"]
+        name = props.get("NAME_EN") or props.get("NAME") or props.get("ADMIN")
+        geom = feat["geometry"]
+        polys = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
+        for poly in polys:
+            ring = np.array(poly[0], np.float64)
+            if len(ring) < 3:
+                continue
+            out.append((name, ring, ring[:, 0].min(), ring[:, 0].max(), ring[:, 1].min(), ring[:, 1].max()))
+    return out
+
+
+def merc_y(lat):
+    lat = np.clip(lat, -85, 85)
+    return np.degrees(np.log(np.tan(np.pi / 4 + np.radians(lat) / 2)))
+
+
+class MapShot(Shot):
+    """Carte : la camera se deplace, des points et des fleches apparaissent."""
+
+    def view_at(self, t):
+        m = self.s["map"]
+        a = m.get("from", m.get("view", [-170, -55, 190, 75]))
+        b = m.get("to", a)
+        p = ease_in_out(prog(t, self.cue("move", 0.0), m.get("move_time", max(0.5, self.dur * 0.7))))
+        v = [a[i] + (b[i] - a[i]) * p for i in range(4)]
+        # cadre 16/9 en projection Mercator
+        x0, x1 = v[0], v[2]
+        y0, y1 = merc_y(v[1]), merc_y(v[3])
+        cx, cy, w, h = (x0 + x1) / 2, (y0 + y1) / 2, x1 - x0, y1 - y0
+        if w / h > W / H:
+            h = w * H / W
+        else:
+            w = h * W / H
+        return cx - w / 2, cy - h / 2, w, h
+
+    def frame(self, t):
+        m = self.s["map"]
+        f = np.zeros((H, W, 3), np.float32)
+        f[:] = np.array([8, 13, 24], np.float32) / 255
+        vx, vy, vw, vh = self.view_at(t)
+        sx, sy = W / vw, H / vh
+        hi = set(m.get("highlight", []))
+        lon_min, lon_max = vx, vx + vw
+        fills, hfills = [], []
+        for name, ring, a, b, c, d in world_polys():
+            if b < lon_min or a > lon_max:
+                continue
+            ys = merc_y(ring[:, 1])
+            if ys.max() < vy or ys.min() > vy + vh:
+                continue
+            pts = np.stack([(ring[:, 0] - vx) * sx, H - (ys - vy) * sy], axis=1).astype(np.int32)
+            (hfills if name in hi else fills).append(pts)
+        if fills:
+            cv2.fillPoly(f, fills, (0.17, 0.2, 0.27), cv2.LINE_AA)
+            cv2.polylines(f, fills, True, (0.3, 0.34, 0.43), 1, cv2.LINE_AA)
+        if hfills:
+            ph = ease_out(prog(t, self.cue("highlight", 0.2), 0.6))
+            col = tuple(np.array([0.17, 0.2, 0.27]) * (1 - ph) + np.array([0.55, 0.12, 0.2]) * ph)
+            cv2.fillPoly(f, hfills, col, cv2.LINE_AA)
+            cv2.polylines(f, hfills, True, (0.95, 0.3, 0.4), 2, cv2.LINE_AA)
+
+        def to_px(lon, lat):
+            return (lon - vx) * sx, H - (merc_y(lat) - vy) * sy
+
+        for k, arc in enumerate(m.get("arcs", [])):
+            st = self.cue(f"a{k}", 0.4 + 0.3 * k)
+            p = prog(t, st, arc.get("time", 1.2))
+            if p <= 0:
+                continue
+            (x0, y0), (x1, y1) = to_px(*arc["from"]), to_px(*arc["to"])
+            mx, my = (x0 + x1) / 2, min(y0, y1) - abs(x1 - x0) * 0.25
+            ts = np.linspace(0, ease_out(p), 80)
+            xs = (1 - ts) ** 2 * x0 + 2 * (1 - ts) * ts * mx + ts ** 2 * x1
+            ys = (1 - ts) ** 2 * y0 + 2 * (1 - ts) * ts * my + ts ** 2 * y1
+            pts = np.stack([xs, ys], 1).astype(np.int32)
+            cv2.polylines(f, [pts], False, (1.0, 0.8, 0.16), 4, cv2.LINE_AA)
+            if arc.get("dots"):  # petits colis qui voyagent sur la fleche
+                for j in range(arc["dots"]):
+                    u = ((t - st) * 0.5 + j / arc["dots"]) % 1.0
+                    if u > ease_out(p):
+                        continue
+                    px = (1 - u) ** 2 * x0 + 2 * (1 - u) * u * mx + u ** 2 * x1
+                    py = (1 - u) ** 2 * y0 + 2 * (1 - u) * u * my + u ** 2 * y1
+                    cv2.rectangle(f, (int(px) - 7, int(py) - 6), (int(px) + 7, int(py) + 6),
+                                  (0.78, 0.6, 0.38), -1, cv2.LINE_AA)
+        for k, pin in enumerate(m.get("pins", [])):
+            st = self.cue(f"p{k}", 0.3 + 0.4 * k)
+            p = prog(t, st, 0.4)
+            if p <= 0:
+                continue
+            x, y = to_px(pin["lon"], pin["lat"])
+            ring = ((t - st) % 1.4) / 1.4
+            cv2.circle(f, (int(x), int(y)), int(12 + 50 * ring), (0.9, 0.15, 0.26), 2, cv2.LINE_AA)
+            cv2.circle(f, (int(x), int(y)), int(13 * back_out(p)), (1, 1, 1), -1, cv2.LINE_AA)
+            cv2.circle(f, (int(x), int(y)), int(8 * back_out(p)), (0.91, 0.14, 0.26), -1, cv2.LINE_AA)
+            lab = text_sprite(pin["name"].upper(), R.FONT_ANTON, pin.get("size", 64), WHITE)
+            side = pin.get("side", "right")
+            lx = x + (30 + lab.shape[1] / 2) * (1 if side == "right" else -1)
+            blit(f, lab, lx, y - 4, alpha=ease_out(p))
+        if self.s.get("label"):
+            draw_label(f, self.s["label"], t, self.cue("label", 0.15))
+        if self.s.get("big"):
+            draw_big(f, self.s["big"], self.s.get("sub"), t, self.cue("big", 0.4))
+        return f
+
+
+# ---------------------------------------------------------------- telephone qui defile
+
+@functools.lru_cache(maxsize=1)
+def product_tiles():
+    rnd = random.Random(5)
+    tiles = []
+    palettes = [(242, 200, 210), (190, 220, 240), (250, 230, 180), (210, 240, 210), (230, 210, 250),
+                (250, 210, 190), (220, 220, 225), (40, 40, 48), (200, 60, 80), (90, 120, 200)]
+    for i in range(40):
+        img = Image.new("RGB", (300, 400), (248, 248, 250))
+        d = ImageDraw.Draw(img)
+        col = rnd.choice(palettes)
+        d.rectangle((0, 0, 300, 320), fill=tuple(min(255, c + 8) for c in col[:3]) if col[0] > 100 else (235, 235, 240))
+        kind = rnd.choice(["dress", "tee", "top"])
+        c2 = col if col[0] < 100 else tuple(max(0, c - 70) for c in col)
+        if kind == "dress":
+            d.polygon([(120, 50), (180, 50), (190, 120), (240, 300), (60, 300), (110, 120)], fill=c2)
+        elif kind == "tee":
+            d.polygon([(90, 60), (210, 60), (260, 110), (230, 140), (215, 125), (215, 290), (85, 290),
+                       (85, 125), (70, 140), (40, 110)], fill=c2)
+        else:
+            d.polygon([(100, 70), (200, 70), (220, 130), (210, 270), (90, 270), (80, 130)], fill=c2)
+        price = rnd.choice(["$3.99", "$4.49", "$5.99", "$2.79", "$6.49", "$4.99", "$7.29"])
+        f = ImageFont.truetype(R.FONT_BOLD, 34)
+        d.text((16, 335), price, font=f, fill=(232, 36, 66))
+        d.rectangle((16, 378, 16 + rnd.randint(120, 230), 386), fill=(210, 210, 216))
+        tiles.append(np.array(img).astype(np.float32) / 255)
+    return tiles
+
+
+class PhoneShot(Shot):
+    def frame(self, t):
+        f = self.bg(t)
+        pw, ph = 560, 1000
+        px, py = W / 2 - pw / 2 + self.s.get("offset", 0), (H - ph) / 2 + 30 * (1 - ease_out(prog(t, 0, 0.5)))
+        screen = np.ones((ph - 60, pw - 40, 3), np.float32) * 0.97
+        tiles = product_tiles()
+        tw, th = (pw - 40 - 30) // 2, int(((pw - 40 - 30) // 2) * 4 / 3)
+        speed = self.s.get("speed", 900)
+        scroll = speed * t * (0.6 + 0.4 * ease_in_out(prog(t, 0, 2.0)))
+        rows = int(screen.shape[0] / (th + 10)) + 3
+        first = int(scroll // (th + 10))
+        for r in range(first, first + rows):
+            for c in range(2):
+                tile = cv2.resize(tiles[(r * 2 + c) % len(tiles)], (tw, th))
+                y = int(r * (th + 10) - scroll) + 70
+                x = 10 + c * (tw + 10)
+                y0, y1 = max(0, y), min(screen.shape[0], y + th)
+                if y1 > y0:
+                    screen[y0:y1, x:x + tw] = tile[y0 - y:y1 - y]
+        rect(screen, 0, 0, screen.shape[1], 64, (255, 255, 255), 1)
+        tabs = text_sprite("New in    Sale    Trending", R.FONT_BOLD, 30, (30, 30, 36), shadow=False)
+        blit(screen, tabs, 20 + tabs.shape[1] / 2 - 24, 34)
+        # cadre du telephone
+        x0, y0 = int(px), int(py)
+        cv2.rectangle(f, (x0 - 6, y0 - 6), (x0 + pw + 6, y0 + ph + 6), (0.02, 0.02, 0.03), -1, cv2.LINE_AA)
+        cv2.rectangle(f, (x0, y0), (x0 + pw, y0 + ph), (0.08, 0.08, 0.1), -1, cv2.LINE_AA)
+        sy0, sx0 = y0 + 30, x0 + 20
+        hh, ww = screen.shape[:2]
+        ys0, ys1 = max(0, sy0), min(H, sy0 + hh)
+        f[ys0:ys1, sx0:sx0 + ww] = screen[ys0 - sy0:ys1 - sy0]
+        cv2.rectangle(f, (x0 + pw // 2 - 70, y0 + 10), (x0 + pw // 2 + 70, y0 + 26), (0.02, 0.02, 0.03), -1)
+        for k, bub in enumerate(self.s.get("bubbles", [])):
+            st = self.cue(f"u{k}", 0.6 + 0.5 * k)
+            p = prog(t, st, 0.4)
+            if p <= 0:
+                continue
+            spr = text_sprite(bub, R.FONT_ANTON, 80, YELLOW if R.number_like(bub) else WHITE)
+            side = -1 if k % 2 == 0 else 1
+            blit(f, spr, W / 2 + side * (pw / 2 + 120 + spr.shape[1] / 2) + self.s.get("offset", 0),
+                 300 + 170 * (k // 2) + 30 * (1 - ease_out(p)), scale=0.8 + 0.2 * back_out(p), alpha=ease_out(p))
+        return f
+
+
+# ---------------------------------------------------------------- pluie de colis
+
+class BoxesShot(Shot):
+    def setup(self):
+        rnd = random.Random(self.seed)
+        self.boxes = []
+        n = self.s.get("n", 140)
+        for k in range(n):
+            spawn = (k / n) ** 0.7 * self.dur * 0.85
+            self.boxes.append((spawn, rnd.uniform(60, W - 60), rnd.uniform(40, 90), rnd.uniform(-25, 25),
+                               rnd.uniform(H - 140, H + 60)))
+
+    def frame(self, t):
+        f = self.bg(t)
+        for spawn, x, size, rot, floor in self.boxes:
+            if t < spawn:
+                continue
+            dt = t - spawn
+            y = min(-100 + 0.5 * 2600 * dt * dt, floor - (spawn % 3) * 20)
+            pts = cv2.boxPoints(((x, y), (size * 1.3, size), rot)).astype(np.int32)
+            cv2.fillPoly(f, [pts], (0.72, 0.53, 0.33), cv2.LINE_AA)
+            cv2.polylines(f, [pts], True, (0.45, 0.3, 0.18), 2, cv2.LINE_AA)
+            mid = pts.mean(0)
+            cv2.line(f, tuple(((pts[0] + pts[1]) / 2).astype(int)), tuple(((pts[2] + pts[3]) / 2).astype(int)),
+                     (0.85, 0.75, 0.55), 4, cv2.LINE_AA)
+        if self.s.get("count"):
+            c = self.s["count"]
+            p = ease_out_expo(prog(t, self.cue("count", 0.2), c.get("time", self.dur * 0.7)))
+            spr = text_sprite(fmt_number(c["to"] * p, c), R.FONT_ANTON, 180, YELLOW)
+            rect(f, 0, 170, W, 170 + spr.shape[0] + (80 if self.s.get("sub") else 0), (5, 8, 16), 0.55)
+            blit(f, spr, W / 2, 170 + spr.shape[0] / 2)
+            if self.s.get("sub"):
+                s = text_sprite(self.s["sub"], R.FONT_SEMI, 52, GREY)
+                blit(f, s, W / 2, 170 + spr.shape[0] + 20)
+        return f
+
+
+# ---------------------------------------------------------------- frise des annees
+
+class TimelineShot(Shot):
+    def frame(self, t):
+        f = self.bg(t)
+        tl = self.s["timeline"]
+        years = tl["years"]
+        y0 = H / 2 + 40
+        span = 330
+        a, b = tl.get("from", years[0]), tl.get("focus", years[-1])
+        p = ease_in_out(prog(t, self.cue("move", 0.2), tl.get("time", self.dur * 0.6)))
+        cur = a + (b - a) * p
+        ia, ib = years.index(a), years.index(b)
+        cur_i = ia + (ib - ia) * p
+        rect(f, 0, y0 - 3, W, y0 + 3, (90, 100, 125), 1)
+        for k, yr in enumerate(years):
+            x = W / 2 + (k - cur_i) * span
+            focus = abs(k - cur_i) < 0.5
+            r = 18 if focus else 10
+            cv2.circle(f, (int(x), int(y0)), r, (0.91, 0.14, 0.26) if focus else (0.6, 0.65, 0.75), -1, cv2.LINE_AA)
+            spr = text_sprite(str(yr), R.FONT_ANTON, 120 if focus else 70, YELLOW if focus else GREY)
+            blit(f, spr, x, y0 - 110, alpha=1 if focus else 0.6)
+        if tl.get("caption"):
+            pc = ease_out(prog(t, self.cue("move", 0.2) + tl.get("time", self.dur * 0.6) * 0.8, 0.4))
+            s = text_sprite(tl["caption"], R.FONT_SEMI, 56, WHITE, max_w=1300)
+            blit(f, s, W / 2, y0 + 110 + 20 * (1 - pc), alpha=pc)
+        return f
+
+
+# ordre important : un plan "boxes" peut aussi avoir un "count", un plan "bars" un "title"...
+KINDS = [("boxes", BoxesShot), ("bars", BarsShot), ("cols", ColsShot), ("map", MapShot),
+         ("phone", PhoneShot), ("timeline", TimelineShot), ("split", SplitShot), ("words", WordsShot),
+         ("count", CountShot), ("title", TitleShot), ("img", ImgShot)]
+
+
+def kind_of(spec):
+    for k, cls in KINDS:
+        if k in spec:
+            return k, cls
+    raise ValueError(f"plan inconnu : {spec}")
+
+
+# ================================================================ plan -> fichier video
+
+def render_shot(job):
+    spec, dur, cues, assets, out, scale = job
+    kind, cls = kind_of(spec)
+    shot = cls(spec, dur, cues, assets)
+    n = max(1, round(dur * FPS))
+    ow, oh = int(W * scale), int(H * scale)
+    proc = subprocess.Popen(
+        ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+         "-s", f"{ow}x{oh}", "-r", str(FPS), "-i", "-", "-frames:v", str(n),
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", str(out)],
+        stdin=subprocess.PIPE)
+    strength = spec.get("punch", 1.0 if kind in ("img", "split", "map") else 0.6)
+    for i in range(n):
+        t = i / FPS
+        frame = shot.frame(t)
+        frame = punch(frame, t, strength)
+        frame = finish(frame, i + spec.get("_i", 0) * 7)
+        if scale != 1:
+            frame = cv2.resize(frame, (ow, oh), interpolation=cv2.INTER_AREA)
+        proc.stdin.write((frame * 255).astype(np.uint8).tobytes())
+    proc.stdin.close()
+    proc.wait()
+    return str(out)
+
+
+# ================================================================ calage sur la voix
+
+def norm(w):
+    return re.sub(r"[^a-z0-9$%]", "", w.lower())
+
+
+def find_cue(words, phrase, after):
+    target = [norm(x) for x in phrase.split() if norm(x)]
+    toks = [norm(w["w"]) for w in words]
+    for i in range(len(words)):
+        if words[i]["s"] < after - 0.01:
+            continue
+        if toks[i:i + len(target)] == target:
+            return words[i]["s"]
+    return None
+
+
+def plan_shots(scenes, timing):
+    paras = {p["index"]: p for p in timing["paragraphs"]}
+    words = timing["words"]
+    shots, missing = [], []
+    covered = set()
+    for sc in scenes["scenes"]:
+        ps = sc["p"] if isinstance(sc["p"], list) else [sc["p"]]
+        covered.update(ps)
+        p_start, p_end = paras[ps[0]]["start"], paras[ps[-1]]["end"]
+        pw = [w for w in words if p_start - 0.05 <= w["s"] < p_end]
+        specs = sc["shots"]
+        starts = [None] * len(specs)
+        after = p_start
+        for k, s in enumerate(specs):
+            if s.get("at"):
+                tt = find_cue(pw, s["at"], after)
+                if tt is None:
+                    missing.append(f"p{ps[0]} '{s['at']}'")
+                else:
+                    starts[k] = max(tt - 0.08, after)
+                    after = starts[k]
+        if starts[0] is None:
+            starts[0] = p_start
+        # les plans sans repere se partagent le temps entre deux reperes
+        k = 0
+        while k < len(specs):
+            if starts[k] is None:
+                j = k
+                while j < len(specs) and starts[j] is None:
+                    j += 1
+                a = starts[k - 1]
+                b = starts[j] if j < len(specs) else p_end
+                for m in range(k, j):
+                    starts[m] = a + (b - a) * (m - k + 1) / (j - k + 1)
+                k = j
+            k += 1
+        for k, s in enumerate(specs):
+            t0 = starts[k]
+            t1 = starts[k + 1] if k + 1 < len(specs) else p_end
+            cues = {}
+            for name, phrase in (s.get("cues") or {}).items():
+                tt = find_cue(pw, phrase, t0 - 0.3)
+                if tt is None:
+                    missing.append(f"p{ps[0]} '{phrase}'")
+                else:
+                    cues[name] = max(0.0, tt - t0 - 0.05)
+            shots.append({"spec": s, "t0": t0, "t1": t1, "p": ps[0], "key": f"{ps[0]}.{k}", "cues": cues})
+    unknown = sorted(set(paras) - covered)
+    if unknown:
+        sys.exit(f"Paragraphes sans plans : {unknown}")
+    shots.sort(key=lambda x: x["t0"])
+    shots[0]["t0"] = 0.0
+    for a, b in zip(shots, shots[1:]):  # pas de plan de moins d'une demi-seconde
+        if b["t0"] < a["t0"] + 0.5:
+            b["t0"] = a["t0"] + 0.5
+    for a, b in zip(shots, shots[1:]):
+        a["t1"] = b["t0"]
+    shots[-1]["t1"] = timing["duration"]
+    return shots, missing
+
+
+# ================================================================ photos choisies
+
+def load_pools(vdir):
+    pools = {}
+    cdir = vdir / "candidates"
+    for f in cdir.glob("*.json"):
+        pools[f.stem] = json.loads(f.read_text(encoding="utf-8"))
+    return pools
+
+
+def resolve(pools, ref):
+    """'pool1:12.0:2' -> la photo n°2 proposee pour le plan 12.0 dans la reserve pool1."""
+    pool, key, idx = ref.split(":")
+    lst = pools.get(pool, {}).get(key) or []
+    return lst[int(idx)] if int(idx) < len(lst) else None
+
+
+# ================================================================ programme principal
+
+def main():
+    name = sys.argv[1]
+    offline = "--offline" in sys.argv
+    preview = "--preview" in sys.argv
+    only = None
+    if "--only" in sys.argv:
+        a, b = sys.argv[sys.argv.index("--only") + 1].split("-")
+        only = range(int(a), int(b) + 1)
+    vdir = ROOT / "videos" / name
+    work = ROOT / "work" / name
+    (work / "shots2").mkdir(parents=True, exist_ok=True)
+    scenes = json.loads((vdir / "scenes.json").read_text(encoding="utf-8"))
+    timing = json.loads((ROOT / "audio" / f"{name}.json").read_text(encoding="utf-8"))
+    shots, missing = plan_shots(scenes, timing)
+    if missing:
+        print("ATTENTION, reperes introuvables :", "; ".join(missing))
+    pools = load_pools(vdir)
+    finder = R.ImageFinder(work / "cache", offline)
+    if not offline:
+        world_polys()
+
+    credits, jobs, report = {}, [], []
+    for i, sh in enumerate(shots):
+        spec = dict(sh["spec"])
+        spec["_i"] = i
+        assets = {}
+        for field, key in (("pick", "img"), ("bg", "bg"), ("pick0", "img0"), ("pick1", "img1")):
+            ref = spec.get(field)
+            if not ref or not isinstance(ref, str):
+                continue
+            cand = resolve(pools, ref)
+            pic = finder.fetch(cand) if cand else None
+            if pic:
+                assets[key] = pic["file"]
+                credits[cand["id"]] = cand
+            else:
+                print(f"   photo manquante pour le plan {i} ({ref})")
+        if "split" in spec:
+            spec.setdefault("pick0", spec["split"][0])
+            spec.setdefault("pick1", spec["split"][1])
+            for k in (0, 1):
+                cand = resolve(pools, spec["split"][k])
+                pic = finder.fetch(cand) if cand else None
+                if pic:
+                    assets[f"img{k}"] = pic["file"]
+                    credits[cand["id"]] = cand
+        dur = sh["t1"] - sh["t0"]
+        out = work / "shots2" / f"{i:04d}.mp4"
+        report.append({"i": i, "key": sh["key"], "kind": kind_of(spec)[0], "t0": round(sh["t0"], 2),
+                       "dur": round(dur, 2), "cues": sh["cues"]})
+        if only is None or i in only:
+            jobs.append((spec, dur, sh["cues"], assets, out, 0.5 if preview else 1.0))
+
+    print(f"{len(shots)} plans, duree moyenne {timing['duration'] / len(shots):.1f} s")
+    workers = max(1, (os.cpu_count() or 2))
+    with ProcessPoolExecutor(workers) as ex:
+        for k, done in enumerate(ex.map(render_shot, jobs)):
+            if k % 10 == 0:
+                print(f"  plan {k + 1}/{len(jobs)} fait")
+    if only is not None:
+        return
+
+    # assemblage
+    lst = work / "list2.txt"
+    lst.write_text("".join(f"file '{(work / 'shots2' / f'{i:04d}.mp4').resolve()}'\n" for i in range(len(shots))))
+    silent = work / "silent2.mp4"
+    R.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy",
+           str(silent)])
+
+    # musique + bruitages
+    bed = work / "bed.wav"
+    audio_fx.build_bed(scenes, shots, timing["duration"], bed)
+    voice = ROOT / "audio" / f"{name}.mp3"
+    final = work / f"{name}.mp4"
+    mix = ("[0:a]asplit=2[v1][v2];"
+           "[1:a]aformat=channel_layouts=stereo,volume=1.0[m];"
+           "[m][v1]sidechaincompress=threshold=0.025:ratio=5:attack=25:release=450[md];"
+           "[v2]aformat=channel_layouts=stereo[vs];"
+           "[vs][md]amix=inputs=2:normalize=0[mx];"
+           "[mx]loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    R.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(voice), "-i", str(bed), "-i", str(silent),
+           "-filter_complex", mix, "-map", "2:v", "-map", "[a]", "-t", f"{timing['duration']:.3f}",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", str(scenes.get("crf", 22)), "-pix_fmt", "yuv420p",
+           "-movflags", "+faststart", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(final)])
+
+    # sous-titres a importer dans YouTube (pas incrustes)
+    srt = vdir / f"{name}.srt"
+    write_srt(timing["words"], srt)
+    lines = ["# Credits images", "", "Images sous licence libre (domaine public, CC0 ou CC BY).", "",
+             "Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette video.", ""]
+    for c in credits.values():
+        lines.append(f"- \"{c['title']}\" by {c['author']} ({c['license']}), {c['source']}: {c['page']}")
+    (vdir / "credits.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (vdir / "shots.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+    if scenes.get("thumbnail"):
+        spec = scenes["thumbnail"]
+        cand = resolve(pools, spec["pick"]) if spec.get("pick") else None
+        pic = finder.fetch(cand) if cand else None
+        R.make_thumbnail(spec, finder, vdir / "thumbnail.png", pic=pic)
+    print(f"Video prete : {final}")
+
+
+def write_srt(words, out):
+    def ts(x):
+        h, m = int(x // 3600), int(x % 3600 // 60)
+        s = x % 60
+        return f"{h:02d}:{m:02d}:{int(s):02d},{int((s % 1) * 1000):03d}"
+
+    lines, cur = [], []
+    for i, w in enumerate(words):
+        cur.append(w)
+        text = " ".join(x["w"] for x in cur)
+        nxt = words[i + 1] if i + 1 < len(words) else None
+        if (w["w"].endswith((".", "?", "!")) or len(text) > 60 or not nxt
+                or (nxt and nxt["s"] - w["e"] > 0.5)):
+            lines.append(cur)
+            cur = []
+    out.write_text("".join(
+        f"{k + 1}\n{ts(l[0]['s'])} --> {ts(l[-1]['e'] + 0.1)}\n{' '.join(x['w'] for x in l)}\n\n"
+        for k, l in enumerate(lines)), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

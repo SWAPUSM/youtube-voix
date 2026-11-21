@@ -29,7 +29,7 @@ concurrency:
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
         with:
@@ -51,7 +51,7 @@ jobs:
             [ -f "scripts/$n.txt" ] || continue
             if grep -q '"ready": false' "$f"; then echo "$n : photos pas encore choisies"; continue; fi
             if [ -n "$INPUT" ] && [ "$INPUT" != "$n" ]; then continue; fi
-            h=$(cat "$f" "scripts/$n.txt" render.py | sha1sum | cut -c1-12)
+            h=$(cat "$f" "scripts/$n.txt" render.py motion.py audio_fx.py | sha1sum | cut -c1-12)
             if [ "$FORCE" = "true" ] || [ "$(cat "videos/$n/rendered.txt" 2>/dev/null)" != "$h" ]; then
               names="$names $n"
             fi
@@ -70,23 +70,22 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq espeak-ng ffmpeg
-          pip install -q -r requirements.txt pillow
+          pip install -q -r requirements.txt pillow opencv-python-headless scipy
 
       - name: Fabriquer la voix si besoin
         if: steps.pick.outputs.names != ''
-        run: |
-          for n in ${{ steps.pick.outputs.names }}; do
-            if [ ! -f "audio/$n.json" ] || [ ! -f "audio/$n.mp3" ]; then
-              python make_voice.py "$n"
-            fi
-          done
+        run: python make_voice.py   # refait seulement les voix nouvelles ou dont le script a change
 
       - name: Monter les videos
         if: steps.pick.outputs.names != ''
         run: |
           for n in ${{ steps.pick.outputs.names }}; do
-            python render.py "$n"
-            cat "videos/$n/scenes.json" "scripts/$n.txt" render.py | sha1sum | cut -c1-12 > "videos/$n/rendered.txt"
+            if grep -q '"engine": "motion"' "videos/$n/scenes.json"; then
+              python motion.py "$n"
+            else
+              python render.py "$n"
+            fi
+            cat "videos/$n/scenes.json" "scripts/$n.txt" render.py motion.py audio_fx.py | sha1sum | cut -c1-12 > "videos/$n/rendered.txt"
           done
 
       - name: Enregistrer les fichiers
@@ -110,6 +109,7 @@ jobs:
             tag="$n-$(date -u +%Y%m%d-%H%M)"
             files="work/$n/$n.mp4"
             [ -f "videos/$n/thumbnail.png" ] && files="$files videos/$n/thumbnail.png"
+            [ -f "videos/$n/$n.srt" ] && files="$files videos/$n/$n.srt"
             notes="videos/$n/description.md"
             [ -f "$notes" ] || { echo "Video $n" > /tmp/notes.md; notes=/tmp/notes.md; }
             gh release create "$tag" $files --title "Video $n ($tag)" --notes-file "$notes" --target main

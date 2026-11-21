@@ -8,6 +8,7 @@ avec la voix Kokoro (open source, licence Apache 2.0).
 - Une ligne vide entre deux paragraphes = une petite pause dans la voix.
 """
 
+import hashlib
 import json
 import os
 import re
@@ -59,10 +60,22 @@ def scripts_to_do(forced: str | None) -> list[Path]:
         if not path.exists():
             sys.exit(f"Script introuvable : {path}")
         return [path]
-    return [
-        p for p in sorted(SCRIPTS.glob("*.txt"))
-        if not (AUDIO / f"{p.stem}.mp3").exists() or not (AUDIO / f"{p.stem}.json").exists()
-    ]
+    todo = []
+    for p in sorted(SCRIPTS.glob("*.txt")):
+        js = AUDIO / f"{p.stem}.json"
+        if not (AUDIO / f"{p.stem}.mp3").exists() or not js.exists():
+            todo.append(p)
+            continue
+        try:  # le script a change depuis la derniere voix : on la refait
+            if json.loads(js.read_text(encoding="utf-8")).get("script_hash") != script_hash(p):
+                todo.append(p)
+        except Exception:
+            todo.append(p)
+    return todo
+
+
+def script_hash(path: Path) -> str:
+    return hashlib.sha1(path.read_bytes()).hexdigest()[:12]
 
 
 def read_script(script: Path):
@@ -157,7 +170,8 @@ def make_audio(pipeline, script: Path) -> Path:
     )
     wav_path.unlink()
     (AUDIO / f"{script.stem}.json").write_text(
-        json.dumps({"duration": round(t, 3), "paragraphs": timing, "words": words},
+        json.dumps({"duration": round(t, 3), "script_hash": script_hash(script), "voice": voice,
+                    "paragraphs": timing, "words": words},
                    ensure_ascii=False, indent=1),
         encoding="utf-8",
     )
