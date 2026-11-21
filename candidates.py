@@ -22,11 +22,14 @@ PER_SHOT = 8
 TW, TH = 300, 169
 
 
-def small_url(c):
+def small_urls(c):
+    """Adresses a essayer pour l'apercu, de la plus legere a la plus lourde."""
     url = c["url"]
+    out = []
     if "/thumb/" in url and "/2560px-" in url:
-        return url.replace("/2560px-", "/400px-")
-    return c.get("thumb") or url
+        out += [url.replace("/2560px-", "/500px-"), url.replace("/2560px-", "/960px-")]
+    out.append(url)
+    return out
 
 
 def gather(queries):
@@ -71,9 +74,13 @@ def main():
             print(f"plan {key} : {shot['img']}")
             found = []
             for c in gather(shot["img"]):
-                thumb = cache / (hashlib.md5(small_url(c).encode()).hexdigest() + ".jpg")
-                if not thumb.exists() and not render.download(small_url(c), thumb):
-                    continue
+                thumb = cache / (hashlib.md5(c["url"].encode()).hexdigest() + ".jpg")
+                if not thumb.exists():
+                    for u in small_urls(c):
+                        if render.download(u, thumb, tries=1):
+                            break
+                    else:
+                        continue
                 try:
                     im = Image.open(thumb).convert("RGB")
                 except Exception:

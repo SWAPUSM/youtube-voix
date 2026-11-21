@@ -106,11 +106,11 @@ def get_json(url):
         return json.loads(r.read().decode("utf-8"))
 
 
-def download(url, dest):
-    for attempt in range(3):
+def download(url, dest, tries=3):
+    for attempt in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=60 if tries > 1 else 25) as r:
                 dest.write_bytes(r.read())
             return True
         except Exception as err:
