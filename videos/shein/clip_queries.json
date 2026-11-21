@@ -1,26 +1,186 @@
 {
- "china_city": ["Guangzhou city", "Shanghai traffic", "China city street"],
- "china_night": ["Guangzhou night", "Shanghai night", "Hong Kong night"],
- "nanjing": ["Nanjing", "Nanjing city"],
- "factory": ["garment factory", "textile factory", "clothing factory"],
- "sewing": ["sewing machine", "sewing"],
- "fabric": ["fabric textile", "textile weaving", "loom"],
- "port": ["container port", "container terminal", "port cranes"],
- "ship": ["container ship", "cargo ship"],
- "plane": ["cargo plane", "airplane landing", "airport cargo"],
- "parcels": ["parcel sorting", "package conveyor", "warehouse"],
- "shopping": ["shopping mall", "shopping street", "people shopping"],
- "store": ["clothing store", "fashion store", "boutique"],
- "phone": ["smartphone", "using smartphone", "mobile phone scrolling"],
- "computer": ["typing keyboard", "computer screen", "laptop"],
- "times_square": ["Times Square", "New York street"],
- "nyse": ["New York Stock Exchange", "Wall Street"],
- "stocks": ["stock market", "stock ticker", "stock exchange"],
- "hongkong": ["Hong Kong skyline", "Victoria Harbour", "Hong Kong"],
- "paris": ["Paris street", "Paris", "Eiffel Tower"],
- "protest": ["Paris demonstration", "protest march", "demonstration"],
- "waste": ["landfill", "textile waste", "garbage dump"],
- "money": ["money counting", "banknotes", "cash"],
- "customs": ["customs inspection", "border inspection", "CBP"],
- "lockdown": ["COVID-19 lockdown street", "empty street 2020", "coronavirus lockdown"]
+ "china_city": [
+  "Guangzhou city",
+  "Shanghai traffic",
+  "China city street"
+ ],
+ "china_night": [
+  "Guangzhou night",
+  "Shanghai night",
+  "Hong Kong night"
+ ],
+ "nanjing": [
+  "Nanjing",
+  "Nanjing city"
+ ],
+ "factory": [
+  "garment factory",
+  "textile factory",
+  "clothing factory"
+ ],
+ "sewing": [
+  "sewing machine",
+  "sewing"
+ ],
+ "fabric": [
+  "fabric textile",
+  "textile weaving",
+  "loom"
+ ],
+ "port": [
+  "container port",
+  "container terminal",
+  "port cranes"
+ ],
+ "ship": [
+  "container ship",
+  "cargo ship"
+ ],
+ "plane": [
+  "cargo plane",
+  "airplane landing",
+  "airport cargo"
+ ],
+ "parcels": [
+  "parcel sorting",
+  "package conveyor",
+  "warehouse"
+ ],
+ "shopping": [
+  "shopping mall",
+  "shopping street",
+  "people shopping"
+ ],
+ "store": [
+  "clothing store",
+  "fashion store",
+  "boutique"
+ ],
+ "phone": [
+  "smartphone",
+  "using smartphone",
+  "mobile phone scrolling"
+ ],
+ "computer": [
+  "typing keyboard",
+  "computer screen",
+  "laptop"
+ ],
+ "times_square": [
+  "Times Square",
+  "New York street"
+ ],
+ "nyse": [
+  "New York Stock Exchange",
+  "Wall Street"
+ ],
+ "stocks": [
+  "stock market",
+  "stock ticker",
+  "stock exchange"
+ ],
+ "hongkong": [
+  "Hong Kong skyline",
+  "Victoria Harbour",
+  "Hong Kong"
+ ],
+ "paris": [
+  "Paris street",
+  "Paris",
+  "Eiffel Tower"
+ ],
+ "protest": [
+  "Paris demonstration",
+  "protest march",
+  "demonstration"
+ ],
+ "waste": [
+  "landfill",
+  "textile waste",
+  "garbage dump"
+ ],
+ "money": [
+  "money counting",
+  "banknotes",
+  "cash"
+ ],
+ "customs": [
+  "customs inspection",
+  "border inspection",
+  "CBP"
+ ],
+ "lockdown": [
+  "COVID-19 lockdown street",
+  "empty street 2020",
+  "coronavirus lockdown"
+ ],
+ "workers": [
+  "garment workers",
+  "sewing workers",
+  "factory workers sewing"
+ ],
+ "phone_shop": [
+  "online shopping smartphone",
+  "shopping app phone",
+  "phone scrolling"
+ ],
+ "haul": [
+  "clothes unboxing",
+  "trying on clothes",
+  "clothing haul"
+ ],
+ "delivery": [
+  "package delivery",
+  "courier package door",
+  "delivery box"
+ ],
+ "racks": [
+  "clothes rack",
+  "clothes hanging store",
+  "fashion rack"
+ ],
+ "crowd": [
+  "crowd shopping",
+  "busy street crowd",
+  "crowd city"
+ ],
+ "office": [
+  "office workers computer",
+  "open office",
+  "business meeting"
+ ],
+ "chart": [
+  "stock chart",
+  "financial chart falling",
+  "trading screen"
+ ],
+ "wedding": [
+  "wedding dress",
+  "bride dress"
+ ],
+ "design": [
+  "fashion designer",
+  "fashion sketch",
+  "fashion design studio"
+ ],
+ "court": [
+  "judge gavel",
+  "courtroom",
+  "law court"
+ ],
+ "eiffel": [
+  "Eiffel Tower",
+  "Paris aerial",
+  "Paris city"
+ ],
+ "social": [
+  "social media phone",
+  "influencer filming",
+  "smartphone video recording"
+ ],
+ "truck": [
+  "delivery truck",
+  "trucks highway",
+  "logistics truck"
+ ]
 }

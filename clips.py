@@ -9,6 +9,7 @@ Usage : python clips.py <nom>
 
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import time
@@ -68,6 +69,42 @@ def search_videos(query):
     return out
 
 
+def search_pixabay(query):
+    key = os.environ.get("PIXABAY_API_KEY", "").strip()
+    if not key:
+        return []
+    params = {"key": key, "q": query, "per_page": "20", "safesearch": "true", "video_type": "film"}
+    data = R.get_json("https://pixabay.com/api/videos/?" + urllib.parse.urlencode(params))
+    out = []
+    for h in data.get("hits", []) or []:
+        vids = h.get("videos") or {}
+        best, best_score = None, 1e9
+        for size in ("large", "medium", "small", "tiny"):
+            v = vids.get(size) or {}
+            if not v.get("url") or not v.get("width"):
+                continue
+            score = abs(v["width"] - 1280)
+            if score < best_score:
+                best, best_score = v, score
+        if not best or best["width"] < 960 or best["width"] / max(1, best["height"]) < 1.3:
+            continue
+        dur = float(h.get("duration") or 0)
+        if dur < 4:
+            continue
+        out.append({
+            "id": f"pixabay:{h.get('id')}",
+            "url": best["url"],
+            "title": (h.get("tags") or "pixabay video")[:80],
+            "author": h.get("user") or "Pixabay",
+            "license": "Pixabay License",
+            "page": h.get("pageURL", ""),
+            "source": "Pixabay",
+            "duration": round(dur, 1),
+            "size": [best["width"], best["height"]],
+        })
+    return out
+
+
 def frame_at(path, t, out):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(path), "-frames:v", "1",
                     "-vf", f"scale={TW}:{TH}:force_original_aspect_ratio=increase,crop={TW}:{TH}", str(out)],
@@ -88,11 +125,12 @@ def main():
         qs = [qs] if isinstance(qs, str) else qs
         found, seen = [], set()
         for q in qs:
-            try:
-                res = search_videos(q)
-            except Exception as err:
-                print(f"  recherche '{q}' impossible : {err}")
-                res = []
+            res = []
+            for fn in (search_pixabay, search_videos):
+                try:
+                    res += fn(q)
+                except Exception as err:
+                    print(f"  recherche {fn.__name__} '{q}' impossible : {type(err).__name__}")
             time.sleep(0.5)
             for c in res:
                 if c["id"] in seen:

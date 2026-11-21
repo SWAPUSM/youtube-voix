@@ -43,6 +43,8 @@ jobs:
           python-version: "3.11"
 
       - name: Chercher les videos libres
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q pillow
