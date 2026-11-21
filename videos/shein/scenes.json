@@ -163,8 +163,9 @@
    "shots": [
     {
      "img": [
-      "2008 financial crisis stock exchange",
-      "Lehman Brothers 2008"
+      "Lehman Brothers 2008",
+      "Wall Street 2008 financial crisis",
+      "stock market crash"
      ],
      "label": "October 2008"
     },
@@ -187,8 +188,8 @@
    "shots": [
     {
      "img": [
-      "bridal shop dresses",
-      "wedding dress boutique"
+      "wedding dress shop",
+      "bridal shop"
      ]
     },
     {
@@ -210,15 +211,15 @@
    "shots": [
     {
      "img": [
-      "women's clothing store",
-      "fashion boutique clothes"
+      "clothing store",
+      "fashion boutique"
      ],
      "label": "SheInside"
     },
     {
      "img": [
-      "clothes hanging rail",
-      "dresses on hangers"
+      "dresses on hangers",
+      "clothing rack"
      ]
     }
    ]
@@ -258,14 +259,14 @@
    "shots": [
     {
      "img": [
-      "fashion design sketches",
-      "fashion designer studio"
+      "fashion designer drawing",
+      "fashion sketch"
      ]
     },
     {
      "img": [
-      "garment factory production line",
-      "textile factory"
+      "garment factory",
+      "textile factory workers"
      ]
     },
     {
@@ -308,8 +309,8 @@
    "shots": [
     {
      "img": [
-      "small batch clothing production",
-      "sewing workshop"
+      "sewing workshop",
+      "tailor workshop sewing"
      ]
     },
     {
@@ -341,13 +342,13 @@
    "shots": [
     {
      "img": [
-      "data analytics screen",
-      "computer monitor data charts"
+      "computer monitor graphs",
+      "data dashboard screen"
      ]
     },
     {
      "img": [
-      "warehouse shelves boxes",
+      "warehouse shelves",
       "logistics warehouse"
      ]
     }
@@ -391,8 +392,8 @@
    "shots": [
     {
      "img": [
-      "Guangzhou textile market",
-      "fabric market China"
+      "Guangzhou fabric market",
+      "textile market China"
      ]
     },
     {
@@ -409,8 +410,8 @@
     },
     {
      "img": [
-      "Guangzhou street",
-      "Guangzhou urban village"
+      "Guangzhou urban village",
+      "Guangzhou alley"
      ],
      "label": "\"Shein Village\""
     }
@@ -447,8 +448,8 @@
     },
     {
      "img": [
-      "teenagers smartphones",
-      "young people phones"
+      "young women smartphones",
+      "woman using smartphone"
      ]
     },
     {
@@ -464,21 +465,21 @@
    "shots": [
     {
      "img": [
-      "smartphone video recording",
-      "phone filming"
+      "filming with smartphone",
+      "smartphone camera recording"
      ],
      "big": "#SheinHaul"
     },
     {
      "img": [
-      "shopping bags clothes",
-      "shopping bags"
+      "shopping bags",
+      "shopping bags woman"
      ]
     },
     {
      "img": [
-      "clothes pile on bed",
-      "pile of clothes"
+      "pile of clothes",
+      "clothes on bed"
      ]
     }
    ]
@@ -620,8 +621,8 @@
    "shots": [
     {
      "img": [
-      "fashion illustration sketchbook",
-      "artist sketchbook drawing"
+      "fashion sketch",
+      "fashion designer drawing"
      ],
      "label": "Copying accusations"
     },
@@ -638,14 +639,14 @@
    "shots": [
     {
      "img": [
-      "textile waste landfill",
-      "clothing waste"
+      "textile waste",
+      "clothes dump Atacama"
      ]
     },
     {
      "img": [
-      "discarded clothes",
-      "used clothing pile"
+      "used clothes pile",
+      "second hand clothes market"
      ]
     }
    ]
@@ -682,8 +683,8 @@
     },
     {
      "img": [
-      "parcels conveyor sorting",
-      "parcel sorting center"
+      "parcel sorting center",
+      "parcel sorting"
      ]
     }
    ]
@@ -712,8 +713,8 @@
     },
     {
      "img": [
-      "price tag clothing",
-      "price tags"
+      "price tag",
+      "price tags shop"
      ]
     }
    ]
@@ -723,8 +724,8 @@
    "shots": [
     {
      "img": [
-      "Paris Hôtel de Ville",
-      "Paris rooftops"
+      "Paris rooftops Eiffel Tower",
+      "Paris skyline"
      ],
      "label": "France"
     }
@@ -742,14 +743,14 @@
     },
     {
      "img": [
-      "queue shoppers store",
-      "people queuing"
+      "queue outside store",
+      "people queuing shop"
      ]
     },
     {
      "img": [
-      "protest Paris",
-      "demonstration Paris"
+      "manifestation Paris",
+      "protest Paris"
      ]
     }
    ]
@@ -900,7 +901,7 @@
    "shots": [
     {
      "img": [
-      "crossroads road",
+      "crossroads",
       "fork in the road"
      ]
     }
@@ -915,8 +916,8 @@
     },
     {
      "img": [
-      "smartphone in hand shopping",
-      "woman using smartphone"
+      "woman using smartphone",
+      "smartphone shopping"
      ]
     }
    ]
@@ -932,7 +933,7 @@
     },
     {
      "img": [
-      "clothes landfill",
+      "clothing landfill",
       "textile waste"
      ]
     }
@@ -969,8 +970,8 @@
    "shots": [
     {
      "img": [
-      "dress on hanger price tag",
-      "cheap clothes price tag"
+      "clothes price tags",
+      "dress shop window"
      ],
      "big": "$5 dress?",
      "sub": "Now you know the full story"
@@ -986,5 +987,6 @@
     }
    ]
   }
- ]
+ ],
+ "ready": false
 }

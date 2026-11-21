@@ -184,6 +184,7 @@ def search_openverse(query):
             "license": lic,
             "page": r.get("foreign_landing_url") or r.get("url"),
             "source": r.get("source") or "Openverse",
+            "thumb": r.get("thumbnail"),
         })
     return out
 
@@ -194,6 +195,20 @@ class ImageFinder:
         self.offline = offline
         self.used = set()
         cache.mkdir(parents=True, exist_ok=True)
+
+    def fetch(self, cand):
+        """Telecharge une photo deja choisie dans candidates.json."""
+        if self.offline or not cand:
+            return None
+        raw = self.cache / (hashlib.md5(cand["url"].encode()).hexdigest() + ".src")
+        if not raw.exists() and not download(cand["url"], raw):
+            return None
+        try:
+            Image.open(raw).convert("RGB")
+        except Exception:
+            return None
+        self.used.add(cand["id"])
+        return {**cand, "file": str(raw)}
 
     def find(self, queries, seed):
         if isinstance(queries, str):
@@ -507,9 +522,9 @@ def main():
         covered.update(ps)
         weights = [s.get("w", 1) for s in sc["shots"]]
         t = start
-        for s, wgt in zip(sc["shots"], weights):
+        for j, (s, wgt) in enumerate(zip(sc["shots"], weights)):
             d = (end - start) * wgt / sum(weights)
-            shots.append({**s, "t0": t, "t1": t + d, "p": ps[0]})
+            shots.append({**s, "t0": t, "t1": t + d, "p": ps[0], "key": f"{ps[0]}.{j}"})
             t += d
     missing = sorted(set(paras) - covered)
     if missing:
@@ -520,6 +535,11 @@ def main():
 
     # 2. fabrication de chaque plan
     finder = ImageFinder(work / "cache", offline)
+    cand_file = vdir / "candidates" / "candidates.json"
+    candidates = json.loads(cand_file.read_text(encoding="utf-8")) if cand_file.exists() else {}
+    for s in shots:  # les photos choisies a la main ne sont pas reprises ailleurs
+        if "pick" in s and candidates.get(s["key"]):
+            finder.used.add(candidates[s["key"]][s["pick"]]["id"])
     credits, report, files = [], [], []
     for i, s in enumerate(shots):
         f0, f1 = round(s["t0"] * FPS), round(s["t1"] * FPS)
@@ -528,7 +548,8 @@ def main():
         tag = f"{i:04d}"
         kind = "card" if "card" in s else "cols" if "cols" in s else "bars" if "bars" in s else "img"
         print(f"plan {i + 1}/{len(shots)} ({kind}, {frames / FPS:.1f}s, paragraphe {s['p']})")
-        info = {"shot": i, "paragraph": s["p"], "kind": kind, "seconds": round(frames / FPS, 2)}
+        info = {"shot": i, "key": s["key"], "paragraph": s["p"], "kind": kind,
+                "seconds": round(frames / FPS, 2)}
         if kind == "card":
             render_still(make_card(s, i), None, frames, out, "in", work, tag)
         elif kind == "cols":
@@ -536,7 +557,11 @@ def main():
         elif kind == "bars":
             render_still(make_bars(s, i), None, frames, out, "in", work, tag)
         else:
-            pic = finder.find(s["img"], i)
+            pic = None
+            if "pick" in s and candidates.get(s["key"]) and s["pick"] < len(candidates[s["key"]]):
+                pic = finder.fetch(candidates[s["key"]][s["pick"]])
+            if pic is None:
+                pic = finder.find(s["img"], i)
             if pic:
                 still = Image.open(pic["file"]).convert("RGB")
                 credits.append(pic)

@@ -49,6 +49,7 @@ jobs:
             [ -f "$f" ] || continue
             n=$(basename "$(dirname "$f")")
             [ -f "scripts/$n.txt" ] || continue
+            if grep -q '"ready": false' "$f"; then echo "$n : photos pas encore choisies"; continue; fi
             if [ -n "$INPUT" ] && [ "$INPUT" != "$n" ]; then continue; fi
             h=$(cat "$f" "scripts/$n.txt" render.py | sha1sum | cut -c1-12)
             if [ "$FORCE" = "true" ] || [ "$(cat "videos/$n/rendered.txt" 2>/dev/null)" != "$h" ]; then

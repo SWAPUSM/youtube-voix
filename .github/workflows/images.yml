@@ -1,0 +1,61 @@
+name: Chercher les images
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "videos/*/search.txt"
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Nom de la video (ex. shein)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: images
+  cancel-in-progress: false
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+
+      - name: Choisir les videos
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.video }}" ]; then
+            names="${{ github.event.inputs.video }}"
+          else
+            names=$(git diff --name-only HEAD~1 HEAD | grep -E '^videos/[^/]+/search.txt$' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+          fi
+          echo "names=$names" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Chercher les photos
+        run: |
+          pip install -q pillow
+          for n in ${{ steps.pick.outputs.names }}; do
+            python candidates.py "$n"
+          done
+
+      - name: Enregistrer les planches
+        run: |
+          git config user.name "images-bot"
+          git config user.email "images-bot@users.noreply.github.com"
+          git add videos/
+          if ! git diff --cached --quiet; then
+            git commit -m "Photos proposees : ${{ steps.pick.outputs.names }}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
