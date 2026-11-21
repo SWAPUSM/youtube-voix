@@ -193,7 +193,7 @@ P[37] = [img("38.1:0", label="The environment"),
 P[38] = [img("27.1:6"),
          title("The loophole", kicker="Chapter 5", at="What finally"),
          img("39.0:3", at="A customs rule.", label="A customs rule")]
-P[39] = [words(["*DE MINIMIS*", "since 1938"], cues=["de minimis.", "de minimis."], size=200),
+P[39] = [words(["*DE MINIMIS*", "since 1938"], cues=[None, "de minimis."], size=200),
          count(800, at="Any package", cue="eight hundred", prefix="< $", sub="no import taxes", time=1.0)]
 P[40] = [words(["*Gold.*"], size=230),
          img("41.0:0", at="Instead of"),
@@ -216,8 +216,8 @@ P[44] = [img("45.0:0", label="Paris · November 2025"),
          img("45.2:0", at="Protesters"),
          img("46.0:7", at="And on the very", big="Suspend Shein's website?", sub="the French government, the same day",
              cues={"big": "suspend"})]
-P[45] = [words(["Illegal products", "*sold by outside sellers*"], cues=["illegal products,", "outside sellers"],
-               size=130),
+P[45] = [words(["The reason?", "*Illegal products*"], cues=[None, "illegal products,"], size=150),
+         img("8.1:0", at="being sold", dim=0.2, big="Sold by outside sellers", cues={"big": "outside sellers"}),
          words(["Listings removed.", "Marketplace suspended in France."], at="Shein said",
                cues=["removed", "suspended"], size=110),
          img("45.0:7", at="But the damage", dim=0.15, big="The damage was done", cues={"big": "damage"})]
@@ -305,7 +305,7 @@ P[28] = [count(10, prefix="~$", suffix="B", cue="ten billion", sub="sales in 202
                time=1.2),
          {"cols": [{"big": "H&M"}, {"big": "Zara"}, {"big": "Forever 21"}], "title": "Behind Shein",
           "at": "ahead of", "cues": {"c0": "H&M,", "c1": "Zara", "c2": "Forever"}}]
-P[33] = [words(["Public Eye", "*Swiss human rights group*"], cues=["Public Eye", "Swiss"], size=130),
+P[33] = [words(["Swiss human rights group", "*Public Eye*"], cues=["Swiss", "Public Eye"], size=130),
          img("34.2:1", at="sent researchers", label="Guangzhou"),
          img("55.0:4", at="to talk"),
          img("34.1:2", at="Workers described"),
@@ -324,7 +324,7 @@ P[35] = [words(["Shein: the report was based on", "*only 13 people*"], cues=[Non
 P[36] = [words(["Then there were", "*the designers.*"], cues=[None, "designers."]),
          words(["Accused of copying", "*their work*"], at="Independent", cues=["accused", "their work"], size=130),
          img("37.0:5", at="and selling", big="A few dollars", cues={"big": "a few dollars."}),
-         img("37.1:6", at="Shein has faced", label="Lawsuits")]
+         img("37.1:1", at="Shein has faced", label="Lawsuits")]
 P[44] = [words(["*November 2025*"], size=180),
          words(["First permanent store", "*in the world*"], at="opened its first", cues=[None, "in the world,"]),
          img("45.0:0", at="inside a famous", label="Paris"),

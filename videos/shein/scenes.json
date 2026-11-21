@@ -1138,13 +1138,13 @@
    "shots": [
     {
      "words": [
-      "Public Eye",
-      "*Swiss human rights group*"
+      "Swiss human rights group",
+      "*Public Eye*"
      ],
      "size": 130,
      "cues": {
-      "w0": "Public Eye",
-      "w1": "Swiss"
+      "w0": "Swiss",
+      "w1": "Public Eye"
      }
     },
     {
@@ -1338,7 +1338,7 @@
     },
     {
      "img": true,
-     "pick": "pool1:37.1:6",
+     "pick": "pool1:37.1:1",
      "label": "Lawsuits",
      "at": "Shein has faced"
     }
@@ -1402,7 +1402,6 @@
      ],
      "size": 200,
      "cues": {
-      "w0": "de minimis.",
       "w1": "de minimis."
      }
     },
@@ -1631,14 +1630,23 @@
    "shots": [
     {
      "words": [
-      "Illegal products",
-      "*sold by outside sellers*"
+      "The reason?",
+      "*Illegal products*"
      ],
-     "size": 130,
+     "size": 150,
      "cues": {
-      "w0": "illegal products,",
-      "w1": "outside sellers"
+      "w1": "illegal products,"
      }
+    },
+    {
+     "img": true,
+     "pick": "pool1:8.1:0",
+     "dim": 0.2,
+     "big": "Sold by outside sellers",
+     "cues": {
+      "big": "outside sellers"
+     },
+     "at": "being sold"
     },
     {
      "words": [

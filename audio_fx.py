@@ -249,7 +249,7 @@ def build_bed(scenes, shots, duration, out_path):
     fade = int(2 * SR)
     mus[:fade] *= np.linspace(0, 1, fade)
     mus[-fade * 2:] *= np.linspace(1, 0, fade * 2)
-    mus = mus / (np.abs(mus).max() + 1e-9) * 0.045 * scenes.get("music_volume", 1.0)  # ~14 dB sous la voix
+    mus = mus / (np.abs(mus).max() + 1e-9) * 0.07 * scenes.get("music_volume", 1.0)  # ~14 dB sous la voix
 
     fx = np.zeros(n)
     makers = {"whoosh": whoosh, "pop": pop, "impact": impact}

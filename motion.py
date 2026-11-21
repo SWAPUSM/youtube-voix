@@ -529,14 +529,14 @@ def world_polys():
     data = json.loads(path.read_text(encoding="utf-8"))
     for feat in data["features"]:
         props = feat["properties"]
-        name = props.get("NAME_EN") or props.get("NAME") or props.get("ADMIN")
+        names = {props.get(k) for k in ("NAME", "NAME_EN", "ADMIN", "NAME_LONG", "SOVEREIGNT") if props.get(k)}
         geom = feat["geometry"]
         polys = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
         for poly in polys:
             ring = np.array(poly[0], np.float64)
             if len(ring) < 3:
                 continue
-            out.append((name, ring, ring[:, 0].min(), ring[:, 0].max(), ring[:, 1].min(), ring[:, 1].max()))
+            out.append((names, ring, ring[:, 0].min(), ring[:, 0].max(), ring[:, 1].min(), ring[:, 1].max()))
     return out
 
 
@@ -573,14 +573,14 @@ class MapShot(Shot):
         hi = set(m.get("highlight", []))
         lon_min, lon_max = vx, vx + vw
         fills, hfills = [], []
-        for name, ring, a, b, c, d in world_polys():
+        for names, ring, a, b, c, d in world_polys():
             if b < lon_min or a > lon_max:
                 continue
             ys = merc_y(ring[:, 1])
             if ys.max() < vy or ys.min() > vy + vh:
                 continue
             pts = np.stack([(ring[:, 0] - vx) * sx, H - (ys - vy) * sy], axis=1).astype(np.int32)
-            (hfills if name in hi else fills).append(pts)
+            (hfills if names & hi else fills).append(pts)
         if fills:
             cv2.fillPoly(f, fills, (0.17, 0.2, 0.27), cv2.LINE_AA)
             cv2.polylines(f, fills, True, (0.3, 0.34, 0.43), 1, cv2.LINE_AA)
@@ -884,9 +884,10 @@ def plan_shots(scenes, timing):
         sys.exit(f"Paragraphes sans plans : {unknown}")
     shots.sort(key=lambda x: x["t0"])
     shots[0]["t0"] = 0.0
-    for a, b in zip(shots, shots[1:]):  # pas de plan de moins d'une demi-seconde
-        if b["t0"] < a["t0"] + 0.5:
-            b["t0"] = a["t0"] + 0.5
+    for a, b in zip(shots, shots[1:]):  # duree minimum : 1,6 s pour un chapitre, 0,8 s sinon
+        mini = a["spec"].get("min", 1.6 if "title" in a["spec"] and "bars" not in a["spec"] else 0.8)
+        if b["t0"] < a["t0"] + mini:
+            b["t0"] = a["t0"] + mini
     for a, b in zip(shots, shots[1:]):
         a["t1"] = b["t0"]
     shots[-1]["t1"] = timing["duration"]
@@ -944,6 +945,10 @@ def main():
                 continue
             cand = resolve(pools, ref)
             pic = finder.fetch(cand) if cand else None
+            if not pic and cand:  # nouvel essai apres une pause (Wikimedia limite les telechargements)
+                import time
+                time.sleep(6)
+                pic = finder.fetch(cand)
             if pic:
                 assets[key] = pic["file"]
                 credits[cand["id"]] = cand
