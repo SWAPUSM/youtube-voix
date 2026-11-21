@@ -1,0 +1,115 @@
+name: Fabriquer la video
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "videos/*/scenes.json"
+  workflow_run:
+    workflows: ["Fabriquer la voix"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Nom de la video a refaire (ex. shein). Vide = toutes celles qui ont change"
+        required: false
+        default: ""
+      force:
+        description: "Refaire meme si rien n'a change"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Prendre la derniere version
+        run: git pull --ff-only origin main || true
+
+      - name: Choisir les videos a fabriquer
+        id: pick
+        env:
+          INPUT: ${{ github.event.inputs.video }}
+          FORCE: ${{ github.event.inputs.force }}
+        run: |
+          names=""
+          for f in videos/*/scenes.json; do
+            [ -f "$f" ] || continue
+            n=$(basename "$(dirname "$f")")
+            [ -f "scripts/$n.txt" ] || continue
+            if [ -n "$INPUT" ] && [ "$INPUT" != "$n" ]; then continue; fi
+            h=$(cat "$f" "scripts/$n.txt" render.py | sha1sum | cut -c1-12)
+            if [ "$FORCE" = "true" ] || [ "$(cat "videos/$n/rendered.txt" 2>/dev/null)" != "$h" ]; then
+              names="$names $n"
+            fi
+          done
+          echo "Videos a fabriquer :${names:- aucune}"
+          echo "names=$names" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.pick.outputs.names != ''
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Installer les outils
+        if: steps.pick.outputs.names != ''
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak-ng ffmpeg
+          pip install -q -r requirements.txt pillow
+
+      - name: Fabriquer la voix si besoin
+        if: steps.pick.outputs.names != ''
+        run: |
+          for n in ${{ steps.pick.outputs.names }}; do
+            if [ ! -f "audio/$n.json" ] || [ ! -f "audio/$n.mp3" ]; then
+              python make_voice.py "$n"
+            fi
+          done
+
+      - name: Monter les videos
+        if: steps.pick.outputs.names != ''
+        run: |
+          for n in ${{ steps.pick.outputs.names }}; do
+            python render.py "$n"
+            cat "videos/$n/scenes.json" "scripts/$n.txt" render.py | sha1sum | cut -c1-12 > "videos/$n/rendered.txt"
+          done
+
+      - name: Enregistrer les fichiers
+        if: steps.pick.outputs.names != ''
+        run: |
+          git config user.name "video-bot"
+          git config user.email "video-bot@users.noreply.github.com"
+          git add audio/ videos/
+          if ! git diff --cached --quiet; then
+            git commit -m "Nouvelle video : ${{ steps.pick.outputs.names }}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Publier les videos (onglet Releases)
+        if: steps.pick.outputs.names != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in ${{ steps.pick.outputs.names }}; do
+            tag="$n-$(date -u +%Y%m%d-%H%M)"
+            files="work/$n/$n.mp4"
+            [ -f "videos/$n/thumbnail.png" ] && files="$files videos/$n/thumbnail.png"
+            notes="videos/$n/description.md"
+            [ -f "$notes" ] || { echo "Video $n" > /tmp/notes.md; notes=/tmp/notes.md; }
+            gh release create "$tag" $files --title "Video $n ($tag)" --notes-file "$notes" --target main
+          done

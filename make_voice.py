@@ -8,6 +8,7 @@ avec la voix Kokoro (open source, licence Apache 2.0).
 - Une ligne vide entre deux paragraphes = une petite pause dans la voix.
 """
 
+import json
 import os
 import re
 import subprocess
@@ -44,6 +45,8 @@ def apply_pronunciations(text: str) -> str:
             text,
         )
     return text
+
+
 SCRIPTS = ROOT / "scripts"
 AUDIO = ROOT / "audio"
 
@@ -58,8 +61,40 @@ def scripts_to_do(forced: str | None) -> list[Path]:
         return [path]
     return [
         p for p in sorted(SCRIPTS.glob("*.txt"))
-        if not (AUDIO / f"{p.stem}.mp3").exists()
+        if not (AUDIO / f"{p.stem}.mp3").exists() or not (AUDIO / f"{p.stem}.json").exists()
     ]
+
+
+def run_pipeline(pipeline: KPipeline, text: str, offset: float):
+    """Lit un texte et renvoie (morceaux audio, mots avec leurs temps)."""
+    chunks, words = [], []
+    t = offset
+    for result in pipeline(text, voice=VOICE, speed=SPEED):
+        audio = np.asarray(getattr(result, "audio", None) if hasattr(result, "audio") else result[2],
+                           dtype=np.float32).reshape(-1)
+        length = len(audio) / SAMPLE_RATE
+        tokens = getattr(result, "tokens", None) or []
+        timed = [tk for tk in tokens
+                 if getattr(tk, "start_ts", None) is not None and getattr(tk, "end_ts", None) is not None]
+        if any(re.search(r"\w", tk.text or "") for tk in timed):
+            first = len(words)
+            for tk in timed:
+                if re.search(r"\w", tk.text or ""):
+                    words.append({"w": tk.text, "s": round(t + tk.start_ts, 3), "e": round(t + tk.end_ts, 3)})
+                elif len(words) > first:  # ponctuation : collee au mot precedent
+                    words[-1]["w"] += tk.text
+        else:  # pas de temps fournis : on repartit les mots selon leur longueur
+            graphemes = result.graphemes if hasattr(result, "graphemes") else result[0]
+            ws = re.sub(r"\[([^\]]+)\]\(/[^)]*/\)", r"\1", graphemes or "").split()
+            total = sum(len(w) + 1 for w in ws) or 1
+            cur = t
+            for w in ws:
+                d = length * (len(w) + 1) / total
+                words.append({"w": w, "s": round(cur, 3), "e": round(cur + d, 3)})
+                cur += d
+        chunks.append(audio)
+        t += length
+    return chunks, words, t
 
 
 def make_audio(pipeline: KPipeline, script: Path) -> Path:
@@ -67,20 +102,23 @@ def make_audio(pipeline: KPipeline, script: Path) -> Path:
     paragraphs = [p.strip() for p in text.split("\n\n") if p.strip()]
     pause = np.zeros(int(SAMPLE_RATE * PAUSE_SECONDS), dtype=np.float32)
 
-    pieces = []
+    pieces, words, timing = [], [], []
+    t = 0.0
     for i, paragraph in enumerate(paragraphs, 1):
         print(f"  paragraphe {i}/{len(paragraphs)}")
         plain = paragraph.replace("\n", " ")
+        start = t
         # Kokoro decoupe lui-meme les paragraphes trop longs.
         try:
-            chunks = [np.asarray(a, dtype=np.float32)
-                      for _, _, a in pipeline(apply_pronunciations(plain), voice=VOICE, speed=SPEED)]
+            chunks, ws, t = run_pipeline(pipeline, apply_pronunciations(plain), t)
         except Exception as err:  # prononciation refusee : on relit le texte tel quel
             print(f"    prononciation ignoree ({err})")
-            chunks = [np.asarray(a, dtype=np.float32)
-                      for _, _, a in pipeline(plain, voice=VOICE, speed=SPEED)]
+            chunks, ws, t = run_pipeline(pipeline, plain, start)
         pieces.extend(chunks)
+        words.extend(ws)
         pieces.append(pause)
+        t += PAUSE_SECONDS
+        timing.append({"index": i, "text": plain, "start": round(start, 3), "end": round(t, 3)})
 
     wav_path = AUDIO / f"{script.stem}.wav"
     mp3_path = AUDIO / f"{script.stem}.mp3"
@@ -91,8 +129,12 @@ def make_audio(pipeline: KPipeline, script: Path) -> Path:
         check=True,
     )
     wav_path.unlink()
-    seconds = sum(len(p) for p in pieces) / SAMPLE_RATE
-    print(f"  -> {mp3_path.name} ({seconds / 60:.1f} min)")
+    (AUDIO / f"{script.stem}.json").write_text(
+        json.dumps({"duration": round(t, 3), "paragraphs": timing, "words": words},
+                   ensure_ascii=False, indent=1),
+        encoding="utf-8",
+    )
+    print(f"  -> {mp3_path.name} ({t / 60:.1f} min, {len(words)} mots dates)")
     return mp3_path
 
 

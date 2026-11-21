@@ -1,0 +1,990 @@
+{
+ "title": "How Shein Beat Zara and H&M (And What It Cost)",
+ "subtitles": true,
+ "crf": 24,
+ "thumbnail": {
+  "img": [
+   "clothing store interior racks",
+   "clothes rack shop"
+  ],
+  "top": "SHEIN",
+  "line1": "$100B",
+  "line2": "→ $27B"
+ },
+ "scenes": [
+  {
+   "p": 1,
+   "shots": [
+    {
+     "img": [
+      "Nanjing skyline",
+      "Nanjing city"
+     ],
+     "label": "Nanjing, China · 2008"
+    },
+    {
+     "img": [
+      "wedding dresses shop window",
+      "bridal shop",
+      "wedding dress"
+     ]
+    },
+    {
+     "card": "$100,000,000,000",
+     "kicker": "2022",
+     "sub": "What investors said the company was worth"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "shots": [
+    {
+     "img": [
+      "clothing store interior racks",
+      "clothes rack shop"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "shots": [
+    {
+     "card": "SHEIN",
+     "sub": "From unknown website to fashion giant"
+    },
+    {
+     "img": [
+      "garment factory China",
+      "sewing factory workers"
+     ]
+    },
+    {
+     "img": [
+      "online shopping smartphone",
+      "smartphone shopping app"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "shots": [
+    {
+     "img": [
+      "Hong Kong Exchanges Square",
+      "Hong Kong Central skyline"
+     ]
+    },
+    {
+     "bars": [
+      {
+       "label": "2022",
+       "value": 100,
+       "text": "$100B",
+       "highlight": true
+      },
+      {
+       "label": "2026 IPO",
+       "value": 27,
+       "text": "~$27B"
+      }
+     ],
+     "title": "What Shein was worth"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "shots": [
+    {
+     "img": [
+      "Zara store",
+      "Zara shop"
+     ]
+    },
+    {
+     "img": [
+      "H&M store",
+      "H&M shop"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "shots": [
+    {
+     "card": "How Shein broke every rule in fashion",
+     "sub": "...and what it cost"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "shots": [
+    {
+     "card": "The invisible founder",
+     "kicker": "Chapter 1"
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "shots": [
+    {
+     "card": "Xu Yangtian",
+     "sub": "Also known as Chris Xu or Sky Xu"
+    },
+    {
+     "img": [
+      "smartphone apps screen",
+      "smartphone home screen apps"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "shots": [
+    {
+     "img": [
+      "laptop keyboard typing",
+      "computer search engine"
+     ],
+     "big": "Search engine expert",
+     "sub": "Not a fashion designer"
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "shots": [
+    {
+     "img": [
+      "2008 financial crisis stock exchange",
+      "Lehman Brothers 2008"
+     ],
+     "label": "October 2008"
+    },
+    {
+     "img": [
+      "Nanjing street",
+      "Nanjing old town"
+     ]
+    },
+    {
+     "img": [
+      "wedding dress",
+      "bridal gown"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 11,
+   "shots": [
+    {
+     "img": [
+      "bridal shop dresses",
+      "wedding dress boutique"
+     ]
+    },
+    {
+     "img": [
+      "sewing machine textile factory",
+      "garment workers sewing"
+     ]
+    },
+    {
+     "img": [
+      "laptop online shopping",
+      "e-commerce laptop"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 12,
+   "shots": [
+    {
+     "img": [
+      "women's clothing store",
+      "fashion boutique clothes"
+     ],
+     "label": "SheInside"
+    },
+    {
+     "img": [
+      "clothes hanging rail",
+      "dresses on hangers"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 13,
+   "shots": [
+    {
+     "card": "SHEIN",
+     "kicker": "2015"
+    }
+   ]
+  },
+  {
+   "p": 14,
+   "shots": [
+    {
+     "img": [
+      "Guangzhou skyline",
+      "Guangzhou Pearl River night"
+     ],
+     "label": "Guangzhou · 2015"
+    }
+   ]
+  },
+  {
+   "p": 15,
+   "shots": [
+    {
+     "card": "The secret",
+     "kicker": "Chapter 2"
+    }
+   ]
+  },
+  {
+   "p": 16,
+   "shots": [
+    {
+     "img": [
+      "fashion design sketches",
+      "fashion designer studio"
+     ]
+    },
+    {
+     "img": [
+      "garment factory production line",
+      "textile factory"
+     ]
+    },
+    {
+     "img": [
+      "container ship port",
+      "shipping containers port"
+     ]
+    },
+    {
+     "img": [
+      "clearance sale clothing",
+      "sale sign shop window"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 17,
+   "shots": [
+    {
+     "img": [
+      "Zara store facade",
+      "Zara Madrid"
+     ],
+     "big": "Fast fashion",
+     "sub": "Zara, 1990s"
+    }
+   ]
+  },
+  {
+   "p": 18,
+   "shots": [
+    {
+     "card": "Shein pushed it to the extreme"
+    }
+   ]
+  },
+  {
+   "p": 19,
+   "shots": [
+    {
+     "img": [
+      "small batch clothing production",
+      "sewing workshop"
+     ]
+    },
+    {
+     "bars": [
+      {
+       "label": "Shein",
+       "value": 150,
+       "text": "100–200",
+       "highlight": true
+      },
+      {
+       "label": "Zara",
+       "value": 500,
+       "text": "~500"
+      },
+      {
+       "label": "Traditional brands",
+       "value": 2000,
+       "text": "thousands"
+      }
+     ],
+     "title": "First production run per new design",
+     "note": "Pieces per design · Sources: Shein, Fortune"
+    }
+   ]
+  },
+  {
+   "p": 20,
+   "shots": [
+    {
+     "img": [
+      "data analytics screen",
+      "computer monitor data charts"
+     ]
+    },
+    {
+     "img": [
+      "warehouse shelves boxes",
+      "logistics warehouse"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 21,
+   "shots": [
+    {
+     "card": "~4,700",
+     "sub": "new designs added every day"
+    },
+    {
+     "card": "7,500+",
+     "sub": "manufacturers, mostly in China"
+    }
+   ]
+  },
+  {
+   "p": 22,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "~20,000",
+       "sub": "Zara · new designs per year"
+      },
+      {
+       "big": "~4,700",
+       "sub": "Shein · new designs per day",
+       "highlight": true
+      }
+     ],
+     "title": "Speed",
+     "note": "Figures as reported by Shein and the press"
+    }
+   ]
+  },
+  {
+   "p": 23,
+   "shots": [
+    {
+     "img": [
+      "Guangzhou textile market",
+      "fabric market China"
+     ]
+    },
+    {
+     "img": [
+      "fabric rolls textile",
+      "textile rolls"
+     ]
+    },
+    {
+     "img": [
+      "sewing workshop China",
+      "garment workers sewing machines"
+     ]
+    },
+    {
+     "img": [
+      "Guangzhou street",
+      "Guangzhou urban village"
+     ],
+     "label": "\"Shein Village\""
+    }
+   ]
+  },
+  {
+   "p": 24,
+   "shots": [
+    {
+     "card": "The customers",
+     "kicker": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "p": 25,
+   "shots": [
+    {
+     "img": [
+      "smartphone social media",
+      "people using smartphones"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 26,
+   "shots": [
+    {
+     "img": [
+      "Times Square billboards",
+      "billboards city"
+     ]
+    },
+    {
+     "img": [
+      "teenagers smartphones",
+      "young people phones"
+     ]
+    },
+    {
+     "img": [
+      "fashion photo shoot",
+      "fashion blogger"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 27,
+   "shots": [
+    {
+     "img": [
+      "smartphone video recording",
+      "phone filming"
+     ],
+     "big": "#SheinHaul"
+    },
+    {
+     "img": [
+      "shopping bags clothes",
+      "shopping bags"
+     ]
+    },
+    {
+     "img": [
+      "clothes pile on bed",
+      "pile of clothes"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 28,
+   "shots": [
+    {
+     "img": [
+      "empty street lockdown 2020",
+      "deserted city street COVID-19"
+     ],
+     "label": "2020"
+    },
+    {
+     "img": [
+      "closed shop COVID-19",
+      "store closed sign"
+     ]
+    },
+    {
+     "img": [
+      "parcels delivery doorstep",
+      "package delivery"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 29,
+   "shots": [
+    {
+     "card": "~$10 billion",
+     "sub": "Shein's sales in 2020, more than tripled"
+    },
+    {
+     "card": "28%",
+     "kicker": "2022",
+     "sub": "of US fast fashion sales: #1, ahead of H&M and Zara"
+    }
+   ]
+  },
+  {
+   "p": 30,
+   "shots": [
+    {
+     "card": "~$100 billion",
+     "kicker": "April 2022",
+     "sub": "Shein's valuation"
+    }
+   ]
+  },
+  {
+   "p": 31,
+   "shots": [
+    {
+     "card": "Shein > Zara + H&M",
+     "sub": "Worth more than both, combined"
+    },
+    {
+     "card": "ByteDance · SpaceX · Shein",
+     "kicker": "2022",
+     "sub": "Among the most valuable private companies on Earth"
+    }
+   ]
+  },
+  {
+   "p": 32,
+   "shots": [
+    {
+     "img": [
+      "Nanjing night",
+      "Nanjing city night"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 33,
+   "shots": [
+    {
+     "card": "The hidden cost",
+     "kicker": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "p": 34,
+   "shots": [
+    {
+     "img": [
+      "garment workers sewing China",
+      "garment factory workers"
+     ],
+     "label": "Guangzhou · 2021"
+    },
+    {
+     "img": [
+      "sewing machine close up",
+      "industrial sewing machine"
+     ],
+     "big": "~75 hours a week",
+     "sub": "Workers interviewed by Public Eye"
+    },
+    {
+     "img": [
+      "Guangzhou night street",
+      "factory at night"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 35,
+   "shots": [
+    {
+     "card": "2024: still ~75 hours",
+     "sub": "Public Eye follow-up · 6 factories"
+    }
+   ]
+  },
+  {
+   "p": 36,
+   "shots": [
+    {
+     "img": [
+      "textile factory interior",
+      "garment factory interior"
+     ]
+    },
+    {
+     "card": "2 cases of child labor",
+     "sub": "Found by Shein's own audits in 2023"
+    }
+   ]
+  },
+  {
+   "p": 37,
+   "shots": [
+    {
+     "img": [
+      "fashion illustration sketchbook",
+      "artist sketchbook drawing"
+     ],
+     "label": "Copying accusations"
+    },
+    {
+     "img": [
+      "courthouse",
+      "court building"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 38,
+   "shots": [
+    {
+     "img": [
+      "textile waste landfill",
+      "clothing waste"
+     ]
+    },
+    {
+     "img": [
+      "discarded clothes",
+      "used clothing pile"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 39,
+   "shots": [
+    {
+     "img": [
+      "customs inspection parcels",
+      "customs officer packages"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 40,
+   "shots": [
+    {
+     "card": "De minimis",
+     "kicker": "Since 1938",
+     "sub": "Packages under $800 entered the US tax free"
+    }
+   ]
+  },
+  {
+   "p": 41,
+   "shots": [
+    {
+     "img": [
+      "container ship",
+      "cargo ship sea"
+     ]
+    },
+    {
+     "img": [
+      "parcels conveyor sorting",
+      "parcel sorting center"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 42,
+   "shots": [
+    {
+     "img": [
+      "air cargo airport",
+      "cargo plane loading"
+     ]
+    },
+    {
+     "card": "~4,000,000",
+     "sub": "small packages arriving in the US every day"
+    }
+   ]
+  },
+  {
+   "p": 43,
+   "shots": [
+    {
+     "card": "May 2, 2025",
+     "sub": "The loophole closes for goods from China"
+    },
+    {
+     "img": [
+      "price tag clothing",
+      "price tags"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 44,
+   "shots": [
+    {
+     "img": [
+      "Paris Hôtel de Ville",
+      "Paris rooftops"
+     ],
+     "label": "France"
+    }
+   ]
+  },
+  {
+   "p": 45,
+   "shots": [
+    {
+     "img": [
+      "BHV Marais",
+      "Paris department store"
+     ],
+     "label": "Paris · November 2025"
+    },
+    {
+     "img": [
+      "queue shoppers store",
+      "people queuing"
+     ]
+    },
+    {
+     "img": [
+      "protest Paris",
+      "demonstration Paris"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 46,
+   "shots": [
+    {
+     "img": [
+      "Bercy ministry Paris",
+      "French government building"
+     ]
+    },
+    {
+     "card": "Procedure to suspend Shein's website",
+     "kicker": "French government · Nov. 2025"
+    }
+   ]
+  },
+  {
+   "p": 47,
+   "shots": [
+    {
+     "card": "The numbers",
+     "kicker": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "p": 48,
+   "shots": [
+    {
+     "bars": [
+      {
+       "label": "2022",
+       "value": 100,
+       "text": "~$100B"
+      },
+      {
+       "label": "2023",
+       "value": 66,
+       "text": "~$66B"
+      }
+     ],
+     "title": "Shein's valuation"
+    },
+    {
+     "cols": [
+      {
+       "big": "$41.8B",
+       "sub": "Revenue 2025"
+      },
+      {
+       "big": "−40%",
+       "sub": "Profit 2025",
+       "highlight": true
+      },
+      {
+       "big": "−$99M",
+       "sub": "Q1 2026",
+       "highlight": true
+      }
+     ],
+     "title": "The accounts",
+     "note": "Source: Shein IPO filing"
+    }
+   ]
+  },
+  {
+   "p": 49,
+   "shots": [
+    {
+     "img": [
+      "New York Stock Exchange",
+      "Wall Street NYSE"
+     ],
+     "label": "New York"
+    },
+    {
+     "img": [
+      "London Stock Exchange",
+      "City of London skyline"
+     ],
+     "label": "London"
+    }
+   ]
+  },
+  {
+   "p": 50,
+   "shots": [
+    {
+     "img": [
+      "Hong Kong skyline Victoria Harbour",
+      "Hong Kong skyline"
+     ],
+     "label": "Hong Kong"
+    }
+   ]
+  },
+  {
+   "p": 51,
+   "shots": [
+    {
+     "card": "September 1, 2026",
+     "sub": "Shein becomes a public company"
+    },
+    {
+     "bars": [
+      {
+       "label": "2022",
+       "value": 100,
+       "text": "~$100B"
+      },
+      {
+       "label": "2023",
+       "value": 66,
+       "text": "~$66B"
+      },
+      {
+       "label": "2026 IPO",
+       "value": 27,
+       "text": "~$27B",
+       "highlight": true
+      }
+     ],
+     "title": "Shein's value"
+    },
+    {
+     "img": [
+      "stock market screen red",
+      "stock exchange board"
+     ],
+     "big": "Up to −10%",
+     "sub": "on its first day of trading"
+    }
+   ]
+  },
+  {
+   "p": 52,
+   "shots": [
+    {
+     "card": "Win or lose?"
+    }
+   ]
+  },
+  {
+   "p": 53,
+   "shots": [
+    {
+     "img": [
+      "crossroads road",
+      "fork in the road"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 54,
+   "shots": [
+    {
+     "card": "No factories · No stores · No famous designers",
+     "sub": "Just data, speed and a phone screen"
+    },
+    {
+     "img": [
+      "smartphone in hand shopping",
+      "woman using smartphone"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 55,
+   "shots": [
+    {
+     "img": [
+      "garment worker sewing",
+      "seamstress factory"
+     ]
+    },
+    {
+     "img": [
+      "clothes landfill",
+      "textile waste"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 56,
+   "shots": [
+    {
+     "card": "~160 countries",
+     "sub": "Hundreds of millions of customers"
+    },
+    {
+     "img": [
+      "Earth at night city lights",
+      "Earth from space night"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 57,
+   "shots": [
+    {
+     "img": [
+      "Guangzhou skyline night",
+      "Canton Tower night"
+     ]
+    }
+   ]
+  },
+  {
+   "p": 58,
+   "shots": [
+    {
+     "img": [
+      "dress on hanger price tag",
+      "cheap clothes price tag"
+     ],
+     "big": "$5 dress?",
+     "sub": "Now you know the full story"
+    }
+   ]
+  },
+  {
+   "p": 59,
+   "shots": [
+    {
+     "card": "Subscribe",
+     "sub": "More hidden empires of Asian business"
+    }
+   ]
+  }
+ ]
+}
