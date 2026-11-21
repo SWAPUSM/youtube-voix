@@ -1,6 +1,6 @@
 {
  "engine": "motion",
- "ready": false,
+ "ready": true,
  "crf": 22,
  "music": [
   {

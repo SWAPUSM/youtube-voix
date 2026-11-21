@@ -383,7 +383,7 @@ def check(scenes, script):
 
 if __name__ == "__main__":
     scenes = [{"p": k, "shots": P[k]} for k in sorted(P)]
-    data = {"engine": "motion", "ready": False, "crf": 22, "music": MUSIC,
+    data = {"engine": "motion", "ready": True, "crf": 22, "music": MUSIC,
             "title": "How Shein Beat Zara and H&M (And Why the World Turned Against It)",
             "thumbnail": {"pick": "pool1:12.0:2", "top": "SHEIN", "line1": "$100B", "line2": "→ $27B"},
             "scenes": scenes}
