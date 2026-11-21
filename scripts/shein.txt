@@ -4,7 +4,7 @@ The day Shein opened its first permanent store, in the heart of Paris, the Frenc
 
 Just a few years earlier, investors had valued Shein at one hundred billion dollars. More than Zara and H&M combined.
 
-When it finally went public, it was worth barely a quarter of that.
+{speed=0.95 before=0.35} When it finally went public, it was worth barely a quarter of that.
 
 No famous designers. No factories of its own. And for most of its life, not a single store.
 
@@ -22,7 +22,7 @@ Think about it. A wedding dress in America could cost thousands of dollars. A fa
 
 The business soon became a website called SheInside. It started with wedding dresses, then moved into everyday women's clothing. In 2015, the name was shortened to something easier to remember, easier to say, and easier to sell anywhere in the world.
 
-Shein.
+{speed=0.95 before=0.5 pause=0.8} Shein.
 
 That same year, the company moved its base to Guangzhou, in the south of China. And that move would change everything.
 
@@ -32,7 +32,7 @@ For decades, the biggest brands worked months in advance. Designers would guess 
 
 Zara changed the game in the nineteen nineties by moving much faster than everyone else. That was called fast fashion.
 
-Shein took the idea and pushed it to the extreme.
+Shein took the idea and pushed it to the extreme. And the way it did it was simple, and brutal.
 
 Here is the trick. When Shein launches a new item, it only makes a tiny first batch. Between one hundred and two hundred pieces. That's it. By comparison, Zara is reported to start new designs at around five hundred pieces, and many traditional brands order thousands.
 
@@ -60,7 +60,7 @@ And in April 2022, it raised money from investors at a valuation of around one h
 
 At that moment, Shein was worth more than Zara's parent company and H&M combined. It was one of the most valuable private companies on Earth, behind only names like ByteDance, the owner of TikTok, and SpaceX.
 
-A wedding dress website from Nanjing had beaten the biggest names in fashion.
+{speed=0.97} A wedding dress website from Nanjing had beaten the biggest names in fashion. But it was about to learn that being this big comes at a price.
 
 But the higher Shein climbed, the more people asked one simple question. How can clothes possibly be this cheap?
 
@@ -84,7 +84,7 @@ At one point, as many as four million of these small packages were arriving in t
 
 Then, on May 2nd, 2025, the rule ended for goods from China. Suddenly, every small package faced heavy tariffs. Shein had to raise its prices. And Europe started moving in the same direction, with new fees on cheap parcels.
 
-Then came France. And the day this story started with.
+{before=0.4} Then came France. And the day this story started with.
 
 In November 2025, Shein opened its first permanent physical store in the world, inside a famous department store in the heart of Paris. Hundreds of shoppers lined up. Protesters gathered outside. And on the very same day, the French government announced it was starting a procedure to suspend Shein's website.
 
@@ -98,7 +98,7 @@ For years, Shein had tried to list its shares on the New York Stock Exchange. Th
 
 In the end, it went back home, to Hong Kong.
 
-On September 1st, 2026, Shein finally became a public company. Its value: around twenty seven billion dollars. About a quarter of what it was worth just four years earlier. And on its very first day of trading, the shares fell by as much as ten percent before recovering some of the losses.
+{before=0.4} On September 1st, 2026, Shein finally became a public company. Its value: around twenty six billion dollars. About a quarter of what it was worth just four years earlier. And on its very first day of trading, the shares fell by as much as ten percent before recovering some of the losses.
 
 So, did Shein win or lose?
 
@@ -108,10 +108,10 @@ Shein proved that a company with no factories, no stores and no famous designers
 
 But Shein also proved that cheap always has a cost. Sometimes it's paid by workers. Sometimes by designers. Sometimes by the planet. And in the end, some of that cost came back to Shein itself.
 
-Twenty seven billion dollars is still a giant company. Shein still serves hundreds of millions of customers in about one hundred and sixty countries. It is far from dead.
+Twenty six billion dollars is still a giant company. Shein still serves hundreds of millions of customers in about one hundred and sixty countries. It is far from dead.
 
-But the days when it looked unstoppable are over.
+{speed=0.95 before=0.3} But the days when it looked unstoppable are over.
 
-The real question now is this: will people keep buying a five dollar dress once they know the full story behind it?
+{speed=0.97} The real question now is this: will people keep buying a five dollar dress once they know the full story behind it?
 
 Let me know what you think in the comments. And if you want more stories about the hidden empires of Asian business, subscribe, because the next one is even crazier.

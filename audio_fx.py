@@ -193,13 +193,13 @@ def sfx_events(shots):
     prev_kind = None
     for sh in shots:
         s, t0, cues = sh["spec"], sh["t0"], sh["cues"]
-        kind = next((k for k in ("boxes", "bars", "cols", "map", "phone", "timeline", "split", "words",
+        kind = next((k for k in ("boxes", "bars", "cols", "line", "news", "map", "phone", "timeline", "split", "words",
                                  "count", "title", "img") if k in s), "img")
         if kind == "title":
             ev.append((t0 - 1.4, "riser", 0.8))
             ev.append((t0, "impact", 0.7))
             ev.append((t0, "whoosh", 1.0))
-        elif kind in ("split", "map", "count", "bars", "cols", "phone", "boxes", "timeline") or prev_kind == "title":
+        elif kind in ("split", "map", "count", "bars", "cols", "line", "news", "phone", "boxes", "timeline") or prev_kind == "title":
             ev.append((t0 - 0.12, "whoosh", 0.7))
         elif kind in ("img", "words"):
             ev.append((t0 - 0.1, "whoosh", 0.35))
@@ -211,8 +211,9 @@ def sfx_events(shots):
             ev.append((t0 + cues.get("x", 0.3), "impact", 0.6))
         if kind == "count":
             c = s["count"]
-            st = cues.get("count", 0.2)
-            ln = min(c.get("time", 1.8), max(0.3, (sh["t1"] - t0) * 0.85 - st))
+            land = cues.get("count", 0.2) + 0.35
+            st = min(0.1, land)
+            ln = min(max(c.get("time", 1.8), land - st), max(0.3, (sh["t1"] - t0) * 0.85 - st))
             ev.append((t0 + st + ln * 0.9, "impact", 0.8))
         if kind == "words":
             for k in range(len(s["words"])):
@@ -223,6 +224,15 @@ def sfx_events(shots):
         if kind == "map":
             for k in range(len(s["map"].get("pins", []))):
                 ev.append((t0 + cues.get(f"p{k}", 0.3 + 0.4 * k), "pop", 0.9))
+        if kind == "line":
+            crash = s.get("crash", len(s["line"]))
+            for k in range(len(s["line"])):
+                tk = t0 + cues.get(f"p{k}", 0.25 + k * 0.6)
+                ev.append((tk, "impact" if k == crash else "pop", 1.2 if k == crash else 0.8))
+        if kind == "news":
+            ev.append((t0 + cues.get("mark", 0.6), "pop", 1.0))
+        if s.get("drop"):
+            ev.append((t0, "impact", 1.1))
         prev_kind = kind
     return ev
 
@@ -250,6 +260,17 @@ def build_bed(scenes, shots, duration, out_path):
     mus[:fade] *= np.linspace(0, 1, fade)
     mus[-fade * 2:] *= np.linspace(1, 0, fade * 2)
     mus = mus / (np.abs(mus).max() + 1e-9) * 0.07 * scenes.get("music_volume", 1.0)  # ~14 dB sous la voix
+
+    # coupures de musique juste avant les grandes revelations
+    for sh in shots:
+        if sh["spec"].get("drop"):
+            a, b = int(max(0, sh["t0"] - 0.75) * SR), int(sh["t0"] * SR)
+            r = int(0.08 * SR)
+            if b - a > 2 * r:
+                mus[a:a + r] *= np.linspace(1, 0, r)
+                mus[a + r:b] = 0
+                up = min(int(0.05 * SR), n - b)
+                mus[b:b + up] *= np.linspace(0, 1, up)
 
     fx = np.zeros(n)
     makers = {"whoosh": whoosh, "pop": pop, "impact": impact}

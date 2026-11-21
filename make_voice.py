@@ -147,17 +147,30 @@ def make_audio(pipeline, script: Path) -> Path:
     for i, paragraph in enumerate(paragraphs, 1):
         print(f"  paragraphe {i}/{len(paragraphs)}")
         plain = paragraph.replace("\n", " ")
+        # reglages par paragraphe, ex. "{speed=0.95 before=0.4 pause=0.9} Texte..."
+        opts = {}
+        m = re.match(r"^\{([^}]*)\}\s*", plain)
+        if m:
+            plain = plain[m.end():]
+            for kv in m.group(1).split():
+                k, _, v = kv.partition("=")
+                opts[k] = float(v)
+        p_speed = opts.get("speed", speed)
+        if opts.get("before"):
+            pieces.append(np.zeros(int(SAMPLE_RATE * opts["before"]), dtype=np.float32))
+            t += opts["before"]
         start = t
         # Kokoro decoupe lui-meme les paragraphes trop longs.
         try:
-            chunks, ws, t = run_pipeline(pipeline, apply_pronunciations(plain), t, voice, speed)
+            chunks, ws, t = run_pipeline(pipeline, apply_pronunciations(plain), t, voice, p_speed)
         except Exception as err:  # prononciation refusee : on relit le texte tel quel
             print(f"    prononciation ignoree ({err})")
-            chunks, ws, t = run_pipeline(pipeline, plain, start, voice, speed)
+            chunks, ws, t = run_pipeline(pipeline, plain, start, voice, p_speed)
         pieces.extend(chunks)
         words.extend(ws)
-        pieces.append(pause)
-        t += PAUSE_SECONDS
+        gap = opts.get("pause", PAUSE_SECONDS)
+        pieces.append(np.zeros(int(SAMPLE_RATE * gap), dtype=np.float32))
+        t += gap
         timing.append({"index": i, "text": plain, "start": round(start, 3), "end": round(t, 3)})
 
     wav_path = AUDIO / f"{script.stem}.wav"

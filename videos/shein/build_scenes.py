@@ -359,7 +359,7 @@ P[58] = [words(["What do you think?"], size=150),
 
 # ---- version 3 : accroche "Paris" + vraies videos (Wikimedia Commons)
 def clip(ref, start=0, at=None, **kw):
-    s = {"clip": "clips:" + ref, "start": start, **kw}
+    s = {"clip": "clips_old:" + ref, "start": start, **kw}
     if at:
         s["at"] = at
     return s
@@ -407,6 +407,86 @@ P[58] = [words(["What do you think?"], size=150),
          clip("hongkong:4", 5, at="And if you", label="Asian Business Empires"),
          title("Subscribe", kicker="Asian Business Empires", at="subscribe,")]
 
+# ================================================================ version 4
+# Videos Pixabay ("clips:"), coupures de journal, courbe qui s'ecroule, couleurs par chapitre.
+
+def pclip(ref, start=0, at=None, **kw):
+    s = {"clip": "clips:" + ref, "start": start, **kw}
+    if at:
+        s["at"] = at
+    return s
+
+
+def news(source, headline, mark, date="", at=None, cue=None, **kw):
+    s = {"news": {"source": source, "headline": headline, "mark": mark, "date": date}, **kw}
+    if at:
+        s["at"] = at
+    if cue:
+        s["cues"] = {"mark": cue}
+    return s
+
+
+def crash_line(cues, last=26, title_txt="What Shein was worth", at=None, **kw):
+    s = {"line": [{"label": "2022", "value": 100, "text": "~$100B"},
+                  {"label": "2023", "value": 66, "text": "~$66B"},
+                  {"label": "2026", "value": last, "text": f"~${last}B"}],
+         "crash": 1, "title": title_txt, "cues": cues, **kw}
+    if at:
+        s["at"] = at
+    return s
+
+
+SUSPEND = dict(source="Paris", date="November 2025", headline="France moves to suspend Shein's website",
+               mark="suspend Shein's website")
+
+# accroche
+P[1] = P[1][:3] + [news(**SUSPEND, at="moved to", cue="suspend")]
+P[2][0]["source"] = "Reuters, 2022"
+P[3] = [crash_line({"p0": "When", "p1": "went public,", "p2": "barely a quarter"}, title_txt="Shein's value",
+                   drop=True)]
+P[4] = [pclip("design:4", 1)] + P[4][1:]
+P[5][0]["glow"] = True
+# naissance du nom
+P[12] = [title("SHEIN", kicker="2015", size=300, glow=True, drop=True)]
+P[17] = P[17] + [pclip("sewing:1", 0, at="And the way")]
+P[27] = [P[27][0], P[27][1], pclip("lockdown:1", 2, at="Everyone was")] + P[27][3:]
+P[31] = P[31] + [pclip("chart:5", 0, at="But it was about")]
+# conditions de travail : on voit enfin les ateliers
+P[33] = [(pclip("sewing:2", 0, at="to talk") if x.get("at") == "to talk" else
+          pclip("sewing:4", 0, at="Workers described") if x.get("at") == "Workers described" else x) for x in P[33]]
+P[34] = [pclip("workers:1", 0, big="Promised to improve", cues={"big": "promised"})] + P[34][1:]
+P[35] = [words(["Only 13 people,", "*said Shein*"], cues=["only thirteen", "people,"], size=140)] + P[35][1:3] + \
+        [pclip("workers:5", 0, at="had found",
+               big="2 CASES", sub="of child labor among suppliers", cues={"big": "two cases"})] + \
+        [pclip("sewing:3", 0, at="It said it")]
+P[36] = [pclip("design:2", 0, big="The designers", cues={"big": "designers."}),
+         pclip("design:4", 3, at="Independent", big="Accused of copying", cues={"big": "accused"})] + \
+        [P[36][2], pclip("court:3", 0, at="Shein has faced", label="Lawsuits")]
+P[37] = [P[37][0], pclip("store:1", 0, at="Clothes this cheap")] + P[37][1:]
+# la fin de la niche douaniere
+P[42] = [news("Washington", "The de minimis loophole ends for goods from China", "ends for goods from China",
+              date="May 2, 2025", cue="the rule ended")] + P[42][1:]
+# la France (rappel de l'accroche)
+P[43][0]["drop"] = True
+P[44] = P[44][:-1] + [news(**SUSPEND, at="starting a procedure", cue="suspend")]
+# les chiffres
+P[47] = [pclip("stocks:3", 0, big="~$66B", sub="Shein's valuation in 2023", cues={"big": "sixty six"}),
+         pclip("office:5", 0, at="When the company", label="The accounts"),
+         P[47][2], P[47][3],
+         pclip("chart:5", 0, at="And in the first", label="Q1 2026"),
+         P[47][5]]
+P[48] = [pclip("nyse:2", 0, label="New York")] + P[48][1:]
+P[50] = [pclip("hongkong:5", 0, big="*SEPTEMBER 1, 2026*", sub="Shein goes public in Hong Kong",
+               cues={"big": "September"}, drop=True),
+         count(26, at="Its value", cue="twenty six", prefix="~$", suffix="B", sub="its value at the IPO",
+               time=1.0, source="Reuters / NPR"),
+         crash_line({"p0": "About", "p1": "a quarter", "p2": "four years"}, at="About a quarter")] + P[50][3:]
+P[55][0]["count"]["to"] = 26
+P[56] = [dict(P[56][0], drop=True)]
+
+PALETTE = [[1, [60, 110, 220]], [14, [40, 170, 120]], [28, [235, 175, 40]], [32, [220, 40, 60]],
+           [38, [240, 120, 40]], [43, [220, 40, 60]], [46, [150, 160, 185]], [51, [60, 110, 220]]]
+
 MUSIC = [{"p": 1, "mood": "tense"}, {"p": 7, "mood": "calm"}, {"p": 14, "mood": "build"},
          {"p": 28, "mood": "peak"}, {"p": 32, "mood": "dark"}, {"p": 38, "mood": "tense"},
          {"p": 46, "mood": "dark"}, {"p": 51, "mood": "calm"}, {"p": 58, "mood": "build"}]
@@ -433,7 +513,7 @@ def check(scenes, script):
 
 if __name__ == "__main__":
     scenes = [{"p": k, "shots": P[k]} for k in sorted(P)]
-    data = {"engine": "motion", "ready": True, "crf": 22, "music": MUSIC,
+    data = {"engine": "motion", "ready": True, "crf": 22, "music": MUSIC, "palette": PALETTE,
             "outro": 16, "channel": "Asian Business Empires",
             "title": "How Shein Beat Zara and H&M (And Why the World Turned Against It)",
             "titles": ["How Shein Beat Zara and H&M (And Why the World Turned Against It)",
@@ -447,12 +527,12 @@ if __name__ == "__main__":
                             "a scandal in Paris and a disappointing IPO in Hong Kong."),
             "tags": ["Shein", "Shein IPO", "fast fashion", "Zara", "H&M", "Temu", "business documentary",
                      "Chinese companies", "de minimis", "Shein Paris", "Xu Yangtian", "Asian business"],
-            "thumbnail": {"pick": "pool1:12.0:2", "top": "SHEIN", "line1": "$100B", "line2": "→ $27B"},
+            "thumbnail": {"pick": "pool1:12.0:2", "top": "SHEIN", "line1": "$100B", "line2": "→ $26B"},
             "thumbnails": [
                 {"style": "crash", "lines": [
                     {"text": "SHEIN", "x": 60, "y": 20, "size": 190, "color": [232, 36, 66]},
                     {"text": "$100B", "x": 60, "y": 250, "size": 150},
-                    {"text": "*$27B*", "x": 700, "y": 430, "size": 200}]},
+                    {"text": "*$26B*", "x": 700, "y": 430, "size": 200}]},
                 {"style": "photo", "pick": "pool1:45.0:0", "dark": 0.45, "lines": [
                     {"text": "FRANCE", "x": 60, "y": 40, "size": 160},
                     {"text": "*VS*", "x": 60, "y": 230, "size": 120},

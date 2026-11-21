@@ -40,6 +40,72 @@
    "mood": "build"
   }
  ],
+ "palette": [
+  [
+   1,
+   [
+    60,
+    110,
+    220
+   ]
+  ],
+  [
+   14,
+   [
+    40,
+    170,
+    120
+   ]
+  ],
+  [
+   28,
+   [
+    235,
+    175,
+    40
+   ]
+  ],
+  [
+   32,
+   [
+    220,
+    40,
+    60
+   ]
+  ],
+  [
+   38,
+   [
+    240,
+    120,
+    40
+   ]
+  ],
+  [
+   43,
+   [
+    220,
+    40,
+    60
+   ]
+  ],
+  [
+   46,
+   [
+    150,
+    160,
+    185
+   ]
+  ],
+  [
+   51,
+   [
+    60,
+    110,
+    220
+   ]
+  ]
+ ],
  "outro": 16,
  "channel": "Asian Business Empires",
  "title": "How Shein Beat Zara and H&M (And Why the World Turned Against It)",
@@ -67,7 +133,7 @@
   "pick": "pool1:12.0:2",
   "top": "SHEIN",
   "line1": "$100B",
-  "line2": "→ $27B"
+  "line2": "→ $26B"
  },
  "thumbnails": [
   {
@@ -91,7 +157,7 @@
      "size": 150
     },
     {
-     "text": "*$27B*",
+     "text": "*$26B*",
      "x": 700,
      "y": 430,
      "size": 200
@@ -134,7 +200,7 @@
    "p": 1,
    "shots": [
     {
-     "clip": "clips:paris:2",
+     "clip": "clips_old:paris:2",
      "start": 20,
      "label": "Paris · November 2025"
     },
@@ -154,13 +220,15 @@
      "at": "the French government"
     },
     {
-     "words": [
-      "*Suspend its website?*"
-     ],
-     "size": 170,
+     "news": {
+      "source": "Paris",
+      "headline": "France moves to suspend Shein's website",
+      "mark": "suspend Shein's website",
+      "date": "November 2025"
+     },
      "at": "moved to",
      "cues": {
-      "w0": "suspend"
+      "mark": "suspend"
      }
     }
    ]
@@ -178,7 +246,8 @@
      "bg": "pool1:4.0:6",
      "cues": {
       "count": "one hundred"
-     }
+     },
+     "source": "Reuters, 2022"
     },
     {
      "split": [
@@ -197,23 +266,31 @@
    "p": 3,
    "shots": [
     {
-     "count": {
-      "to": 27,
-      "prefix": "$",
-      "suffix": "B",
-      "from": 100,
-      "time": 1.4,
-      "color": [
-       232,
-       36,
-       66
-      ]
-     },
-     "kicker": "When it went public",
-     "sub": "barely a quarter of its value",
+     "line": [
+      {
+       "label": "2022",
+       "value": 100,
+       "text": "~$100B"
+      },
+      {
+       "label": "2023",
+       "value": 66,
+       "text": "~$66B"
+      },
+      {
+       "label": "2026",
+       "value": 26,
+       "text": "~$26B"
+      }
+     ],
+     "crash": 1,
+     "title": "Shein's value",
      "cues": {
-      "count": "barely a quarter"
-     }
+      "p0": "When",
+      "p1": "went public,",
+      "p2": "barely a quarter"
+     },
+     "drop": true
     }
    ]
   },
@@ -221,15 +298,11 @@
    "p": 4,
    "shots": [
     {
-     "img": true,
-     "pick": "pool1:37.0:1",
-     "big": "No famous designers",
-     "cues": {
-      "big": "No famous"
-     }
+     "clip": "clips:design:4",
+     "start": 1
     },
     {
-     "clip": "clips:sewing:2",
+     "clip": "clips_old:sewing:2",
      "start": 5,
      "big": "No factories",
      "cues": {
@@ -253,7 +326,8 @@
    "shots": [
     {
      "title": "SHEIN",
-     "size": 280
+     "size": 280,
+     "glow": true
     },
     {
      "img": true,
@@ -283,12 +357,12 @@
      "label": "China"
     },
     {
-     "clip": "clips:times_square:2",
+     "clip": "clips_old:times_square:2",
      "start": 30,
      "at": "giants of"
     },
     {
-     "clip": "clips:protest:1",
+     "clip": "clips_old:protest:1",
      "start": 60,
      "at": "And why"
     }
@@ -457,7 +531,7 @@
      }
     },
     {
-     "clip": "clips:nanjing:0",
+     "clip": "clips_old:nanjing:0",
      "start": 30,
      "at": "that sold"
     },
@@ -563,6 +637,8 @@
     {
      "title": "SHEIN",
      "size": 300,
+     "glow": true,
+     "drop": true,
      "kicker": "2015"
     }
    ]
@@ -600,7 +676,7 @@
      }
     },
     {
-     "clip": "clips:china_night:3",
+     "clip": "clips_old:china_night:3",
      "start": 5,
      "at": "And that move"
     }
@@ -644,7 +720,7 @@
      "at": "Factories would"
     },
     {
-     "clip": "clips:port:0",
+     "clip": "clips_old:port:0",
      "start": 70,
      "at": "Then the clothes"
     },
@@ -693,6 +769,11 @@
      "cues": {
       "w1": "extreme."
      }
+    },
+    {
+     "clip": "clips:sewing:1",
+     "start": 0,
+     "at": "And the way"
     }
    ]
   },
@@ -755,7 +836,7 @@
    "p": 19,
    "shots": [
     {
-     "clip": "clips:computer:0",
+     "clip": "clips_old:computer:0",
      "start": 2
     },
     {
@@ -807,7 +888,7 @@
      ]
     },
     {
-     "clip": "clips:parcels:3",
+     "clip": "clips_old:parcels:3",
      "start": 2,
      "at": "According to"
     },
@@ -914,7 +995,7 @@
      "at": "pattern makers"
     },
     {
-     "clip": "clips:sewing:3",
+     "clip": "clips_old:sewing:3",
      "start": 30,
      "at": "sewing workshops"
     },
@@ -1066,13 +1147,13 @@
      }
     },
     {
-     "clip": "clips:lockdown:5",
+     "clip": "clips_old:lockdown:5",
      "start": 30,
      "at": "Stores closed."
     },
     {
      "clip": "clips:lockdown:1",
-     "start": 50,
+     "start": 2,
      "at": "Everyone was"
     },
     {
@@ -1215,8 +1296,13 @@
    "p": 31,
    "shots": [
     {
-     "clip": "clips:nanjing:1",
+     "clip": "clips_old:nanjing:1",
      "start": 500
+    },
+    {
+     "clip": "clips:chart:5",
+     "start": 0,
+     "at": "But it was about"
     }
    ]
   },
@@ -1224,7 +1310,7 @@
    "p": 32,
    "shots": [
     {
-     "clip": "clips:shopping:5",
+     "clip": "clips_old:shopping:5",
      "start": 900
     },
     {
@@ -1263,13 +1349,13 @@
      "at": "sent researchers"
     },
     {
-     "img": true,
-     "pick": "pool1:55.0:4",
+     "clip": "clips:sewing:2",
+     "start": 0,
      "at": "to talk"
     },
     {
-     "img": true,
-     "pick": "pool1:34.1:2",
+     "clip": "clips:sewing:4",
+     "start": 0,
      "at": "Workers described"
     },
     {
@@ -1320,12 +1406,11 @@
    "p": 34,
    "shots": [
     {
-     "words": [
-      "Shein promised",
-      "*to improve things.*"
-     ],
+     "clip": "clips:workers:1",
+     "start": 0,
+     "big": "Promised to improve",
      "cues": {
-      "w1": "improve"
+      "big": "promised"
      }
     },
     {
@@ -1363,12 +1448,13 @@
    "shots": [
     {
      "words": [
-      "Shein: the report was based on",
-      "*only 13 people*"
+      "Only 13 people,",
+      "*said Shein*"
      ],
-     "size": 110,
+     "size": 140,
      "cues": {
-      "w1": "only thirteen"
+      "w0": "only thirteen",
+      "w1": "people,"
      }
     },
     {
@@ -1389,25 +1475,18 @@
      "at": "But in its own"
     },
     {
-     "count": {
-      "to": 2,
-      "suffix": " CASES",
-      "time": 0.8,
-      "color": [
-       232,
-       36,
-       66
-      ]
-     },
-     "sub": "of child labor among its suppliers",
-     "at": "had found",
+     "clip": "clips:workers:5",
+     "start": 0,
+     "big": "2 CASES",
+     "sub": "of child labor among suppliers",
      "cues": {
-      "count": "two cases"
-     }
+      "big": "two cases"
+     },
+     "at": "had found"
     },
     {
-     "img": true,
-     "pick": "pool1:36.0:4",
+     "clip": "clips:sewing:3",
+     "start": 0,
      "at": "It said it"
     }
    ]
@@ -1416,25 +1495,21 @@
    "p": 36,
    "shots": [
     {
-     "words": [
-      "Then there were",
-      "*the designers.*"
-     ],
+     "clip": "clips:design:2",
+     "start": 0,
+     "big": "The designers",
      "cues": {
-      "w1": "designers."
+      "big": "designers."
      }
     },
     {
-     "words": [
-      "Accused of copying",
-      "*their work*"
-     ],
-     "size": 130,
-     "at": "Independent",
+     "clip": "clips:design:4",
+     "start": 3,
+     "big": "Accused of copying",
      "cues": {
-      "w0": "accused",
-      "w1": "their work"
-     }
+      "big": "accused"
+     },
+     "at": "Independent"
     },
     {
      "img": true,
@@ -1446,8 +1521,8 @@
      "at": "and selling"
     },
     {
-     "img": true,
-     "pick": "pool1:37.1:1",
+     "clip": "clips:court:3",
+     "start": 0,
      "label": "Lawsuits",
      "at": "Shein has faced"
     }
@@ -1457,9 +1532,14 @@
    "p": 37,
    "shots": [
     {
-     "clip": "clips:waste:4",
+     "clip": "clips_old:waste:4",
      "start": 5,
      "label": "The environment"
+    },
+    {
+     "clip": "clips:store:1",
+     "start": 0,
+     "at": "Clothes this cheap"
     },
     {
      "img": true,
@@ -1538,7 +1618,7 @@
      "size": 230
     },
     {
-     "clip": "clips:port:4",
+     "clip": "clips_old:port:4",
      "start": 10,
      "at": "Instead of"
     },
@@ -1612,7 +1692,7 @@
      }
     },
     {
-     "clip": "clips:parcels:4",
+     "clip": "clips_old:parcels:4",
      "start": 2,
      "at": "many of them"
     }
@@ -1622,18 +1702,18 @@
    "p": 42,
    "shots": [
     {
-     "words": [
-      "*MAY 2, 2025*",
-      "The loophole closes"
-     ],
-     "size": 170,
+     "news": {
+      "source": "Washington",
+      "headline": "The de minimis loophole ends for goods from China",
+      "mark": "ends for goods from China",
+      "date": "May 2, 2025"
+     },
      "cues": {
-      "w0": "May",
-      "w1": "the rule ended"
+      "mark": "the rule ended"
      }
     },
     {
-     "clip": "clips:plane:2",
+     "clip": "clips_old:plane:2",
      "start": 120,
      "big": "Heavy tariffs",
      "cues": {
@@ -1674,9 +1754,10 @@
    "p": 43,
    "shots": [
     {
-     "clip": "clips:paris:5",
+     "clip": "clips_old:paris:5",
      "start": 5,
-     "label": "France"
+     "label": "France",
+     "drop": true
     },
     {
      "img": true,
@@ -1731,13 +1812,15 @@
      "at": "And on the very"
     },
     {
-     "words": [
-      "Procedure to",
-      "*suspend Shein's website*"
-     ],
+     "news": {
+      "source": "Paris",
+      "headline": "France moves to suspend Shein's website",
+      "mark": "suspend Shein's website",
+      "date": "November 2025"
+     },
      "at": "starting a procedure",
      "cues": {
-      "w1": "suspend"
+      "mark": "suspend"
      }
     }
    ]
@@ -1802,30 +1885,18 @@
    "p": 47,
    "shots": [
     {
-     "bars": [
-      {
-       "label": "2022",
-       "value": 100,
-       "text": "~$100B"
-      },
-      {
-       "label": "2023",
-       "value": 66,
-       "text": "~$66B",
-       "highlight": true
-      }
-     ],
-     "title": "Shein's valuation",
+     "clip": "clips:stocks:3",
+     "start": 0,
+     "big": "~$66B",
+     "sub": "Shein's valuation in 2023",
      "cues": {
-      "b0": "In 2023",
-      "b1": "sixty six"
+      "big": "sixty six"
      }
     },
     {
-     "words": [
-      "The accounts"
-     ],
-     "size": 150,
+     "clip": "clips:office:5",
+     "start": 0,
+     "label": "The accounts",
      "at": "When the company"
     },
     {
@@ -1862,10 +1933,9 @@
      }
     },
     {
-     "words": [
-      "*Q1 2026*"
-     ],
-     "size": 180,
+     "clip": "clips:chart:5",
+     "start": 0,
+     "label": "Q1 2026",
      "at": "And in the first"
     },
     {
@@ -1892,8 +1962,8 @@
    "p": 48,
    "shots": [
     {
-     "img": true,
-     "pick": "pool1:49.0:6",
+     "clip": "clips:nyse:2",
+     "start": 0,
      "label": "New York"
     },
     {
@@ -1953,32 +2023,31 @@
    "p": 50,
    "shots": [
     {
-     "words": [
-      "*SEPTEMBER 1, 2026*",
-      "Shein goes public"
-     ],
-     "size": 150,
+     "clip": "clips:hongkong:5",
+     "start": 0,
+     "big": "*SEPTEMBER 1, 2026*",
+     "sub": "Shein goes public in Hong Kong",
      "cues": {
-      "w0": "September",
-      "w1": "public company."
-     }
+      "big": "September"
+     },
+     "drop": true
     },
     {
      "count": {
-      "to": 27,
+      "to": 26,
       "prefix": "~$",
       "suffix": "B",
       "time": 1.0
      },
      "sub": "its value at the IPO",
-     "bg": "pool1:50.0:7",
+     "source": "Reuters / NPR",
      "at": "Its value",
      "cues": {
-      "count": "twenty seven"
+      "count": "twenty six"
      }
     },
     {
-     "bars": [
+     "line": [
       {
        "label": "2022",
        "value": 100,
@@ -1991,16 +2060,18 @@
       },
       {
        "label": "2026",
-       "value": 27,
-       "text": "~$27B",
-       "highlight": true
+       "value": 26,
+       "text": "~$26B"
       }
      ],
+     "crash": 1,
      "title": "What Shein was worth",
-     "at": "About a quarter",
      "cues": {
-      "b2": "a quarter"
-     }
+      "p0": "About",
+      "p1": "a quarter",
+      "p2": "four years"
+     },
+     "at": "About a quarter"
     },
     {
      "img": true,
@@ -2070,7 +2141,7 @@
      }
     },
     {
-     "clip": "clips:shopping:4",
+     "clip": "clips_old:shopping:4",
      "start": 200,
      "at": "Rivals across"
     }
@@ -2121,7 +2192,7 @@
    "shots": [
     {
      "count": {
-      "to": 27,
+      "to": 26,
       "prefix": "$",
       "suffix": "B",
       "time": 1.0
@@ -2158,8 +2229,9 @@
    "p": 56,
    "shots": [
     {
-     "clip": "clips:hongkong:0",
-     "start": 10
+     "clip": "clips_old:hongkong:0",
+     "start": 10,
+     "drop": true
     }
    ]
   },
@@ -2194,7 +2266,7 @@
      "size": 150
     },
     {
-     "clip": "clips:hongkong:4",
+     "clip": "clips_old:hongkong:4",
      "start": 5,
      "label": "Asian Business Empires",
      "at": "And if you"
