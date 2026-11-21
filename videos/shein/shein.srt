@@ -1,0 +1,888 @@
+1
+00:00:00,175 --> 00:00:01,800
+A dress for five dollars.
+
+2
+00:00:02,600 --> 00:00:06,224
+The company that sells it was once valued at one hundred billion
+
+3
+00:00:06,125 --> 00:00:06,949
+dollars.
+
+4
+00:00:06,963 --> 00:00:09,974
+More than Zara and H&M combined.
+
+5
+00:00:10,775 --> 00:00:12,224
+No famous designers.
+
+6
+00:00:12,211 --> 00:00:13,849
+No factories of its own.
+
+7
+00:00:13,824 --> 00:00:16,525
+And for most of its life, not a single store.
+
+8
+00:00:17,300 --> 00:00:20,525
+Then, in just four years, it lost almost three quarters of its
+
+9
+00:00:20,425 --> 00:00:21,250
+value.
+
+10
+00:00:22,050 --> 00:00:24,000
+This is the story of Shein.
+
+11
+00:00:24,000 --> 00:00:27,750
+How a wedding dress website from China beat the giants of fashion,
+
+12
+00:00:27,725 --> 00:00:29,875
+and why the world turned against it.
+
+13
+00:00:30,675 --> 00:00:33,899
+Most people have never heard the name of the man behind it.
+
+14
+00:00:33,875 --> 00:00:36,625
+But chances are, you've worn his clothes.
+
+15
+00:00:37,450 --> 00:00:39,399
+His name is Xu Yangtian.
+
+16
+00:00:39,399 --> 00:00:42,800
+In the West, he goes by Chris Xu, or Sky Xu.
+
+17
+00:00:42,850 --> 00:00:46,125
+And for a billionaire who built one of the most downloaded shopping
+
+18
+00:00:46,024 --> 00:00:48,475
+apps in the world, he is almost invisible.
+
+19
+00:00:48,487 --> 00:00:49,649
+Very few photos.
+
+20
+00:00:49,625 --> 00:00:51,375
+Almost no interviews.
+
+21
+00:00:52,174 --> 00:00:53,649
+What we do know is this.
+
+22
+00:00:53,674 --> 00:00:55,399
+Xu was not a fashion designer.
+
+23
+00:00:55,375 --> 00:00:57,399
+He was a search engine expert.
+
+24
+00:00:57,375 --> 00:01:00,825
+His job was to understand what people type into Google, and how
+
+25
+00:01:00,725 --> 00:01:03,000
+to make a website show up first.
+
+26
+00:01:03,850 --> 00:01:07,774
+In October 2008, right in the middle of the global financial crisis,
+
+27
+00:01:07,750 --> 00:01:11,962
+he started a small online business in Nanjing that sold Chinese
+
+28
+00:01:11,862 --> 00:01:13,899
+products to customers abroad.
+
+29
+00:01:13,900 --> 00:01:17,625
+And one product sold better than almost anything else: wedding
+
+30
+00:01:17,525 --> 00:01:18,599
+dresses.
+
+31
+00:01:19,450 --> 00:01:20,199
+Think about it.
+
+32
+00:01:20,188 --> 00:01:23,849
+A wedding dress in America could cost thousands of dollars.
+
+33
+00:01:23,862 --> 00:01:27,049
+A factory in China could make something that looked similar for
+
+34
+00:01:26,950 --> 00:01:28,625
+a fraction of that price.
+
+35
+00:01:28,662 --> 00:01:32,324
+All Xu had to do was put it in front of the right people online.
+
+36
+00:01:32,299 --> 00:01:34,174
+And that was his specialty.
+
+37
+00:01:34,974 --> 00:01:38,274
+The business soon became a website called SheInside.
+
+38
+00:01:38,275 --> 00:01:42,012
+It started with wedding dresses, then moved into everyday women's
+
+39
+00:01:41,912 --> 00:01:42,699
+clothing.
+
+40
+00:01:42,712 --> 00:01:46,574
+In 2015, the name was shortened to something easier to remember,
+
+41
+00:01:46,575 --> 00:01:50,274
+easier to say, and easier to sell anywhere in the world.
+
+42
+00:01:51,075 --> 00:01:51,774
+Shein.
+
+43
+00:01:52,625 --> 00:01:56,037
+That same year, the company moved its base to Guangzhou, in the
+
+44
+00:01:55,938 --> 00:01:57,074
+south of China.
+
+45
+00:01:57,099 --> 00:01:59,474
+And that move would change everything.
+
+46
+00:02:00,250 --> 00:02:03,549
+To understand why, you need to understand how fashion used to
+
+47
+00:02:03,450 --> 00:02:04,149
+work.
+
+48
+00:02:04,950 --> 00:02:08,150
+For decades, the biggest brands worked months in advance.
+
+49
+00:02:08,150 --> 00:02:11,199
+Designers would guess what people would want next season.
+
+50
+00:02:11,212 --> 00:02:14,625
+Factories would produce thousands of pieces of every design.
+
+51
+00:02:14,625 --> 00:02:17,424
+Then the clothes were shipped to stores around the world.
+
+52
+00:02:17,400 --> 00:02:18,674
+And if nobody bought them?
+
+53
+00:02:18,650 --> 00:02:21,400
+They were discounted, dumped, or destroyed.
+
+54
+00:02:22,250 --> 00:02:25,512
+Zara changed the game in the nineteen nineties by moving much
+
+55
+00:02:25,412 --> 00:02:27,174
+faster than everyone else.
+
+56
+00:02:27,187 --> 00:02:29,349
+That was called fast fashion.
+
+57
+00:02:30,125 --> 00:02:32,750
+Shein took the idea and pushed it to the extreme.
+
+58
+00:02:33,574 --> 00:02:34,650
+Here is the trick.
+
+59
+00:02:34,625 --> 00:02:38,699
+When Shein launches a new item, it only makes a tiny first batch.
+
+60
+00:02:38,699 --> 00:02:41,150
+Between one hundred and two hundred pieces.
+
+61
+00:02:41,125 --> 00:02:41,849
+That's it.
+
+62
+00:02:41,824 --> 00:02:45,625
+By comparison, Zara is reported to start new designs at around
+
+63
+00:02:45,525 --> 00:02:49,549
+five hundred pieces, and many traditional brands order thousands.
+
+64
+00:02:50,375 --> 00:02:51,650
+Then Shein watches.
+
+65
+00:02:51,637 --> 00:02:54,525
+Clicks, saves, purchases, all in real time.
+
+66
+00:02:54,500 --> 00:02:57,724
+If an item sells, the system automatically orders more.
+
+67
+00:02:57,662 --> 00:02:59,574
+If it flops, production stops.
+
+68
+00:02:59,574 --> 00:03:00,724
+Almost no risk.
+
+69
+00:03:00,699 --> 00:03:02,824
+Almost no unsold stock.
+
+70
+00:03:03,625 --> 00:03:06,900
+And it does this on a scale nobody had seen before.
+
+71
+00:03:06,937 --> 00:03:10,861
+According to its own figures, Shein now adds around four thousand
+
+72
+00:03:10,762 --> 00:03:14,512
+seven hundred new designs every single day, made by a network
+
+73
+00:03:14,412 --> 00:03:17,974
+of more than seven thousand five hundred manufacturers, mostly
+
+74
+00:03:17,875 --> 00:03:18,974
+in China.
+
+75
+00:03:19,849 --> 00:03:21,424
+Four thousand seven hundred.
+
+76
+00:03:21,425 --> 00:03:22,375
+Every day.
+
+77
+00:03:22,425 --> 00:03:26,275
+Zara, the original king of fast fashion, is reported to release
+
+78
+00:03:26,175 --> 00:03:29,324
+around twenty thousand new designs in a whole year.
+
+79
+00:03:29,349 --> 00:03:31,875
+Shein can do that in less than a week.
+
+80
+00:03:32,650 --> 00:03:35,250
+This only works because of where Shein is based.
+
+81
+00:03:35,262 --> 00:03:38,961
+Around Guangzhou, fabric mills, dye houses, pattern makers and
+
+82
+00:03:38,861 --> 00:03:41,974
+sewing workshops are packed so close together that a new item
+
+83
+00:03:41,875 --> 00:03:45,174
+can go from idea to finished product in a matter of days.
+
+84
+00:03:45,211 --> 00:03:48,299
+Thousands of small factories work for Shein in the area.
+
+85
+00:03:48,312 --> 00:03:51,525
+Some locals even call one neighborhood Shein Village.
+
+86
+00:03:52,300 --> 00:03:53,724
+So Shein had the speed.
+
+87
+00:03:53,736 --> 00:03:55,375
+Now it needed the customers.
+
+88
+00:03:56,150 --> 00:03:59,775
+And this is where Xu 's background as an online marketing expert
+
+89
+00:03:59,675 --> 00:04:00,599
+paid off.
+
+90
+00:04:01,500 --> 00:04:05,074
+Shein didn't spend its money on shop windows or billboards.
+
+91
+00:04:05,050 --> 00:04:08,099
+It went straight to the phones of teenagers and young women.
+
+92
+00:04:08,099 --> 00:04:12,074
+It sent free clothes to thousands of influencers, big and small.
+
+93
+00:04:12,074 --> 00:04:15,674
+It made shopping feel like a game, with points, flash sales and
+
+94
+00:04:15,574 --> 00:04:16,925
+daily deals.
+
+95
+00:04:17,750 --> 00:04:19,425
+Then TikTok exploded.
+
+96
+00:04:19,399 --> 00:04:22,425
+And a new kind of video went viral: the Shein haul.
+
+97
+00:04:22,437 --> 00:04:26,475
+Someone opens a huge bag full of clothes that cost almost nothing,
+
+98
+00:04:26,411 --> 00:04:28,400
+and tries them on one by one.
+
+99
+00:04:28,449 --> 00:04:31,775
+Millions of people watched these videos, and every single one
+
+100
+00:04:31,675 --> 00:04:33,425
+was free advertising.
+
+101
+00:04:34,300 --> 00:04:36,925
+Then, in 2020, the world shut down.
+
+102
+00:04:36,937 --> 00:04:38,200
+Stores closed.
+
+103
+00:04:38,211 --> 00:04:41,775
+Everyone was at home, on their phones, shopping online.
+
+104
+00:04:41,774 --> 00:04:45,975
+It was the perfect moment for a company that only existed online.
+
+105
+00:04:46,824 --> 00:04:50,350
+Shein's sales more than tripled in 2020, to about ten billion
+
+106
+00:04:50,250 --> 00:04:51,075
+dollars.
+
+107
+00:04:51,074 --> 00:04:54,200
+In some months, its app was downloaded more than Amazon's in the
+
+108
+00:04:54,100 --> 00:04:55,350
+United States.
+
+109
+00:04:55,350 --> 00:04:59,075
+By 2022, one study found that Shein had become the biggest fast
+
+110
+00:04:58,975 --> 00:05:01,987
+fashion seller in America, with about twenty eight percent of
+
+111
+00:05:01,887 --> 00:05:05,750
+the market, ahead of H&M, Zara and Forever 21.
+
+112
+00:05:06,524 --> 00:05:11,150
+And in April 2022, it raised money from investors at a valuation
+
+113
+00:05:11,050 --> 00:05:13,650
+of around one hundred billion dollars.
+
+114
+00:05:14,449 --> 00:05:18,100
+At that moment, Shein was worth more than Zara's parent company
+
+115
+00:05:18,000 --> 00:05:19,950
+and H&M combined.
+
+116
+00:05:19,949 --> 00:05:23,650
+It was one of the most valuable private companies on Earth, behind
+
+117
+00:05:23,550 --> 00:05:28,000
+only names like ByteDance, the owner of TikTok, and SpaceX.
+
+118
+00:05:28,725 --> 00:05:32,350
+A wedding dress website from Nanjing had beaten the biggest names
+
+119
+00:05:32,250 --> 00:05:33,325
+in fashion.
+
+120
+00:05:34,074 --> 00:05:37,425
+But behind the cheap prices, there was a side of the story most
+
+121
+00:05:37,324 --> 00:05:38,950
+customers never saw.
+
+122
+00:05:39,774 --> 00:05:44,300
+In 2021, a Swiss human rights group called Public Eye sent researchers
+
+123
+00:05:44,199 --> 00:05:47,275
+to Guangzhou to talk to workers in factories that made clothes
+
+124
+00:05:47,175 --> 00:05:48,100
+for Shein.
+
+125
+00:05:48,137 --> 00:05:51,475
+Workers described twelve hour days and weeks of about seventy
+
+126
+00:05:51,375 --> 00:05:54,525
+five hours, with sometimes only one day off a month.
+
+127
+00:05:54,524 --> 00:05:57,712
+That would break Chinese labor law, and Shein's own rules for
+
+128
+00:05:57,612 --> 00:05:58,925
+its suppliers.
+
+129
+00:05:59,824 --> 00:06:02,000
+Shein promised to improve things.
+
+130
+00:06:01,975 --> 00:06:04,925
+But in 2024, Public Eye went back.
+
+131
+00:06:04,961 --> 00:06:08,637
+After interviewing workers at six factories, it said seventy five
+
+132
+00:06:08,536 --> 00:06:11,075
+hour weeks still seemed to be common.
+
+133
+00:06:11,925 --> 00:06:13,175
+Shein pushed back.
+
+134
+00:06:13,175 --> 00:06:16,462
+It said the report was based on only thirteen people, and that
+
+135
+00:06:16,362 --> 00:06:20,075
+it had made significant progress on conditions in its supply chain.
+
+136
+00:06:20,074 --> 00:06:23,362
+But in its own report that same year, the company admitted that
+
+137
+00:06:23,262 --> 00:06:27,250
+its audits had found two cases of child labor among its suppliers.
+
+138
+00:06:27,250 --> 00:06:30,850
+It said it suspended those suppliers and fixed the situations.
+
+139
+00:06:31,699 --> 00:06:33,225
+Then there were the designers.
+
+140
+00:06:33,225 --> 00:06:37,162
+Independent artists and brands have repeatedly accused Shein of
+
+141
+00:06:37,062 --> 00:06:40,050
+copying their work and selling it for a few dollars.
+
+142
+00:06:40,074 --> 00:06:43,425
+Shein has faced a long list of lawsuits over it.
+
+143
+00:06:44,250 --> 00:06:45,800
+And there was the environment.
+
+144
+00:06:45,812 --> 00:06:49,250
+Clothes this cheap are easy to buy, and just as easy to throw
+
+145
+00:06:49,149 --> 00:06:49,850
+away.
+
+146
+00:06:49,850 --> 00:06:53,675
+To critics, Shein became the symbol of everything wrong with fast
+
+147
+00:06:53,574 --> 00:06:54,550
+fashion.
+
+148
+00:06:55,324 --> 00:06:57,575
+But none of that stopped people from shopping.
+
+149
+00:06:57,574 --> 00:07:00,650
+What finally hurt Shein was something much more boring.
+
+150
+00:07:00,661 --> 00:07:02,125
+A customs rule.
+
+151
+00:07:02,949 --> 00:07:06,862
+For almost ninety years, the United States had a rule called de
+
+152
+00:07:06,762 --> 00:07:07,625
+minimis.
+
+153
+00:07:07,661 --> 00:07:10,912
+Any package worth less than eight hundred dollars could enter
+
+154
+00:07:10,812 --> 00:07:13,700
+the country without paying import taxes.
+
+155
+00:07:14,524 --> 00:07:16,300
+For Shein, this was gold.
+
+156
+00:07:16,300 --> 00:07:19,937
+Instead of shipping big containers to warehouses, it sent millions
+
+157
+00:07:19,836 --> 00:07:23,300
+of small packages straight from China to customers' doors.
+
+158
+00:07:23,312 --> 00:07:24,575
+Tax free.
+
+159
+00:07:25,375 --> 00:07:28,950
+At one point, as many as four million of these small packages
+
+160
+00:07:28,850 --> 00:07:32,462
+were arriving in the United States every day, many of them from
+
+161
+00:07:32,362 --> 00:07:34,500
+Shein and its rival Temu.
+
+162
+00:07:35,399 --> 00:07:39,975
+Then, on May 2nd, 2025, the rule ended for goods from China.
+
+163
+00:07:40,024 --> 00:07:43,425
+Suddenly, every small package faced heavy tariffs.
+
+164
+00:07:43,449 --> 00:07:45,500
+Shein had to raise its prices.
+
+165
+00:07:45,475 --> 00:07:48,675
+And Europe started moving in the same direction, with new fees
+
+166
+00:07:48,574 --> 00:07:50,175
+on cheap parcels.
+
+167
+00:07:50,949 --> 00:07:52,175
+Then came France.
+
+168
+00:07:53,000 --> 00:07:57,262
+In November 2025, Shein opened its first permanent physical store
+
+169
+00:07:57,161 --> 00:08:00,387
+in the world, inside a famous department store in the heart of
+
+170
+00:08:00,286 --> 00:08:01,150
+Paris.
+
+171
+00:08:01,187 --> 00:08:03,025
+Hundreds of shoppers lined up.
+
+172
+00:08:03,036 --> 00:08:05,025
+Protesters gathered outside.
+
+173
+00:08:05,000 --> 00:08:07,850
+And on the very same day, the French government announced it was
+
+174
+00:08:07,750 --> 00:08:10,700
+starting a procedure to suspend Shein's website.
+
+175
+00:08:11,500 --> 00:08:12,225
+The reason?
+
+176
+00:08:12,237 --> 00:08:15,937
+French authorities had found illegal products, including childlike
+
+177
+00:08:15,836 --> 00:08:19,925
+sex dolls and illegal weapons, being sold by outside sellers on
+
+178
+00:08:19,824 --> 00:08:21,350
+Shein's marketplace.
+
+179
+00:08:21,399 --> 00:08:24,900
+Shein said it removed the listings and suspended its marketplace
+
+180
+00:08:24,800 --> 00:08:25,750
+in France.
+
+181
+00:08:25,750 --> 00:08:28,250
+But the damage to its image was done.
+
+182
+00:08:29,024 --> 00:08:30,825
+All of this showed up in the numbers.
+
+183
+00:08:31,625 --> 00:08:35,287
+In 2023, investors had already cut Shein's valuation to about
+
+184
+00:08:35,187 --> 00:08:36,899
+sixty six billion dollars.
+
+185
+00:08:36,875 --> 00:08:39,425
+When the company finally revealed its accounts, they showed that
+
+186
+00:08:39,325 --> 00:08:42,162
+revenue was still growing, to forty one point eight billion dollars
+
+187
+00:08:42,062 --> 00:08:43,274
+in 2025.
+
+188
+00:08:43,274 --> 00:08:45,649
+But profit had dropped by almost forty percent.
+
+189
+00:08:45,611 --> 00:08:48,800
+And in the first three months of 2026, Shein actually lost money,
+
+190
+00:08:48,750 --> 00:08:52,325
+ninety nine million dollars, partly because of an accounting charge.
+
+191
+00:08:53,149 --> 00:08:56,250
+For years, Shein had tried to list its shares on the New York
+
+192
+00:08:56,149 --> 00:08:57,325
+Stock Exchange.
+
+193
+00:08:57,361 --> 00:08:58,675
+Then in London.
+
+194
+00:08:58,687 --> 00:09:00,550
+Both attempts went nowhere.
+
+195
+00:09:01,325 --> 00:09:03,750
+In the end, it went back home, to Hong Kong.
+
+196
+00:09:04,524 --> 00:09:09,075
+On September 1st, 2026, Shein finally became a public company.
+
+197
+00:09:09,075 --> 00:09:12,175
+Its value: around twenty seven billion dollars.
+
+198
+00:09:12,149 --> 00:09:15,399
+About a quarter of what it was worth just four years earlier.
+
+199
+00:09:15,375 --> 00:09:18,550
+And on its very first day of trading, the shares fell by as much
+
+200
+00:09:18,450 --> 00:09:21,600
+as ten percent before recovering some of the losses.
+
+201
+00:09:22,375 --> 00:09:24,075
+So, did Shein win or lose?
+
+202
+00:09:24,850 --> 00:09:26,575
+It depends on how you look at it.
+
+203
+00:09:27,475 --> 00:09:31,399
+Shein proved that a company with no factories, no stores and no
+
+204
+00:09:31,299 --> 00:09:34,912
+famous designers could beat the biggest brands in fashion, using
+
+205
+00:09:34,812 --> 00:09:37,925
+nothing but data, speed and a phone screen.
+
+206
+00:09:37,986 --> 00:09:41,274
+Rivals across the industry have studied its model, and some are
+
+207
+00:09:41,174 --> 00:09:42,649
+trying to copy it.
+
+208
+00:09:43,450 --> 00:09:46,899
+But Shein also proved that cheap always has a cost.
+
+209
+00:09:46,912 --> 00:09:49,050
+Sometimes it's paid by workers.
+
+210
+00:09:49,062 --> 00:09:50,725
+Sometimes by designers.
+
+211
+00:09:50,711 --> 00:09:52,325
+Sometimes by the planet.
+
+212
+00:09:52,299 --> 00:09:55,925
+And in the end, some of that cost came back to Shein itself.
+
+213
+00:09:56,725 --> 00:10:00,050
+Twenty seven billion dollars is still a giant company.
+
+214
+00:10:00,075 --> 00:10:03,638
+Shein still serves hundreds of millions of customers in about
+
+215
+00:10:03,538 --> 00:10:05,575
+one hundred and sixty countries.
+
+216
+00:10:05,549 --> 00:10:07,200
+It is far from dead.
+
+217
+00:10:07,950 --> 00:10:10,600
+But the days when it looked unstoppable are over.
+
+218
+00:10:11,399 --> 00:10:15,013
+The real question now is this: will people keep buying a five
+
+219
+00:10:14,913 --> 00:10:18,100
+dollar dress once they know the full story behind it?
+
+220
+00:10:18,950 --> 00:10:21,125
+Let me know what you think in the comments.
+
+221
+00:10:21,100 --> 00:10:24,725
+And if you want more stories about the hidden empires of Asian
+
+222
+00:10:24,625 --> 00:10:28,450
+business, subscribe, because the next one is even crazier.
+

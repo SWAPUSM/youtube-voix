@@ -1,1024 +1,1664 @@
 [
  {
-  "shot": 0,
+  "i": 0,
   "key": "1.0",
-  "paragraph": 1,
   "kind": "img",
-  "seconds": 6.23,
-  "query": "Nanjing skyline",
-  "title": "Nanjing Skyline 2010.jpg",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Nanjing_Skyline_2010.jpg"
+  "t0": 0.0,
+  "dur": 2.42,
+  "cues": {
+   "big": 0.625
+  }
  },
  {
-  "shot": 1,
-  "key": "1.1",
-  "paragraph": 1,
-  "kind": "img",
-  "seconds": 6.23,
-  "query": "wedding dress",
-  "title": "Wedding dress expedition.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Wedding_dress_expedition.jpg"
- },
- {
-  "shot": 2,
-  "key": "1.2",
-  "paragraph": 1,
-  "kind": "card",
-  "seconds": 6.2
- },
- {
-  "shot": 3,
+  "i": 1,
   "key": "2.0",
-  "paragraph": 2,
-  "kind": "img",
-  "seconds": 6.87,
-  "query": "clothing store interior racks",
-  "title": "Inside Of The Farmers Newmarket Store I.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Inside_Of_The_Farmers_Newmarket_Store_I.jpg"
+  "kind": "count",
+  "t0": 2.42,
+  "dur": 4.46,
+  "cues": {
+   "count": 2.5500000000000007
+  }
  },
  {
-  "shot": 4,
+  "i": 2,
+  "key": "2.1",
+  "kind": "split",
+  "t0": 6.88,
+  "dur": 3.69,
+  "cues": {}
+ },
+ {
+  "i": 3,
   "key": "3.0",
-  "paragraph": 3,
-  "kind": "card",
-  "seconds": 5.07
+  "kind": "img",
+  "t0": 10.57,
+  "dur": 1.56,
+  "cues": {
+   "big": 0.15000000000000108
+  }
  },
  {
-  "shot": 5,
+  "i": 4,
   "key": "3.1",
-  "paragraph": 3,
   "kind": "img",
-  "seconds": 5.07,
-  "query": "sewing factory workers",
-  "title": "Alpha Factory-Sewing Floor 80-90.jpg",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Alpha_Factory-Sewing_Floor_80-90.jpg"
+  "t0": 12.13,
+  "dur": 2.74,
+  "cues": {
+   "big": 0.03000000000000007
+  }
  },
  {
-  "shot": 6,
+  "i": 5,
   "key": "3.2",
-  "paragraph": 3,
   "kind": "img",
-  "seconds": 5.03,
-  "query": "smartphone apps screen",
-  "title": "Two iPhones (1091302).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Two_iPhones_(1091302).jpg"
+  "t0": 14.87,
+  "dur": 2.35,
+  "cues": {
+   "big": 0.03000000000000007
+  }
  },
  {
-  "shot": 7,
+  "i": 6,
   "key": "4.0",
-  "paragraph": 4,
-  "kind": "img",
-  "seconds": 6.87,
-  "query": "Hong Kong Central skyline",
-  "title": "Hong Kong Skyline Restitch - Dec 2007.jpg",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_Restitch_-_Dec_2007.jpg"
+  "kind": "count",
+  "t0": 17.22,
+  "dur": 4.63,
+  "cues": {
+   "count": 1.4799999999999975
+  }
  },
  {
-  "shot": 8,
-  "key": "4.1",
-  "paragraph": 4,
-  "kind": "bars",
-  "seconds": 6.9
- },
- {
-  "shot": 9,
+  "i": 7,
   "key": "5.0",
-  "paragraph": 5,
-  "kind": "img",
-  "seconds": 3.93,
-  "query": "Zara store",
-  "title": "Zara Clothing Store, Los Angeles California (18820839399).jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Zara_Clothing_Store,_Los_Angeles_California_(18820839399).jpg"
+  "kind": "title",
+  "t0": 21.85,
+  "dur": 2.38,
+  "cues": {}
  },
  {
-  "shot": 10,
+  "i": 8,
   "key": "5.1",
-  "paragraph": 5,
   "kind": "img",
-  "seconds": 3.93,
-  "query": "H&M store",
-  "title": "H & M - Store (51396227419)",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=109173686"
+  "t0": 24.23,
+  "dur": 1.26,
+  "cues": {}
  },
  {
-  "shot": 11,
+  "i": 9,
+  "key": "5.2",
+  "kind": "map",
+  "t0": 25.5,
+  "dur": 1.09,
+  "cues": {}
+ },
+ {
+  "i": 10,
+  "key": "5.3",
+  "kind": "img",
+  "t0": 26.58,
+  "dur": 1.39,
+  "cues": {}
+ },
+ {
+  "i": 11,
+  "key": "5.4",
+  "kind": "img",
+  "t0": 27.97,
+  "dur": 2.5,
+  "cues": {}
+ },
+ {
+  "i": 12,
   "key": "6.0",
-  "paragraph": 6,
-  "kind": "card",
-  "seconds": 5.93
+  "kind": "words",
+  "t0": 30.48,
+  "dur": 3.32,
+  "cues": {
+   "w0": 0.1499999999999993,
+   "w1": 2.2
+  }
  },
  {
-  "shot": 12,
+  "i": 13,
+  "key": "6.1",
+  "kind": "img",
+  "t0": 33.8,
+  "dur": 1.26,
+  "cues": {}
+ },
+ {
+  "i": 14,
+  "key": "6.2",
+  "kind": "img",
+  "t0": 35.06,
+  "dur": 2.17,
+  "cues": {}
+ },
+ {
+  "i": 15,
   "key": "7.0",
-  "paragraph": 7,
-  "kind": "card",
-  "seconds": 3.17
+  "kind": "title",
+  "t0": 37.23,
+  "dur": 0.5,
+  "cues": {}
  },
  {
-  "shot": 13,
+  "i": 16,
+  "key": "7.1",
+  "kind": "words",
+  "t0": 37.73,
+  "dur": 5.05,
+  "cues": {
+   "w0": 0.817999999999995,
+   "w1": 3.317999999999995
+  }
+ },
+ {
+  "i": 17,
+  "key": "7.2",
+  "kind": "phone",
+  "t0": 42.77,
+  "dur": 4.02,
+  "cues": {}
+ },
+ {
+  "i": 18,
+  "key": "7.3",
+  "kind": "img",
+  "t0": 46.8,
+  "dur": 1.61,
+  "cues": {
+   "big": 0.3430000000000007
+  }
+ },
+ {
+  "i": 19,
+  "key": "7.4",
+  "kind": "words",
+  "t0": 48.41,
+  "dur": 3.57,
+  "cues": {
+   "w0": 0.029999999999998292,
+   "w1": 1.1679999999999964
+  }
+ },
+ {
+  "i": 20,
   "key": "8.0",
-  "paragraph": 8,
-  "kind": "card",
-  "seconds": 8.33
+  "kind": "img",
+  "t0": 51.98,
+  "dur": 3.32,
+  "cues": {
+   "big": 2.075
+  }
  },
  {
-  "shot": 14,
+  "i": 21,
   "key": "8.1",
-  "paragraph": 8,
   "kind": "img",
-  "seconds": 8.37,
-  "query": "smartphone apps screen",
-  "title": "Free smartphone screen mockup photo",
-  "license": "CC0",
-  "page": "https://www.rawpixel.com/image/5909353/image-public-domain-mockup-free"
+  "t0": 55.3,
+  "dur": 2.0,
+  "cues": {
+   "big": 0.45499999999999546
+  }
  },
  {
-  "shot": 15,
+  "i": 22,
+  "key": "8.2",
+  "kind": "img",
+  "t0": 57.3,
+  "dur": 3.02,
+  "cues": {}
+ },
+ {
+  "i": 23,
+  "key": "8.3",
+  "kind": "img",
+  "t0": 60.32,
+  "dur": 3.28,
+  "cues": {
+   "big": 1.2679999999999978
+  }
+ },
+ {
+  "i": 24,
   "key": "9.0",
-  "paragraph": 9,
-  "kind": "img",
-  "seconds": 13.33,
-  "query": "laptop keyboard typing",
-  "title": "Children's learner typing on the laptop keyboard closeup.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Children%27s_learner_typing_on_the_laptop_keyboard_closeup.jpg"
+  "kind": "timeline",
+  "t0": 63.6,
+  "dur": 2.97,
+  "cues": {}
  },
  {
-  "shot": 16,
+  "i": 25,
+  "key": "9.1",
+  "kind": "img",
+  "t0": 66.57,
+  "dur": 1.1,
+  "cues": {}
+ },
+ {
+  "i": 26,
+  "key": "9.2",
+  "kind": "map",
+  "t0": 67.67,
+  "dur": 6.15,
+  "cues": {
+   "p0": 2.379999999999993
+  }
+ },
+ {
+  "i": 27,
+  "key": "9.3",
+  "kind": "img",
+  "t0": 73.82,
+  "dur": 5.38,
+  "cues": {
+   "big": 3.2929999999999895
+  }
+ },
+ {
+  "i": 28,
   "key": "10.0",
-  "paragraph": 10,
-  "kind": "img",
-  "seconds": 5.93,
-  "query": "Lehman Brothers 2008",
-  "title": "Calyon Building Dewey Ballantine by David Shankbone.jpg",
-  "license": "CC BY 2.5",
-  "page": "https://commons.wikimedia.org/wiki/File:Calyon_Building_Dewey_Ballantine_by_David_Shankbone.jpg"
+  "kind": "words",
+  "t0": 79.2,
+  "dur": 0.91,
+  "cues": {}
  },
  {
-  "shot": 17,
+  "i": 29,
   "key": "10.1",
-  "paragraph": 10,
   "kind": "img",
-  "seconds": 6.0,
-  "query": "Nanjing street",
-  "title": "Nanjing City Wall 07.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Nanjing_City_Wall_07.jpg"
+  "t0": 80.11,
+  "dur": 3.67,
+  "cues": {
+   "big": 2.2049999999999956
+  }
  },
  {
-  "shot": 18,
+  "i": 30,
   "key": "10.2",
-  "paragraph": 10,
   "kind": "img",
-  "seconds": 5.97,
-  "query": "wedding dress",
-  "title": "Wedding dress princess seams",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=22767411"
+  "t0": 83.78,
+  "dur": 4.8,
+  "cues": {
+   "big": 3.1170000000000018
+  }
  },
  {
-  "shot": 19,
+  "i": 31,
+  "key": "10.3",
+  "kind": "img",
+  "t0": 88.58,
+  "dur": 3.64,
+  "cues": {}
+ },
+ {
+  "i": 32,
+  "key": "10.4",
+  "kind": "img",
+  "t0": 92.22,
+  "dur": 2.53,
+  "cues": {
+   "big": 0.5930000000000006
+  }
+ },
+ {
+  "i": 33,
   "key": "11.0",
-  "paragraph": 11,
-  "kind": "img",
-  "seconds": 5.87,
-  "query": "wedding dress shop",
-  "title": "CP - Wedding Festival 2017 (33689207051)",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=70827715"
+  "kind": "words",
+  "t0": 94.75,
+  "dur": 5.17,
+  "cues": {}
  },
  {
-  "shot": 20,
+  "i": 34,
   "key": "11.1",
-  "paragraph": 11,
   "kind": "img",
-  "seconds": 5.83,
-  "query": "sewing machine textile factory",
-  "title": "Garment factory in Bangladesh Women working.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Garment_factory_in_Bangladesh_Women_working.jpg"
+  "t0": 99.92,
+  "dur": 2.71,
+  "cues": {}
  },
  {
-  "shot": 21,
+  "i": 35,
   "key": "11.2",
-  "paragraph": 11,
-  "kind": "img",
-  "seconds": 5.83,
-  "query": "laptop online shopping",
-  "title": "Business professional engages in online shopping from home workspace while using credit card.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Business_professional_engages_in_online_shopping_from_home_workspace_while_using_credit_card.jpg"
+  "kind": "timeline",
+  "t0": 102.63,
+  "dur": 3.86,
+  "cues": {}
  },
  {
-  "shot": 22,
+  "i": 36,
+  "key": "11.3",
+  "kind": "img",
+  "t0": 106.5,
+  "dur": 4.38,
+  "cues": {}
+ },
+ {
+  "i": 37,
   "key": "12.0",
-  "paragraph": 12,
-  "kind": "img",
-  "seconds": 9.27,
-  "query": "clothing store",
-  "title": "Clothing store downtown Boston.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Clothing_store_downtown_Boston.jpg"
+  "kind": "title",
+  "t0": 110.88,
+  "dur": 1.55,
+  "cues": {}
  },
  {
-  "shot": 23,
-  "key": "12.1",
-  "paragraph": 12,
-  "kind": "img",
-  "seconds": 9.3,
-  "query": "dresses on hangers",
-  "title": "White beige dresses hangers store",
-  "license": "CC0",
-  "page": "https://www.rawpixel.com/image/3303632/free-photo-image-apparel-boutique-cc0"
- },
- {
-  "shot": 24,
+  "i": 38,
   "key": "13.0",
-  "paragraph": 13,
-  "kind": "card",
-  "seconds": 1.83
+  "kind": "map",
+  "t0": 112.42,
+  "dur": 4.59,
+  "cues": {
+   "p0": 2.4999999999999973
+  }
  },
  {
-  "shot": 25,
+  "i": 39,
+  "key": "13.1",
+  "kind": "img",
+  "t0": 117.02,
+  "dur": 3.06,
+  "cues": {}
+ },
+ {
+  "i": 40,
   "key": "14.0",
-  "paragraph": 14,
-  "kind": "img",
-  "seconds": 8.6,
-  "query": "Guangzhou skyline",
-  "title": "Guangzhou twin towers.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Guangzhou_twin_towers.jpg"
+  "kind": "title",
+  "t0": 120.08,
+  "dur": 4.67,
+  "cues": {}
  },
  {
-  "shot": 26,
+  "i": 41,
   "key": "15.0",
-  "paragraph": 15,
-  "kind": "card",
-  "seconds": 5.4
+  "kind": "img",
+  "t0": 124.75,
+  "dur": 3.32,
+  "cues": {}
  },
  {
-  "shot": 27,
+  "i": 42,
+  "key": "15.1",
+  "kind": "words",
+  "t0": 128.07,
+  "dur": 3.06,
+  "cues": {
+   "w0": 0.030000000000012503,
+   "w1": 0.7800000000000125
+  }
+ },
+ {
+  "i": 43,
+  "key": "15.2",
+  "kind": "img",
+  "t0": 131.13,
+  "dur": 3.41,
+  "cues": {
+   "big": 1.1800000000000181
+  }
+ },
+ {
+  "i": 44,
+  "key": "15.3",
+  "kind": "img",
+  "t0": 134.54,
+  "dur": 2.78,
+  "cues": {}
+ },
+ {
+  "i": 45,
+  "key": "15.4",
+  "kind": "img",
+  "t0": 137.32,
+  "dur": 2.26,
+  "cues": {}
+ },
+ {
+  "i": 46,
+  "key": "15.5",
+  "kind": "img",
+  "t0": 139.58,
+  "dur": 2.44,
+  "cues": {
+   "big": 0.6170000000000015
+  }
+ },
+ {
+  "i": 47,
   "key": "16.0",
-  "paragraph": 16,
   "kind": "img",
-  "seconds": 5.07,
-  "query": "fashion designer drawing",
-  "title": "T. Jefferson's Vest (c. 1936)",
-  "license": "CC0",
-  "page": "https://www.rawpixel.com/image/10072004/jeffersons-vest-c-1936-syrena-swanson"
+  "t0": 142.03,
+  "dur": 5.08,
+  "cues": {}
  },
  {
-  "shot": 28,
+  "i": 48,
   "key": "16.1",
-  "paragraph": 16,
-  "kind": "img",
-  "seconds": 5.03,
-  "query": "garment factory",
-  "title": "Garment Factory Workers in Thailand.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Garment_Factory_Workers_in_Thailand.jpg"
+  "kind": "words",
+  "t0": 147.11,
+  "dur": 2.82,
+  "cues": {}
  },
  {
-  "shot": 29,
-  "key": "16.2",
-  "paragraph": 16,
-  "kind": "img",
-  "seconds": 5.03,
-  "query": "container ship port",
-  "title": "Container Ships @ Port of Oakland (3464243881)",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=25304380"
- },
- {
-  "shot": 30,
-  "key": "16.3",
-  "paragraph": 16,
-  "kind": "img",
-  "seconds": 5.03,
-  "query": "clearance sale clothing",
-  "title": "Women's Clothing Sale (1907) (ADVERT 452).jpeg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Women%27s_Clothing_Sale_(1907)_(ADVERT_452).jpeg"
- },
- {
-  "shot": 31,
+  "i": 49,
   "key": "17.0",
-  "paragraph": 17,
-  "kind": "img",
-  "seconds": 8.87,
-  "query": "Zara Madrid",
-  "title": "Madrid - Zara (Preciados 18).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Zara_(Preciados_18).jpg"
+  "kind": "words",
+  "t0": 149.93,
+  "dur": 3.42,
+  "cues": {
+   "w1": 1.825
+  }
  },
  {
-  "shot": 32,
+  "i": 50,
   "key": "18.0",
-  "paragraph": 18,
-  "kind": "card",
-  "seconds": 4.33
+  "kind": "words",
+  "t0": 153.35,
+  "dur": 1.19,
+  "cues": {}
  },
  {
-  "shot": 33,
+  "i": 51,
+  "key": "18.1",
+  "kind": "img",
+  "t0": 154.54,
+  "dur": 4.07,
+  "cues": {}
+ },
+ {
+  "i": 52,
+  "key": "18.2",
+  "kind": "words",
+  "t0": 158.62,
+  "dur": 3.12,
+  "cues": {
+   "w0": 0.030000000000012503,
+   "w1": 2.455000000000024
+  }
+ },
+ {
+  "i": 53,
+  "key": "18.3",
+  "kind": "bars",
+  "t0": 161.74,
+  "dur": 8.41,
+  "cues": {
+   "b1": 0.99200000000003,
+   "b2": 5.35500000000003
+  }
+ },
+ {
+  "i": 54,
   "key": "19.0",
-  "paragraph": 19,
   "kind": "img",
-  "seconds": 9.9,
-  "query": "sewing workshop",
-  "title": "THE SEWING WORKSHOP AT KIBBUTZ YAGUR. המתפרה בקיבוץ יגור.D19-033.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:THE_SEWING_WORKSHOP_AT_KIBBUTZ_YAGUR._%D7%94%D7%9E%D7%AA%D7%A4%D7%A8%D7%94_%D7%91%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%99%D7%92%D7%95%D7%A8.D19-033.jpg"
+  "t0": 170.15,
+  "dur": 1.41,
+  "cues": {}
  },
  {
-  "shot": 34,
+  "i": 55,
   "key": "19.1",
-  "paragraph": 19,
-  "kind": "bars",
-  "seconds": 9.93
+  "kind": "words",
+  "t0": 171.56,
+  "dur": 2.86,
+  "cues": {
+   "w0": 0.030000000000012503,
+   "w1": 0.48000000000000115,
+   "w2": 1.018000000000012
+  }
  },
  {
-  "shot": 35,
+  "i": 56,
+  "key": "19.2",
+  "kind": "words",
+  "t0": 174.42,
+  "dur": 5.07,
+  "cues": {
+   "w0": 0.030000000000012503,
+   "w1": 3.192000000000019
+  }
+ },
+ {
+  "i": 57,
+  "key": "19.3",
+  "kind": "img",
+  "t0": 179.49,
+  "dur": 3.93,
+  "cues": {
+   "big": 0.030000000000012503
+  }
+ },
+ {
+  "i": 58,
   "key": "20.0",
-  "paragraph": 20,
-  "kind": "img",
-  "seconds": 7.73,
-  "query": "computer monitor graphs",
-  "title": "Seo Computer",
-  "license": "CC0",
-  "page": "https://stocksnap.io/photo/seo-computer-959IURDRGJ"
+  "kind": "phone",
+  "t0": 183.43,
+  "dur": 3.43,
+  "cues": {}
  },
  {
-  "shot": 36,
+  "i": 59,
   "key": "20.1",
-  "paragraph": 20,
   "kind": "img",
-  "seconds": 7.73,
-  "query": "warehouse shelves",
-  "title": "Distribution centre (J Sainsbury's).jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Distribution_centre_(J_Sainsbury%27s).jpg"
+  "t0": 186.86,
+  "dur": 3.04,
+  "cues": {}
  },
  {
-  "shot": 37,
+  "i": 60,
+  "key": "20.2",
+  "kind": "count",
+  "t0": 189.89,
+  "dur": 4.97,
+  "cues": {}
+ },
+ {
+  "i": 61,
+  "key": "20.3",
+  "kind": "count",
+  "t0": 194.87,
+  "dur": 4.71,
+  "cues": {}
+ },
+ {
+  "i": 62,
   "key": "21.0",
-  "paragraph": 21,
-  "kind": "card",
-  "seconds": 9.23
+  "kind": "words",
+  "t0": 199.57,
+  "dur": 2.77,
+  "cues": {
+   "w1": 1.8000000000000227
+  }
  },
  {
-  "shot": 38,
+  "i": 63,
   "key": "21.1",
-  "paragraph": 21,
-  "kind": "card",
-  "seconds": 9.2
+  "kind": "img",
+  "t0": 202.34,
+  "dur": 3.75,
+  "cues": {}
  },
  {
-  "shot": 39,
+  "i": 64,
+  "key": "21.2",
+  "kind": "cols",
+  "t0": 206.09,
+  "dur": 6.38,
+  "cues": {
+   "c0": 0.41700000000001297,
+   "c1": 3.2049999999999956
+  }
+ },
+ {
+  "i": 65,
   "key": "22.0",
-  "paragraph": 22,
-  "kind": "cols",
-  "seconds": 14.27
+  "kind": "map",
+  "t0": 212.47,
+  "dur": 3.78,
+  "cues": {
+   "p0": 3.100000000000006
+  }
  },
  {
-  "shot": 40,
+  "i": 66,
+  "key": "22.1",
+  "kind": "img",
+  "t0": 216.26,
+  "dur": 1.59,
+  "cues": {}
+ },
+ {
+  "i": 67,
+  "key": "22.2",
+  "kind": "img",
+  "t0": 217.84,
+  "dur": 0.94,
+  "cues": {}
+ },
+ {
+  "i": 68,
+  "key": "22.3",
+  "kind": "img",
+  "t0": 218.78,
+  "dur": 3.34,
+  "cues": {}
+ },
+ {
+  "i": 69,
+  "key": "22.4",
+  "kind": "words",
+  "t0": 222.12,
+  "dur": 3.01,
+  "cues": {
+   "w1": 1.7550000000000352
+  }
+ },
+ {
+  "i": 70,
+  "key": "22.5",
+  "kind": "img",
+  "t0": 225.13,
+  "dur": 3.1,
+  "cues": {}
+ },
+ {
+  "i": 71,
+  "key": "22.6",
+  "kind": "img",
+  "t0": 228.23,
+  "dur": 3.89,
+  "cues": {}
+ },
+ {
+  "i": 72,
   "key": "23.0",
-  "paragraph": 23,
-  "kind": "img",
-  "seconds": 6.0,
-  "query": "fabric rolls textile",
-  "title": "Rolls of fabric of multiple colors (181099191).jpg",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Rolls_of_fabric_of_multiple_colors_(181099191).jpg"
+  "kind": "words",
+  "t0": 232.12,
+  "dur": 1.53,
+  "cues": {}
  },
  {
-  "shot": 41,
+  "i": 73,
   "key": "23.1",
-  "paragraph": 23,
-  "kind": "img",
-  "seconds": 6.0,
-  "query": "fabric rolls textile",
-  "title": "Textile rolls",
-  "license": "CC0",
-  "page": "https://www.rawpixel.com/image/6038451/textile-rolls-free-public-domain-cc0-photo"
+  "kind": "title",
+  "t0": 233.66,
+  "dur": 2.34,
+  "cues": {}
  },
  {
-  "shot": 42,
-  "key": "23.2",
-  "paragraph": 23,
-  "kind": "img",
-  "seconds": 6.0,
-  "query": "garment workers sewing machines",
-  "title": "Karawal Nagar, Delhi 20160413 (26435407410).jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Karawal_Nagar,_Delhi_20160413_(26435407410).jpg"
- },
- {
-  "shot": 43,
-  "key": "23.3",
-  "paragraph": 23,
-  "kind": "img",
-  "seconds": 5.97,
-  "query": "Guangzhou Pearl River night",
-  "title": "珠江夜景 - Pearl River at Night -2015.12 - panoramio.jpg",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B1%9F%E5%A4%9C%E6%99%AF_-_Pearl_River_at_Night_-2015.12_-_panoramio.jpg"
- },
- {
-  "shot": 44,
+  "i": 74,
   "key": "24.0",
-  "paragraph": 24,
-  "kind": "card",
-  "seconds": 4.47
+  "kind": "img",
+  "t0": 236.0,
+  "dur": 5.2,
+  "cues": {
+   "big": 2.0870000000000006
+  }
  },
  {
-  "shot": 45,
+  "i": 75,
   "key": "25.0",
-  "paragraph": 25,
   "kind": "img",
-  "seconds": 5.9,
-  "query": "people using smartphones",
-  "title": "Diverse people using phones.jpeg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Diverse_people_using_phones.jpeg"
+  "t0": 241.2,
+  "dur": 3.77,
+  "cues": {
+   "big": 2.887000000000012
+  }
  },
  {
-  "shot": 46,
+  "i": 76,
+  "key": "25.1",
+  "kind": "img",
+  "t0": 244.97,
+  "dur": 3.05,
+  "cues": {}
+ },
+ {
+  "i": 77,
+  "key": "25.2",
+  "kind": "img",
+  "t0": 248.02,
+  "dur": 3.97,
+  "cues": {
+   "big": 0.46700000000002434
+  }
+ },
+ {
+  "i": 78,
+  "key": "25.3",
+  "kind": "phone",
+  "t0": 251.99,
+  "dur": 5.53,
+  "cues": {
+   "u0": 2.017000000000036,
+   "u1": 2.542000000000013,
+   "u2": 3.5300000000000127
+  }
+ },
+ {
+  "i": 79,
   "key": "26.0",
-  "paragraph": 26,
   "kind": "img",
-  "seconds": 6.23,
-  "query": "Times Square billboards",
-  "title": "Times Square Billboards.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Times_Square_Billboards.jpg"
+  "t0": 257.52,
+  "dur": 4.83,
+  "cues": {
+   "big": 3.8370000000000006
+  }
  },
  {
-  "shot": 47,
+  "i": 80,
   "key": "26.1",
-  "paragraph": 26,
   "kind": "img",
-  "seconds": 6.23,
-  "query": "woman using smartphone",
-  "title": "Young woman using a smartphone in the gym.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Young_woman_using_a_smartphone_in_the_gym.jpg"
+  "t0": 262.36,
+  "dur": 4.1,
+  "cues": {}
  },
  {
-  "shot": 48,
+  "i": 81,
   "key": "26.2",
-  "paragraph": 26,
   "kind": "img",
-  "seconds": 6.23,
-  "query": "fashion blogger",
-  "title": "Asian fashion blogger.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Asian_fashion_blogger.jpg"
+  "t0": 266.46,
+  "dur": 1.91,
+  "cues": {}
  },
  {
-  "shot": 49,
+  "i": 82,
+  "key": "26.3",
+  "kind": "words",
+  "t0": 268.37,
+  "dur": 5.65,
+  "cues": {
+   "w0": 0.02999999999998408,
+   "w1": 3.442000000000019
+  }
+ },
+ {
+  "i": 83,
   "key": "27.0",
-  "paragraph": 27,
-  "kind": "img",
-  "seconds": 6.3,
-  "query": "filming with smartphone",
-  "title": "Policewoman filming a demonstration in Paris.jpg",
-  "license": "CC BY 2.5",
-  "page": "https://commons.wikimedia.org/wiki/File:Policewoman_filming_a_demonstration_in_Paris.jpg"
+  "kind": "timeline",
+  "t0": 274.02,
+  "dur": 2.83,
+  "cues": {}
  },
  {
-  "shot": 50,
+  "i": 84,
   "key": "27.1",
-  "paragraph": 27,
   "kind": "img",
-  "seconds": 6.3,
-  "query": "shopping bags",
-  "title": "Macy's Shopping Bag Black Friday 2021 (51707946919)",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=132693501"
+  "t0": 276.86,
+  "dur": 1.27,
+  "cues": {}
  },
  {
-  "shot": 51,
+  "i": 85,
   "key": "27.2",
-  "paragraph": 27,
   "kind": "img",
-  "seconds": 6.3,
-  "query": "pile of clothes",
-  "title": "Clothes from some of the unfortunate victims (14064649517).jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Clothes_from_some_of_the_unfortunate_victims_(14064649517).jpg"
+  "t0": 278.13,
+  "dur": 1.28,
+  "cues": {}
  },
  {
-  "shot": 52,
+  "i": 86,
+  "key": "27.3",
+  "kind": "img",
+  "t0": 279.41,
+  "dur": 2.29,
+  "cues": {}
+ },
+ {
+  "i": 87,
+  "key": "27.4",
+  "kind": "img",
+  "t0": 281.69,
+  "dur": 4.88,
+  "cues": {}
+ },
+ {
+  "i": 88,
   "key": "28.0",
-  "paragraph": 28,
-  "kind": "img",
-  "seconds": 4.63,
-  "query": "empty street lockdown 2020",
-  "title": "7119Empty streets and establishment closures pandemic in Baliuag 57",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=88505342"
+  "kind": "count",
+  "t0": 286.57,
+  "dur": 4.42,
+  "cues": {
+   "count": 2.9620000000000006
+  }
  },
  {
-  "shot": 53,
+  "i": 89,
   "key": "28.1",
-  "paragraph": 28,
   "kind": "img",
-  "seconds": 4.63,
-  "query": "closed shop COVID-19",
-  "title": "Arkády Pankrác COVID-19",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=88158892"
+  "t0": 291.0,
+  "dur": 4.28,
+  "cues": {
+   "big": 1.3170000000000186
+  }
  },
  {
-  "shot": 54,
+  "i": 90,
   "key": "28.2",
-  "paragraph": 28,
   "kind": "img",
-  "seconds": 4.63,
-  "query": "package delivery",
-  "title": "A Delivery Driver Knocking on a Door to Deliver Packages.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:A_Delivery_Driver_Knocking_on_a_Door_to_Deliver_Packages.jpg"
+  "t0": 295.27,
+  "dur": 5.2,
+  "cues": {}
  },
  {
-  "shot": 55,
-  "key": "29.0",
-  "paragraph": 29,
-  "kind": "card",
-  "seconds": 12.2
+  "i": 91,
+  "key": "28.3",
+  "kind": "count",
+  "t0": 300.47,
+  "dur": 1.9,
+  "cues": {
+   "count": 0.4419999999999618
+  }
  },
  {
-  "shot": 56,
-  "key": "29.1",
-  "paragraph": 29,
-  "kind": "card",
-  "seconds": 12.2
- },
- {
-  "shot": 57,
-  "key": "30.0",
-  "paragraph": 30,
-  "kind": "card",
-  "seconds": 8.73
- },
- {
-  "shot": 58,
-  "key": "31.0",
-  "paragraph": 31,
-  "kind": "card",
-  "seconds": 8.07
- },
- {
-  "shot": 59,
-  "key": "31.1",
-  "paragraph": 31,
-  "kind": "card",
-  "seconds": 8.13
- },
- {
-  "shot": 60,
-  "key": "32.0",
-  "paragraph": 32,
-  "kind": "img",
-  "seconds": 6.13,
-  "query": "Nanjing night",
-  "title": "File:Qinhuai River Night.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=29212041"
- },
- {
-  "shot": 61,
-  "key": "33.0",
-  "paragraph": 33,
-  "kind": "card",
-  "seconds": 6.47
- },
- {
-  "shot": 62,
-  "key": "34.0",
-  "paragraph": 34,
-  "kind": "img",
-  "seconds": 7.97,
-  "query": "garment factory workers",
-  "title": "Garment trainees (5765881236).jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Garment_trainees_(5765881236).jpg"
- },
- {
-  "shot": 63,
-  "key": "34.1",
-  "paragraph": 34,
-  "kind": "img",
-  "seconds": 7.97,
-  "query": "industrial sewing machine",
-  "title": "Industrial culture museum sewing machine 2013-02 334.JPG",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Industrial_culture_museum_sewing_machine_2013-02_334.JPG"
- },
- {
-  "shot": 64,
-  "key": "34.2",
-  "paragraph": 34,
-  "kind": "img",
-  "seconds": 7.97,
-  "query": "Guangzhou night street",
-  "title": "GD 廣東 Guangdong 廣州 Guangzhou night October 2024 R12S 03.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_night_October_2024_R12S_03.jpg"
- },
- {
-  "shot": 65,
-  "key": "35.0",
-  "paragraph": 35,
-  "kind": "card",
-  "seconds": 13.53
- },
- {
-  "shot": 66,
-  "key": "36.0",
-  "paragraph": 36,
-  "kind": "img",
-  "seconds": 11.6,
-  "query": "textile factory interior",
-  "title": "INTERIOR OF THE \"LODZIA\" TEXTILE FACTORY IN THE HOLON SUBURUB OF AGROBANK. מפעל הטקסטיל \"לודזיה\" בפרוור אגרובנק של חולון.D27-093.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:INTERIOR_OF_THE_%22LODZIA%22_TEXTILE_FACTORY_IN_THE_HOLON_SUBURUB_OF_AGROBANK._%D7%9E%D7%A4%D7%A2%D7%9C_%D7%94%D7%98%D7%A7%D7%A1%D7%98%D7%99%D7%9C_%22%D7%9C%D7%95%D7%93%D7%96%D7%99%D7%94%22_%D7%91%D7%A4%D7%A8%D7%95%D7%95%D7%A8_%D7%90%D7%92%D7%A8%D7%95%D7%91%D7%A0%D7%A7_%D7%A9%D7%9C_%D7%97%D7%95%D7%9C%D7%95%D7%9F.D27-093.jpg"
- },
- {
-  "shot": 67,
-  "key": "36.1",
-  "paragraph": 36,
-  "kind": "card",
-  "seconds": 11.6
- },
- {
-  "shot": 68,
-  "key": "37.0",
-  "paragraph": 37,
-  "kind": "img",
-  "seconds": 6.87,
-  "query": "fashion sketch",
-  "title": "Fashion sketch by Marguerite Martyn of women attending the St. Louis Veiled Prophet Ball in 1911.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Fashion_sketch_by_Marguerite_Martyn_of_women_attending_the_St._Louis_Veiled_Prophet_Ball_in_1911.jpg"
- },
- {
-  "shot": 69,
-  "key": "37.1",
-  "paragraph": 37,
-  "kind": "img",
-  "seconds": 6.87,
-  "query": "courthouse",
-  "title": "Hardeman County Courthouse (Quanah, Texas)",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=5501550"
- },
- {
-  "shot": 70,
-  "key": "38.0",
-  "paragraph": 38,
-  "kind": "img",
-  "seconds": 6.33,
-  "query": "used clothes pile",
-  "title": "There Should be a Story Written about this Collection (2688367890).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:There_Should_be_a_Story_Written_about_this_Collection_(2688367890).jpg"
- },
- {
-  "shot": 71,
-  "key": "38.1",
-  "paragraph": 38,
-  "kind": "img",
-  "seconds": 6.33,
-  "query": "used clothes pile",
-  "title": "Interior of Catholic Church Genocide Memorial Site with Piled Clothes of Victims - Nyamata - Rwanda.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Interior_of_Catholic_Church_Genocide_Memorial_Site_with_Piled_Clothes_of_Victims_-_Nyamata_-_Rwanda.jpg"
- },
- {
-  "shot": 72,
-  "key": "39.0",
-  "paragraph": 39,
-  "kind": "img",
-  "seconds": 8.47,
-  "query": "customs inspection parcels",
-  "title": "Baltimore CBP Repatriates Priceless Artifacts to Cyprus Government Officials (49553065977).jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Baltimore_CBP_Repatriates_Priceless_Artifacts_to_Cyprus_Government_Officials_(49553065977).jpg"
- },
- {
-  "shot": 73,
-  "key": "40.0",
-  "paragraph": 40,
-  "kind": "card",
-  "seconds": 13.07
- },
- {
-  "shot": 74,
-  "key": "41.0",
-  "paragraph": 41,
-  "kind": "img",
-  "seconds": 6.13,
-  "query": "container ship",
-  "title": "2021-11-19 Damaged container ship, MV ZIM KINGSTON - IMO 9389693.jpg",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:2021-11-19_Damaged_container_ship,_MV_ZIM_KINGSTON_-_IMO_9389693.jpg"
- },
- {
-  "shot": 75,
-  "key": "41.1",
-  "paragraph": 41,
-  "kind": "img",
-  "seconds": 6.13,
-  "query": "parcel sorting center",
-  "title": "MCIPAC’s Santa Claus- Postal distributes mail through the holidays (8806732).jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:MCIPAC%E2%80%99s_Santa_Claus-_Postal_distributes_mail_through_the_holidays_(8806732).jpg"
- },
- {
-  "shot": 76,
-  "key": "42.0",
-  "paragraph": 42,
-  "kind": "img",
-  "seconds": 5.53,
-  "query": "air cargo airport",
-  "title": "MSC Air Cargo N709GT at DFW.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:MSC_Air_Cargo_N709GT_at_DFW.jpg"
- },
- {
-  "shot": 77,
-  "key": "42.1",
-  "paragraph": 42,
-  "kind": "card",
-  "seconds": 5.53
- },
- {
-  "shot": 78,
-  "key": "43.0",
-  "paragraph": 43,
-  "kind": "card",
-  "seconds": 8.93
- },
- {
-  "shot": 79,
-  "key": "43.1",
-  "paragraph": 43,
-  "kind": "img",
-  "seconds": 8.9,
-  "query": "price tag",
-  "title": "Walmart Digital Price Tag 01",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=192910655"
- },
- {
-  "shot": 80,
-  "key": "44.0",
-  "paragraph": 44,
-  "kind": "img",
-  "seconds": 2.43,
-  "query": "Paris rooftops Eiffel Tower",
-  "title": "Eiffel Tower",
-  "license": "CC0",
-  "page": "https://stocksnap.io/photo/eiffel-tower-XYSW9DP8QZ"
- },
- {
-  "shot": 81,
-  "key": "45.0",
-  "paragraph": 45,
-  "kind": "img",
-  "seconds": 7.3,
-  "query": "BHV Marais",
-  "title": "Soldes at BHV!.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Soldes_at_BHV!.jpg"
- },
- {
-  "shot": 82,
-  "key": "45.1",
-  "paragraph": 45,
-  "kind": "img",
-  "seconds": 7.3,
-  "query": "queue outside store",
-  "title": "Line outside San Jose Diridon station for Caltrain Electric Train Tour, San Jose, California.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Line_outside_San_Jose_Diridon_station_for_Caltrain_Electric_Train_Tour,_San_Jose,_California.jpg"
- },
- {
-  "shot": 83,
-  "key": "45.2",
-  "paragraph": 45,
-  "kind": "img",
-  "seconds": 7.27,
-  "query": "manifestation Paris",
-  "title": "Paris manifestation anti faf mars 2025 LFI.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Paris_manifestation_anti_faf_mars_2025_LFI.jpg"
- },
- {
-  "shot": 84,
-  "key": "46.0",
-  "paragraph": 46,
-  "kind": "img",
-  "seconds": 10.2,
-  "query": "Bercy ministry Paris",
-  "title": "Paris - Ministère de l'Économie et des Finances (22923209770)",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=97178625"
- },
- {
-  "shot": 85,
-  "key": "46.1",
-  "paragraph": 46,
-  "kind": "card",
-  "seconds": 10.17
- },
- {
-  "shot": 86,
-  "key": "47.0",
-  "paragraph": 47,
-  "kind": "card",
-  "seconds": 3.07
- },
- {
-  "shot": 87,
-  "key": "48.0",
-  "paragraph": 48,
-  "kind": "bars",
-  "seconds": 14.63
- },
- {
-  "shot": 88,
-  "key": "48.1",
-  "paragraph": 48,
+  "i": 92,
+  "key": "28.4",
   "kind": "cols",
-  "seconds": 14.67
+  "t0": 302.37,
+  "dur": 3.98,
+  "cues": {
+   "c0": 0.3920000000000073,
+   "c1": 1.2919999999999845,
+   "c2": 1.904999999999984
+  }
  },
  {
-  "shot": 89,
-  "key": "49.0",
-  "paragraph": 49,
+  "i": 93,
+  "key": "29.0",
+  "kind": "count",
+  "t0": 306.35,
+  "dur": 7.9,
+  "cues": {
+   "count": 5.161999999999989
+  }
+ },
+ {
+  "i": 94,
+  "key": "30.0",
+  "kind": "cols",
+  "t0": 314.25,
+  "dur": 5.62,
+  "cues": {
+   "c0": 1.0000000000000113,
+   "c1": 1.9620000000000004,
+   "c2": 4.724999999999977
+  }
+ },
+ {
+  "i": 95,
+  "key": "30.1",
+  "kind": "words",
+  "t0": 319.87,
+  "dur": 8.68,
+  "cues": {
+   "w1": 4.555000000000018,
+   "w2": 6.817000000000019,
+   "w3": 6.817000000000019
+  }
+ },
+ {
+  "i": 96,
+  "key": "31.0",
   "kind": "img",
-  "seconds": 4.47,
-  "query": "New York Stock Exchange",
-  "title": "New York Stock Exchange entrance",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=62162471"
+  "t0": 328.55,
+  "dur": 5.38,
+  "cues": {}
  },
  {
-  "shot": 90,
-  "key": "49.1",
-  "paragraph": 49,
+  "i": 97,
+  "key": "32.0",
   "kind": "img",
-  "seconds": 4.47,
-  "query": "London Stock Exchange",
-  "title": "Paternoster Square.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Paternoster_Square.jpg"
+  "t0": 333.93,
+  "dur": 1.67,
+  "cues": {}
  },
  {
-  "shot": 91,
-  "key": "50.0",
-  "paragraph": 50,
+  "i": 98,
+  "key": "32.1",
+  "kind": "title",
+  "t0": 335.6,
+  "dur": 3.98,
+  "cues": {}
+ },
+ {
+  "i": 99,
+  "key": "33.0",
+  "kind": "words",
+  "t0": 339.57,
+  "dur": 3.71,
+  "cues": {
+   "w0": 3.0620000000000234,
+   "w1": 1.5120000000000118
+  }
+ },
+ {
+  "i": 100,
+  "key": "33.1",
   "kind": "img",
-  "seconds": 3.97,
-  "query": "Hong Kong skyline Victoria Harbour",
-  "title": "On Victoria Harbour, HK",
-  "license": "CC0",
-  "page": "https://www.rawpixel.com/image/4026276/victoria-harbour-hk"
+  "t0": 343.28,
+  "dur": 1.44,
+  "cues": {}
  },
  {
-  "shot": 92,
-  "key": "51.0",
-  "paragraph": 51,
-  "kind": "card",
-  "seconds": 7.13
+  "i": 101,
+  "key": "33.2",
+  "kind": "img",
+  "t0": 344.72,
+  "dur": 3.34,
+  "cues": {}
  },
  {
-  "shot": 93,
-  "key": "51.1",
-  "paragraph": 51,
+  "i": 102,
+  "key": "33.3",
+  "kind": "img",
+  "t0": 348.06,
+  "dur": 2.12,
+  "cues": {}
+ },
+ {
+  "i": 103,
+  "key": "33.4",
+  "kind": "count",
+  "t0": 350.18,
+  "dur": 1.99,
+  "cues": {
+   "count": 0.7550000000000068
+  }
+ },
+ {
+  "i": 104,
+  "key": "33.5",
+  "kind": "words",
+  "t0": 352.17,
+  "dur": 2.27,
+  "cues": {
+   "w0": 1.0669999999999618,
+   "w1": 1.6669999999999845
+  }
+ },
+ {
+  "i": 105,
+  "key": "33.6",
+  "kind": "words",
+  "t0": 354.44,
+  "dur": 5.08,
+  "cues": {
+   "w0": 0.35500000000002957,
+   "w1": 1.9300000000000181
+  }
+ },
+ {
+  "i": 106,
+  "key": "34.0",
+  "kind": "words",
+  "t0": 359.52,
+  "dur": 2.37,
+  "cues": {
+   "w1": 1.225000000000034
+  }
+ },
+ {
+  "i": 107,
+  "key": "34.1",
+  "kind": "timeline",
+  "t0": 361.9,
+  "dur": 5.77,
+  "cues": {}
+ },
+ {
+  "i": 108,
+  "key": "34.2",
+  "kind": "count",
+  "t0": 367.67,
+  "dur": 4.0,
+  "cues": {}
+ },
+ {
+  "i": 109,
+  "key": "35.0",
+  "kind": "words",
+  "t0": 371.68,
+  "dur": 4.37,
+  "cues": {
+   "w1": 3.0000000000000115
+  }
+ },
+ {
+  "i": 110,
+  "key": "35.1",
+  "kind": "img",
+  "t0": 376.05,
+  "dur": 3.95,
+  "cues": {
+   "big": 0.6799999999999613
+  }
+ },
+ {
+  "i": 111,
+  "key": "35.2",
+  "kind": "words",
+  "t0": 380.0,
+  "dur": 3.71,
+  "cues": {}
+ },
+ {
+  "i": 112,
+  "key": "35.3",
+  "kind": "count",
+  "t0": 383.71,
+  "dur": 3.46,
+  "cues": {
+   "count": 0.529999999999984
+  }
+ },
+ {
+  "i": 113,
+  "key": "35.4",
+  "kind": "img",
+  "t0": 387.17,
+  "dur": 4.28,
+  "cues": {}
+ },
+ {
+  "i": 114,
+  "key": "36.0",
+  "kind": "words",
+  "t0": 391.45,
+  "dur": 1.7,
+  "cues": {
+   "w1": 0.825
+  }
+ },
+ {
+  "i": 115,
+  "key": "36.1",
+  "kind": "words",
+  "t0": 393.15,
+  "dur": 4.82,
+  "cues": {
+   "w0": 2.729999999999973,
+   "w1": 4.354999999999973
+  }
+ },
+ {
+  "i": 116,
+  "key": "36.2",
+  "kind": "img",
+  "t0": 397.97,
+  "dur": 2.02,
+  "cues": {
+   "big": 0.8549999999999727
+  }
+ },
+ {
+  "i": 117,
+  "key": "36.3",
+  "kind": "img",
+  "t0": 400.0,
+  "dur": 4.03,
+  "cues": {}
+ },
+ {
+  "i": 118,
+  "key": "37.0",
+  "kind": "img",
+  "t0": 404.02,
+  "dur": 4.73,
+  "cues": {}
+ },
+ {
+  "i": 119,
+  "key": "37.1",
+  "kind": "img",
+  "t0": 408.76,
+  "dur": 1.01,
+  "cues": {}
+ },
+ {
+  "i": 120,
+  "key": "37.2",
+  "kind": "words",
+  "t0": 409.77,
+  "dur": 5.38,
+  "cues": {
+   "w1": 2.2419999999999733,
+   "w2": 3.3419999999999392
+  }
+ },
+ {
+  "i": 121,
+  "key": "38.0",
+  "kind": "img",
+  "t0": 415.15,
+  "dur": 2.35,
+  "cues": {}
+ },
+ {
+  "i": 122,
+  "key": "38.1",
+  "kind": "title",
+  "t0": 417.5,
+  "dur": 3.09,
+  "cues": {}
+ },
+ {
+  "i": 123,
+  "key": "38.2",
+  "kind": "img",
+  "t0": 420.58,
+  "dur": 2.14,
+  "cues": {}
+ },
+ {
+  "i": 124,
+  "key": "39.0",
+  "kind": "words",
+  "t0": 422.73,
+  "dur": 4.86,
+  "cues": {
+   "w0": 3.7869999999999893,
+   "w1": 3.7869999999999893
+  }
+ },
+ {
+  "i": 125,
+  "key": "39.1",
+  "kind": "count",
+  "t0": 427.58,
+  "dur": 6.72,
+  "cues": {
+   "count": 1.6300000000000068
+  }
+ },
+ {
+  "i": 126,
+  "key": "40.0",
+  "kind": "words",
+  "t0": 434.3,
+  "dur": 1.92,
+  "cues": {}
+ },
+ {
+  "i": 127,
+  "key": "40.1",
+  "kind": "img",
+  "t0": 436.22,
+  "dur": 2.6,
+  "cues": {}
+ },
+ {
+  "i": 128,
+  "key": "40.2",
+  "kind": "map",
+  "t0": 438.82,
+  "dur": 4.41,
+  "cues": {
+   "a0": 2.091999999999996,
+   "p0": 2.6420000000000075,
+   "p1": 3.74200000000003
+  }
+ },
+ {
+  "i": 129,
+  "key": "40.3",
+  "kind": "img",
+  "t0": 443.23,
+  "dur": 1.94,
+  "cues": {
+   "big": 0.02999999999998408
+  }
+ },
+ {
+  "i": 130,
+  "key": "41.0",
+  "kind": "boxes",
+  "t0": 445.18,
+  "dur": 6.28,
+  "cues": {
+   "count": 1.6370000000000118
+  }
+ },
+ {
+  "i": 131,
+  "key": "41.1",
+  "kind": "img",
+  "t0": 451.46,
+  "dur": 3.64,
+  "cues": {}
+ },
+ {
+  "i": 132,
+  "key": "42.0",
+  "kind": "words",
+  "t0": 455.1,
+  "dur": 4.84,
+  "cues": {
+   "w0": 0.825,
+   "w1": 2.549999999999966
+  }
+ },
+ {
+  "i": 133,
+  "key": "42.1",
+  "kind": "img",
+  "t0": 459.94,
+  "dur": 3.43,
+  "cues": {
+   "big": 2.2300000000000297
+  }
+ },
+ {
+  "i": 134,
+  "key": "42.2",
+  "kind": "img",
+  "t0": 463.37,
+  "dur": 2.03,
+  "cues": {
+   "big": 0.7550000000000068
+  }
+ },
+ {
+  "i": 135,
+  "key": "42.3",
+  "kind": "map",
+  "t0": 465.4,
+  "dur": 5.38,
+  "cues": {}
+ },
+ {
+  "i": 136,
+  "key": "43.0",
+  "kind": "img",
+  "t0": 470.77,
+  "dur": 2.03,
+  "cues": {}
+ },
+ {
+  "i": 137,
+  "key": "44.0",
+  "kind": "words",
+  "t0": 472.8,
+  "dur": 2.1,
+  "cues": {}
+ },
+ {
+  "i": 138,
+  "key": "44.1",
+  "kind": "words",
+  "t0": 474.9,
+  "dur": 2.92,
+  "cues": {
+   "w1": 2.2169999999999392
+  }
+ },
+ {
+  "i": 139,
+  "key": "44.2",
+  "kind": "img",
+  "t0": 477.82,
+  "dur": 3.29,
+  "cues": {}
+ },
+ {
+  "i": 140,
+  "key": "44.3",
+  "kind": "img",
+  "t0": 481.11,
+  "dur": 1.85,
+  "cues": {}
+ },
+ {
+  "i": 141,
+  "key": "44.4",
+  "kind": "img",
+  "t0": 482.96,
+  "dur": 1.96,
+  "cues": {}
+ },
+ {
+  "i": 142,
+  "key": "44.5",
+  "kind": "img",
+  "t0": 484.92,
+  "dur": 2.75,
+  "cues": {}
+ },
+ {
+  "i": 143,
+  "key": "44.6",
+  "kind": "words",
+  "t0": 487.67,
+  "dur": 3.63,
+  "cues": {
+   "w1": 1.1049999999999727
+  }
+ },
+ {
+  "i": 144,
+  "key": "45.0",
+  "kind": "words",
+  "t0": 491.3,
+  "dur": 10.02,
+  "cues": {
+   "w0": 2.325,
+   "w1": 7.1869999999999665
+  }
+ },
+ {
+  "i": 145,
+  "key": "45.1",
+  "kind": "words",
+  "t0": 501.32,
+  "dur": 4.35,
+  "cues": {
+   "w0": 0.8050000000000181,
+   "w1": 2.0299999999999843
+  }
+ },
+ {
+  "i": 146,
+  "key": "45.2",
+  "kind": "img",
+  "t0": 505.67,
+  "dur": 3.18,
+  "cues": {
+   "big": 0.2670000000000073
+  }
+ },
+ {
+  "i": 147,
+  "key": "46.0",
+  "kind": "title",
+  "t0": 508.85,
+  "dur": 2.6,
+  "cues": {}
+ },
+ {
+  "i": 148,
+  "key": "47.0",
   "kind": "bars",
-  "seconds": 7.13
+  "t0": 511.45,
+  "dur": 5.34,
+  "cues": {
+   "b0": 0.12500000000001138,
+   "b1": 3.6870000000000234
+  }
  },
  {
-  "shot": 94,
-  "key": "51.2",
-  "paragraph": 51,
+  "i": 149,
+  "key": "47.1",
+  "kind": "words",
+  "t0": 516.79,
+  "dur": 2.34,
+  "cues": {}
+ },
+ {
+  "i": 150,
+  "key": "47.2",
+  "kind": "count",
+  "t0": 519.13,
+  "dur": 4.06,
+  "cues": {
+   "count": 1.2680000000000973
+  }
+ },
+ {
+  "i": 151,
+  "key": "47.3",
+  "kind": "count",
+  "t0": 523.19,
+  "dur": 2.34,
+  "cues": {
+   "count": 1.0300000000000409
+  }
+ },
+ {
+  "i": 152,
+  "key": "47.4",
+  "kind": "words",
+  "t0": 525.53,
+  "dur": 2.46,
+  "cues": {}
+ },
+ {
+  "i": 153,
+  "key": "47.5",
+  "kind": "count",
+  "t0": 528.0,
+  "dur": 4.96,
+  "cues": {
+   "count": 0.7049999999999954
+  }
+ },
+ {
+  "i": 154,
+  "key": "48.0",
   "kind": "img",
-  "seconds": 7.13,
-  "query": "stock exchange board",
-  "title": "Electronic stock board in Yaesu, Tokyo 2007",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=33488290"
+  "t0": 532.95,
+  "dur": 4.33,
+  "cues": {}
  },
  {
-  "shot": 95,
+  "i": 155,
+  "key": "48.1",
+  "kind": "img",
+  "t0": 537.28,
+  "dur": 1.33,
+  "cues": {}
+ },
+ {
+  "i": 156,
+  "key": "48.2",
+  "kind": "words",
+  "t0": 538.61,
+  "dur": 2.54,
+  "cues": {
+   "w1": 0.7430000000000063
+  }
+ },
+ {
+  "i": 157,
+  "key": "49.0",
+  "kind": "map",
+  "t0": 541.15,
+  "dur": 3.2,
+  "cues": {
+   "p0": 1.5500000000000227
+  }
+ },
+ {
+  "i": 158,
+  "key": "50.0",
+  "kind": "words",
+  "t0": 544.35,
+  "dur": 4.64,
+  "cues": {
+   "w0": 0.24999999999995454,
+   "w1": 3.4999999999999547
+  }
+ },
+ {
+  "i": 159,
+  "key": "50.1",
+  "kind": "count",
+  "t0": 549.0,
+  "dur": 3.07,
+  "cues": {
+   "count": 1.2670000000000072
+  }
+ },
+ {
+  "i": 160,
+  "key": "50.2",
+  "kind": "bars",
+  "t0": 552.07,
+  "dur": 3.23,
+  "cues": {
+   "b2": 0.24200000000003002
+  }
+ },
+ {
+  "i": 161,
+  "key": "50.3",
+  "kind": "img",
+  "t0": 555.29,
+  "dur": 3.95,
+  "cues": {
+   "big": 3.2670000000000075
+  }
+ },
+ {
+  "i": 162,
+  "key": "50.4",
+  "kind": "words",
+  "t0": 559.25,
+  "dur": 2.96,
+  "cues": {}
+ },
+ {
+  "i": 163,
+  "key": "51.0",
+  "kind": "title",
+  "t0": 562.2,
+  "dur": 2.5,
+  "cues": {}
+ },
+ {
+  "i": 164,
   "key": "52.0",
-  "paragraph": 52,
-  "kind": "card",
-  "seconds": 3.03
+  "kind": "img",
+  "t0": 564.7,
+  "dur": 2.47,
+  "cues": {}
  },
  {
-  "shot": 96,
+  "i": 165,
   "key": "53.0",
-  "paragraph": 53,
-  "kind": "img",
-  "seconds": 3.07,
-  "query": "crossroads",
-  "title": "File:Why they call it Crossroads, PA.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=41469437"
+  "kind": "words",
+  "t0": 567.17,
+  "dur": 7.2,
+  "cues": {
+   "w0": 1.9000000000000454,
+   "w1": 2.887000000000012,
+   "w2": 3.825
+  }
  },
  {
-  "shot": 97,
+  "i": 166,
+  "key": "53.1",
+  "kind": "words",
+  "t0": 574.37,
+  "dur": 3.54,
+  "cues": {
+   "w0": 0.99200000000003,
+   "w1": 1.5300000000000409,
+   "w2": 2.24200000000003
+  }
+ },
+ {
+  "i": 167,
+  "key": "53.2",
+  "kind": "img",
+  "t0": 577.91,
+  "dur": 5.34,
+  "cues": {}
+ },
+ {
+  "i": 168,
   "key": "54.0",
-  "paragraph": 54,
-  "kind": "card",
-  "seconds": 9.23
+  "kind": "words",
+  "t0": 583.25,
+  "dur": 4.38,
+  "cues": {
+   "w1": 2.137000000000012
+  }
  },
  {
-  "shot": 98,
+  "i": 169,
   "key": "54.1",
-  "paragraph": 54,
   "kind": "img",
-  "seconds": 9.23,
-  "query": "woman using smartphone",
-  "title": "Woman using smartphone while listening to music in a fitness setting during the day.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Woman_using_smartphone_while_listening_to_music_in_a_fitness_setting_during_the_day.jpg"
+  "t0": 587.63,
+  "dur": 1.35,
+  "cues": {}
  },
  {
-  "shot": 99,
+  "i": 170,
+  "key": "54.2",
+  "kind": "img",
+  "t0": 588.98,
+  "dur": 2.29,
+  "cues": {}
+ },
+ {
+  "i": 171,
+  "key": "54.3",
+  "kind": "img",
+  "t0": 591.27,
+  "dur": 0.95,
+  "cues": {}
+ },
+ {
+  "i": 172,
+  "key": "54.4",
+  "kind": "img",
+  "t0": 592.22,
+  "dur": 4.31,
+  "cues": {}
+ },
+ {
+  "i": 173,
   "key": "55.0",
-  "paragraph": 55,
-  "kind": "img",
-  "seconds": 7.47,
-  "query": "garment worker sewing",
-  "title": "Seamstresses at their stations in the Consolidated Garment Company sewing workshop.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Seamstresses_at_their_stations_in_the_Consolidated_Garment_Company_sewing_workshop.jpg"
+  "kind": "count",
+  "t0": 596.52,
+  "dur": 3.47,
+  "cues": {}
  },
  {
-  "shot": 100,
+  "i": 174,
   "key": "55.1",
-  "paragraph": 55,
-  "kind": "card",
-  "seconds": 7.53
+  "kind": "map",
+  "t0": 600.0,
+  "dur": 5.47,
+  "cues": {
+   "big": 3.4930000000000065
+  }
  },
  {
-  "shot": 101,
+  "i": 175,
+  "key": "55.2",
+  "kind": "words",
+  "t0": 605.47,
+  "dur": 2.33,
+  "cues": {}
+ },
+ {
+  "i": 176,
   "key": "56.0",
-  "paragraph": 56,
-  "kind": "card",
-  "seconds": 6.17
- },
- {
-  "shot": 102,
-  "key": "56.1",
-  "paragraph": 56,
   "kind": "img",
-  "seconds": 6.2,
-  "query": "Earth at night city lights",
-  "title": "Earth's City Lights by DMSP, 1994-1995 (large).jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg"
+  "t0": 607.8,
+  "dur": 3.43,
+  "cues": {}
  },
  {
-  "shot": 103,
+  "i": 177,
   "key": "57.0",
-  "paragraph": 57,
   "kind": "img",
-  "seconds": 4.03,
-  "query": "Guangzhou skyline night",
-  "title": "Guangzhou at night - 2017.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Guangzhou_at_night_-_2017.jpg"
+  "t0": 611.23,
+  "dur": 3.21,
+  "cues": {}
  },
  {
-  "shot": 104,
+  "i": 178,
+  "key": "57.1",
+  "kind": "img",
+  "t0": 614.43,
+  "dur": 4.27,
+  "cues": {
+   "big": 0.030000000000040924
+  }
+ },
+ {
+  "i": 179,
   "key": "58.0",
-  "paragraph": 58,
-  "kind": "img",
-  "seconds": 8.47,
-  "query": "clothes price tags",
-  "title": "Clothes... (58987235).jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Clothes..._(58987235).jpg"
+  "kind": "words",
+  "t0": 618.7,
+  "dur": 2.32,
+  "cues": {}
  },
  {
-  "shot": 105,
-  "key": "59.0",
-  "paragraph": 59,
-  "kind": "card",
-  "seconds": 11.7
+  "i": 180,
+  "key": "58.1",
+  "kind": "img",
+  "t0": 621.02,
+  "dur": 4.07,
+  "cues": {}
+ },
+ {
+  "i": 181,
+  "key": "58.2",
+  "kind": "title",
+  "t0": 625.09,
+  "dur": 3.96,
+  "cues": {}
  }
 ]
