@@ -1,48 +1,54 @@
 [
  {
   "shot": 0,
+  "key": "1.0",
   "paragraph": 1,
   "kind": "img",
   "seconds": 6.23,
   "query": "Nanjing skyline",
-  "title": "Skyline in Nanjing (20250325).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Skyline_in_Nanjing_(20250325).jpg"
+  "title": "Nanjing Skyline 2010.jpg",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nanjing_Skyline_2010.jpg"
  },
  {
   "shot": 1,
+  "key": "1.1",
   "paragraph": 1,
   "kind": "img",
   "seconds": 6.23,
-  "query": "wedding dresses shop window",
-  "title": "Wedding attire (14268729341).jpg",
+  "query": "wedding dress",
+  "title": "Wedding dress expedition.jpg",
   "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Wedding_attire_(14268729341).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Wedding_dress_expedition.jpg"
  },
  {
   "shot": 2,
+  "key": "1.2",
   "paragraph": 1,
   "kind": "card",
   "seconds": 6.2
  },
  {
   "shot": 3,
+  "key": "2.0",
   "paragraph": 2,
   "kind": "img",
   "seconds": 6.87,
   "query": "clothing store interior racks",
-  "title": "Burkes Outlet Store.jpg",
+  "title": "Inside Of The Farmers Newmarket Store I.jpg",
   "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Burkes_Outlet_Store.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Inside_Of_The_Farmers_Newmarket_Store_I.jpg"
  },
  {
   "shot": 4,
+  "key": "3.0",
   "paragraph": 3,
   "kind": "card",
   "seconds": 5.07
  },
  {
   "shot": 5,
+  "key": "3.1",
   "paragraph": 3,
   "kind": "img",
   "seconds": 5.07,
@@ -53,80 +59,90 @@
  },
  {
   "shot": 6,
+  "key": "3.2",
   "paragraph": 3,
   "kind": "img",
   "seconds": 5.03,
-  "query": "online shopping smartphone",
-  "title": "Volla Lasaretinsaari Oulu 20130524.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Volla_Lasaretinsaari_Oulu_20130524.jpg"
- },
- {
-  "shot": 7,
-  "paragraph": 4,
-  "kind": "img",
-  "seconds": 6.87,
-  "query": "Hong Kong Exchanges Square",
-  "title": "Exchange Square Fountain JuMing Sculpture 2008.jpg",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Exchange_Square_Fountain_JuMing_Sculpture_2008.jpg"
- },
- {
-  "shot": 8,
-  "paragraph": 4,
-  "kind": "bars",
-  "seconds": 6.9
- },
- {
-  "shot": 9,
-  "paragraph": 5,
-  "kind": "img",
-  "seconds": 3.93,
-  "query": "Zara store",
-  "title": "Milano, Zara store (30783861536).jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Milano,_Zara_store_(30783861536).jpg"
- },
- {
-  "shot": 10,
-  "paragraph": 5,
-  "kind": "img",
-  "seconds": 3.93,
-  "query": "H&M store",
-  "title": "A clothing store of the Swedish brand H&M in Tomaszów Mazowicki with a population of 60,000, Poland.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:A_clothing_store_of_the_Swedish_brand_H%26M_in_Tomasz%C3%B3w_Mazowicki_with_a_population_of_60,000,_Poland.jpg"
- },
- {
-  "shot": 11,
-  "paragraph": 6,
-  "kind": "card",
-  "seconds": 5.93
- },
- {
-  "shot": 12,
-  "paragraph": 7,
-  "kind": "card",
-  "seconds": 3.17
- },
- {
-  "shot": 13,
-  "paragraph": 8,
-  "kind": "card",
-  "seconds": 8.33
- },
- {
-  "shot": 14,
-  "paragraph": 8,
-  "kind": "img",
-  "seconds": 8.37,
   "query": "smartphone apps screen",
   "title": "Two iPhones (1091302).jpg",
   "license": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:Two_iPhones_(1091302).jpg"
  },
  {
+  "shot": 7,
+  "key": "4.0",
+  "paragraph": 4,
+  "kind": "img",
+  "seconds": 6.87,
+  "query": "Hong Kong Central skyline",
+  "title": "Hong Kong Skyline Restitch - Dec 2007.jpg",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_Restitch_-_Dec_2007.jpg"
+ },
+ {
+  "shot": 8,
+  "key": "4.1",
+  "paragraph": 4,
+  "kind": "bars",
+  "seconds": 6.9
+ },
+ {
+  "shot": 9,
+  "key": "5.0",
+  "paragraph": 5,
+  "kind": "img",
+  "seconds": 3.93,
+  "query": "Zara store",
+  "title": "Zara Clothing Store, Los Angeles California (18820839399).jpg",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zara_Clothing_Store,_Los_Angeles_California_(18820839399).jpg"
+ },
+ {
+  "shot": 10,
+  "key": "5.1",
+  "paragraph": 5,
+  "kind": "img",
+  "seconds": 3.93,
+  "query": "H&M store",
+  "title": "H & M - Store (51396227419)",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=109173686"
+ },
+ {
+  "shot": 11,
+  "key": "6.0",
+  "paragraph": 6,
+  "kind": "card",
+  "seconds": 5.93
+ },
+ {
+  "shot": 12,
+  "key": "7.0",
+  "paragraph": 7,
+  "kind": "card",
+  "seconds": 3.17
+ },
+ {
+  "shot": 13,
+  "key": "8.0",
+  "paragraph": 8,
+  "kind": "card",
+  "seconds": 8.33
+ },
+ {
+  "shot": 14,
+  "key": "8.1",
+  "paragraph": 8,
+  "kind": "img",
+  "seconds": 8.37,
+  "query": "smartphone apps screen",
+  "title": "Free smartphone screen mockup photo",
+  "license": "CC0",
+  "page": "https://www.rawpixel.com/image/5909353/image-public-domain-mockup-free"
+ },
+ {
   "shot": 15,
+  "key": "9.0",
   "paragraph": 9,
   "kind": "img",
   "seconds": 13.33,
@@ -137,92 +153,102 @@
  },
  {
   "shot": 16,
+  "key": "10.0",
   "paragraph": 10,
   "kind": "img",
   "seconds": 5.93,
-  "query": "2008 financial crisis stock exchange",
-  "title": "PIIGS Mk 4 map.png",
-  "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:PIIGS_Mk_4_map.png"
+  "query": "Lehman Brothers 2008",
+  "title": "Calyon Building Dewey Ballantine by David Shankbone.jpg",
+  "license": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Calyon_Building_Dewey_Ballantine_by_David_Shankbone.jpg"
  },
  {
   "shot": 17,
+  "key": "10.1",
   "paragraph": 10,
   "kind": "img",
   "seconds": 6.0,
   "query": "Nanjing street",
-  "title": "2024Apr - Nanjing City Wall (south section) - img 11.jpg",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:2024Apr_-_Nanjing_City_Wall_(south_section)_-_img_11.jpg"
+  "title": "Nanjing City Wall 07.jpg",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nanjing_City_Wall_07.jpg"
  },
  {
   "shot": 18,
+  "key": "10.2",
   "paragraph": 10,
   "kind": "img",
   "seconds": 5.97,
   "query": "wedding dress",
-  "title": "Wedding dress expedition.jpg",
+  "title": "Wedding dress princess seams",
   "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Wedding_dress_expedition.jpg"
+  "page": "https://commons.wikimedia.org/w/index.php?curid=22767411"
  },
  {
   "shot": 19,
+  "key": "11.0",
   "paragraph": 11,
   "kind": "img",
   "seconds": 5.87,
-  "query": "bridal shop dresses",
-  "title": "Real Madrid v. Juventus Champions League Final bridal display at a Cardiff store.jpg",
+  "query": "wedding dress shop",
+  "title": "CP - Wedding Festival 2017 (33689207051)",
   "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Real_Madrid_v._Juventus_Champions_League_Final_bridal_display_at_a_Cardiff_store.jpg"
+  "page": "https://commons.wikimedia.org/w/index.php?curid=70827715"
  },
  {
   "shot": 20,
+  "key": "11.1",
   "paragraph": 11,
   "kind": "img",
   "seconds": 5.83,
   "query": "sewing machine textile factory",
-  "title": "Big Textile Factory (14643481453).jpg",
+  "title": "Garment factory in Bangladesh Women working.jpg",
   "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Big_Textile_Factory_(14643481453).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Garment_factory_in_Bangladesh_Women_working.jpg"
  },
  {
   "shot": 21,
+  "key": "11.2",
   "paragraph": 11,
   "kind": "img",
   "seconds": 5.83,
   "query": "laptop online shopping",
-  "title": "Woman online shopping concept. Woman in the green park with modern laptop. Bali island. (47798039732).jpg",
+  "title": "Business professional engages in online shopping from home workspace while using credit card.jpg",
   "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Woman_online_shopping_concept._Woman_in_the_green_park_with_modern_laptop._Bali_island._(47798039732).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Business_professional_engages_in_online_shopping_from_home_workspace_while_using_credit_card.jpg"
  },
  {
   "shot": 22,
+  "key": "12.0",
   "paragraph": 12,
   "kind": "img",
   "seconds": 9.27,
-  "query": "women's clothing store",
-  "title": "Women's clothing store in Sunrise, Wyoming - DPLA - 6b06dbf0c98f6e5c5f2774b092afc198.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Women%27s_clothing_store_in_Sunrise,_Wyoming_-_DPLA_-_6b06dbf0c98f6e5c5f2774b092afc198.jpg"
+  "query": "clothing store",
+  "title": "Clothing store downtown Boston.jpg",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Clothing_store_downtown_Boston.jpg"
  },
  {
   "shot": 23,
+  "key": "12.1",
   "paragraph": 12,
   "kind": "img",
   "seconds": 9.3,
-  "query": "clothes hanging rail",
-  "title": "Tableau, men, bag, hat, coat-stand, label, ink bottle, blotter Fortepan 2687.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Tableau,_men,_bag,_hat,_coat-stand,_label,_ink_bottle,_blotter_Fortepan_2687.jpg"
+  "query": "dresses on hangers",
+  "title": "White beige dresses hangers store",
+  "license": "CC0",
+  "page": "https://www.rawpixel.com/image/3303632/free-photo-image-apparel-boutique-cc0"
  },
  {
   "shot": 24,
+  "key": "13.0",
   "paragraph": 13,
   "kind": "card",
   "seconds": 1.83
  },
  {
   "shot": 25,
+  "key": "14.0",
   "paragraph": 14,
   "kind": "img",
   "seconds": 8.6,
@@ -233,42 +259,47 @@
  },
  {
   "shot": 26,
+  "key": "15.0",
   "paragraph": 15,
   "kind": "card",
   "seconds": 5.4
  },
  {
   "shot": 27,
+  "key": "16.0",
   "paragraph": 16,
   "kind": "img",
   "seconds": 5.07,
-  "query": "fashion design sketches",
-  "title": "Drawing, Design for Silk Brocade, ca. 1750 (CH 18180939).jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Drawing,_Design_for_Silk_Brocade,_ca._1750_(CH_18180939).jpg"
+  "query": "fashion designer drawing",
+  "title": "T. Jefferson's Vest (c. 1936)",
+  "license": "CC0",
+  "page": "https://www.rawpixel.com/image/10072004/jeffersons-vest-c-1936-syrena-swanson"
  },
  {
   "shot": 28,
+  "key": "16.1",
   "paragraph": 16,
   "kind": "img",
   "seconds": 5.03,
-  "query": "garment factory production line",
-  "title": "Greatcoat (AM 2014.13.1-9).jpg",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Greatcoat_(AM_2014.13.1-9).jpg"
+  "query": "garment factory",
+  "title": "Garment Factory Workers in Thailand.jpg",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Garment_Factory_Workers_in_Thailand.jpg"
  },
  {
   "shot": 29,
+  "key": "16.2",
   "paragraph": 16,
   "kind": "img",
   "seconds": 5.03,
   "query": "container ship port",
-  "title": "Container ship being towed in the Scheldt towards the Port of Antwerp, seen from Doel, Belgium (DSCF3880).jpg",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Container_ship_being_towed_in_the_Scheldt_towards_the_Port_of_Antwerp,_seen_from_Doel,_Belgium_(DSCF3880).jpg"
+  "title": "Container Ships @ Port of Oakland (3464243881)",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=25304380"
  },
  {
   "shot": 30,
+  "key": "16.3",
   "paragraph": 16,
   "kind": "img",
   "seconds": 5.03,
@@ -279,6 +310,7 @@
  },
  {
   "shot": 31,
+  "key": "17.0",
   "paragraph": 17,
   "kind": "img",
   "seconds": 8.87,
@@ -289,76 +321,75 @@
  },
  {
   "shot": 32,
+  "key": "18.0",
   "paragraph": 18,
   "kind": "card",
   "seconds": 4.33
  },
  {
   "shot": 33,
+  "key": "19.0",
   "paragraph": 19,
   "kind": "img",
   "seconds": 9.9,
-  "query": "small batch clothing production",
-  "title": "Hollywood star arrives to participate in celebration of National Airmail Week. Washington, D.C., May 15. A typical Hollywood reception was accorded Miss Marion Weldon, Paramount starlet, as LCCN2016873582.jpg",
+  "query": "sewing workshop",
+  "title": "THE SEWING WORKSHOP AT KIBBUTZ YAGUR. המתפרה בקיבוץ יגור.D19-033.jpg",
   "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Hollywood_star_arrives_to_participate_in_celebration_of_National_Airmail_Week._Washington,_D.C.,_May_15._A_typical_Hollywood_reception_was_accorded_Miss_Marion_Weldon,_Paramount_starlet,_as_LCCN2016873582.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:THE_SEWING_WORKSHOP_AT_KIBBUTZ_YAGUR._%D7%94%D7%9E%D7%AA%D7%A4%D7%A8%D7%94_%D7%91%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%99%D7%92%D7%95%D7%A8.D19-033.jpg"
  },
  {
   "shot": 34,
+  "key": "19.1",
   "paragraph": 19,
   "kind": "bars",
   "seconds": 9.93
  },
  {
   "shot": 35,
+  "key": "20.0",
   "paragraph": 20,
   "kind": "img",
   "seconds": 7.73,
-  "query": "data analytics screen",
-  "title": "Image Data Resource - idr0092 - 10340801",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=183773820"
+  "query": "computer monitor graphs",
+  "title": "Seo Computer",
+  "license": "CC0",
+  "page": "https://stocksnap.io/photo/seo-computer-959IURDRGJ"
  },
  {
   "shot": 36,
+  "key": "20.1",
   "paragraph": 20,
   "kind": "img",
   "seconds": 7.73,
-  "query": "warehouse shelves boxes",
-  "title": "2016 366 99 Angelo (26289203556).jpg",
+  "query": "warehouse shelves",
+  "title": "Distribution centre (J Sainsbury's).jpg",
   "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:2016_366_99_Angelo_(26289203556).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Distribution_centre_(J_Sainsbury%27s).jpg"
  },
  {
   "shot": 37,
+  "key": "21.0",
   "paragraph": 21,
   "kind": "card",
   "seconds": 9.23
  },
  {
   "shot": 38,
+  "key": "21.1",
   "paragraph": 21,
   "kind": "card",
   "seconds": 9.2
  },
  {
   "shot": 39,
+  "key": "22.0",
   "paragraph": 22,
   "kind": "cols",
   "seconds": 14.27
  },
  {
   "shot": 40,
-  "paragraph": 23,
-  "kind": "img",
-  "seconds": 6.0,
-  "query": "fabric market China",
-  "title": "Dress Fabric with Design of Meandering Floral Vines LACMA M.83.231.1 (2 of 2).jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Dress_Fabric_with_Design_of_Meandering_Floral_Vines_LACMA_M.83.231.1_(2_of_2).jpg"
- },
- {
-  "shot": 41,
+  "key": "23.0",
   "paragraph": 23,
   "kind": "img",
   "seconds": 6.0,
@@ -368,43 +399,59 @@
   "page": "https://commons.wikimedia.org/wiki/File:Rolls_of_fabric_of_multiple_colors_(181099191).jpg"
  },
  {
+  "shot": 41,
+  "key": "23.1",
+  "paragraph": 23,
+  "kind": "img",
+  "seconds": 6.0,
+  "query": "fabric rolls textile",
+  "title": "Textile rolls",
+  "license": "CC0",
+  "page": "https://www.rawpixel.com/image/6038451/textile-rolls-free-public-domain-cc0-photo"
+ },
+ {
   "shot": 42,
+  "key": "23.2",
   "paragraph": 23,
   "kind": "img",
   "seconds": 6.0,
   "query": "garment workers sewing machines",
-  "title": "Bangladeshi women sewing clothes.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Bangladeshi_women_sewing_clothes.jpg"
+  "title": "Karawal Nagar, Delhi 20160413 (26435407410).jpg",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Karawal_Nagar,_Delhi_20160413_(26435407410).jpg"
  },
  {
   "shot": 43,
+  "key": "23.3",
   "paragraph": 23,
   "kind": "img",
   "seconds": 5.97,
-  "query": "Guangzhou street",
-  "title": "Before the gate of Mengjia Longshan Temple 1974.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Before_the_gate_of_Mengjia_Longshan_Temple_1974.jpg"
+  "query": "Guangzhou Pearl River night",
+  "title": "珠江夜景 - Pearl River at Night -2015.12 - panoramio.jpg",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B1%9F%E5%A4%9C%E6%99%AF_-_Pearl_River_at_Night_-2015.12_-_panoramio.jpg"
  },
  {
   "shot": 44,
+  "key": "24.0",
   "paragraph": 24,
   "kind": "card",
   "seconds": 4.47
  },
  {
   "shot": 45,
+  "key": "25.0",
   "paragraph": 25,
   "kind": "img",
   "seconds": 5.9,
-  "query": "smartphone social media",
-  "title": "Insomnia and Social Media.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Insomnia_and_Social_Media.jpg"
+  "query": "people using smartphones",
+  "title": "Diverse people using phones.jpeg",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Diverse_people_using_phones.jpeg"
  },
  {
   "shot": 46,
+  "key": "26.0",
   "paragraph": 26,
   "kind": "img",
   "seconds": 6.23,
@@ -415,240 +462,268 @@
  },
  {
   "shot": 47,
+  "key": "26.1",
   "paragraph": 26,
   "kind": "img",
   "seconds": 6.23,
-  "query": "teenagers smartphones",
-  "title": "Adolescents en promenade sur la Seudre (1).JPG",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Adolescents_en_promenade_sur_la_Seudre_(1).JPG"
+  "query": "woman using smartphone",
+  "title": "Young woman using a smartphone in the gym.jpg",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Young_woman_using_a_smartphone_in_the_gym.jpg"
  },
  {
   "shot": 48,
+  "key": "26.2",
   "paragraph": 26,
   "kind": "img",
   "seconds": 6.23,
-  "query": "fashion photo shoot",
-  "title": "Fashion Shoot Majorca (2919222920).jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Fashion_Shoot_Majorca_(2919222920).jpg"
+  "query": "fashion blogger",
+  "title": "Asian fashion blogger.jpg",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Asian_fashion_blogger.jpg"
  },
  {
   "shot": 49,
+  "key": "27.0",
   "paragraph": 27,
   "kind": "img",
   "seconds": 6.3,
-  "query": "smartphone video recording",
-  "title": "Ho Hsin-Hung playing violin, his friend recording 20240224d.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Ho_Hsin-Hung_playing_violin,_his_friend_recording_20240224d.jpg"
+  "query": "filming with smartphone",
+  "title": "Policewoman filming a demonstration in Paris.jpg",
+  "license": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Policewoman_filming_a_demonstration_in_Paris.jpg"
  },
  {
   "shot": 50,
+  "key": "27.1",
   "paragraph": 27,
   "kind": "img",
   "seconds": 6.3,
-  "query": "shopping bags clothes",
-  "title": "Souvenir shop at Inle Lake.JPG",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Souvenir_shop_at_Inle_Lake.JPG"
+  "query": "shopping bags",
+  "title": "Macy's Shopping Bag Black Friday 2021 (51707946919)",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=132693501"
  },
  {
   "shot": 51,
+  "key": "27.2",
   "paragraph": 27,
   "kind": "img",
   "seconds": 6.3,
-  "query": "clothes pile on bed",
-  "title": "The Workers' Quarters, Queen Mary's Army Auxiliary Corps - Queen Elizabeth Camp, Vendroux Art.IWMART2904.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Workers%27_Quarters,_Queen_Mary%27s_Army_Auxiliary_Corps_-_Queen_Elizabeth_Camp,_Vendroux_Art.IWMART2904.jpg"
+  "query": "pile of clothes",
+  "title": "Clothes from some of the unfortunate victims (14064649517).jpg",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Clothes_from_some_of_the_unfortunate_victims_(14064649517).jpg"
  },
  {
   "shot": 52,
+  "key": "28.0",
   "paragraph": 28,
   "kind": "img",
   "seconds": 4.63,
   "query": "empty street lockdown 2020",
-  "title": "7199Empty streets and establishment closures pandemic in Baliuag 13",
+  "title": "7119Empty streets and establishment closures pandemic in Baliuag 57",
   "license": "CC0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=88505426"
+  "page": "https://commons.wikimedia.org/w/index.php?curid=88505342"
  },
  {
   "shot": 53,
+  "key": "28.1",
   "paragraph": 28,
   "kind": "img",
   "seconds": 4.63,
   "query": "closed shop COVID-19",
-  "title": "COVID-19 Closed Shop in Bern 9.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:COVID-19_Closed_Shop_in_Bern_9.jpg"
+  "title": "Arkády Pankrác COVID-19",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=88158892"
  },
  {
   "shot": 54,
+  "key": "28.2",
   "paragraph": 28,
   "kind": "img",
   "seconds": 4.63,
   "query": "package delivery",
-  "title": "Handing a package over for delivery.jpg",
+  "title": "A Delivery Driver Knocking on a Door to Deliver Packages.jpg",
   "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Handing_a_package_over_for_delivery.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:A_Delivery_Driver_Knocking_on_a_Door_to_Deliver_Packages.jpg"
  },
  {
   "shot": 55,
+  "key": "29.0",
   "paragraph": 29,
   "kind": "card",
   "seconds": 12.2
  },
  {
   "shot": 56,
+  "key": "29.1",
   "paragraph": 29,
   "kind": "card",
   "seconds": 12.2
  },
  {
   "shot": 57,
+  "key": "30.0",
   "paragraph": 30,
   "kind": "card",
   "seconds": 8.73
  },
  {
   "shot": 58,
+  "key": "31.0",
   "paragraph": 31,
   "kind": "card",
   "seconds": 8.07
  },
  {
   "shot": 59,
+  "key": "31.1",
   "paragraph": 31,
   "kind": "card",
   "seconds": 8.13
  },
  {
   "shot": 60,
+  "key": "32.0",
   "paragraph": 32,
   "kind": "img",
   "seconds": 6.13,
   "query": "Nanjing night",
-  "title": "Snowy night in Nanjing.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Snowy_night_in_Nanjing.jpg"
+  "title": "File:Qinhuai River Night.jpg",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=29212041"
  },
  {
   "shot": 61,
+  "key": "33.0",
   "paragraph": 33,
   "kind": "card",
   "seconds": 6.47
  },
  {
   "shot": 62,
+  "key": "34.0",
   "paragraph": 34,
   "kind": "img",
   "seconds": 7.97,
   "query": "garment factory workers",
-  "title": "Garment Factory Workers in Thailand.jpg",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Garment_Factory_Workers_in_Thailand.jpg"
+  "title": "Garment trainees (5765881236).jpg",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Garment_trainees_(5765881236).jpg"
  },
  {
   "shot": 63,
+  "key": "34.1",
   "paragraph": 34,
   "kind": "img",
   "seconds": 7.97,
-  "query": "sewing machine close up",
-  "title": "Singer.ButtonHoler.489510.mounted.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Singer.ButtonHoler.489510.mounted.jpg"
+  "query": "industrial sewing machine",
+  "title": "Industrial culture museum sewing machine 2013-02 334.JPG",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Industrial_culture_museum_sewing_machine_2013-02_334.JPG"
  },
  {
   "shot": 64,
+  "key": "34.2",
   "paragraph": 34,
   "kind": "img",
   "seconds": 7.97,
   "query": "Guangzhou night street",
-  "title": "GD 廣東 Guangdong 廣州 Guangzhou night October 2024 R12S 05.jpg",
+  "title": "GD 廣東 Guangdong 廣州 Guangzhou night October 2024 R12S 03.jpg",
   "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_night_October_2024_R12S_05.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_night_October_2024_R12S_03.jpg"
  },
  {
   "shot": 65,
+  "key": "35.0",
   "paragraph": 35,
   "kind": "card",
   "seconds": 13.53
  },
  {
   "shot": 66,
+  "key": "36.0",
   "paragraph": 36,
   "kind": "img",
   "seconds": 11.6,
   "query": "textile factory interior",
-  "title": "Textile gauze room of Mylius-Bernocchi fashion textile factory, April 1920.jpg",
+  "title": "INTERIOR OF THE \"LODZIA\" TEXTILE FACTORY IN THE HOLON SUBURUB OF AGROBANK. מפעל הטקסטיל \"לודזיה\" בפרוור אגרובנק של חולון.D27-093.jpg",
   "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Textile_gauze_room_of_Mylius-Bernocchi_fashion_textile_factory,_April_1920.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:INTERIOR_OF_THE_%22LODZIA%22_TEXTILE_FACTORY_IN_THE_HOLON_SUBURUB_OF_AGROBANK._%D7%9E%D7%A4%D7%A2%D7%9C_%D7%94%D7%98%D7%A7%D7%A1%D7%98%D7%99%D7%9C_%22%D7%9C%D7%95%D7%93%D7%96%D7%99%D7%94%22_%D7%91%D7%A4%D7%A8%D7%95%D7%95%D7%A8_%D7%90%D7%92%D7%A8%D7%95%D7%91%D7%A0%D7%A7_%D7%A9%D7%9C_%D7%97%D7%95%D7%9C%D7%95%D7%9F.D27-093.jpg"
  },
  {
   "shot": 67,
+  "key": "36.1",
   "paragraph": 36,
   "kind": "card",
   "seconds": 11.6
  },
  {
   "shot": 68,
+  "key": "37.0",
   "paragraph": 37,
   "kind": "img",
   "seconds": 6.87,
-  "query": "artist sketchbook drawing",
-  "title": "James Bourne sketchbook - circa 1820 - 04 - Whitley.jpg",
+  "query": "fashion sketch",
+  "title": "Fashion sketch by Marguerite Martyn of women attending the St. Louis Veiled Prophet Ball in 1911.jpg",
   "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:James_Bourne_sketchbook_-_circa_1820_-_04_-_Whitley.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Fashion_sketch_by_Marguerite_Martyn_of_women_attending_the_St._Louis_Veiled_Prophet_Ball_in_1911.jpg"
  },
  {
   "shot": 69,
+  "key": "37.1",
   "paragraph": 37,
   "kind": "img",
   "seconds": 6.87,
   "query": "courthouse",
-  "title": "Former courthouse in Abbeyleix.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Former_courthouse_in_Abbeyleix.jpg"
+  "title": "Hardeman County Courthouse (Quanah, Texas)",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=5501550"
  },
  {
   "shot": 70,
+  "key": "38.0",
   "paragraph": 38,
   "kind": "img",
   "seconds": 6.33,
-  "query": "clothing waste",
-  "title": "Jakarta slumlife54.JPG",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Jakarta_slumlife54.JPG"
+  "query": "used clothes pile",
+  "title": "There Should be a Story Written about this Collection (2688367890).jpg",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:There_Should_be_a_Story_Written_about_this_Collection_(2688367890).jpg"
  },
  {
   "shot": 71,
+  "key": "38.1",
   "paragraph": 38,
   "kind": "img",
   "seconds": 6.33,
-  "query": "discarded clothes",
-  "title": "Hama Wedding Party 1 (52290277).jpg",
+  "query": "used clothes pile",
+  "title": "Interior of Catholic Church Genocide Memorial Site with Piled Clothes of Victims - Nyamata - Rwanda.jpg",
   "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Hama_Wedding_Party_1_(52290277).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_of_Catholic_Church_Genocide_Memorial_Site_with_Piled_Clothes_of_Victims_-_Nyamata_-_Rwanda.jpg"
  },
  {
   "shot": 72,
+  "key": "39.0",
   "paragraph": 39,
   "kind": "img",
   "seconds": 8.47,
   "query": "customs inspection parcels",
-  "title": "CBP personnel at the International Mail Facility in Miami, Florida have seized multiple firearm suppressors in parcels from China through Operation Mega Flex, a CBP-led, interagency initiative to identify and interdict i (50433557762).jpg",
+  "title": "Baltimore CBP Repatriates Priceless Artifacts to Cyprus Government Officials (49553065977).jpg",
   "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:CBP_personnel_at_the_International_Mail_Facility_in_Miami,_Florida_have_seized_multiple_firearm_suppressors_in_parcels_from_China_through_Operation_Mega_Flex,_a_CBP-led,_interagency_initiative_to_identify_and_interdict_i_(50433557762).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Baltimore_CBP_Repatriates_Priceless_Artifacts_to_Cyprus_Government_Officials_(49553065977).jpg"
  },
  {
   "shot": 73,
+  "key": "40.0",
   "paragraph": 40,
   "kind": "card",
   "seconds": 13.07
  },
  {
   "shot": 74,
+  "key": "41.0",
   "paragraph": 41,
   "kind": "img",
   "seconds": 6.13,
@@ -659,16 +734,18 @@
  },
  {
   "shot": 75,
+  "key": "41.1",
   "paragraph": 41,
   "kind": "img",
   "seconds": 6.13,
-  "query": "parcels conveyor sorting",
-  "title": "Secretary Perdue visits APHIS Detector Dog Trainers and Trainees (20190404-OSEC-LSC-0241).jpg",
+  "query": "parcel sorting center",
+  "title": "MCIPAC’s Santa Claus- Postal distributes mail through the holidays (8806732).jpg",
   "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Secretary_Perdue_visits_APHIS_Detector_Dog_Trainers_and_Trainees_(20190404-OSEC-LSC-0241).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:MCIPAC%E2%80%99s_Santa_Claus-_Postal_distributes_mail_through_the_holidays_(8806732).jpg"
  },
  {
   "shot": 76,
+  "key": "42.0",
   "paragraph": 42,
   "kind": "img",
   "seconds": 5.53,
@@ -679,38 +756,43 @@
  },
  {
   "shot": 77,
+  "key": "42.1",
   "paragraph": 42,
   "kind": "card",
   "seconds": 5.53
  },
  {
   "shot": 78,
+  "key": "43.0",
   "paragraph": 43,
   "kind": "card",
   "seconds": 8.93
  },
  {
   "shot": 79,
+  "key": "43.1",
   "paragraph": 43,
   "kind": "img",
   "seconds": 8.9,
-  "query": "price tag clothing",
-  "title": "ChangeNOW 2022- Elizabeth Ricketts, The Or Foundation (52132123110)",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=142124917"
+  "query": "price tag",
+  "title": "Walmart Digital Price Tag 01",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=192910655"
  },
  {
   "shot": 80,
+  "key": "44.0",
   "paragraph": 44,
   "kind": "img",
   "seconds": 2.43,
-  "query": "Paris Hôtel de Ville",
-  "title": "Hôtel Ville Paris burnt Commune 1871.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Paris_burnt_Commune_1871.jpg"
+  "query": "Paris rooftops Eiffel Tower",
+  "title": "Eiffel Tower",
+  "license": "CC0",
+  "page": "https://stocksnap.io/photo/eiffel-tower-XYSW9DP8QZ"
  },
  {
   "shot": 81,
+  "key": "45.0",
   "paragraph": 45,
   "kind": "img",
   "seconds": 7.3,
@@ -721,70 +803,79 @@
  },
  {
   "shot": 82,
+  "key": "45.1",
   "paragraph": 45,
   "kind": "img",
   "seconds": 7.3,
-  "query": "queue shoppers store",
-  "title": "HK SKD TKO Tseung Kwan O PopCorn mall Pop Deli shop Pop Mart Toy Store n visitors queue April 2025 R12S 02.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_Tseung_Kwan_O_PopCorn_mall_Pop_Deli_shop_Pop_Mart_Toy_Store_n_visitors_queue_April_2025_R12S_02.jpg"
+  "query": "queue outside store",
+  "title": "Line outside San Jose Diridon station for Caltrain Electric Train Tour, San Jose, California.jpg",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Line_outside_San_Jose_Diridon_station_for_Caltrain_Electric_Train_Tour,_San_Jose,_California.jpg"
  },
  {
   "shot": 83,
+  "key": "45.2",
   "paragraph": 45,
   "kind": "img",
   "seconds": 7.27,
-  "query": "protest Paris",
-  "title": "Protest action with the paris agreement at the BUND office Berlin 02.jpg",
+  "query": "manifestation Paris",
+  "title": "Paris manifestation anti faf mars 2025 LFI.jpg",
   "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Protest_action_with_the_paris_agreement_at_the_BUND_office_Berlin_02.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Paris_manifestation_anti_faf_mars_2025_LFI.jpg"
  },
  {
   "shot": 84,
+  "key": "46.0",
   "paragraph": 46,
   "kind": "img",
   "seconds": 10.2,
   "query": "Bercy ministry Paris",
-  "title": "Bercy - Ministère de l'Economie et des Finances 4.JPG",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Bercy_-_Minist%C3%A8re_de_l%27Economie_et_des_Finances_4.JPG"
+  "title": "Paris - Ministère de l'Économie et des Finances (22923209770)",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=97178625"
  },
  {
   "shot": 85,
+  "key": "46.1",
   "paragraph": 46,
   "kind": "card",
   "seconds": 10.17
  },
  {
   "shot": 86,
+  "key": "47.0",
   "paragraph": 47,
   "kind": "card",
   "seconds": 3.07
  },
  {
   "shot": 87,
+  "key": "48.0",
   "paragraph": 48,
   "kind": "bars",
   "seconds": 14.63
  },
  {
   "shot": 88,
+  "key": "48.1",
   "paragraph": 48,
   "kind": "cols",
   "seconds": 14.67
  },
  {
   "shot": 89,
+  "key": "49.0",
   "paragraph": 49,
   "kind": "img",
   "seconds": 4.47,
   "query": "New York Stock Exchange",
-  "title": "New York Stock Exchange Broad Street facade, 20231002 1720 1842.jpg",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg"
+  "title": "New York Stock Exchange entrance",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=62162471"
  },
  {
   "shot": 90,
+  "key": "49.1",
   "paragraph": 49,
   "kind": "img",
   "seconds": 4.47,
@@ -795,70 +886,79 @@
  },
  {
   "shot": 91,
+  "key": "50.0",
   "paragraph": 50,
   "kind": "img",
   "seconds": 3.97,
   "query": "Hong Kong skyline Victoria Harbour",
-  "title": "International Commerce Centre on Victoria Harbour.jpg",
+  "title": "On Victoria Harbour, HK",
   "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:International_Commerce_Centre_on_Victoria_Harbour.jpg"
+  "page": "https://www.rawpixel.com/image/4026276/victoria-harbour-hk"
  },
  {
   "shot": 92,
+  "key": "51.0",
   "paragraph": 51,
   "kind": "card",
   "seconds": 7.13
  },
  {
   "shot": 93,
+  "key": "51.1",
   "paragraph": 51,
   "kind": "bars",
   "seconds": 7.13
  },
  {
   "shot": 94,
+  "key": "51.2",
   "paragraph": 51,
   "kind": "img",
   "seconds": 7.13,
   "query": "stock exchange board",
-  "title": "Sign of the New York Stock Exchange, Broad Street.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Sign_of_the_New_York_Stock_Exchange,_Broad_Street.jpg"
+  "title": "Electronic stock board in Yaesu, Tokyo 2007",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=33488290"
  },
  {
   "shot": 95,
+  "key": "52.0",
   "paragraph": 52,
   "kind": "card",
   "seconds": 3.03
  },
  {
   "shot": 96,
+  "key": "53.0",
   "paragraph": 53,
   "kind": "img",
   "seconds": 3.07,
-  "query": "crossroads road",
-  "title": "Crossroads circle Nizhny Tagil.jpg",
+  "query": "crossroads",
+  "title": "File:Why they call it Crossroads, PA.jpg",
   "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Crossroads_circle_Nizhny_Tagil.jpg"
+  "page": "https://commons.wikimedia.org/w/index.php?curid=41469437"
  },
  {
   "shot": 97,
+  "key": "54.0",
   "paragraph": 54,
   "kind": "card",
   "seconds": 9.23
  },
  {
   "shot": 98,
+  "key": "54.1",
   "paragraph": 54,
   "kind": "img",
   "seconds": 9.23,
-  "query": "smartphone in hand shopping",
-  "title": "HK SKD TKO TKL 調景嶺 Tiu Keng Leng 都會駅 Metro Town 商場 shopping mall shop 2nd hand smartphones July 2024 R12S 01.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_TKL_%E8%AA%BF%E6%99%AF%E5%B6%BA_Tiu_Keng_Leng_%E9%83%BD%E6%9C%83%E9%A7%85_Metro_Town_%E5%95%86%E5%A0%B4_shopping_mall_shop_2nd_hand_smartphones_July_2024_R12S_01.jpg"
+  "query": "woman using smartphone",
+  "title": "Woman using smartphone while listening to music in a fitness setting during the day.jpg",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Woman_using_smartphone_while_listening_to_music_in_a_fitness_setting_during_the_day.jpg"
  },
  {
   "shot": 99,
+  "key": "55.0",
   "paragraph": 55,
   "kind": "img",
   "seconds": 7.47,
@@ -869,22 +969,21 @@
  },
  {
   "shot": 100,
+  "key": "55.1",
   "paragraph": 55,
-  "kind": "img",
-  "seconds": 7.53,
-  "query": "textile waste",
-  "title": "Denim-Sourced Cellulose Palmitate Hydrophobicity",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/w/index.php?curid=178973810"
+  "kind": "card",
+  "seconds": 7.53
  },
  {
   "shot": 101,
+  "key": "56.0",
   "paragraph": 56,
   "kind": "card",
   "seconds": 6.17
  },
  {
   "shot": 102,
+  "key": "56.1",
   "paragraph": 56,
   "kind": "img",
   "seconds": 6.2,
@@ -895,6 +994,7 @@
  },
  {
   "shot": 103,
+  "key": "57.0",
   "paragraph": 57,
   "kind": "img",
   "seconds": 4.03,
@@ -905,16 +1005,18 @@
  },
  {
   "shot": 104,
+  "key": "58.0",
   "paragraph": 58,
   "kind": "img",
   "seconds": 8.47,
-  "query": "dress on hanger price tag",
-  "title": "The Prince's bow. (BM 1868,0808.5697 2).jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Prince%27s_bow._(BM_1868,0808.5697_2).jpg"
+  "query": "clothes price tags",
+  "title": "Clothes... (58987235).jpg",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Clothes..._(58987235).jpg"
  },
  {
   "shot": 105,
+  "key": "59.0",
   "paragraph": 59,
   "kind": "card",
   "seconds": 11.7

@@ -2,76 +2,73 @@
 
 Toutes les images sont sous licence libre (domaine public, CC0 ou CC BY).
 
-- "Skyline in Nanjing (20250325).jpg" by Fumikas Sagisavas (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Skyline_in_Nanjing_(20250325).jpg
-- "Wedding attire (14268729341).jpg" by Steven-L-Johnson from Philadelphia (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Wedding_attire_(14268729341).jpg
-- "Burkes Outlet Store.jpg" by Ente75 (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Burkes_Outlet_Store.jpg
-- "Alpha Factory-Sewing Floor 80-90.jpg" by Alan D Cirker (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Alpha_Factory-Sewing_Floor_80-90.jpg
-- "Volla Lasaretinsaari Oulu 20130524.jpg" by Estormiz (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Volla_Lasaretinsaari_Oulu_20130524.jpg
-- "Exchange Square Fountain JuMing Sculpture 2008.jpg" by Wing1990hk (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Exchange_Square_Fountain_JuMing_Sculpture_2008.jpg
-- "Milano, Zara store (30783861536).jpg" by Dimitris Kamaras from Athens, Greece (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Milano,_Zara_store_(30783861536).jpg
-- "A clothing store of the Swedish brand H&M in Tomaszów Mazowicki with a population of 60,000, Poland.jpg" by Warszawska róg Szerokiej w Tomaszowie Mazowieckim, w województwie łódzkim (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:A_clothing_store_of_the_Swedish_brand_H%26M_in_Tomasz%C3%B3w_Mazowicki_with_a_population_of_60,000,_Poland.jpg
-- "Two iPhones (1091302).jpg" by Dariusz Sankowski (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Two_iPhones_(1091302).jpg
-- "Children's learner typing on the laptop keyboard closeup.jpg" by Shixart1985 (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Children%27s_learner_typing_on_the_laptop_keyboard_closeup.jpg
-- "PIIGS Mk 4 map.png" by The original uploader was Snow storm in Eastern Asia at English Wikipedia. (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:PIIGS_Mk_4_map.png
-- "2024Apr - Nanjing City Wall (south section) - img 11.jpg" by Chainwit. (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:2024Apr_-_Nanjing_City_Wall_(south_section)_-_img_11.jpg
+- "Nanjing Skyline 2010.jpg" by HanjoH (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nanjing_Skyline_2010.jpg
 - "Wedding dress expedition.jpg" by JoslynLM (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Wedding_dress_expedition.jpg
-- "Real Madrid v. Juventus Champions League Final bridal display at a Cardiff store.jpg" by Jeremy Segrott from Cardiff, Wales, UK (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Real_Madrid_v._Juventus_Champions_League_Final_bridal_display_at_a_Cardiff_store.jpg
-- "Big Textile Factory (14643481453).jpg" by darkday from Brisbane, Australia (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Big_Textile_Factory_(14643481453).jpg
-- "Woman online shopping concept. Woman in the green park with modern laptop. Bali island. (47798039732).jpg" by Artem Beliaikin from Moscow, Russia (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Woman_online_shopping_concept._Woman_in_the_green_park_with_modern_laptop._Bali_island._(47798039732).jpg
-- "Women's clothing store in Sunrise, Wyoming - DPLA - 6b06dbf0c98f6e5c5f2774b092afc198.jpg" by Stimson, Joseph Elam, 1870-1952 (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Women%27s_clothing_store_in_Sunrise,_Wyoming_-_DPLA_-_6b06dbf0c98f6e5c5f2774b092afc198.jpg
-- "Tableau, men, bag, hat, coat-stand, label, ink bottle, blotter Fortepan 2687.jpg" by FOTO:Fortepan — ID 2687: Adományozó/Donor: Unknown. archive copy at the Wayback Machine (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tableau,_men,_bag,_hat,_coat-stand,_label,_ink_bottle,_blotter_Fortepan_2687.jpg
+- "Inside Of The Farmers Newmarket Store I.jpg" by Ingolfson (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Inside_Of_The_Farmers_Newmarket_Store_I.jpg
+- "Alpha Factory-Sewing Floor 80-90.jpg" by Alan D Cirker (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Alpha_Factory-Sewing_Floor_80-90.jpg
+- "Two iPhones (1091302).jpg" by Dariusz Sankowski (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Two_iPhones_(1091302).jpg
+- "Hong Kong Skyline Restitch - Dec 2007.jpg" by Diliff (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_Restitch_-_Dec_2007.jpg
+- "Zara Clothing Store, Los Angeles California (18820839399).jpg" by Mike Mozart from Funny YouTube, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zara_Clothing_Store,_Los_Angeles_California_(18820839399).jpg
+- "H & M - Store (51396227419)" by ajay_suresh (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=109173686
+- "Free smartphone screen mockup photo" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/5909353/image-public-domain-mockup-free
+- "Children's learner typing on the laptop keyboard closeup.jpg" by Shixart1985 (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Children%27s_learner_typing_on_the_laptop_keyboard_closeup.jpg
+- "Calyon Building Dewey Ballantine by David Shankbone.jpg" by David Shankbone (CC BY 2.5), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Calyon_Building_Dewey_Ballantine_by_David_Shankbone.jpg
+- "Nanjing City Wall 07.jpg" by xiquinhosilva (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nanjing_City_Wall_07.jpg
+- "Wedding dress princess seams" by Wonderlane (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=22767411
+- "CP - Wedding Festival 2017 (33689207051)" by Virginia State Parks (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=70827715
+- "Garment factory in Bangladesh Women working.jpg" by Tareq Salahuddin from Dhaka, Bangladesh (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Garment_factory_in_Bangladesh_Women_working.jpg
+- "Business professional engages in online shopping from home workspace while using credit card.jpg" by Shixart1985 (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Business_professional_engages_in_online_shopping_from_home_workspace_while_using_credit_card.jpg
+- "Clothing store downtown Boston.jpg" by Kurt Kaiser (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Clothing_store_downtown_Boston.jpg
+- "White beige dresses hangers store" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/3303632/free-photo-image-apparel-boutique-cc0
 - "Guangzhou twin towers.jpg" by Sergei Gussev (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Guangzhou_twin_towers.jpg
-- "Drawing, Design for Silk Brocade, ca. 1750 (CH 18180939).jpg" by Unknown artistUnknown artist (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Drawing,_Design_for_Silk_Brocade,_ca._1750_(CH_18180939).jpg
-- "Greatcoat (AM 2014.13.1-9).jpg" by Hauraki Clothing Co. (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Greatcoat_(AM_2014.13.1-9).jpg
-- "Container ship being towed in the Scheldt towards the Port of Antwerp, seen from Doel, Belgium (DSCF3880).jpg" by Trougnouf (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Container_ship_being_towed_in_the_Scheldt_towards_the_Port_of_Antwerp,_seen_from_Doel,_Belgium_(DSCF3880).jpg
+- "T. Jefferson's Vest (c. 1936)" by nationalgalleryofart (CC0), rawpixel: https://www.rawpixel.com/image/10072004/jeffersons-vest-c-1936-syrena-swanson
+- "Garment Factory Workers in Thailand.jpg" by Greg Walters (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Garment_Factory_Workers_in_Thailand.jpg
+- "Container Ships @ Port of Oakland (3464243881)" by Daniel Ramirez from Honolulu, USA (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=25304380
 - "Women's Clothing Sale (1907) (ADVERT 452).jpeg" by Daniels & Lowry Company (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Women%27s_Clothing_Sale_(1907)_(ADVERT_452).jpeg
 - "Madrid - Zara (Preciados 18).jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Madrid_-_Zara_(Preciados_18).jpg
-- "Hollywood star arrives to participate in celebration of National Airmail Week. Washington, D.C., May 15. A typical Hollywood reception was accorded Miss Marion Weldon, Paramount starlet, as LCCN2016873582.jpg" by Harris & Ewing, photographer (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hollywood_star_arrives_to_participate_in_celebration_of_National_Airmail_Week._Washington,_D.C.,_May_15._A_typical_Hollywood_reception_was_accorded_Miss_Marion_Weldon,_Paramount_starlet,_as_LCCN2016873582.jpg
-- "Image Data Resource - idr0092 - 10340801" by Ostrop et al (CC BY 4.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=183773820
-- "2016 366 99 Angelo (26289203556).jpg" by Edna Winti (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:2016_366_99_Angelo_(26289203556).jpg
-- "Dress Fabric with Design of Meandering Floral Vines LACMA M.83.231.1 (2 of 2).jpg" by Unknown (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dress_Fabric_with_Design_of_Meandering_Floral_Vines_LACMA_M.83.231.1_(2_of_2).jpg
+- "THE SEWING WORKSHOP AT KIBBUTZ YAGUR. המתפרה בקיבוץ יגור.D19-033.jpg" by Zoltan Kluger (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:THE_SEWING_WORKSHOP_AT_KIBBUTZ_YAGUR._%D7%94%D7%9E%D7%AA%D7%A4%D7%A8%D7%94_%D7%91%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%99%D7%92%D7%95%D7%A8.D19-033.jpg
+- "Seo Computer" by Serpstat (CC0), stocksnap: https://stocksnap.io/photo/seo-computer-959IURDRGJ
+- "Distribution centre (J Sainsbury's).jpg" by Nick Saltmarsh (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Distribution_centre_(J_Sainsbury%27s).jpg
 - "Rolls of fabric of multiple colors (181099191).jpg" by Daniel Aufgang (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rolls_of_fabric_of_multiple_colors_(181099191).jpg
-- "Bangladeshi women sewing clothes.jpg" by USAID (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bangladeshi_women_sewing_clothes.jpg
-- "Before the gate of Mengjia Longshan Temple 1974.jpg" by kanegen (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Before_the_gate_of_Mengjia_Longshan_Temple_1974.jpg
-- "Insomnia and Social Media.jpg" by https://pixabay.com/en/users/xusenru-1829710/ (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Insomnia_and_Social_Media.jpg
+- "Textile rolls" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/6038451/textile-rolls-free-public-domain-cc0-photo
+- "Karawal Nagar, Delhi 20160413 (26435407410).jpg" by urbzoo (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Karawal_Nagar,_Delhi_20160413_(26435407410).jpg
+- "珠江夜景 - Pearl River at Night -2015.12 - panoramio.jpg" by rheins (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B1%9F%E5%A4%9C%E6%99%AF_-_Pearl_River_at_Night_-2015.12_-_panoramio.jpg
+- "Diverse people using phones.jpeg" by Rawpixel Ltd (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Diverse_people_using_phones.jpeg
 - "Times Square Billboards.jpg" by Eden, Janine and Jim (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Times_Square_Billboards.jpg
-- "Adolescents en promenade sur la Seudre (1).JPG" by Jean-Pierre Bazard Jpbazard (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Adolescents_en_promenade_sur_la_Seudre_(1).JPG
-- "Fashion Shoot Majorca (2919222920).jpg" by THOR (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Fashion_Shoot_Majorca_(2919222920).jpg
-- "Ho Hsin-Hung playing violin, his friend recording 20240224d.jpg" by 玄史生 (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ho_Hsin-Hung_playing_violin,_his_friend_recording_20240224d.jpg
-- "Souvenir shop at Inle Lake.JPG" by mydaydream89 (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Souvenir_shop_at_Inle_Lake.JPG
-- "The Workers' Quarters, Queen Mary's Army Auxiliary Corps - Queen Elizabeth Camp, Vendroux Art.IWMART2904.jpg" by Beatrice Ethel Lithiby (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:The_Workers%27_Quarters,_Queen_Mary%27s_Army_Auxiliary_Corps_-_Queen_Elizabeth_Camp,_Vendroux_Art.IWMART2904.jpg
-- "7199Empty streets and establishment closures pandemic in Baliuag 13" by Judgefloro (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=88505426
-- "COVID-19 Closed Shop in Bern 9.jpg" by Hadi (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:COVID-19_Closed_Shop_in_Bern_9.jpg
-- "Handing a package over for delivery.jpg" by Meanwell Packaging (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Handing_a_package_over_for_delivery.jpg
-- "Snowy night in Nanjing.jpg" by Fumikas Sagisavas (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Snowy_night_in_Nanjing.jpg
-- "Garment Factory Workers in Thailand.jpg" by Greg Walters (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Garment_Factory_Workers_in_Thailand.jpg
-- "Singer.ButtonHoler.489510.mounted.jpg" by Txinviolet (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Singer.ButtonHoler.489510.mounted.jpg
-- "GD 廣東 Guangdong 廣州 Guangzhou night October 2024 R12S 05.jpg" by KWUGN Mingsa MaMau (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_night_October_2024_R12S_05.jpg
-- "Textile gauze room of Mylius-Bernocchi fashion textile factory, April 1920.jpg" by Bernocchi (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Textile_gauze_room_of_Mylius-Bernocchi_fashion_textile_factory,_April_1920.jpg
-- "James Bourne sketchbook - circa 1820 - 04 - Whitley.jpg" by James Bourne (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:James_Bourne_sketchbook_-_circa_1820_-_04_-_Whitley.jpg
-- "Former courthouse in Abbeyleix.jpg" by A.-K. D. (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Former_courthouse_in_Abbeyleix.jpg
-- "Jakarta slumlife54.JPG" by Jonathan McIntosh, (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Jakarta_slumlife54.JPG
-- "Hama Wedding Party 1 (52290277).jpg" by upyernoz from Haverford, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hama_Wedding_Party_1_(52290277).jpg
-- "CBP personnel at the International Mail Facility in Miami, Florida have seized multiple firearm suppressors in parcels from China through Operation Mega Flex, a CBP-led, interagency initiative to identify and interdict i (50433557762).jpg" by CBP Photography (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:CBP_personnel_at_the_International_Mail_Facility_in_Miami,_Florida_have_seized_multiple_firearm_suppressors_in_parcels_from_China_through_Operation_Mega_Flex,_a_CBP-led,_interagency_initiative_to_identify_and_interdict_i_(50433557762).jpg
+- "Young woman using a smartphone in the gym.jpg" by Shixart1985 (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Young_woman_using_a_smartphone_in_the_gym.jpg
+- "Asian fashion blogger.jpg" by Victor Sergeevich (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Asian_fashion_blogger.jpg
+- "Policewoman filming a demonstration in Paris.jpg" by Marie-Lan Nguyen (CC BY 2.5), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Policewoman_filming_a_demonstration_in_Paris.jpg
+- "Macy's Shopping Bag Black Friday 2021 (51707946919)" by Anthony Quintano from Mount Laurel, United States (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=132693501
+- "Clothes from some of the unfortunate victims (14064649517).jpg" by shankar s. from Dubai, united arab emirates (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Clothes_from_some_of_the_unfortunate_victims_(14064649517).jpg
+- "7119Empty streets and establishment closures pandemic in Baliuag 57" by Judgefloro (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=88505342
+- "Arkády Pankrác COVID-19" by Martin2035 (CC BY 4.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=88158892
+- "A Delivery Driver Knocking on a Door to Deliver Packages.jpg" by Meanwell Packaging (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:A_Delivery_Driver_Knocking_on_a_Door_to_Deliver_Packages.jpg
+- "File:Qinhuai River Night.jpg" by SQFP (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=29212041
+- "Garment trainees (5765881236).jpg" by USAID U.S. Agency for International Development (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Garment_trainees_(5765881236).jpg
+- "Industrial culture museum sewing machine 2013-02 334.JPG" by Artyom Svetlov (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Industrial_culture_museum_sewing_machine_2013-02_334.JPG
+- "GD 廣東 Guangdong 廣州 Guangzhou night October 2024 R12S 03.jpg" by KWUGN Mingsa MaMau (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_night_October_2024_R12S_03.jpg
+- "INTERIOR OF THE "LODZIA" TEXTILE FACTORY IN THE HOLON SUBURUB OF AGROBANK. מפעל הטקסטיל "לודזיה" בפרוור אגרובנק של חולון.D27-093.jpg" by Zoltan Kluger (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:INTERIOR_OF_THE_%22LODZIA%22_TEXTILE_FACTORY_IN_THE_HOLON_SUBURUB_OF_AGROBANK._%D7%9E%D7%A4%D7%A2%D7%9C_%D7%94%D7%98%D7%A7%D7%A1%D7%98%D7%99%D7%9C_%22%D7%9C%D7%95%D7%93%D7%96%D7%99%D7%94%22_%D7%91%D7%A4%D7%A8%D7%95%D7%95%D7%A8_%D7%90%D7%92%D7%A8%D7%95%D7%91%D7%A0%D7%A7_%D7%A9%D7%9C_%D7%97%D7%95%D7%9C%D7%95%D7%9F.D27-093.jpg
+- "Fashion sketch by Marguerite Martyn of women attending the St. Louis Veiled Prophet Ball in 1911.jpg" by Marguerite Martyn (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Fashion_sketch_by_Marguerite_Martyn_of_women_attending_the_St._Louis_Veiled_Prophet_Ball_in_1911.jpg
+- "Hardeman County Courthouse (Quanah, Texas)" by Josh Berglund from Richardson, United States (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=5501550
+- "There Should be a Story Written about this Collection (2688367890).jpg" by cogdogblog (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:There_Should_be_a_Story_Written_about_this_Collection_(2688367890).jpg
+- "Interior of Catholic Church Genocide Memorial Site with Piled Clothes of Victims - Nyamata - Rwanda.jpg" by Adam Jones from Kelowna, BC, Canada (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Interior_of_Catholic_Church_Genocide_Memorial_Site_with_Piled_Clothes_of_Victims_-_Nyamata_-_Rwanda.jpg
+- "Baltimore CBP Repatriates Priceless Artifacts to Cyprus Government Officials (49553065977).jpg" by CBP Photography (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Baltimore_CBP_Repatriates_Priceless_Artifacts_to_Cyprus_Government_Officials_(49553065977).jpg
 - "2021-11-19 Damaged container ship, MV ZIM KINGSTON - IMO 9389693.jpg" by Gordon Leggett (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:2021-11-19_Damaged_container_ship,_MV_ZIM_KINGSTON_-_IMO_9389693.jpg
-- "Secretary Perdue visits APHIS Detector Dog Trainers and Trainees (20190404-OSEC-LSC-0241).jpg" by USDAgov (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Secretary_Perdue_visits_APHIS_Detector_Dog_Trainers_and_Trainees_(20190404-OSEC-LSC-0241).jpg
+- "MCIPAC’s Santa Claus- Postal distributes mail through the holidays (8806732).jpg" by U.S. Marine Corps photo by Cpl. Thomas Sheng (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:MCIPAC%E2%80%99s_Santa_Claus-_Postal_distributes_mail_through_the_holidays_(8806732).jpg
 - "MSC Air Cargo N709GT at DFW.jpg" by Carguychris (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:MSC_Air_Cargo_N709GT_at_DFW.jpg
-- "ChangeNOW 2022- Elizabeth Ricketts, The Or Foundation (52132123110)" by ChangeNOW from Paris, France (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=142124917
-- "Hôtel Ville Paris burnt Commune 1871.jpg" by Charles Marville (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Paris_burnt_Commune_1871.jpg
+- "Walmart Digital Price Tag 01" by Ktkvtsh (CC BY 4.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=192910655
+- "Eiffel Tower" by Matt Moloney (CC0), stocksnap: https://stocksnap.io/photo/eiffel-tower-XYSW9DP8QZ
 - "Soldes at BHV!.jpg" by erin (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Soldes_at_BHV!.jpg
-- "HK SKD TKO Tseung Kwan O PopCorn mall Pop Deli shop Pop Mart Toy Store n visitors queue April 2025 R12S 02.jpg" by LapGaNaiom Bimdio (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_Tseung_Kwan_O_PopCorn_mall_Pop_Deli_shop_Pop_Mart_Toy_Store_n_visitors_queue_April_2025_R12S_02.jpg
-- "Protest action with the paris agreement at the BUND office Berlin 02.jpg" by Leonhard Lenz (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Protest_action_with_the_paris_agreement_at_the_BUND_office_Berlin_02.jpg
-- "Bercy - Ministère de l'Economie et des Finances 4.JPG" by Dinkum (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bercy_-_Minist%C3%A8re_de_l%27Economie_et_des_Finances_4.JPG
-- "New York Stock Exchange Broad Street facade, 20231002 1720 1842.jpg" by Jakub Hałun (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg
+- "Line outside San Jose Diridon station for Caltrain Electric Train Tour, San Jose, California.jpg" by Caltrain (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Line_outside_San_Jose_Diridon_station_for_Caltrain_Electric_Train_Tour,_San_Jose,_California.jpg
+- "Paris manifestation anti faf mars 2025 LFI.jpg" by Guallendra (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paris_manifestation_anti_faf_mars_2025_LFI.jpg
+- "Paris - Ministère de l'Économie et des Finances (22923209770)" by Fred Romero from Paris, France (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=97178625
+- "New York Stock Exchange entrance" by Alan Kotok from Arlington, VA, USA (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=62162471
 - "Paternoster Square.jpg" by gren (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paternoster_Square.jpg
-- "International Commerce Centre on Victoria Harbour.jpg" by Wilfredor (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:International_Commerce_Centre_on_Victoria_Harbour.jpg
-- "Sign of the New York Stock Exchange, Broad Street.jpg" by Billie Grace Ward (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Sign_of_the_New_York_Stock_Exchange,_Broad_Street.jpg
-- "Crossroads circle Nizhny Tagil.jpg" by MSDN.WhiteKnight (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Crossroads_circle_Nizhny_Tagil.jpg
-- "HK SKD TKO TKL 調景嶺 Tiu Keng Leng 都會駅 Metro Town 商場 shopping mall shop 2nd hand smartphones July 2024 R12S 01.jpg" by Madiuwoc ShammHaou (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:HK_SKD_TKO_TKL_%E8%AA%BF%E6%99%AF%E5%B6%BA_Tiu_Keng_Leng_%E9%83%BD%E6%9C%83%E9%A7%85_Metro_Town_%E5%95%86%E5%A0%B4_shopping_mall_shop_2nd_hand_smartphones_July_2024_R12S_01.jpg
+- "On Victoria Harbour, HK" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/4026276/victoria-harbour-hk
+- "Electronic stock board in Yaesu, Tokyo 2007" by nappa (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=33488290
+- "File:Why they call it Crossroads, PA.jpg" by Smallbones (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=41469437
+- "Woman using smartphone while listening to music in a fitness setting during the day.jpg" by Shixart1985 (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Woman_using_smartphone_while_listening_to_music_in_a_fitness_setting_during_the_day.jpg
 - "Seamstresses at their stations in the Consolidated Garment Company sewing workshop.jpg" by Unknown authorUnknown author (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Seamstresses_at_their_stations_in_the_Consolidated_Garment_Company_sewing_workshop.jpg
-- "Denim-Sourced Cellulose Palmitate Hydrophobicity" by DavidUslar (CC BY 4.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=178973810
 - "Earth's City Lights by DMSP, 1994-1995 (large).jpg" by Data: Marc Imhoff/NASA GSFC, Christopher Elvidge/NOAA NGDC; Image: Craig Mayhew and Robert Simmon/NASA GSFC (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg
 - "Guangzhou at night - 2017.jpg" by Dairui Chen tallnut (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Guangzhou_at_night_-_2017.jpg
-- "The Prince's bow. (BM 1868,0808.5697 2).jpg" by After: Frederick George Byron
-
-Published by: William Holland (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:The_Prince%27s_bow._(BM_1868,0808.5697_2).jpg
+- "Clothes... (58987235).jpg" by Diego Torres Silvestre from Sao Paulo, Brazil (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Clothes..._(58987235).jpg
