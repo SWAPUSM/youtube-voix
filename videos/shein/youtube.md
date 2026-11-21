@@ -15,11 +15,11 @@ How did a wedding dress website from Nanjing beat the giants of fashion, with no
 Chapters:
 00:00 Intro
 00:42 The invisible founder
-02:05 The secret
-03:58 The customers
-05:46 The hidden cost
-07:04 The loophole
-08:37 The fall
+02:06 The secret
+04:03 The customers
+05:54 The hidden cost
+07:12 The loophole
+08:46 The fall
 
 Sources:
 - Shein IPO prospectus figures (revenue, profit, active customers): https://kr-asia.com/shein-launches-hong-kong-public-offering-with-its-efficiency-model-in-focus
@@ -36,7 +36,7 @@ Sources:
 
 Narration: AI voice (Kokoro).
 
-Photos and footage (CC BY, CC0, public domain) via Wikimedia Commons and Flickr, by: CreatorsCloud, erin, Fred Romero from Paris, France, Diliff, Mike Mozart from Funny YouTube, USA, ajay_suresh, Marguerite Martyn, Ubahnverleih, Kurt Kaiser, Wonderlane, the Dronalist, à vous de voir, Ingolfson, rijksmuseum, Shixart1985, Serpstat, energepic.com, David Shankbone, Walking China, Billie Grace Ward from New York, USA, JoslynLM, Tareq Salahuddin from Dhaka, Bangladesh, NeONBRAND neonbrand, Ente75, Nesnad, nationalgalleryofart, Greg Walters, FILMING CORK, Daniels & Lowry Company, cogdogblog, Zarateman, Zoltan Kluger, C40115, Nick Saltmarsh, domdomegg, Daniel Aufgang, USAID U.S. Agency for International Deve, rheins, Jakub Hałun, Rawpixel Ltd, Victor Sergeevich, Marie-Lan Nguyen, Anthony Quintano from Mount Laurel, Unit, shankar s. from Dubai, united arab emira, Jeff Pinilla, Riddell Productions, Meanwell Packaging, Eden, Janine and Jim, Wilfredor, KWUGN Mingsa MaMau, urbzoo, Artyom Svetlov, Wolfiewhite, Wikideas1, freestocks.org freestocks, CBP Photography, Anibal Trejo, small Jia, Ktkvtsh, Jean-Luc Perréard, Matt Moloney, Caltrain, Paule Bodilis, Dariusz Sankowski, Joe deSousa, Balon Greyjoy, Alan Kotok from Arlington, VA, USA, gren, nappa, Smallbones, Unknown authorUnknown author, Adam Jones from Kelowna, BC, Canada, Dairui Chen tallnut, Bert Brothers. Map: Natural Earth.
+Photos and footage (CC BY, CC0, public domain) via Wikimedia Commons and Flickr, by: CreatorsCloud, erin, Fred Romero from Paris, France, Diliff, Mike Mozart from Funny YouTube, USA, ajay_suresh, 22004349, Ubahnverleih, Kurt Kaiser, Wonderlane, the Dronalist, à vous de voir, Ingolfson, rijksmuseum, Shixart1985, Serpstat, energepic.com, David Shankbone, Walking China, Billie Grace Ward from New York, USA, JoslynLM, Tareq Salahuddin from Dhaka, Bangladesh, NeONBRAND neonbrand, Ente75, Nesnad, nationalgalleryofart, Greg Walters, FILMING CORK, Daniels & Lowry Company, cogdogblog, Zarateman, AlexKopeykin, Zoltan Kluger, C40115, Nick Saltmarsh, domdomegg, Daniel Aufgang, USAID U.S. Agency for International Deve, rheins, Jakub Hałun, Rawpixel Ltd, Victor Sergeevich, Marie-Lan Nguyen, Anthony Quintano from Mount Laurel, Unit, shankar s. from Dubai, united arab emira, Jeff Pinilla, SYG_Anime, Meanwell Packaging, Eden, Janine and Jim, Wilfredor, MuhammadAhmad10, KWUGN Mingsa MaMau, chayka1270, EqualStock, dianakuehn30010, Eaktas06, Wikideas1, livesmart, freestocks.org freestocks, CBP Photography, Anibal Trejo, small Jia, Ktkvtsh, Jean-Luc Perréard, Matt Moloney, Caltrain, Paule Bodilis, Dariusz Sankowski, Joe deSousa, gofurxp, tomalauphi, Balon Greyjoy, DesignScape, gren, TungArt7, nappa, Smallbones, Unknown authorUnknown author, Adam Jones from Kelowna, BC, Canada, Dairui Chen tallnut, Bert Brothers. Map: Natural Earth.
 
 Narration: AI voice (Kokoro). Music and sound effects: original.
 

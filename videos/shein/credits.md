@@ -10,7 +10,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Hong Kong Skyline Restitch - Dec 2007.jpg" by Diliff (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_Restitch_-_Dec_2007.jpg
 - "Zara Clothing Store, Los Angeles California (18820839399).jpg" by Mike Mozart from Funny YouTube, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zara_Clothing_Store,_Los_Angeles_California_(18820839399).jpg
 - "H & M - Store (51396227419)" by ajay_suresh (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=109173686
-- "Fashion sketch by Marguerite Martyn of women attending the St. Louis Veiled Prophet Ball in 1911.jpg" by Marguerite Martyn (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Fashion_sketch_by_Marguerite_Martyn_of_women_attending_the_St._Louis_Veiled_Prophet_Ball_in_1911.jpg
+- "sketch, pencil, fashion design, drawing, fashion, design, artist, art, paper" by 22004349 (Pixabay License), Pixabay: https://pixabay.com/videos/id-77021/
 - "Nähmaschine Slomo Seite.webm" by Ubahnverleih (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:N%C3%A4hmaschine_Slomo_Seite.webm
 - "Clothing store downtown Boston.jpg" by Kurt Kaiser (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Clothing_store_downtown_Boston.jpg
 - "Wedding dress princess seams" by Wonderlane (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=22767411
@@ -38,6 +38,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Women's Clothing Sale (1907) (ADVERT 452).jpeg" by Daniels & Lowry Company (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Women%27s_Clothing_Sale_(1907)_(ADVERT_452).jpeg
 - "There Should be a Story Written about this Collection (2688367890).jpg" by cogdogblog (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:There_Should_be_a_Story_Written_about_this_Collection_(2688367890).jpg
 - "Madrid - Zara (Preciados 18).jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Madrid_-_Zara_(Preciados_18).jpg
+- "fabric, sewing machine, seamstress, workshop, cutting table, tool, work, woman, " by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115790/
 - "THE SEWING WORKSHOP AT KIBBUTZ YAGUR. המתפרה בקיבוץ יגור.D19-033.jpg" by Zoltan Kluger (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:THE_SEWING_WORKSHOP_AT_KIBBUTZ_YAGUR._%D7%94%D7%9E%D7%AA%D7%A4%D7%A8%D7%94_%D7%91%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%99%D7%92%D7%95%D7%A8.D19-033.jpg
 - "Hunt and peck typing — Monkeytype benchmark.webm" by C40115 (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hunt_and_peck_typing_%E2%80%94_Monkeytype_benchmark.webm
 - "Distribution centre (J Sainsbury's).jpg" by Nick Saltmarsh (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Distribution_centre_(J_Sainsbury%27s).jpg
@@ -55,21 +56,26 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Macy's Shopping Bag Black Friday 2021 (51707946919)" by Anthony Quintano from Mount Laurel, United States (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=132693501
 - "Clothes from some of the unfortunate victims (14064649517).jpg" by shankar s. from Dubai, united arab emirates (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Clothes_from_some_of_the_unfortunate_victims_(14064649517).jpg
 - "Covid City- New York in Quarantine.webm" by Jeff Pinilla (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Covid_City-_New_York_in_Quarantine.webm
-- "Sounds of Silence- Cuba Street (Covid-19).webm" by Riddell Productions (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Sounds_of_Silence-_Cuba_Street_(Covid-19).webm
+- "woman, mask, healthcare, young, epidemic, virus, pandemic, face, health, protect" by SYG_Anime (Pixabay License), Pixabay: https://pixabay.com/videos/id-63241/
 - "Young woman using a smartphone in the gym.jpg" by Shixart1985 (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Young_woman_using_a_smartphone_in_the_gym.jpg
 - "A Delivery Driver Knocking on a Door to Deliver Packages.jpg" by Meanwell Packaging (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:A_Delivery_Driver_Knocking_on_a_Door_to_Deliver_Packages.jpg
 - "Woman using smartphone while listening to music in a fitness setting during the day.jpg" by Shixart1985 (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Woman_using_smartphone_while_listening_to_music_in_a_fitness_setting_during_the_day.jpg
 - "Times Square Billboards" by Eden, Janine and Jim (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=107666238
 - "Victoria Harbour skyscrapers.jpg" by Wilfredor (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Victoria_Harbour_skyscrapers.jpg
 - "Walking China, Nanjing City Walk, Exploring the Bustling City Centre of Nanjing， 南京 (4K HDR).webm" by Walking China (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Walking_China,_Nanjing_City_Walk,_Exploring_the_Bustling_City_Centre_of_Nanjing%EF%BC%8C_%E5%8D%97%E4%BA%AC_(4K_HDR).webm
+- "finance, money, currency, growth, investment, success, financial, banking, accou" by MuhammadAhmad10 (Pixabay License), Pixabay: https://pixabay.com/videos/id-349086/
 - "Walking China - Exploring the Luxury Shopping Mall in Changchun City - China City Walk at Night.webm" by Walking China (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Walking_China_-_Exploring_the_Luxury_Shopping_Mall_in_Changchun_City_-_China_City_Walk_at_Night.webm
 - "Sale sign shopping mall" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/6042681/photo-image-background-public-domain-banner
 - "GD 廣東 Guangdong 廣州 Guangzhou night October 2024 R12S 03.jpg" by KWUGN Mingsa MaMau (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_night_October_2024_R12S_03.jpg
-- "Karawal Nagar, Delhi 20160413 (26435407410).jpg" by urbzoo (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Karawal_Nagar,_Delhi_20160413_(26435407410).jpg
-- "Industrial culture museum sewing machine 2013-02 334.JPG" by Artyom Svetlov (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Industrial_culture_museum_sewing_machine_2013-02_334.JPG
-- "INTERIOR OF THE "LODZIA" TEXTILE FACTORY IN THE HOLON SUBURUB OF AGROBANK. מפעל הטקסטיל "לודזיה" בפרוור אגרובנק של חולון.D27-093.jpg" by Zoltan Kluger (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:INTERIOR_OF_THE_%22LODZIA%22_TEXTILE_FACTORY_IN_THE_HOLON_SUBURUB_OF_AGROBANK._%D7%9E%D7%A4%D7%A2%D7%9C_%D7%94%D7%98%D7%A7%D7%A1%D7%98%D7%99%D7%9C_%22%D7%9C%D7%95%D7%93%D7%96%D7%99%D7%94%22_%D7%91%D7%A4%D7%A8%D7%95%D7%95%D7%A8_%D7%90%D7%92%D7%A8%D7%95%D7%91%D7%A0%D7%A7_%D7%A9%D7%9C_%D7%97%D7%95%D7%9C%D7%95%D7%9F.D27-093.jpg
-- "Direct view of the front of Palace of Justice, Putrajaya.jpg" by Wolfiewhite (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Direct_view_of_the_front_of_Palace_of_Justice,_Putrajaya.jpg
+- "fabric, sewing machine, seamstress, workshop, cutting table, tool, work, woman, " by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115791/
+- "sewing machine, seamstress, dressmaker, female hands, thread, needle, fabric, cl" by chayka1270 (Pixabay License), Pixabay: https://pixabay.com/videos/id-9398/
+- "textile, worker, factory worker" by EqualStock (Pixabay License), Pixabay: https://pixabay.com/videos/id-271463/
+- "textile, worker, factory worker" by EqualStock (Pixabay License), Pixabay: https://pixabay.com/videos/id-271466/
+- "fabric, sewing machine, seamstress, workshop, cutting table, tool, work, woman, " by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115792/
+- "fashion show, models, clothing, fashion, design, catwalk, designer clothes, vogu" by dianakuehn30010 (Pixabay License), Pixabay: https://pixabay.com/videos/id-25245/
+- "judgment, justice, judge, courthouse, tribunal" by Eaktas06 (Pixabay License), Pixabay: https://pixabay.com/videos/id-162047/
 - "Articulated hauler dump truck.webm" by Wikideas1 (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Articulated_hauler_dump_truck.webm
+- "clothes, clothing, house, fashion, pants, shopping, clothing store" by livesmart (Pixabay License), Pixabay: https://pixabay.com/videos/id-163117/
 - "Woman shopping car (Unsplash).jpg" by freestocks.org freestocks (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Woman_shopping_car_(Unsplash).jpg
 - "Baltimore CBP Repatriates Priceless Artifacts to Cyprus Government Officials (49553065977).jpg" by CBP Photography (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Baltimore_CBP_Repatriates_Priceless_Artifacts_to_Cyprus_Government_Officials_(49553065977).jpg
 - "Miniaturized Port.webm" by Anibal Trejo (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Miniaturized_Port.webm
@@ -83,10 +89,12 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Manifestation contre le projet de "réforme" des retraites. Paris. 20 février 2020 (49561751328).jpg" by Paule Bodilis (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Manifestation_contre_le_projet_de_%22r%C3%A9forme%22_des_retraites._Paris._20_f%C3%A9vrier_2020_(49561751328).jpg
 - "Two iPhones (1091302).jpg" by Dariusz Sankowski (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Two_iPhones_(1091302).jpg
 - "Ceiling of the Galeries Lafayette department store. (35289896614).jpg" by Joe deSousa (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ceiling_of_the_Galeries_Lafayette_department_store._(35289896614).jpg
+- "stock market, finance, trading, investment, economy, business, money, financial " by gofurxp (Pixabay License), Pixabay: https://pixabay.com/videos/id-308077/
+- "web webinar, application job, business ethnicity, businesswoman chat, college tu" by tomalauphi (Pixabay License), Pixabay: https://pixabay.com/videos/id-35070/
 - "New York Stock Exchange Flag.jpg" by Balon Greyjoy (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Flag.jpg
-- "New York Stock Exchange entrance" by Alan Kotok from Arlington, VA, USA (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=62162471
+- "city, architecture, buildings, skyscraper, urban, skyline, cityscape, new, busin" by DesignScape (Pixabay License), Pixabay: https://pixabay.com/videos/id-42489/
 - "Paternoster Square.jpg" by gren (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paternoster_Square.jpg
-- "On Victoria Harbour, HK" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/4026276/victoria-harbour-hk
+- "buildings, hong kong, china, city, landmark, urban, skyline, business, drone, ni" by TungArt7 (Pixabay License), Pixabay: https://pixabay.com/videos/id-267743/
 - "Electronic stock board in Yaesu, Tokyo 2007" by nappa (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=33488290
 - "File:Why they call it Crossroads, PA.jpg" by Smallbones (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=41469437
 - "Walking China, Guangzhou Metro Station, GuangZhou Underground Station Shopping Mall at Rush Hour.webm" by Walking China (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Walking_China,_Guangzhou_Metro_Station,_GuangZhou_Underground_Station_Shopping_Mall_at_Rush_Hour.webm
