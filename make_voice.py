@@ -65,11 +65,36 @@ def scripts_to_do(forced: str | None) -> list[Path]:
     ]
 
 
-def run_pipeline(pipeline: KPipeline, text: str, offset: float):
+def read_script(script: Path):
+    """Lit le script. Lignes optionnelles en tete : '#voice: af_heart' et '#speed: 1.05'."""
+    voice, speed, body = VOICE, SPEED, []
+    for line in script.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^#\s*(voice|speed)\s*:\s*(\S+)", line.strip())
+        if m and not body:
+            if m.group(1) == "voice":
+                voice = m.group(2)
+            else:
+                speed = float(m.group(2))
+            continue
+        body.append(line)
+    return "\n".join(body).strip(), voice, speed
+
+
+_PIPELINES = {}
+
+
+def get_pipeline(voice: str) -> KPipeline:
+    lang = "b" if voice.startswith(("bf_", "bm_")) else "a"   # b = anglais britannique
+    if lang not in _PIPELINES:
+        _PIPELINES[lang] = KPipeline(lang_code=lang)
+    return _PIPELINES[lang]
+
+
+def run_pipeline(pipeline: KPipeline, text: str, offset: float, voice: str = None, speed: float = None):
     """Lit un texte et renvoie (morceaux audio, mots avec leurs temps)."""
     chunks, words = [], []
     t = offset
-    for result in pipeline(text, voice=VOICE, speed=SPEED):
+    for result in pipeline(text, voice=voice or VOICE, speed=speed or SPEED):
         audio = np.asarray(getattr(result, "audio", None) if hasattr(result, "audio") else result[2],
                            dtype=np.float32).reshape(-1)
         length = len(audio) / SAMPLE_RATE
@@ -97,8 +122,10 @@ def run_pipeline(pipeline: KPipeline, text: str, offset: float):
     return chunks, words, t
 
 
-def make_audio(pipeline: KPipeline, script: Path) -> Path:
-    text = script.read_text(encoding="utf-8").strip()
+def make_audio(pipeline, script: Path) -> Path:
+    text, voice, speed = read_script(script)
+    pipeline = get_pipeline(voice)
+    print(f"  voix {voice}, vitesse {speed}")
     paragraphs = [p.strip() for p in text.split("\n\n") if p.strip()]
     pause = np.zeros(int(SAMPLE_RATE * PAUSE_SECONDS), dtype=np.float32)
 
@@ -110,10 +137,10 @@ def make_audio(pipeline: KPipeline, script: Path) -> Path:
         start = t
         # Kokoro decoupe lui-meme les paragraphes trop longs.
         try:
-            chunks, ws, t = run_pipeline(pipeline, apply_pronunciations(plain), t)
+            chunks, ws, t = run_pipeline(pipeline, apply_pronunciations(plain), t, voice, speed)
         except Exception as err:  # prononciation refusee : on relit le texte tel quel
             print(f"    prononciation ignoree ({err})")
-            chunks, ws, t = run_pipeline(pipeline, plain, start)
+            chunks, ws, t = run_pipeline(pipeline, plain, start, voice, speed)
         pieces.extend(chunks)
         words.extend(ws)
         pieces.append(pause)
@@ -145,7 +172,7 @@ def main() -> None:
         print("Rien a faire : tous les scripts ont deja leur audio.")
         return
     AUDIO.mkdir(exist_ok=True)
-    pipeline = KPipeline(lang_code="a")  # "a" = anglais americain
+    pipeline = None
     for script in todo:
         print(f"Voix pour {script.name} (voix {VOICE})")
         make_audio(pipeline, script)
