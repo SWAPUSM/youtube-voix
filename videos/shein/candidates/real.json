@@ -1,0 +1,918 @@
+{
+ "bhv": [
+  {
+   "id": "commons:File:Soldes at BHV!.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Soldes_at_BHV%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Soldes at BHV!.jpg",
+   "author": "erin",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Soldes_at_BHV!.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Paris 75014 Rue de Rivoli BHV street vendor.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Paris_75014_Rue_de_Rivoli_BHV_street_vendor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Paris 75014 Rue de Rivoli BHV street vendor.jpg",
+   "author": "Alexander Baranov from Montpellier, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_75014_Rue_de_Rivoli_BHV_street_vendor.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Bazar de l'Hôtel de Ville de Paris, XIXe siècle, NJ10869(1).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Bazar_de_l%27H%C3%B4tel_de_Ville_de_Paris%2C_XIXe_si%C3%A8cle%2C_NJ10869%281%29.jpg/3840px-Bazar_de_l%27H%C3%B4tel_de_Ville_de_Paris%2C_XIXe_si%C3%A8cle%2C_NJ10869%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Bazar de l'Hôtel de Ville de Paris, XIXe siècle, NJ10869(1).jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bazar_de_l%27H%C3%B4tel_de_Ville_de_Paris,_XIXe_si%C3%A8cle,_NJ10869(1).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Bazar de l'Hôtel de Ville de Paris, XIXe siècle, NJ10869(2).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bazar_de_l%27H%C3%B4tel_de_Ville_de_Paris%2C_XIXe_si%C3%A8cle%2C_NJ10869%282%29.jpg/3840px-Bazar_de_l%27H%C3%B4tel_de_Ville_de_Paris%2C_XIXe_si%C3%A8cle%2C_NJ10869%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Bazar de l'Hôtel de Ville de Paris, XIXe siècle, NJ10869(2).jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bazar_de_l%27H%C3%B4tel_de_Ville_de_Paris,_XIXe_si%C3%A8cle,_NJ10869(2).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:BH (jeton du Bazar de l'Hôtel de Ville), XIXe siècle, NJ10904(1).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/BH_%28jeton_du_Bazar_de_l%27H%C3%B4tel_de_Ville%29%2C_XIXe_si%C3%A8cle%2C_NJ10904%281%29.jpg/3840px-BH_%28jeton_du_Bazar_de_l%27H%C3%B4tel_de_Ville%29%2C_XIXe_si%C3%A8cle%2C_NJ10904%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "BH (jeton du Bazar de l'Hôtel de Ville), XIXe siècle, NJ10904(1).jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:BH_(jeton_du_Bazar_de_l%27H%C3%B4tel_de_Ville),_XIXe_si%C3%A8cle,_NJ10904(1).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:BH (jeton du Bazar de l'Hôtel de Ville), XIXe siècle, NJ10904(2).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/BH_%28jeton_du_Bazar_de_l%27H%C3%B4tel_de_Ville%29%2C_XIXe_si%C3%A8cle%2C_NJ10904%282%29.jpg/3840px-BH_%28jeton_du_Bazar_de_l%27H%C3%B4tel_de_Ville%29%2C_XIXe_si%C3%A8cle%2C_NJ10904%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "BH (jeton du Bazar de l'Hôtel de Ville), XIXe siècle, NJ10904(2).jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:BH_(jeton_du_Bazar_de_l%27H%C3%B4tel_de_Ville),_XIXe_si%C3%A8cle,_NJ10904(2).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Bon pour un déjeuner, Bazar de l'Hôtel de Ville, Paris, début du XXe siècle, NM3740(2).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bon_pour_un_d%C3%A9jeuner%2C_Bazar_de_l%27H%C3%B4tel_de_Ville%2C_Paris%2C_d%C3%A9but_du_XXe_si%C3%A8cle%2C_NM3740%282%29.jpg/3840px-Bon_pour_un_d%C3%A9jeuner%2C_Bazar_de_l%27H%C3%B4tel_de_Ville%2C_Paris%2C_d%C3%A9but_du_XXe_si%C3%A8cle%2C_NM3740%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Bon pour un déjeuner, Bazar de l'Hôtel de Ville, Paris, début du XXe siècle, NM3740(2).jpg",
+   "author": "Unknown",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bon_pour_un_d%C3%A9jeuner,_Bazar_de_l%27H%C3%B4tel_de_Ville,_Paris,_d%C3%A9but_du_XXe_si%C3%A8cle,_NM3740(2).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Bon pour un déjeuner, Bazar de l'Hôtel de Ville, Paris, début du XXe siècle, NM3740(1).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bon_pour_un_d%C3%A9jeuner%2C_Bazar_de_l%27H%C3%B4tel_de_Ville%2C_Paris%2C_d%C3%A9but_du_XXe_si%C3%A8cle%2C_NM3740%281%29.jpg/3840px-Bon_pour_un_d%C3%A9jeuner%2C_Bazar_de_l%27H%C3%B4tel_de_Ville%2C_Paris%2C_d%C3%A9but_du_XXe_si%C3%A8cle%2C_NM3740%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Bon pour un déjeuner, Bazar de l'Hôtel de Ville, Paris, début du XXe siècle, NM3740(1).jpg",
+   "author": "Unknown",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bon_pour_un_d%C3%A9jeuner,_Bazar_de_l%27H%C3%B4tel_de_Ville,_Paris,_d%C3%A9but_du_XXe_si%C3%A8cle,_NM3740(1).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "shein_store": [
+  {
+   "id": "commons:File:Salon Shein w Galerii Młociny w Warszawie.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Salon_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg/3840px-Salon_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Salon Shein w Galerii Młociny w Warszawie.jpg",
+   "author": "DMCGN",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Salon_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Kolejka do salonu Shein w Galerii Młociny w Warszawie.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Kolejka_do_salonu_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg/3840px-Kolejka_do_salonu_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Kolejka do salonu Shein w Galerii Młociny w Warszawie.jpg",
+   "author": "DMCGN",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kolejka_do_salonu_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Smolensk by Verzilov Store Publication - 021. Mokhovaya tower.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Smolensk_by_Verzilov_Store_Publication_-_021._Mokhovaya_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Smolensk by Verzilov Store Publication - 021. Mokhovaya tower.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Smolensk_by_Verzilov_Store_Publication_-_021._Mokhovaya_tower.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Smolensk by Verzilov Store Publication - 073. Lopatinskiy garden.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Smolensk_by_Verzilov_Store_Publication_-_073._Lopatinskiy_garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Smolensk by Verzilov Store Publication - 073. Lopatinskiy garden.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Smolensk_by_Verzilov_Store_Publication_-_073._Lopatinskiy_garden.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Smolensk by Verzilov Store Publication - 052. Evstafevskaya Tower.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Smolensk_by_Verzilov_Store_Publication_-_052._Evstafevskaya_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Smolensk by Verzilov Store Publication - 052. Evstafevskaya Tower.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Smolensk_by_Verzilov_Store_Publication_-_052._Evstafevskaya_Tower.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Smolensk by Verzilov Store Publication - 051. Makhovaya tower.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Smolensk_by_Verzilov_Store_Publication_-_051._Makhovaya_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Smolensk by Verzilov Store Publication - 051. Makhovaya tower.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Smolensk_by_Verzilov_Store_Publication_-_051._Makhovaya_tower.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Greeting from Smolensk by Dresden Stationery Store - Mokhovaya tower.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Greeting_from_Smolensk_by_Dresden_Stationery_Store_-_Mokhovaya_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Greeting from Smolensk by Dresden Stationery Store - Mokhovaya tower.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Greeting_from_Smolensk_by_Dresden_Stationery_Store_-_Mokhovaya_tower.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Smolensk by Verzilov Store Publication - 055. Zaaltarnaya, Avraamievskaya and Eagle Tower.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Smolensk_by_Verzilov_Store_Publication_-_055._Zaaltarnaya%2C_Avraamievskaya_and_Eagle_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Smolensk by Verzilov Store Publication - 055. Zaaltarnaya, Avraamievskaya and Eagle Tower.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Smolensk_by_Verzilov_Store_Publication_-_055._Zaaltarnaya,_Avraamievskaya_and_Eagle_Tower.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "shein_logo": [
+  {
+   "id": "commons:File:Salon Shein w Galerii Młociny w Warszawie.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Salon_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg/3840px-Salon_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Salon Shein w Galerii Młociny w Warszawie.jpg",
+   "author": "DMCGN",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Salon_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Kolejka do salonu Shein w Galerii Młociny w Warszawie.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Kolejka_do_salonu_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg/3840px-Kolejka_do_salonu_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Kolejka do salonu Shein w Galerii Młociny w Warszawie.jpg",
+   "author": "DMCGN",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kolejka_do_salonu_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Shein seminar 1360.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Shein_seminar_1360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Shein seminar 1360.jpg",
+   "author": "יעקב",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shein_seminar_1360.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Shein seminar 1368.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Shein_seminar_1368.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Shein seminar 1368.jpg",
+   "author": "יעקב",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shein_seminar_1368.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Shein seminar 1376.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Shein_seminar_1376.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Shein seminar 1376.jpg",
+   "author": "יעקב",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shein_seminar_1376.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Shein seminar 1359.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Shein_seminar_1359.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Shein seminar 1359.jpg",
+   "author": "יעקב",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shein_seminar_1359.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Shein seminar 1369.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Shein_seminar_1369.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Shein seminar 1369.jpg",
+   "author": "יעקב",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shein_seminar_1369.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Shein seminar 1361.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Shein_seminar_1361.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Shein seminar 1361.jpg",
+   "author": "יעקב",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shein_seminar_1361.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "hkex": [
+  {
+   "id": "commons:File:Hong Kong, Part 1 - HongKong8666.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hong_Kong%2C_Part_1_-_HongKong8666.jpg/3840px-Hong_Kong%2C_Part_1_-_HongKong8666.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Hong Kong, Part 1 - HongKong8666.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong,_Part_1_-_HongKong8666.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Hong Kong, Part 1 - HongKong8675.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Hong_Kong%2C_Part_1_-_HongKong8675.jpg/3840px-Hong_Kong%2C_Part_1_-_HongKong8675.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Hong Kong, Part 1 - HongKong8675.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong,_Part_1_-_HongKong8675.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Hong Kong, Part 1 - HongKong8660.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Hong_Kong%2C_Part_1_-_HongKong8660.jpg/3840px-Hong_Kong%2C_Part_1_-_HongKong8660.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Hong Kong, Part 1 - HongKong8660.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong,_Part_1_-_HongKong8660.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Hong Kong, Part 1 - HongKong8673.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hong_Kong%2C_Part_1_-_HongKong8673.jpg/3840px-Hong_Kong%2C_Part_1_-_HongKong8673.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Hong Kong, Part 1 - HongKong8673.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong,_Part_1_-_HongKong8673.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Hong Kong, Part 1 - HongKong8664.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hong_Kong%2C_Part_1_-_HongKong8664.jpg/3840px-Hong_Kong%2C_Part_1_-_HongKong8664.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Hong Kong, Part 1 - HongKong8664.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong,_Part_1_-_HongKong8664.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Hong Kong, Part 4 - HongKong8623.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Hong_Kong%2C_Part_4_-_HongKong8623.jpg/3840px-Hong_Kong%2C_Part_4_-_HongKong8623.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Hong Kong, Part 4 - HongKong8623.jpg",
+   "author": "lumoplank",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong,_Part_4_-_HongKong8623.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:HKEX Hall.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/HKEX_Hall.JPG/3840px-HKEX_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "HKEX Hall.JPG",
+   "author": "Hk1992",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:HKEX_Hall.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "openverse:16b9d86d-5cac-47f2-874f-d253ab4af4f2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Chinese_Bank_of_China.jpg",
+   "title": "Chinese Bank of China",
+   "author": "epSos.de",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=27942396",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/16b9d86d-5cac-47f2-874f-d253ab4af4f2/thumb/"
+  }
+ ],
+ "guangzhou_garment": [
+  {
+   "id": "openverse:325a2485-77e7-4bfe-aa35-5248e382ef17",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Warring_States_Bronze_Ding_%2810075485643%29.jpg",
+   "title": "Warring States Bronze Ding (10075485643)",
+   "author": "Gary Todd from Xinzheng, China",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=108933429",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/325a2485-77e7-4bfe-aa35-5248e382ef17/thumb/"
+  },
+  {
+   "id": "openverse:eca8776a-1aa7-472e-bbb2-9141e581d8f2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Chimelong_Safari_Park_9079-Chimelong_%2848754978572%29.jpg",
+   "title": "Chimelong Safari Park 9079-Chimelong (48754978572)",
+   "author": "xiquinhosilva",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=138609233",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/eca8776a-1aa7-472e-bbb2-9141e581d8f2/thumb/"
+  },
+  {
+   "id": "openverse:1db8d792-493c-4c21-82c7-5e8c2f507254",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Chimelong_Safari_Park_9065-Chimelong_%2848754784641%29.jpg",
+   "title": "Chimelong Safari Park 9065-Chimelong (48754784641)",
+   "author": "xiquinhosilva",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=138609242",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/1db8d792-493c-4c21-82c7-5e8c2f507254/thumb/"
+  },
+  {
+   "id": "openverse:4ba15ebf-72cf-45da-92ea-db5742db50bd",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Chimelong_Safari_Park_9661-Chimelong_%2848754984557%29.jpg",
+   "title": "Chimelong Safari Park 9661-Chimelong (48754984557)",
+   "author": "xiquinhosilva",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=138609269",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/4ba15ebf-72cf-45da-92ea-db5742db50bd/thumb/"
+  },
+  {
+   "id": "openverse:eb2106f4-975e-4f80-b40f-5f0a1fa93bac",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Qin_Lacquer_Box_with_Panyu_Name_%289967333724%29.jpg",
+   "title": "Qin Lacquer Box with Panyu Name (9967333724)",
+   "author": "Gary Todd from Xinzheng, China",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=108933446",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/eb2106f4-975e-4f80-b40f-5f0a1fa93bac/thumb/"
+  },
+  {
+   "id": "openverse:f5013083-732f-4c99-8745-3986addb483f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Chimelong_Safari_Park_9066-Chimelong_%2848754980042%29.jpg",
+   "title": "Chimelong Safari Park 9066-Chimelong (48754980042)",
+   "author": "xiquinhosilva",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=138609236",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/f5013083-732f-4c99-8745-3986addb483f/thumb/"
+  },
+  {
+   "id": "openverse:fa522cb6-0d56-437d-95e0-a3ee901a1ed4",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Chimelong_Safari_Park_9154-Chimelong_%2848754981342%29.jpg",
+   "title": "Chimelong Safari Park 9154-Chimelong (48754981342)",
+   "author": "xiquinhosilva",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=138609253",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/fa522cb6-0d56-437d-95e0-a3ee901a1ed4/thumb/"
+  },
+  {
+   "id": "openverse:fddefb80-9dd4-41fb-a6e2-f1840065b1cf",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Chimelong_Safari_Park_9280-Chimelong_%2848754982392%29.jpg",
+   "title": "Chimelong Safari Park 9280-Chimelong (48754982392)",
+   "author": "xiquinhosilva",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=138609257",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/fddefb80-9dd4-41fb-a6e2-f1840065b1cf/thumb/"
+  }
+ ],
+ "nanjing": [
+  {
+   "id": "commons:File:Skyline in Nanjing (20250325).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Skyline_in_Nanjing_%2820250325%29.jpg/3840px-Skyline_in_Nanjing_%2820250325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Skyline in Nanjing (20250325).jpg",
+   "author": "Fumikas Sagisavas",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_in_Nanjing_(20250325).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Nanjing skyline from Jiming Temple.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Nanjing_skyline_from_Jiming_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Nanjing skyline from Jiming Temple.jpg",
+   "author": "Radosław Botev",
+   "license": "CC BY 3.0 pl",
+   "page": "https://commons.wikimedia.org/wiki/File:Nanjing_skyline_from_Jiming_Temple.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Nanjing skyline from Jiming Temple (2).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Nanjing_skyline_from_Jiming_Temple_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Nanjing skyline from Jiming Temple (2).jpg",
+   "author": "Radosław Botev",
+   "license": "CC BY 3.0 pl",
+   "page": "https://commons.wikimedia.org/wiki/File:Nanjing_skyline_from_Jiming_Temple_(2).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Nanjing Skyline 2010.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Nanjing_Skyline_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Nanjing Skyline 2010.jpg",
+   "author": "HanjoH",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nanjing_Skyline_2010.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Gfp-china-nanjing-skyline.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Gfp-china-nanjing-skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Gfp-china-nanjing-skyline.jpg",
+   "author": "Yinan Chen",
+   "license": "Public Domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Gfp-china-nanjing-skyline.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Gfp-china-nanjing-green-park-in-nanjing.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Gfp-china-nanjing-green-park-in-nanjing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Gfp-china-nanjing-green-park-in-nanjing.jpg",
+   "author": "Yinan Chen",
+   "license": "Public Domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Gfp-china-nanjing-green-park-in-nanjing.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Gfp-china-nanjing-straw-hut.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Gfp-china-nanjing-straw-hut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Gfp-china-nanjing-straw-hut.jpg",
+   "author": "Yinan Chen",
+   "license": "Public Domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Gfp-china-nanjing-straw-hut.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Gfp-china-nanjing-trees-blooming-in-nanjing.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Gfp-china-nanjing-trees-blooming-in-nanjing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Gfp-china-nanjing-trees-blooming-in-nanjing.jpg",
+   "author": "Yinan Chen",
+   "license": "Public Domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Gfp-china-nanjing-trees-blooming-in-nanjing.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "bercy": [
+  {
+   "id": "commons:File:Bercy - Ministère de l'Economie et des Finances 4.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bercy_-_Minist%C3%A8re_de_l%27Economie_et_des_Finances_4.JPG/3840px-Bercy_-_Minist%C3%A8re_de_l%27Economie_et_des_Finances_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Bercy - Ministère de l'Economie et des Finances 4.JPG",
+   "author": "Dinkum",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bercy_-_Minist%C3%A8re_de_l%27Economie_et_des_Finances_4.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Paris - Ministère de l'Économie et des Finances & Pont de Bercy (23219016895).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%26_Pont_de_Bercy_%2823219016895%29.jpg/3840px-Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%26_Pont_de_Bercy_%2823219016895%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Paris - Ministère de l'Économie et des Finances & Pont de Bercy (23219016895).jpg",
+   "author": "Fred Romero from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%26_Pont_de_Bercy_(23219016895).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Paris - Ministère de l'Économie et des Finances (27734592992).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%2827734592992%29.jpg/3840px-Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%2827734592992%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Paris - Ministère de l'Économie et des Finances (27734592992).jpg",
+   "author": "Fred Romero from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_(27734592992).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Paris - Ministère de l'Économie et des Finances (27734590522).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%2827734590522%29.jpg/3840px-Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%2827734590522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Paris - Ministère de l'Économie et des Finances (27734590522).jpg",
+   "author": "Fred Romero from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_(27734590522).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Paris - Ministère de l'Économie et des Finances (23192896446).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%2823192896446%29.jpg/3840px-Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%2823192896446%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Paris - Ministère de l'Économie et des Finances (23192896446).jpg",
+   "author": "Fred Romero from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_(23192896446).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Paris - Ministère de l'Économie et des Finances (22923209770).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%2822923209770%29.jpg/3840px-Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%2822923209770%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Paris - Ministère de l'Économie et des Finances (22923209770).jpg",
+   "author": "Fred Romero from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_(22923209770).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Paris - Ministère de l'Économie et des Finances (22824880527).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%2822824880527%29.jpg/3840px-Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_%2822824880527%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Paris - Ministère de l'Économie et des Finances (22824880527).jpg",
+   "author": "Fred Romero from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_(22824880527).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Pont de Bercy, Paris 23 December 2021.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Pont_de_Bercy%2C_Paris_23_December_2021.jpg/3840px-Pont_de_Bercy%2C_Paris_23_December_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Pont de Bercy, Paris 23 December 2021.jpg",
+   "author": "Pierre Blaché from Paris, France",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pont_de_Bercy,_Paris_23_December_2021.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "parcels_airport": [
+  {
+   "id": "commons:File:Air China Cargo 747-400F Arriving LAX.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Air_China_Cargo_747-400F_Arriving_LAX.jpg/3840px-Air_China_Cargo_747-400F_Arriving_LAX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Air China Cargo 747-400F Arriving LAX.jpg",
+   "author": "Glenn Beltz",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Air_China_Cargo_747-400F_Arriving_LAX.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:B-2095 landing at Schiphol (AMS - EHAM), The Netherlands, pic4.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/B-2095_landing_at_Schiphol_%28AMS_-_EHAM%29%2C_The_Netherlands%2C_pic4.JPG/3840px-B-2095_landing_at_Schiphol_%28AMS_-_EHAM%29%2C_The_Netherlands%2C_pic4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "B-2095 landing at Schiphol (AMS - EHAM), The Netherlands, pic4.JPG",
+   "author": "Alf van Beem",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:B-2095_landing_at_Schiphol_(AMS_-_EHAM),_The_Netherlands,_pic4.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Air China Cargo (17432042278).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Air_China_Cargo_%2817432042278%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Air China Cargo (17432042278).jpg",
+   "author": "Chris Taylor",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Air_China_Cargo_(17432042278).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "openverse:52709796-df06-44c2-9d7f-0011c79a1db8",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/B-2456_Boeing_B747-4J6%28BCF%29_Air_China_Cargo%2CCN_24346%2C_taxiing_21July2013_pic-011.JPG",
+   "title": "B-2456 Boeing B747-4J6(BCF) Air China Cargo,CN 24346, taxiing 21July2013 pic-011",
+   "author": "Alf van Beem",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=27871741",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/52709796-df06-44c2-9d7f-0011c79a1db8/thumb/"
+  },
+  {
+   "id": "openverse:35c1001c-7545-4515-885a-38c43ad3bb65",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/B-2460_Air_China_Cargo_Boeing_747-4J6%28BCF%29_-_cn_24348_taxiing_14july2013_pic-011.JPG",
+   "title": "File:B-2460 Air China Cargo Boeing 747-4J6(BCF) - cn 24348 taxiing 14july2013 pic-011.JPG",
+   "author": "Alf van Beem",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=27533717",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/35c1001c-7545-4515-885a-38c43ad3bb65/thumb/"
+  },
+  {
+   "id": "openverse:908e1bae-c3f7-40da-b245-3079bcb64b6b",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Air_China_Cargo_Boeing_747-412F-SCD_B-2409_%2825330348374%29.jpg",
+   "title": "Air China Cargo Boeing 747-412F-SCD B-2409 (25330348374)",
+   "author": "Kambui",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=58133051",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/908e1bae-c3f7-40da-b245-3079bcb64b6b/thumb/"
+  },
+  {
+   "id": "openverse:e62468e6-c5f1-469e-9529-2227b79eb1b9",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/B-2456_Boeing_B747-4J6%28BCF%29_Air_China_Cargo%2CCN_24346%2C_taxiing_21July2013_pic-012.JPG",
+   "title": "B-2456 Boeing B747-4J6(BCF) Air China Cargo,CN 24346, taxiing 21July2013 pic-012",
+   "author": "Alf van Beem",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=27871743",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/e62468e6-c5f1-469e-9529-2227b79eb1b9/thumb/"
+  },
+  {
+   "id": "openverse:aa08992f-2295-4ebf-894c-d393f6c5679a",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Beechcraft_AT-11%2C_Cuban_Air_Force_%2851674908619%29.jpg",
+   "title": "Beechcraft AT-11, Cuban Air Force (51674908619)",
+   "author": "Eric Friedebach",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=113301634",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/aa08992f-2295-4ebf-894c-d393f6c5679a/thumb/"
+  }
+ ],
+ "nyse": [
+  {
+   "id": "commons:File:Sign of the New York Stock Exchange, Broad Street.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Sign_of_the_New_York_Stock_Exchange%2C_Broad_Street.jpg/3840px-Sign_of_the_New_York_Stock_Exchange%2C_Broad_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Sign of the New York Stock Exchange, Broad Street.jpg",
+   "author": "Billie Grace Ward",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sign_of_the_New_York_Stock_Exchange,_Broad_Street.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:New York Stock Exchange Broad Street facade, 20231002 1720 1842.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg/3840px-New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "New York Stock Exchange Broad Street facade, 20231002 1720 1842.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:New York Stock Exchange January 2025.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/New_York_Stock_Exchange_January_2025.jpg/3840px-New_York_Stock_Exchange_January_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "New York Stock Exchange January 2025.jpg",
+   "author": "Kidfly182",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_January_2025.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Wide-Angle New York Stock Exchange (51680640260).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Wide-Angle_New_York_Stock_Exchange_%2851680640260%29.jpg/3840px-Wide-Angle_New_York_Stock_Exchange_%2851680640260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Wide-Angle New York Stock Exchange (51680640260).jpg",
+   "author": "Billie Grace Ward from New York, USA",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wide-Angle_New_York_Stock_Exchange_(51680640260).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "openverse:4c9917d8-0869-4340-bb5d-5b8b47d8c366",
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg3Njc0NjctaW1hZ2Uta3d5b2swNXQuanBn.jpg",
+   "title": "Untitled",
+   "author": "Unknown",
+   "license": "CC0",
+   "page": "https://www.rawpixel.com/image/5945121/free-public-domain-cc0-photo",
+   "source": "rawpixel",
+   "thumb": "https://api.openverse.org/v1/images/4c9917d8-0869-4340-bb5d-5b8b47d8c366/thumb/"
+  },
+  {
+   "id": "openverse:d4573053-1474-4212-a4d0-e8c2dd525671",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg",
+   "title": "New York Stock Exchange Broad Street facade, 20231002 1720 1842",
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=140234531",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/d4573053-1474-4212-a4d0-e8c2dd525671/thumb/"
+  },
+  {
+   "id": "openverse:b8dfe9bd-c7c9-464c-920e-801d28735102",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/NYSE_Wall_St_2002.jpg",
+   "title": "NYSE Wall St 2002",
+   "author": "Meutia Chaerani / Indradi Soemardjan http://www.indrani.net",
+   "license": "CC BY 2.5",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=2206055",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/b8dfe9bd-c7c9-464c-920e-801d28735102/thumb/"
+  },
+  {
+   "id": "openverse:5996b5c6-8a57-4241-ab52-b2573ecd6d2b",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/NYSE%2C_Wall_Street_%282111771856%29.jpg",
+   "title": "NYSE, Wall Street (2111771856)",
+   "author": "Phil Whitehouse from London, United Kingdom",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=59276553",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/5996b5c6-8a57-4241-ab52-b2573ecd6d2b/thumb/"
+  }
+ ],
+ "lse": [
+  {
+   "id": "commons:File:Paternoster Square.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Paternoster_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Paternoster Square.jpg",
+   "author": "gren",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Paternoster_Square.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:David Schwimmer, CEO, London Stock Exchange, speaking at the UK-Africa Investment Summit, London, 20 January 2020 (49414224333).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/David_Schwimmer%2C_CEO%2C_London_Stock_Exchange%2C_speaking_at_the_UK-Africa_Investment_Summit%2C_London%2C_20_January_2020_%2849414224333%29.jpg/3840px-David_Schwimmer%2C_CEO%2C_London_Stock_Exchange%2C_speaking_at_the_UK-Africa_Investment_Summit%2C_London%2C_20_January_2020_%2849414224333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "David Schwimmer, CEO, London Stock Exchange, speaking at the UK-Africa Investment Summit, London, 20 January 2020 (49414224333).jpg",
+   "author": "DFID - UK Department for International Development\n\nGraham Carlow",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Schwimmer,_CEO,_London_Stock_Exchange,_speaking_at_the_UK-Africa_Investment_Summit,_London,_20_January_2020_(49414224333).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Crowd on stock exchange floor, London LCCN2014683111.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Crowd_on_stock_exchange_floor%2C_London_LCCN2014683111.jpg/3840px-Crowd_on_stock_exchange_floor%2C_London_LCCN2014683111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Crowd on stock exchange floor, London LCCN2014683111.jpg",
+   "author": "Bain News Service, publisher",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Crowd_on_stock_exchange_floor,_London_LCCN2014683111.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Studio London Stock Exchange.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Studio_London_Stock_Exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Studio London Stock Exchange.jpg",
+   "author": "Kaihsu Tai",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Studio_London_Stock_Exchange.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:London Stock Exchange (13056133013).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/London_Stock_Exchange_%2813056133013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "London Stock Exchange (13056133013).jpg",
+   "author": "Foreign and Commonwealth Office",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:London_Stock_Exchange_(13056133013).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:The Source London Stock Exchange.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/The_Source_London_Stock_Exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "The Source London Stock Exchange.jpg",
+   "author": "Kaihsu Tai",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Source_London_Stock_Exchange.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:International Development Secretary Alok Sharma, pictured opening the London Stock Exchange ahead of the UK-Africa Investment Summit which is taking place in London, 20 January 2020 (49413611766).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/International_Development_Secretary_Alok_Sharma%2C_pictured_opening_the_London_Stock_Exchange_ahead_of_the_UK-Africa_Investment_Summit_which_is_taking_place_in_London%2C_20_January_2020_%2849413611766%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "International Development Secretary Alok Sharma, pictured opening the London Stock Exchange ahead of the UK-Africa Investment Summit which is taking place in London, 20 January 2020 (49413611766).jpg",
+   "author": "DFID - UK Department for International Development",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:International_Development_Secretary_Alok_Sharma,_pictured_opening_the_London_Stock_Exchange_ahead_of_the_UK-Africa_Investment_Summit_which_is_taking_place_in_London,_20_January_2020_(49413611766).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "openverse:1ca119c1-2027-47ba-b2a3-8920205eeec2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/David_Schwimmer%2C_CEO%2C_London_Stock_Exchange%2C_speaking_at_the_UK-Africa_Investment_Summit%2C_London%2C_20_January_2020_%2849414224333%29.jpg",
+   "title": "David Schwimmer, CEO, London Stock Exchange, speaking at the UK-Africa Investment Summit, London, 20 January 2020 (49414224333)",
+   "author": "DFID - UK Department for International Development Graham Carlow",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=87382471",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/1ca119c1-2027-47ba-b2a3-8920205eeec2/thumb/"
+  }
+ ],
+ "zara_hm": [
+  {
+   "id": "commons:File:Milano, Zara store (30783861536).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Milano%2C_Zara_store_%2830783861536%29.jpg/3840px-Milano%2C_Zara_store_%2830783861536%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Milano, Zara store (30783861536).jpg",
+   "author": "Dimitris Kamaras from Athens, Greece",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Milano,_Zara_store_(30783861536).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Crawford House ZARA Store 201510.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Crawford_House_ZARA_Store_201510.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Crawford House ZARA Store 201510.jpg",
+   "author": "Wing1990hk",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Crawford_House_ZARA_Store_201510.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Milano, Zara store (30188621314).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Milano%2C_Zara_store_%2830188621314%29.jpg/3840px-Milano%2C_Zara_store_%2830188621314%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Milano, Zara store (30188621314).jpg",
+   "author": "Dimitris Kamaras from Athens, Greece",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Milano,_Zara_store_(30188621314).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Milano, Zara store (30783847586).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Milano%2C_Zara_store_%2830783847586%29.jpg/3840px-Milano%2C_Zara_store_%2830783847586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Milano, Zara store (30783847586).jpg",
+   "author": "Dimitris Kamaras from Athens, Greece",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Milano,_Zara_store_(30783847586).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Zara Clothing Store, Los Angeles California (18820839399).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Zara_Clothing_Store%2C_Los_Angeles_California_%2818820839399%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Zara Clothing Store, Los Angeles California (18820839399).jpg",
+   "author": "Mike Mozart from Funny YouTube, USA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Zara_Clothing_Store,_Los_Angeles_California_(18820839399).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Zara store at Ayala Center Cebu (2024-02-25).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Zara_store_at_Ayala_Center_Cebu_%282024-02-25%29.jpg/3840px-Zara_store_at_Ayala_Center_Cebu_%282024-02-25%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Zara store at Ayala Center Cebu (2024-02-25).jpg",
+   "author": "Wide Awake!",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Zara_store_at_Ayala_Center_Cebu_(2024-02-25).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Vintage Three Sisters Terrazzo Design at Zara Store South Beach, Miami Beach.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Vintage_Three_Sisters_Terrazzo_Design_at_Zara_Store_South_Beach%2C_Miami_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Vintage Three Sisters Terrazzo Design at Zara Store South Beach, Miami Beach.jpg",
+   "author": "Phillip Pessar",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vintage_Three_Sisters_Terrazzo_Design_at_Zara_Store_South_Beach,_Miami_Beach.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "openverse:d9012553-1885-44d9-b9f2-b6985aae3449",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Crawford_House_ZARA_Store_201510.jpg",
+   "title": "File:Crawford House ZARA Store 201510.jpg",
+   "author": "Wing1990hk",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=45456040",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/d9012553-1885-44d9-b9f2-b6985aae3449/thumb/"
+  }
+ ],
+ "textile_waste": [
+  {
+   "id": "openverse:859db738-9385-4fb1-88d5-84bc9e13becb",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Denim-Sourced_Cellulose_Palmitate_Hydrophobicity.jpg",
+   "title": "Denim-Sourced Cellulose Palmitate Hydrophobicity",
+   "author": "DavidUslar",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=178973810",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/859db738-9385-4fb1-88d5-84bc9e13becb/thumb/"
+  },
+  {
+   "id": "openverse:e31f0906-0362-4622-9ad1-dc9aa7fb6ac6",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Hard_waste_Helmshore_6139.JPG",
+   "title": "Hard waste Helmshore 6139",
+   "author": "Clem Rutter, Rochester, Kent.",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=29825185",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/e31f0906-0362-4622-9ad1-dc9aa7fb6ac6/thumb/"
+  },
+  {
+   "id": "openverse:c8458102-477f-419a-89fc-6937489a2489",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Hard_waste_Helmshore_6143.JPG",
+   "title": "Hard waste Helmshore 6143",
+   "author": "Clem Rutter, Rochester, Kent.",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=29825188",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/c8458102-477f-419a-89fc-6937489a2489/thumb/"
+  },
+  {
+   "id": "openverse:9fc9c073-bd65-4b51-a738-fced9f2b4a3f",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL3djeGZobmdhZDktaW1hZ2UuanBn.jpg",
+   "title": "Textiles: belt-driven version Crompton's mule",
+   "author": "Unknown",
+   "license": "CC0",
+   "page": "https://www.rawpixel.com/image/14018191/image-person-technology-clothing",
+   "source": "rawpixel",
+   "thumb": "https://api.openverse.org/v1/images/9fc9c073-bd65-4b51-a738-fced9f2b4a3f/thumb/"
+  },
+  {
+   "id": "openverse:89239cce-6e85-49c1-8541-e0b9b30a5e18",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Hard_waste_running_down_machine_Helmshore_6099.JPG",
+   "title": "Hard waste running down machine Helmshore 6099",
+   "author": "Clem Rutter, Rochester, Kent.",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=29825197",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/89239cce-6e85-49c1-8541-e0b9b30a5e18/thumb/"
+  },
+  {
+   "id": "openverse:e4cf0781-7afa-49c5-a69e-c429ab3369bb",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Hard_Waste_Helmshore_6095.JPG",
+   "title": "Hard Waste Helmshore 6095",
+   "author": "Clem Rutter, Rochester, Kent.",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=29825171",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/e4cf0781-7afa-49c5-a69e-c429ab3369bb/thumb/"
+  },
+  {
+   "id": "openverse:3512830d-ce2f-4a6e-8320-0206e28c9f1d",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Textiles%3B_a_belt-driven_version_of_Crompton%27s_mule_inside_an_Wellcome_V0024077.jpg",
+   "title": "<div class='fn'> Textiles: a belt-driven version of Crompton's mule inside an</div>",
+   "author": "Unknown",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=36565595",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/3512830d-ce2f-4a6e-8320-0206e28c9f1d/thumb/"
+  },
+  {
+   "id": "openverse:9fe42a96-346d-4c2a-a222-031085351dc0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Hard_waste_running_down_machine_Helmshore_6097.JPG",
+   "title": "Hard waste running down machine Helmshore 6097",
+   "author": "Clem Rutter, Rochester, Kent.",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=29825192",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/9fe42a96-346d-4c2a-a222-031085351dc0/thumb/"
+  }
+ ]
+}

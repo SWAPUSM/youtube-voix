@@ -1,0 +1,224 @@
+{
+ "ap_france": {
+  "file": "ap_france.png",
+  "url": "https://abc7.com/post/france-moves-suspend-access-shein-platform-retailer-opens-first-store-paris/18117076/",
+  "domain": "abc7.com (AP)",
+  "h1": [
+   149,
+   96,
+   867,
+   164
+  ],
+  "mark": [
+   [
+    378.5,
+    91,
+    714,
+    134
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "pbs_france": {
+  "file": "pbs_france.png",
+  "url": "https://www.pbs.org/newshour/world/france-suspends-access-to-shein-online-platform-as-the-retailer-opens-its-first-store-in-paris",
+  "domain": "pbs.org",
+  "h1": [
+   161,
+   260,
+   810,
+   480.3125
+  ],
+  "mark": [
+   [
+    556.859375,
+    372.15625,
+    775.453125,
+    423.15625
+   ],
+   [
+    161,
+    427.234375,
+    333.84375,
+    478.234375
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "fortune_100b": {
+  "file": "fortune_100b.png",
+  "url": "https://fortune.com/2022/04/04/shein-raises-1-billion-100-billion-valuation-fast-fashion-retailer-hectocorn-club/",
+  "domain": "fortune.com",
+  "h1": [
+   89,
+   260.59375,
+   181.015625,
+   280.59375
+  ],
+  "mark": [
+   [
+    453.796875,
+    364,
+    668.328125,
+    412
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "fortune_75h": {
+  "file": "fortune_75h.png",
+  "url": "https://fortune.com/2024/05/13/shein-china-supplier-working-conditions-excessive-hours-public-eye-report/",
+  "domain": "fortune.com",
+  "h1": [
+   89,
+   260.59375,
+   181.015625,
+   280.59375
+  ],
+  "mark": [
+   [
+    662.09375,
+    1611.515625,
+    858.640625,
+    1631.515625
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "wh_deminimis": {
+  "file": "wh_deminimis.png",
+  "url": "https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-president-donald-j-trump-closes-de-minimis-exemptions-to-combat-chinas-role-in-americas-synthetic-opioid-crisis/",
+  "domain": "whitehouse.gov",
+  "h1": [
+   180,
+   135.40625,
+   1260,
+   329.796875
+  ],
+  "mark": [
+   [
+    998.953125,
+    717.828125,
+    1104.90625,
+    740.828125
+   ],
+   [
+    378.03125,
+    746.75,
+    439.484375,
+    769.75
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "npr_ipo": {
+  "file": "npr_ipo.png",
+  "url": "https://www.npr.org/2026/09/01/g-s1-141410/shein-ipo-hong-kong-stock-exchange",
+  "domain": "npr.org",
+  "h1": [
+   227.5,
+   209,
+   877.5,
+   289
+  ],
+  "mark": [
+   [
+    746.421875,
+    712.515625,
+    842.109375,
+    734.515625
+   ],
+   [
+    227.5,
+    739.515625,
+    278.765625,
+    761.515625
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "euronews_ipo": {
+  "file": "euronews_ipo.png",
+  "url": "https://www.euronews.com/2026/09/01/shein-shares-fall-on-hong-kong-debut-as-parcel-duties-and-iran-costs-bite",
+  "domain": "euronews.com",
+  "h1": [
+   117,
+   260,
+   967,
+   364
+  ],
+  "mark": [
+   [
+    489.671875,
+    1305.125,
+    639.546875,
+    1325.125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "euronews_court": {
+  "file": "euronews_court.png",
+  "url": "https://www.euronews.com/business/2025/12/19/french-court-rejects-government-bid-to-suspend-shein-e-commerce-platform",
+  "domain": "euronews.com",
+  "h1": [
+   117,
+   260,
+   967,
+   364
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "wiki_shein": {
+  "file": "wiki_shein.png",
+  "url": "https://en.wikipedia.org/wiki/Shein",
+  "domain": "wikipedia.org",
+  "h1": [
+   264,
+   90.046875,
+   1031.296875,
+   129.640625
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "shein_site": {
+  "file": "shein_site.png",
+  "url": "https://us.shein.com/",
+  "domain": "shein.com",
+  "h1": null,
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ }
+}
