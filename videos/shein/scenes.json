@@ -219,7 +219,7 @@
      "move": "push"
     },
     {
-     "screen": "ap_france",
+     "screen": "pbs_france",
      "at": "moved to",
      "cues": {
       "mark": "suspend"
@@ -256,7 +256,6 @@
      ],
      "at": "More than",
      "cues": {
-      "c0": "Zara",
       "c1": "H&M",
       "c2": "combined."
      }
@@ -287,7 +286,6 @@
      "crash": 1,
      "title": "Shein's value",
      "cues": {
-      "p0": "When",
       "p1": "went public,",
       "p2": "barely a quarter"
      },
@@ -450,12 +448,13 @@
    "p": 8,
    "shots": [
     {
-     "img": true,
-     "pick": "pool1:37.0:5",
+     "clip": "clips:design:4",
+     "start": 2,
      "big": "Not a fashion designer",
      "cues": {
       "big": "not a fashion"
-     }
+     },
+     "style": "stamp"
     },
     {
      "img": true,
@@ -735,8 +734,8 @@
      "at": "Then the clothes"
     },
     {
-     "img": true,
-     "pick": "pool1:16.3:0",
+     "clip": "clips:racks:2",
+     "start": 0,
      "at": "And if nobody"
     },
     {
@@ -797,8 +796,8 @@
      "size": 150
     },
     {
-     "img": true,
-     "pick": "pool1:19.0:1",
+     "clip": "clips:sewing:5",
+     "start": 0,
      "at": "When Shein"
     },
     {
@@ -1831,7 +1830,14 @@
      "at": "And on the very"
     },
     {
-     "screen": "pbs_france",
+     "screen": "ap_france",
+     "focus": [
+      140,
+      60,
+      880,
+      200
+     ],
+     "tight": true,
      "at": "starting a procedure",
      "cues": {
       "mark": "suspend"

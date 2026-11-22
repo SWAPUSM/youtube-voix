@@ -1214,6 +1214,10 @@ class ScreenShot(Shot):
             end = (cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2)
         else:
             end = (pw * 0.1, 0, pw * 0.9, pw * 0.8 * ih / iw)
+        if self.s.get("tight"):   # cadrage serre des le debut (page avec un lecteur video noir, par ex.)
+            cx, cy = (end[0] + end[2]) / 2, (end[1] + end[3]) / 2
+            hw, hh = (end[2] - end[0]) * 0.65, (end[3] - end[1]) * 0.65
+            start = (cx - hw, cy - hh, cx + hw, cy + hh)
         q = ease_in_out(prog(t, 0.25, min(1.4, max(0.6, self.dur * 0.45))))
         r = [a + (b - a) * q for a, b in zip(start, end)]
         r[0], r[2] = max(0, r[0]), min(pw, r[2])

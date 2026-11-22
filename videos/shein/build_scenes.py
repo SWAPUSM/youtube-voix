@@ -533,6 +533,15 @@ P[48] = [card("real:nyse:3", label="New York Stock Exchange")] + P[48][1:]
 P[50] = [P[50][0], screen("npr_ipo", at="Its value", mark="twenty six")] + P[50][2:]
 P[56] = [card("real:shein_store:1", label="A Shein store, Warsaw", drop=True)]
 
+# v5.1 : derniers dessins anciens remplaces, accroche sur l'article PBS (propre), cadrages serres
+P[8][0] = pclip("design:4", 2, big="Not a fashion designer", cues={"big": "not a fashion"}, style="stamp")
+P[15][4] = pclip("racks:2", 0, at="And if nobody")
+P[18][1] = pclip("sewing:5", 0, at="When Shein")
+P[1][3] = screen("pbs_france", at="moved to", mark="suspend")
+P[44][-1] = screen("ap_france", at="starting a procedure", mark="suspend", focus=[140, 60, 880, 200], tight=True)
+P[3][0]["cues"].pop("p0", None)
+P[2][1]["cues"].pop("c0", None)
+
 PALETTE = [[1, [60, 110, 220]], [14, [40, 170, 120]], [28, [235, 175, 40]], [32, [220, 40, 60]],
            [38, [240, 120, 40]], [43, [220, 40, 60]], [46, [150, 160, 185]], [51, [60, 110, 220]]]
 
