@@ -37,7 +37,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "T. Jefferson's Vest (c. 1936)" by nationalgalleryofart (CC0), rawpixel: https://www.rawpixel.com/image/10072004/jeffersons-vest-c-1936-syrena-swanson
 - "Garment Factory Workers in Thailand.jpg" by Greg Walters (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Garment_Factory_Workers_in_Thailand.jpg
 - "Aerial views of a container terminal at the Port of Cork, Cork, Ireland.webm" by FILMING CORK (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Aerial_views_of_a_container_terminal_at_the_Port_of_Cork,_Cork,_Ireland.webm
-- "library, young woman, book, is reading, education, rack, shelves, the culture, r" by klimkin (Pixabay License), Pixabay: https://pixabay.com/videos/id-818/
+- "clothes, clothing, house, fashion, pants, shopping, clothing store" by livesmart (Pixabay License), Pixabay: https://pixabay.com/videos/id-163117/
 - "There Should be a Story Written about this Collection (2688367890).jpg" by cogdogblog (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:There_Should_be_a_Story_Written_about_this_Collection_(2688367890).jpg
 - "Madrid - Zara (Preciados 18).jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Madrid_-_Zara_(Preciados_18).jpg
 - "fabric, sewing machine, seamstress, workshop, cutting table, tool, work, woman, " by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115790/
@@ -48,7 +48,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Zara Clothing Store, Los Angeles California (18820839399).jpg" by Mike Mozart from Funny YouTube, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zara_Clothing_Store,_Los_Angeles_California_(18820839399).jpg
 - "Rolls of fabric of multiple colors (181099191).jpg" by Daniel Aufgang (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rolls_of_fabric_of_multiple_colors_(181099191).jpg
 - "Textile rolls" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/6038451/textile-rolls-free-public-domain-cc0-photo
-- "Nähmaschine Slow Motion.webm" by Ubahnverleih (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:N%C3%A4hmaschine_Slow_Motion.webm
 - "Garment trainees (5765881236).jpg" by USAID U.S. Agency for International Development (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Garment_trainees_(5765881236).jpg
 - "珠江夜景 - Pearl River at Night -2015.12 - panoramio.jpg" by rheins (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B1%9F%E5%A4%9C%E6%99%AF_-_Pearl_River_at_Night_-2015.12_-_panoramio.jpg
 - "Times Square, New York City, 20231006 1916 2338.jpg" by Jakub Hałun (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Times_Square,_New_York_City,_20231006_1916_2338.jpg
@@ -81,7 +80,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "money, income, salary, dollars, counting cash, payment, counting, finance, pay, " by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-50628/
 - "judgment, justice, judge, courthouse, tribunal" by Eaktas06 (Pixabay License), Pixabay: https://pixabay.com/videos/id-162047/
 - "Articulated hauler dump truck.webm" by Wikideas1 (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Articulated_hauler_dump_truck.webm
-- "clothes, clothing, house, fashion, pants, shopping, clothing store" by livesmart (Pixabay License), Pixabay: https://pixabay.com/videos/id-163117/
 - "Woman shopping car (Unsplash).jpg" by freestocks.org freestocks (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Woman_shopping_car_(Unsplash).jpg
 - "Baltimore CBP Repatriates Priceless Artifacts to Cyprus Government Officials (49553065977).jpg" by CBP Photography (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Baltimore_CBP_Repatriates_Priceless_Artifacts_to_Cyprus_Government_Officials_(49553065977).jpg
 - "Miniaturized Port.webm" by Anibal Trejo (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Miniaturized_Port.webm
@@ -93,7 +91,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Paris lockdown - Vimeo.webm" by Jean-Luc Perréard (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paris_lockdown_-_Vimeo.webm
 - "Eiffel Tower" by Matt Moloney (CC0), stocksnap: https://stocksnap.io/photo/eiffel-tower-XYSW9DP8QZ
 - "Line outside San Jose Diridon station for Caltrain Electric Train Tour, San Jose, California.jpg" by Caltrain (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Line_outside_San_Jose_Diridon_station_for_Caltrain_Electric_Train_Tour,_San_Jose,_California.jpg
-- "Manifestation contre le projet de "réforme" des retraites. Paris. 20 février 2020 (49561751328).jpg" by Paule Bodilis (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Manifestation_contre_le_projet_de_%22r%C3%A9forme%22_des_retraites._Paris._20_f%C3%A9vrier_2020_(49561751328).jpg
+- "riot, protest, demonstration, molotov cocktails, petrol bombs, burn, attack, fig" by Vimeo-Free-Videos (Pixabay License), Pixabay: https://pixabay.com/videos/id-423/
 - "Paris - Ministère de l'Économie et des Finances (22923209770)" by Fred Romero from Paris, France (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=97178625
 - "abc7.com (AP)" by abc7.com (AP) (screenshot (commentary)), Screenshot: https://abc7.com/post/france-moves-suspend-access-shein-platform-retailer-opens-first-store-paris/18117076/
 - "Two iPhones (1091302).jpg" by Dariusz Sankowski (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Two_iPhones_(1091302).jpg
