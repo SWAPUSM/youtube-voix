@@ -6,10 +6,12 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 
 - "Empty Streets of Paris COVID19.webm" by CreatorsCloud (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Empty_Streets_of_Paris_COVID19.webm
 - "Soldes at BHV!.jpg" by erin (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Soldes_at_BHV!.jpg
-- "Paris - Ministère de l'Économie et des Finances (22923209770)" by Fred Romero from Paris, France (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=97178625
+- "Paris - Ministère de l'Économie et des Finances (22923209770).jpg" by Fred Romero from Paris, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_(22923209770).jpg
+- "abc7.com (AP)" by abc7.com (AP) (screenshot (commentary)), Screenshot: https://abc7.com/post/france-moves-suspend-access-shein-platform-retailer-opens-first-store-paris/18117076/
 - "Hong Kong Skyline Restitch - Dec 2007.jpg" by Diliff (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_Restitch_-_Dec_2007.jpg
-- "Zara Clothing Store, Los Angeles California (18820839399).jpg" by Mike Mozart from Funny YouTube, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zara_Clothing_Store,_Los_Angeles_California_(18820839399).jpg
+- "Zara store at Ayala Center Cebu (2024-02-25).jpg" by Wide Awake! (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zara_store_at_Ayala_Center_Cebu_(2024-02-25).jpg
 - "H & M - Store (51396227419)" by ajay_suresh (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=109173686
+- "Salon Shein w Galerii Młociny w Warszawie.jpg" by DMCGN (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Salon_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg
 - "sketch, pencil, fashion design, drawing, fashion, design, artist, art, paper" by 22004349 (Pixabay License), Pixabay: https://pixabay.com/videos/id-77021/
 - "Nähmaschine Slomo Seite.webm" by Ubahnverleih (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:N%C3%A4hmaschine_Slomo_Seite.webm
 - "Clothing store downtown Boston.jpg" by Kurt Kaiser (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Clothing_store_downtown_Boston.jpg
@@ -30,6 +32,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Garment factory in Bangladesh Women working.jpg" by Tareq Salahuddin from Dhaka, Bangladesh (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Garment_factory_in_Bangladesh_Women_working.jpg
 - "Business professional engages in online shopping from home workspace while using credit card.jpg" by Shixart1985 (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Business_professional_engages_in_online_shopping_from_home_workspace_while_using_credit_card.jpg
 - "Smartphone in Hand (Unsplash).jpg" by NeONBRAND neonbrand (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Smartphone_in_Hand_(Unsplash).jpg
+- "shein.com" by shein.com (screenshot (commentary)), Screenshot: https://us.shein.com/
 - "Burkes Outlet Store.jpg" by Ente75 (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Burkes_Outlet_Store.jpg
 - "Shanghai night - July 2019.ogv" by Nesnad (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Shanghai_night_-_July_2019.ogv
 - "T. Jefferson's Vest (c. 1936)" by nationalgalleryofart (CC0), rawpixel: https://www.rawpixel.com/image/10072004/jeffersons-vest-c-1936-syrena-swanson
@@ -43,12 +46,12 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Hunt and peck typing — Monkeytype benchmark.webm" by C40115 (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hunt_and_peck_typing_%E2%80%94_Monkeytype_benchmark.webm
 - "Distribution centre (J Sainsbury's).jpg" by Nick Saltmarsh (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Distribution_centre_(J_Sainsbury%27s).jpg
 - "Amazon warehouse BHX4 loading docks 2.webm" by domdomegg (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Amazon_warehouse_BHX4_loading_docks_2.webm
+- "Zara Clothing Store, Los Angeles California (18820839399).jpg" by Mike Mozart from Funny YouTube, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zara_Clothing_Store,_Los_Angeles_California_(18820839399).jpg
 - "Rolls of fabric of multiple colors (181099191).jpg" by Daniel Aufgang (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rolls_of_fabric_of_multiple_colors_(181099191).jpg
 - "Textile rolls" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/6038451/textile-rolls-free-public-domain-cc0-photo
 - "Nähmaschine Slow Motion.webm" by Ubahnverleih (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:N%C3%A4hmaschine_Slow_Motion.webm
 - "Garment trainees (5765881236).jpg" by USAID U.S. Agency for International Development (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Garment_trainees_(5765881236).jpg
 - "珠江夜景 - Pearl River at Night -2015.12 - panoramio.jpg" by rheins (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B1%9F%E5%A4%9C%E6%99%AF_-_Pearl_River_at_Night_-2015.12_-_panoramio.jpg
-- "Domain Seo" by Serpstat (CC0), stocksnap: https://stocksnap.io/photo/domain-seo-KIJQ4DNA7K
 - "Times Square, New York City, 20231006 1916 2338.jpg" by Jakub Hałun (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Times_Square,_New_York_City,_20231006_1916_2338.jpg
 - "Diverse people using phones.jpeg" by Rawpixel Ltd (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Diverse_people_using_phones.jpeg
 - "Asian fashion blogger.jpg" by Victor Sergeevich (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Asian_fashion_blogger.jpg
@@ -62,6 +65,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Woman using smartphone while listening to music in a fitness setting during the day.jpg" by Shixart1985 (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Woman_using_smartphone_while_listening_to_music_in_a_fitness_setting_during_the_day.jpg
 - "Times Square Billboards" by Eden, Janine and Jim (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=107666238
 - "Victoria Harbour skyscrapers.jpg" by Wilfredor (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Victoria_Harbour_skyscrapers.jpg
+- "fortune.com" by fortune.com (screenshot (commentary)), Screenshot: https://fortune.com/2022/04/04/shein-raises-1-billion-100-billion-valuation-fast-fashion-retailer-hectocorn-club/
 - "Walking China, Nanjing City Walk, Exploring the Bustling City Centre of Nanjing， 南京 (4K HDR).webm" by Walking China (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Walking_China,_Nanjing_City_Walk,_Exploring_the_Bustling_City_Centre_of_Nanjing%EF%BC%8C_%E5%8D%97%E4%BA%AC_(4K_HDR).webm
 - "finance, money, currency, growth, investment, success, financial, banking, accou" by MuhammadAhmad10 (Pixabay License), Pixabay: https://pixabay.com/videos/id-349086/
 - "Walking China - Exploring the Luxury Shopping Mall in Changchun City - China City Walk at Night.webm" by Walking China (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Walking_China_-_Exploring_the_Luxury_Shopping_Mall_in_Changchun_City_-_China_City_Walk_at_Night.webm
@@ -70,6 +74,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "fabric, sewing machine, seamstress, workshop, cutting table, tool, work, woman, " by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115791/
 - "sewing machine, seamstress, dressmaker, female hands, thread, needle, fabric, cl" by chayka1270 (Pixabay License), Pixabay: https://pixabay.com/videos/id-9398/
 - "textile, worker, factory worker" by EqualStock (Pixabay License), Pixabay: https://pixabay.com/videos/id-271463/
+- "fortune.com" by fortune.com (screenshot (commentary)), Screenshot: https://fortune.com/2024/05/13/shein-china-supplier-working-conditions-excessive-hours-public-eye-report/
 - "textile, worker, factory worker, indian blue-collar workers, blue collar workers" by EqualStock (Pixabay License), Pixabay: https://pixabay.com/videos/id-267359/
 - "textile, worker, factory worker" by EqualStock (Pixabay License), Pixabay: https://pixabay.com/videos/id-271466/
 - "fabric, sewing machine, seamstress, workshop, cutting table, tool, work, woman, " by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115792/
@@ -83,25 +88,29 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Miniaturized Port.webm" by Anibal Trejo (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Miniaturized_Port.webm
 - "Handing a package over for delivery.jpg" by Meanwell Packaging (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Handing_a_package_over_for_delivery.jpg
 - "Amazon warehouse BHX4 loading docks 1.webm" by domdomegg (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Amazon_warehouse_BHX4_loading_docks_1.webm
+- "whitehouse.gov" by whitehouse.gov (screenshot (commentary)), Screenshot: https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-president-donald-j-trump-closes-de-minimis-exemptions-to-combat-chinas-role-in-americas-synthetic-opioid-crisis/
 - "Plane Spotting Emirates CARGO Runway and Close up at RCTP with ATC.webm" by small Jia (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Plane_Spotting_Emirates_CARGO_Runway_and_Close_up_at_RCTP_with_ATC.webm
 - "Walmart Digital Price Tag 01" by Ktkvtsh (CC BY 4.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=192910655
 - "Paris lockdown - Vimeo.webm" by Jean-Luc Perréard (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paris_lockdown_-_Vimeo.webm
 - "Eiffel Tower" by Matt Moloney (CC0), stocksnap: https://stocksnap.io/photo/eiffel-tower-XYSW9DP8QZ
 - "Line outside San Jose Diridon station for Caltrain Electric Train Tour, San Jose, California.jpg" by Caltrain (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Line_outside_San_Jose_Diridon_station_for_Caltrain_Electric_Train_Tour,_San_Jose,_California.jpg
 - "Manifestation contre le projet de "réforme" des retraites. Paris. 20 février 2020 (49561751328).jpg" by Paule Bodilis (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Manifestation_contre_le_projet_de_%22r%C3%A9forme%22_des_retraites._Paris._20_f%C3%A9vrier_2020_(49561751328).jpg
+- "Paris - Ministère de l'Économie et des Finances (22923209770)" by Fred Romero from Paris, France (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=97178625
+- "pbs.org" by pbs.org (screenshot (commentary)), Screenshot: https://www.pbs.org/newshour/world/france-suspends-access-to-shein-online-platform-as-the-retailer-opens-its-first-store-in-paris
 - "Two iPhones (1091302).jpg" by Dariusz Sankowski (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Two_iPhones_(1091302).jpg
 - "Ceiling of the Galeries Lafayette department store. (35289896614).jpg" by Joe deSousa (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ceiling_of_the_Galeries_Lafayette_department_store._(35289896614).jpg
 - "stock market, finance, trading, investment, economy, business, money, financial " by gofurxp (Pixabay License), Pixabay: https://pixabay.com/videos/id-308077/
 - "web webinar, application job, business ethnicity, businesswoman chat, college tu" by tomalauphi (Pixabay License), Pixabay: https://pixabay.com/videos/id-35070/
 - "New York Stock Exchange Flag.jpg" by Balon Greyjoy (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Flag.jpg
-- "city, architecture, buildings, skyscraper, urban, skyline, cityscape, new, busin" by DesignScape (Pixabay License), Pixabay: https://pixabay.com/videos/id-42489/
+- "Wide-Angle New York Stock Exchange (51680640260).jpg" by Billie Grace Ward from New York, USA (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Wide-Angle_New_York_Stock_Exchange_(51680640260).jpg
 - "Paternoster Square.jpg" by gren (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paternoster_Square.jpg
 - "buildings, hong kong, china, city, landmark, urban, skyline, business, drone, ni" by TungArt7 (Pixabay License), Pixabay: https://pixabay.com/videos/id-267743/
+- "npr.org" by npr.org (screenshot (commentary)), Screenshot: https://www.npr.org/2026/09/01/g-s1-141410/shein-ipo-hong-kong-stock-exchange
 - "Electronic stock board in Yaesu, Tokyo 2007" by nappa (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=33488290
 - "File:Why they call it Crossroads, PA.jpg" by Smallbones (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=41469437
 - "Walking China, Guangzhou Metro Station, GuangZhou Underground Station Shopping Mall at Rush Hour.webm" by Walking China (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Walking_China,_Guangzhou_Metro_Station,_GuangZhou_Underground_Station_Shopping_Mall_at_Rush_Hour.webm
 - "THE SEWING WORKSHOP AT KIBBUTZ YAGUR. המתפרה בקיבוץ יגור.D403-182.jpg" by Zoltan Kluger (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:THE_SEWING_WORKSHOP_AT_KIBBUTZ_YAGUR._%D7%94%D7%9E%D7%AA%D7%A4%D7%A8%D7%94_%D7%91%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%99%D7%92%D7%95%D7%A8.D403-182.jpg
 - "Interior of Catholic Church Genocide Memorial Site with Piled Clothes of Victims - Nyamata - Rwanda.jpg" by Adam Jones from Kelowna, BC, Canada (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Interior_of_Catholic_Church_Genocide_Memorial_Site_with_Piled_Clothes_of_Victims_-_Nyamata_-_Rwanda.jpg
 - "Guangzhou at night - 2017.jpg" by Dairui Chen tallnut (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Guangzhou_at_night_-_2017.jpg
-- "Hong Kong Island Night Cityscape 2020.webm" by Bert Brothers (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Night_Cityscape_2020.webm
+- "Kolejka do salonu Shein w Galerii Młociny w Warszawie.jpg" by DMCGN (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kolejka_do_salonu_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg
 - "航拍維港天星小輪2020.webm" by Bert Brothers (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%E8%88%AA%E6%8B%8D%E7%B6%AD%E6%B8%AF%E5%A4%A9%E6%98%9F%E5%B0%8F%E8%BC%AA2020.webm
