@@ -1,0 +1,14 @@
+{
+ "bhv": ["BHV Marais", "Bazar de l'Hôtel de Ville Paris"],
+ "shein_store": ["Shein store", "Shein pop-up store", "Shein showroom"],
+ "shein_logo": ["Shein logo", "Shein"],
+ "hkex": ["Hong Kong Stock Exchange", "Exchange Square Hong Kong"],
+ "guangzhou_garment": ["Guangzhou garment factory", "Panyu Guangzhou", "Guangzhou textile"],
+ "nanjing": ["Nanjing skyline", "Nanjing street"],
+ "bercy": ["Ministère de l'Économie Bercy", "Bercy ministry Paris"],
+ "parcels_airport": ["air cargo China", "cargo airport parcels", "USPS packages"],
+ "nyse": ["New York Stock Exchange facade", "Wall Street NYSE"],
+ "lse": ["London Stock Exchange", "Paternoster Square"],
+ "zara_hm": ["Zara store", "H&M store"],
+ "textile_waste": ["textile waste", "clothing landfill"]
+}

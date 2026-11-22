@@ -1,0 +1,12 @@
+[
+ {"key": "ap_france", "url": "https://abc7.com/post/france-moves-suspend-access-shein-platform-retailer-opens-first-store-paris/18117076/", "mark": "suspend access to Shein", "domain": "abc7.com (AP)"},
+ {"key": "pbs_france", "url": "https://www.pbs.org/newshour/world/france-suspends-access-to-shein-online-platform-as-the-retailer-opens-its-first-store-in-paris", "mark": "first store in Paris", "domain": "pbs.org"},
+ {"key": "fortune_100b", "url": "https://fortune.com/2022/04/04/shein-raises-1-billion-100-billion-valuation-fast-fashion-retailer-hectocorn-club/", "mark": "$100 billion", "domain": "fortune.com"},
+ {"key": "fortune_75h", "url": "https://fortune.com/2024/05/13/shein-china-supplier-working-conditions-excessive-hours-public-eye-report/", "mark": "more than 75 hours a week", "domain": "fortune.com"},
+ {"key": "wh_deminimis", "url": "https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-president-donald-j-trump-closes-de-minimis-exemptions-to-combat-chinas-role-in-americas-synthetic-opioid-crisis/", "mark": "starting May 2, 2025", "domain": "whitehouse.gov"},
+ {"key": "npr_ipo", "url": "https://www.npr.org/2026/09/01/g-s1-141410/shein-ipo-hong-kong-stock-exchange", "mark": "around $26 billion", "domain": "npr.org"},
+ {"key": "euronews_ipo", "url": "https://www.euronews.com/2026/09/01/shein-shares-fall-on-hong-kong-debut-as-parcel-duties-and-iran-costs-bite", "mark": "fell as much as 10%", "domain": "euronews.com"},
+ {"key": "euronews_court", "url": "https://www.euronews.com/business/2025/12/19/french-court-rejects-government-bid-to-suspend-shein-e-commerce-platform", "mark": "", "domain": "euronews.com"},
+ {"key": "wiki_shein", "url": "https://en.wikipedia.org/wiki/Shein", "mark": "online fast fashion", "domain": "wikipedia.org"},
+ {"key": "shein_site", "url": "https://us.shein.com/", "mark": "", "domain": "shein.com", "keep_images": true}
+]
