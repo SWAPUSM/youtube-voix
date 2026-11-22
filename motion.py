@@ -1191,6 +1191,8 @@ class ScreenShot(Shot):
         self.page = img[..., ::-1].astype(np.float32) / 255
         self.k = self.page.shape[1] / 1440.0
         self.meta = meta
+        for x0, y0, x1, y1 in self.s.get("whiteout", []):   # masque un lecteur video ou une pub
+            self.page[int(y0 * self.k):int(y1 * self.k), int(x0 * self.k):int(x1 * self.k)] = 0.97
 
     def frame(self, t):
         f = self.bg(t)

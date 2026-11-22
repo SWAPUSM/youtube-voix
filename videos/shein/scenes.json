@@ -734,7 +734,7 @@
      "at": "Then the clothes"
     },
     {
-     "clip": "clips:racks:2",
+     "clip": "clips:store:1",
      "start": 0,
      "at": "And if nobody"
     },
@@ -1819,8 +1819,8 @@
      "at": "Hundreds of"
     },
     {
-     "img": true,
-     "pick": "pool1:45.2:0",
+     "clip": "clips:protest:4",
+     "start": 0,
      "at": "Protesters"
     },
     {
@@ -1838,6 +1838,20 @@
       200
      ],
      "tight": true,
+     "whiteout": [
+      [
+       0,
+       172,
+       1440,
+       1600
+      ],
+      [
+       1000,
+       0,
+       1440,
+       1600
+      ]
+     ],
      "at": "starting a procedure",
      "cues": {
       "mark": "suspend"
