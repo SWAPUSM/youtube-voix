@@ -1819,8 +1819,10 @@
      "at": "Hundreds of"
     },
     {
-     "clip": "clips:protest:4",
-     "start": 0,
+     "words": [
+      "Protesters outside."
+     ],
+     "size": 150,
      "at": "Protesters"
     },
     {
@@ -1846,7 +1848,7 @@
        1600
       ],
       [
-       1000,
+       890,
        0,
        1440,
        1600

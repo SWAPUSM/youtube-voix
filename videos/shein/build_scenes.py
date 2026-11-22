@@ -539,11 +539,11 @@ P[15][4] = pclip("store:1", 0, at="And if nobody")
 P[18][1] = pclip("sewing:5", 0, at="When Shein")
 P[1][3] = screen("pbs_france", at="moved to", mark="suspend")
 P[44][-1] = screen("ap_france", at="starting a procedure", mark="suspend", focus=[140, 60, 880, 200], tight=True,
-                    whiteout=[[0, 172, 1440, 1600], [1000, 0, 1440, 1600]])
+                    whiteout=[[0, 172, 1440, 1600], [890, 0, 1440, 1600]])
 P[3][0]["cues"].pop("p0", None)
 P[2][1]["cues"].pop("c0", None)
 
-P[44][4] = pclip("protest:4", 0, at="Protesters")
+P[44][4] = words(["Protesters outside."], at="Protesters", size=150)
 
 PALETTE = [[1, [60, 110, 220]], [14, [40, 170, 120]], [28, [235, 175, 40]], [32, [220, 40, 60]],
            [38, [240, 120, 40]], [43, [220, 40, 60]], [46, [150, 160, 185]], [51, [60, 110, 220]]]
