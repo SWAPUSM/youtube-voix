@@ -7,7 +7,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Empty Streets of Paris COVID19.webm" by CreatorsCloud (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Empty_Streets_of_Paris_COVID19.webm
 - "Soldes at BHV!.jpg" by erin (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Soldes_at_BHV!.jpg
 - "Paris - Ministère de l'Économie et des Finances (22923209770).jpg" by Fred Romero from Paris, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_(22923209770).jpg
-- "abc7.com (AP)" by abc7.com (AP) (screenshot (commentary)), Screenshot: https://abc7.com/post/france-moves-suspend-access-shein-platform-retailer-opens-first-store-paris/18117076/
+- "pbs.org" by pbs.org (screenshot (commentary)), Screenshot: https://www.pbs.org/newshour/world/france-suspends-access-to-shein-online-platform-as-the-retailer-opens-its-first-store-in-paris
 - "Hong Kong Skyline Restitch - Dec 2007.jpg" by Diliff (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_Restitch_-_Dec_2007.jpg
 - "Zara store at Ayala Center Cebu (2024-02-25).jpg" by Wide Awake! (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zara_store_at_Ayala_Center_Cebu_(2024-02-25).jpg
 - "H & M - Store (51396227419)" by ajay_suresh (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=109173686
@@ -21,7 +21,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Inside Of The Farmers Newmarket Store I.jpg" by Ingolfson (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Inside_Of_The_Farmers_Newmarket_Store_I.jpg
 - "White beige dresses hangers store" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/3303632/free-photo-image-apparel-boutique-cc0
 - "Free smartphone screen mockup photo" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/5909353/image-public-domain-mockup-free
-- "Gazette du Bon Ton, 1920" by rijksmuseum (CC0), rawpixel: https://www.rawpixel.com/image/13737202/image-paper-cartoon-face
 - "Children's learner typing on the laptop keyboard closeup.jpg" by Shixart1985 (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Children%27s_learner_typing_on_the_laptop_keyboard_closeup.jpg
 - "Seo Computer" by Serpstat (CC0), stocksnap: https://stocksnap.io/photo/seo-computer-959IURDRGJ
 - "Market Graph" by energepic.com (CC0), stocksnap: https://stocksnap.io/photo/market-graph-5T50IEAQHE
@@ -38,11 +37,11 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "T. Jefferson's Vest (c. 1936)" by nationalgalleryofart (CC0), rawpixel: https://www.rawpixel.com/image/10072004/jeffersons-vest-c-1936-syrena-swanson
 - "Garment Factory Workers in Thailand.jpg" by Greg Walters (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Garment_Factory_Workers_in_Thailand.jpg
 - "Aerial views of a container terminal at the Port of Cork, Cork, Ireland.webm" by FILMING CORK (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Aerial_views_of_a_container_terminal_at_the_Port_of_Cork,_Cork,_Ireland.webm
-- "Women's Clothing Sale (1907) (ADVERT 452).jpeg" by Daniels & Lowry Company (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Women%27s_Clothing_Sale_(1907)_(ADVERT_452).jpeg
+- "library, young woman, book, is reading, education, rack, shelves, the culture, r" by klimkin (Pixabay License), Pixabay: https://pixabay.com/videos/id-818/
 - "There Should be a Story Written about this Collection (2688367890).jpg" by cogdogblog (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:There_Should_be_a_Story_Written_about_this_Collection_(2688367890).jpg
 - "Madrid - Zara (Preciados 18).jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Madrid_-_Zara_(Preciados_18).jpg
 - "fabric, sewing machine, seamstress, workshop, cutting table, tool, work, woman, " by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115790/
-- "THE SEWING WORKSHOP AT KIBBUTZ YAGUR. המתפרה בקיבוץ יגור.D19-033.jpg" by Zoltan Kluger (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:THE_SEWING_WORKSHOP_AT_KIBBUTZ_YAGUR._%D7%94%D7%9E%D7%AA%D7%A4%D7%A8%D7%94_%D7%91%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%99%D7%92%D7%95%D7%A8.D19-033.jpg
+- "sewing machine, seamstress, dressmaker, female hands, thread, needle, fabric, cl" by chayka1270 (Pixabay License), Pixabay: https://pixabay.com/videos/id-9397/
 - "Hunt and peck typing — Monkeytype benchmark.webm" by C40115 (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hunt_and_peck_typing_%E2%80%94_Monkeytype_benchmark.webm
 - "Distribution centre (J Sainsbury's).jpg" by Nick Saltmarsh (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Distribution_centre_(J_Sainsbury%27s).jpg
 - "Amazon warehouse BHX4 loading docks 2.webm" by domdomegg (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Amazon_warehouse_BHX4_loading_docks_2.webm
@@ -96,7 +95,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Line outside San Jose Diridon station for Caltrain Electric Train Tour, San Jose, California.jpg" by Caltrain (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Line_outside_San_Jose_Diridon_station_for_Caltrain_Electric_Train_Tour,_San_Jose,_California.jpg
 - "Manifestation contre le projet de "réforme" des retraites. Paris. 20 février 2020 (49561751328).jpg" by Paule Bodilis (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Manifestation_contre_le_projet_de_%22r%C3%A9forme%22_des_retraites._Paris._20_f%C3%A9vrier_2020_(49561751328).jpg
 - "Paris - Ministère de l'Économie et des Finances (22923209770)" by Fred Romero from Paris, France (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=97178625
-- "pbs.org" by pbs.org (screenshot (commentary)), Screenshot: https://www.pbs.org/newshour/world/france-suspends-access-to-shein-online-platform-as-the-retailer-opens-its-first-store-in-paris
+- "abc7.com (AP)" by abc7.com (AP) (screenshot (commentary)), Screenshot: https://abc7.com/post/france-moves-suspend-access-shein-platform-retailer-opens-first-store-paris/18117076/
 - "Two iPhones (1091302).jpg" by Dariusz Sankowski (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Two_iPhones_(1091302).jpg
 - "Ceiling of the Galeries Lafayette department store. (35289896614).jpg" by Joe deSousa (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ceiling_of_the_Galeries_Lafayette_department_store._(35289896614).jpg
 - "stock market, finance, trading, investment, economy, business, money, financial " by gofurxp (Pixabay License), Pixabay: https://pixabay.com/videos/id-308077/
