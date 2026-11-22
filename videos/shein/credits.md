@@ -48,6 +48,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Zara Clothing Store, Los Angeles California (18820839399).jpg" by Mike Mozart from Funny YouTube, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zara_Clothing_Store,_Los_Angeles_California_(18820839399).jpg
 - "Rolls of fabric of multiple colors (181099191).jpg" by Daniel Aufgang (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rolls_of_fabric_of_multiple_colors_(181099191).jpg
 - "Textile rolls" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/6038451/textile-rolls-free-public-domain-cc0-photo
+- "Nähmaschine Slow Motion.webm" by Ubahnverleih (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:N%C3%A4hmaschine_Slow_Motion.webm
 - "Garment trainees (5765881236).jpg" by USAID U.S. Agency for International Development (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Garment_trainees_(5765881236).jpg
 - "珠江夜景 - Pearl River at Night -2015.12 - panoramio.jpg" by rheins (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B1%9F%E5%A4%9C%E6%99%AF_-_Pearl_River_at_Night_-2015.12_-_panoramio.jpg
 - "Times Square, New York City, 20231006 1916 2338.jpg" by Jakub Hałun (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Times_Square,_New_York_City,_20231006_1916_2338.jpg
@@ -91,7 +92,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Paris lockdown - Vimeo.webm" by Jean-Luc Perréard (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paris_lockdown_-_Vimeo.webm
 - "Eiffel Tower" by Matt Moloney (CC0), stocksnap: https://stocksnap.io/photo/eiffel-tower-XYSW9DP8QZ
 - "Line outside San Jose Diridon station for Caltrain Electric Train Tour, San Jose, California.jpg" by Caltrain (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Line_outside_San_Jose_Diridon_station_for_Caltrain_Electric_Train_Tour,_San_Jose,_California.jpg
-- "riot, protest, demonstration, molotov cocktails, petrol bombs, burn, attack, fig" by Vimeo-Free-Videos (Pixabay License), Pixabay: https://pixabay.com/videos/id-423/
 - "Paris - Ministère de l'Économie et des Finances (22923209770)" by Fred Romero from Paris, France (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=97178625
 - "abc7.com (AP)" by abc7.com (AP) (screenshot (commentary)), Screenshot: https://abc7.com/post/france-moves-suspend-access-shein-platform-retailer-opens-first-store-paris/18117076/
 - "Two iPhones (1091302).jpg" by Dariusz Sankowski (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Two_iPhones_(1091302).jpg
@@ -105,7 +105,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "npr.org" by npr.org (screenshot (commentary)), Screenshot: https://www.npr.org/2026/09/01/g-s1-141410/shein-ipo-hong-kong-stock-exchange
 - "Electronic stock board in Yaesu, Tokyo 2007" by nappa (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=33488290
 - "File:Why they call it Crossroads, PA.jpg" by Smallbones (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=41469437
-- "Walking China, Guangzhou Metro Station, GuangZhou Underground Station Shopping Mall at Rush Hour.webm" by Walking China (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Walking_China,_Guangzhou_Metro_Station,_GuangZhou_Underground_Station_Shopping_Mall_at_Rush_Hour.webm
 - "THE SEWING WORKSHOP AT KIBBUTZ YAGUR. המתפרה בקיבוץ יגור.D403-182.jpg" by Zoltan Kluger (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:THE_SEWING_WORKSHOP_AT_KIBBUTZ_YAGUR._%D7%94%D7%9E%D7%AA%D7%A4%D7%A8%D7%94_%D7%91%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%99%D7%92%D7%95%D7%A8.D403-182.jpg
 - "Interior of Catholic Church Genocide Memorial Site with Piled Clothes of Victims - Nyamata - Rwanda.jpg" by Adam Jones from Kelowna, BC, Canada (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Interior_of_Catholic_Church_Genocide_Memorial_Site_with_Piled_Clothes_of_Victims_-_Nyamata_-_Rwanda.jpg
 - "Guangzhou at night - 2017.jpg" by Dairui Chen tallnut (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Guangzhou_at_night_-_2017.jpg
