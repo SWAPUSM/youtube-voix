@@ -492,6 +492,47 @@ P[54][0]["at"] = "cheap always"
 P[54] = [(pclip("sewing:2", 2, at="paid by workers.", label="Workers") if x.get("at") == "paid by workers." else x)
          for x in P[54]]
 
+# ================================================================ version 5
+# Vraies pages d'articles, vraies photos (magasin Shein, Bercy, bourse), cartes 3D, collages,
+# styles de texte qui changent a chaque plan.
+
+def screen(key, at=None, mark=None, **kw):
+    s = {"screen": key, **kw}
+    if at:
+        s["at"] = at
+    if mark:
+        s.setdefault("cues", {})["mark"] = mark
+    return s
+
+
+def card(pick, at=None, **kw):
+    s = {"img": True, "card": True, "pick": pick, **kw}
+    if at:
+        s["at"] = at
+    return s
+
+
+# accroche : le vrai article, la vraie facade du ministere
+P[1] = [P[1][0], card("pool1:45.0:0", at="its first permanent", label="BHV · Paris"),
+        {"img": True, "pick": "real:bercy:5", "at": "the French government", "label": "French Ministry of Economy",
+         "move": "push"},
+        screen("ap_france", at="moved to", mark="suspend")]
+P[2][1] = {"collage": ["real:zara_hm:5", "pool1:5.1:6", "real:shein_store:0"], "labels": ["Zara", "H&M", "Shein"],
+           "at": "More than", "cues": {"c0": "Zara", "c1": "H&M", "c2": "combined."}}
+P[6] = [P[6][0], card("pool1:2.0:1", at="But chances"), P[6][2]]
+P[10][3] = card("pool1:11.2:3", at="All Xu")
+P[11] = [screen("shein_site", focus=[0, 0, 1440, 900])] + P[11][1:]
+P[24] = [screen("shein_site", focus=[200, 200, 1240, 900], big="Online marketing", cues={"big": "online marketing"})]
+P[29] = P[29] + [screen("fortune_100b", at="valuation of", mark="one hundred")]
+P[33] = [x if x.get("at") != "sent researchers" else card(x["pick"], at="sent researchers", label="Guangzhou")
+         for x in P[33]]
+P[34] = P[34][:2] + [screen("fortune_75h", at="seventy five", focus=[20, 370, 720, 600])]
+P[42] = [screen("wh_deminimis", mark="the rule ended")] + P[42][1:]
+P[44] = P[44][:-1] + [screen("pbs_france", at="starting a procedure", mark="suspend")]
+P[48] = [card("real:nyse:3", label="New York Stock Exchange")] + P[48][1:]
+P[50] = [P[50][0], screen("npr_ipo", at="Its value", mark="twenty six")] + P[50][2:]
+P[56] = [card("real:shein_store:1", label="A Shein store, Warsaw", drop=True)]
+
 PALETTE = [[1, [60, 110, 220]], [14, [40, 170, 120]], [28, [235, 175, 40]], [32, [220, 40, 60]],
            [38, [240, 120, 40]], [43, [220, 40, 60]], [46, [150, 160, 185]], [51, [60, 110, 220]]]
 

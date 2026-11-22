@@ -193,13 +193,14 @@ def sfx_events(shots):
     prev_kind = None
     for sh in shots:
         s, t0, cues = sh["spec"], sh["t0"], sh["cues"]
-        kind = next((k for k in ("boxes", "bars", "cols", "line", "news", "map", "phone", "timeline", "split", "words",
-                                 "count", "title", "img") if k in s), "img")
+        kind = next((k for k in ("boxes", "bars", "cols", "line", "news", "screen", "collage", "card", "map", "phone",
+                                 "timeline", "split", "words", "count", "title", "img") if k in s), "img")
         if kind == "title":
             ev.append((t0 - 1.4, "riser", 0.8))
             ev.append((t0, "impact", 0.7))
             ev.append((t0, "whoosh", 1.0))
-        elif kind in ("split", "map", "count", "bars", "cols", "line", "news", "phone", "boxes", "timeline") or prev_kind == "title":
+        elif kind in ("split", "map", "count", "bars", "cols", "line", "news", "screen", "collage", "card", "phone",
+                      "boxes", "timeline") or prev_kind == "title":
             ev.append((t0 - 0.12, "whoosh", 0.7))
         elif kind in ("img", "words"):
             ev.append((t0 - 0.1, "whoosh", 0.35))
@@ -231,6 +232,13 @@ def sfx_events(shots):
                 ev.append((tk, "impact" if k == crash else "pop", 1.2 if k == crash else 0.8))
         if kind == "news":
             ev.append((t0 + cues.get("mark", 0.6), "pop", 1.0))
+        if kind == "screen":
+            ev.append((t0 + cues.get("mark", 1.9), "pop", 0.9))
+        if kind == "collage":
+            for k in range(len(s["collage"])):
+                ev.append((t0 + cues.get(f"c{k}", 0.05 + 0.35 * k), "pop", 0.8))
+        if kind == "card" and s.get("circle"):
+            ev.append((t0 + cues.get("circle", 0.6), "whoosh", 0.6))
         if s.get("drop"):
             ev.append((t0, "impact", 1.1))
         prev_kind = kind

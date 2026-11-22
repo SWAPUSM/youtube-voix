@@ -206,26 +206,20 @@
     },
     {
      "img": true,
+     "card": true,
      "pick": "pool1:45.0:0",
-     "big": "First permanent store",
-     "cues": {
-      "big": "first permanent"
-     },
+     "label": "BHV · Paris",
      "at": "its first permanent"
     },
     {
      "img": true,
-     "pick": "pool1:46.0:7",
-     "label": "French government",
-     "at": "the French government"
+     "pick": "real:bercy:5",
+     "at": "the French government",
+     "label": "French Ministry of Economy",
+     "move": "push"
     },
     {
-     "news": {
-      "source": "Paris",
-      "headline": "France moves to suspend Shein's website",
-      "mark": "suspend Shein's website",
-      "date": "November 2025"
-     },
+     "screen": "ap_france",
      "at": "moved to",
      "cues": {
       "mark": "suspend"
@@ -250,15 +244,22 @@
      "source": "Reuters, 2022"
     },
     {
-     "split": [
-      "pool1:5.0:4",
-      "pool1:5.1:6"
+     "collage": [
+      "real:zara_hm:5",
+      "pool1:5.1:6",
+      "real:shein_store:0"
      ],
      "labels": [
       "Zara",
-      "H&M"
+      "H&M",
+      "Shein"
      ],
-     "at": "More than"
+     "at": "More than",
+     "cues": {
+      "c0": "Zara",
+      "c1": "H&M",
+      "c2": "combined."
+     }
     }
    ]
   },
@@ -387,6 +388,7 @@
     },
     {
      "img": true,
+     "card": true,
      "pick": "pool1:2.0:1",
      "at": "But chances"
     },
@@ -581,6 +583,7 @@
     },
     {
      "img": true,
+     "card": true,
      "pick": "pool1:11.2:3",
      "at": "All Xu"
     },
@@ -600,10 +603,13 @@
    "p": 11,
    "shots": [
     {
-     "words": [
-      "SheInside"
-     ],
-     "size": 200
+     "screen": "shein_site",
+     "focus": [
+      0,
+      0,
+      1440,
+      900
+     ]
     },
     {
      "img": true,
@@ -1046,8 +1052,13 @@
    "p": 24,
    "shots": [
     {
-     "img": true,
-     "pick": "pool1:20.0:4",
+     "screen": "shein_site",
+     "focus": [
+      200,
+      200,
+      1240,
+      900
+     ],
      "big": "Online marketing",
      "cues": {
       "big": "online marketing"
@@ -1253,6 +1264,13 @@
      "cues": {
       "count": "one hundred"
      }
+    },
+    {
+     "screen": "fortune_100b",
+     "at": "valuation of",
+     "cues": {
+      "mark": "one hundred"
+     }
     }
    ]
   },
@@ -1348,6 +1366,7 @@
     },
     {
      "img": true,
+     "card": true,
      "pick": "pool1:34.2:1",
      "label": "Guangzhou",
      "at": "sent researchers"
@@ -1431,18 +1450,13 @@
      "at": "But in 2024"
     },
     {
-     "count": {
-      "to": 75,
-      "prefix": "~",
-      "suffix": " HOURS",
-      "time": 1.0,
-      "color": [
-       232,
-       36,
-       66
-      ]
-     },
-     "sub": "still common, Public Eye said",
+     "screen": "fortune_75h",
+     "focus": [
+      20,
+      370,
+      720,
+      600
+     ],
      "at": "seventy five"
     }
    ]
@@ -1712,12 +1726,7 @@
    "p": 42,
    "shots": [
     {
-     "news": {
-      "source": "Washington",
-      "headline": "The de minimis loophole ends for goods from China",
-      "mark": "ends for goods from China",
-      "date": "May 2, 2025"
-     },
+     "screen": "wh_deminimis",
      "cues": {
       "mark": "the rule ended"
      }
@@ -1822,12 +1831,7 @@
      "at": "And on the very"
     },
     {
-     "news": {
-      "source": "Paris",
-      "headline": "France moves to suspend Shein's website",
-      "mark": "suspend Shein's website",
-      "date": "November 2025"
-     },
+     "screen": "pbs_france",
      "at": "starting a procedure",
      "cues": {
       "mark": "suspend"
@@ -1972,9 +1976,10 @@
    "p": 48,
    "shots": [
     {
-     "clip": "clips:nyse:2",
-     "start": 0,
-     "label": "New York"
+     "img": true,
+     "card": true,
+     "pick": "real:nyse:3",
+     "label": "New York Stock Exchange"
     },
     {
      "img": true,
@@ -2043,17 +2048,10 @@
      "drop": true
     },
     {
-     "count": {
-      "to": 26,
-      "prefix": "~$",
-      "suffix": "B",
-      "time": 1.0
-     },
-     "sub": "its value at the IPO",
-     "source": "Reuters / NPR",
+     "screen": "npr_ipo",
      "at": "Its value",
      "cues": {
-      "count": "twenty six"
+      "mark": "twenty six"
      }
     },
     {
@@ -2241,8 +2239,10 @@
    "p": 56,
    "shots": [
     {
-     "clip": "clips_old:hongkong:0",
-     "start": 10,
+     "img": true,
+     "card": true,
+     "pick": "real:shein_store:1",
+     "label": "A Shein store, Warsaw",
      "drop": true
     }
    ]

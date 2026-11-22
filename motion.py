@@ -274,12 +274,48 @@ def draw_label(frame, text, t, start=0.15):
     blit(frame, spr, x + w / 2 - 12, 90 + h / 2 - 5)
 
 
-def draw_big(frame, big, sub, t, start, color=None):
+def draw_big(frame, big, sub, t, start, color=None, style="band"):
     p = prog(t, start, 0.45)
     if p <= 0:
         return
     text, col = rich_color(big)
     col = color or (YELLOW if R.number_like(text) else col)
+    if style == "side":     # panneau sombre a gauche, texte aligne a gauche
+        rect(frame, 0, 0, W * 0.5 * ease_out(p) + 1, H, (5, 8, 16), 0.72)
+        spr = text_sprite(text, R.FONT_ANTON, 150 if len(text) < 14 else 112, col, max_w=820, align="left")
+        y = H / 2 - (40 if sub else 0)
+        blit(frame, spr, 110 + spr.shape[1] / 2 - 60 * (1 - ease_out(p)), y, alpha=ease_out(p * 1.4))
+        rect(frame, 110 - 24, y - spr.shape[0] / 2 + 30, 110 - 14, y + spr.shape[0] / 2 - 30, RED, ease_out(p))
+        if sub:
+            ps = ease_out(prog(t, start + 0.25, 0.4))
+            ss = text_sprite(sub, R.FONT_SEMI, 50, (230, 234, 242), max_w=760, align="left")
+            blit(frame, ss, 110 + ss.shape[1] / 2, y + spr.shape[0] / 2 + ss.shape[0] / 2 - 20, alpha=ps)
+        return
+    if style == "lower":    # bandeau en bas, facon reportage
+        spr = text_sprite(text, R.FONT_ANTON, 120 if len(text) < 18 else 92, col, max_w=1500, align="left")
+        y = H - 120 - spr.shape[0] / 2 - (40 if sub else 0)
+        x1 = 90 + spr.shape[1] + 20
+        rect(frame, 0, y - spr.shape[0] / 2 + 6, x1 * ease_out(p), y + spr.shape[0] / 2 - 6 + (64 if sub else 0),
+             (5, 8, 16), 0.8)
+        rect(frame, 0, y - spr.shape[0] / 2 + 6, 14, y + spr.shape[0] / 2 - 6 + (64 if sub else 0), RED, ease_out(p))
+        blit(frame, spr, 90 + spr.shape[1] / 2, y + 30 * (1 - ease_out(p)), alpha=ease_out(p * 1.5))
+        if sub:
+            ps = ease_out(prog(t, start + 0.2, 0.35))
+            ss = text_sprite(sub, R.FONT_SEMI, 44, (230, 234, 242), max_w=1400, align="left")
+            blit(frame, ss, 96 + ss.shape[1] / 2, y + spr.shape[0] / 2 + 10, alpha=ps)
+        return
+    if style == "stamp":    # tampon rouge penche
+        spr = text_sprite(text.upper(), R.FONT_ANTON, 170, RED, shadow=False, max_w=1500)
+        pad = 40
+        card = np.zeros((spr.shape[0] + pad, spr.shape[1] + pad * 2, 4), np.uint8)
+        cv2.rectangle(card, (8, 8), (card.shape[1] - 9, card.shape[0] - 9), (232, 36, 66, 255), 12)
+        card[pad // 2:pad // 2 + spr.shape[0], pad:pad + spr.shape[1]] = np.maximum(
+            card[pad // 2:pad // 2 + spr.shape[0], pad:pad + spr.shape[1]], spr)
+        M = cv2.getRotationMatrix2D((card.shape[1] / 2, card.shape[0] / 2), 8, 1.0)
+        card = cv2.warpAffine(card, M, (card.shape[1], card.shape[0]))
+        pb = prog(t, start, 0.22)
+        blit(frame, card, W / 2, H / 2, scale=1.8 - 0.8 * ease_out(pb), alpha=min(1, pb * 2) * 0.95)
+        return
     spr = text_sprite(text, R.FONT_ANTON, 190 if len(text) < 16 else 140, col, max_w=1600)
     sh = spr.shape[0]
     sub_spr = text_sprite(sub, R.FONT_SEMI, 54, (230, 234, 242), max_w=1400) if sub else None
@@ -291,6 +327,13 @@ def draw_big(frame, big, sub, t, start, color=None):
         ps = prog(t, start + 0.25, 0.4)
         blit(frame, sub_spr, W / 2, top + sh + sub_spr.shape[0] / 2 - 10 + 20 * (1 - ease_out(ps)),
              alpha=ease_out(ps))
+
+
+def big_style(spec):
+    """Style du texte sur image : choisi dans la scene, sinon on alterne pour ne jamais se repeter."""
+    if spec.get("style"):
+        return spec["style"]
+    return ["band", "side", "lower", "side", "lower"][spec.get("_i", 0) % 5]
 
 
 def draw_source(frame, src, t):
@@ -350,7 +393,7 @@ class ImgShot(Shot):
         if self.s.get("label"):
             draw_label(f, self.s["label"], t, self.cue("label", 0.15))
         if self.s.get("big"):
-            draw_big(f, self.s["big"], self.s.get("sub"), t, self.cue("big", 0.25))
+            draw_big(f, self.s["big"], self.s.get("sub"), t, self.cue("big", 0.25), style=big_style(self.s))
         if self.s.get("x"):
             px = back_out(prog(t, self.cue("x", 0.3), 0.3))
             if px > 0:
@@ -520,8 +563,12 @@ class WordsShot(Shot):
         total = sum(lh)
         y = H / 2 - total / 2
         ghost = rows and rows[0][4][0] > 0.45   # premier mot dit tard : la ligne attend en transparence
+        alt = self.s.get("_alt")
+        if alt:
+            rect(f, 0, 0, W, H, (5, 8, 16), 0.25)
+            rect(f, 150, y - 10, 162, y + total + 10, RED, ease_out(prog(t, 0, 0.3)))
         for r, ((sps, gap, wid, col, times), h) in enumerate(zip(rows, lh)):
-            x = W / 2 - wid / 2
+            x = 190 if alt else W / 2 - wid / 2
             key = col != WHITE
             for sp, tw in zip(sps, times):
                 p = prog(t, tw, 0.2 if not key else 0.26)
@@ -900,7 +947,7 @@ class ClipShot(Shot):
         if self.s.get("label"):
             draw_label(f, self.s["label"], t, self.cue("label", 0.15))
         if self.s.get("big"):
-            draw_big(f, self.s["big"], self.s.get("sub"), t, self.cue("big", 0.25))
+            draw_big(f, self.s["big"], self.s.get("sub"), t, self.cue("big", 0.25), style=big_style(self.s))
         return f
 
 
@@ -1030,6 +1077,191 @@ class NewsShot(Shot):
         return f
 
 
+def perspective(img, tilt_y=0.0, tilt_x=0.0):
+    """Petite rotation 3D d'une image RGBA (carte qui pivote)."""
+    h, w = img.shape[:2]
+    dx, dy = w * 0.5 * math.sin(math.radians(tilt_y)) * 0.35, h * 0.5 * math.sin(math.radians(tilt_x)) * 0.35
+    src = np.float32([[0, 0], [w, 0], [w, h], [0, h]])
+    dst = np.float32([[0 + dx, 0 - dy * 0.3 + abs(dx) * 0.08], [w - dx, 0 + dy * 0.3 - abs(dx) * 0.08],
+                      [w - dx, h - dy * 0.3 + abs(dx) * 0.08], [0 + dx, h + dy * 0.3 - abs(dx) * 0.08]])
+    M = cv2.getPerspectiveTransform(src, dst)
+    return cv2.warpPerspective(img, M, (w, h))
+
+
+def rgba_card(rgb, border=14, radius=0):
+    """Photo float -> carte RGBA 8 bits avec bord blanc."""
+    h, w = rgb.shape[:2]
+    card = np.zeros((h + border * 2, w + border * 2, 4), np.uint8)
+    card[..., :3] = 245
+    card[..., 3] = 255
+    card[border:border + h, border:border + w, :3] = (np.clip(rgb, 0, 1) * 255).astype(np.uint8)
+    return card
+
+
+def drop_shadow(f, card, x, y, scale, alpha):
+    sh = card.copy()
+    sh[..., :3] = 0
+    sh[..., 3] = (sh[..., 3] * 0.5).astype(np.uint8)
+    blit(f, sh, x + 22, y + 30, scale=scale, alpha=alpha)
+
+
+class CardShot(Shot):
+    """La photo devient une carte qui flotte et pivote en 3D, sur sa propre version floue.
+    Option 'circle': [x, y, r] (0-1) -> cercle rouge qui se dessine autour d'un detail + texte."""
+
+    def setup(self):
+        self.photo = Photo(self.assets.get("img"))
+        self.blur = Photo(self.assets.get("img"), blur=True)
+
+    def frame(self, t):
+        u = t / max(self.dur, 0.1)
+        f = kenburns(self.blur, "in", u)
+        side = 1 if self.seed % 2 else -1
+        view = self.photo.view(1.0 + 0.06 * u, 0.5, 0.5, 1400, 788)
+        circ = self.s.get("circle")
+        if circ:
+            pc = ease_in_out(prog(t, self.cue("circle", 0.6), 0.6))
+            if pc > 0:
+                cx, cy, r = circ[0] * 1400, circ[1] * 788, circ[2] * 788
+                pts = []
+                for a in np.linspace(-1.6, -1.6 + 2 * math.pi * 1.08 * pc, 80):
+                    pts.append((cx + r * math.cos(a) * (1 + 0.04 * math.sin(a * 3)), cy + r * math.sin(a)))
+                cv2.polylines(view, [np.array(pts, np.int32)], False, (0.91, 0.14, 0.26), 9, cv2.LINE_AA)
+        card = rgba_card(view)
+        p = ease_out(prog(t, 0.0, 0.5))
+        card = perspective(card, tilt_y=side * (14 * (1 - p) + 5 * math.sin(u * math.pi)), tilt_x=3 * (1 - u))
+        sc = 0.98 + 0.04 * u
+        x = W / 2 + side * 40 * (1 - u)
+        y = H / 2 + 60 * (1 - p)
+        drop_shadow(f, card, x, y, sc, p)
+        blit(f, card, x, y, scale=sc, alpha=min(1, p * 1.6))
+        if circ and self.s.get("note"):
+            pn = ease_out(prog(t, self.cue("circle", 0.6) + 0.4, 0.4))
+            n = text_sprite(self.s["note"], R.FONT_ANTON, 84, YELLOW)
+            nx = x - 700 * sc + circ[0] * 1400 * sc
+            ny = y - 394 * sc + (circ[1] * 788 - circ[2] * 788) * sc - 70
+            blit(f, n, clamp(nx, n.shape[1] / 2 + 40, W - n.shape[1] / 2 - 40), max(80, ny), alpha=pn)
+        if self.s.get("label"):
+            draw_label(f, self.s["label"], t, self.cue("label", 0.2))
+        if self.s.get("big"):
+            draw_big(f, self.s["big"], self.s.get("sub"), t, self.cue("big", 0.3), style="lower")
+        return f
+
+
+class CollageShot(Shot):
+    """2 ou 3 photos qui tombent l'une apres l'autre, facon polaroid."""
+
+    def setup(self):
+        self.photos = [Photo(self.assets.get(f"img{k}")) for k in range(len(self.s["collage"]))]
+        self.blur = Photo(self.assets.get("img0"), blur=True)
+
+    def frame(self, t):
+        f = kenburns(self.blur, "in", t / max(self.dur, 0.1))
+        n = len(self.photos)
+        xs = [W * (k + 1) / (n + 1) for k in range(n)]
+        angs = [-7, 4, -3][:n]
+        for k, ph in enumerate(self.photos):
+            tk = self.cue(f"c{k}", 0.05 + 0.35 * k)
+            p = prog(t, tk, 0.35)
+            if p <= 0:
+                continue
+            card = rgba_card(ph.view(1.05, 0.5, 0.5, 760, 560), border=18)
+            M = cv2.getRotationMatrix2D((card.shape[1] / 2, card.shape[0] / 2), angs[k] * (1 + 0.6 * (1 - p)), 1.0)
+            big = cv2.warpAffine(np.pad(card, ((60, 60), (60, 60), (0, 0))), M,
+                                 (card.shape[1] + 120, card.shape[0] + 120))
+            sc = (0.78 if n == 3 else 0.95) * (1.35 - 0.35 * back_out(p))
+            drop_shadow(f, big, xs[k], H / 2 + 30, sc, min(1, p * 2))
+            blit(f, big, xs[k], H / 2 + 30, scale=sc, alpha=min(1, p * 2.2))
+            labs = self.s.get("labels") or []
+            if k < len(labs) and labs[k]:
+                l = text_sprite(labs[k].upper(), R.FONT_ANTON, 64, WHITE)
+                blit(f, l, xs[k], H / 2 + 30 + 300 * sc, alpha=ease_out(prog(t, tk + 0.2, 0.3)))
+        return f
+
+
+class ScreenShot(Shot):
+    """Une vraie page (article, site officiel) dans une fenetre de navigateur :
+    la camera part de la page entiere, plonge vers le titre puis surligne la phrase cle."""
+
+    def setup(self):
+        meta = self.s.get("_screen") or {}
+        img = cv2.imread(str(self.assets.get("screen", "")), cv2.IMREAD_COLOR)
+        if img is None:
+            img = np.full((2400, 2160, 3), 235, np.uint8)
+        self.page = img[..., ::-1].astype(np.float32) / 255
+        self.k = self.page.shape[1] / 1440.0
+        self.meta = meta
+
+    def frame(self, t):
+        f = self.bg(t)
+        f *= 0.55
+        u = t / max(self.dur, 0.1)
+        ww, wh, bar = 1640, 960, 54
+        iw, ih = ww, wh - bar
+        ph, pw = self.page.shape[:2]
+        # cadrage de depart : le haut de la page ; d'arrivee : le titre et la phrase
+        boxes = [self.s["focus"]] if self.s.get("focus") else \
+            [b for b in ([self.meta.get("h1")] + list(self.meta.get("mark") or [])[:2]) if b]
+        start = (0, 0, pw, pw * ih / iw)
+        if boxes:
+            x0 = min(b[0] for b in boxes) * self.k - 60 * self.k
+            y0 = min(b[1] for b in boxes) * self.k - 80 * self.k
+            x1 = max(b[2] for b in boxes) * self.k + 60 * self.k
+            y1 = max(b[3] for b in boxes) * self.k + 80 * self.k
+            bw = max(x1 - x0, (y1 - y0) * iw / ih, pw * 0.55)
+            bh = bw * ih / iw
+            cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+            end = (cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2)
+        else:
+            end = (pw * 0.1, 0, pw * 0.9, pw * 0.8 * ih / iw)
+        q = ease_in_out(prog(t, 0.25, min(1.4, max(0.6, self.dur * 0.45))))
+        r = [a + (b - a) * q for a, b in zip(start, end)]
+        r[0], r[2] = max(0, r[0]), min(pw, r[2])
+        sx = iw / (r[2] - r[0])
+        M = np.float32([[sx, 0, -r[0] * sx], [0, sx, -r[1] * sx]])
+        inner = cv2.warpAffine(self.page, M, (iw, ih), flags=cv2.INTER_AREA, borderValue=(1, 1, 1))
+        # surligneur jaune sur la phrase cle
+        marks = self.meta.get("mark") or []
+        pm = ease_out(prog(t, self.cue("mark", min(1.9, self.dur * 0.6)), 0.5))
+        if marks and pm > 0:
+            tot = sum(b[2] - b[0] for b in marks)
+            done = pm * tot
+            for b in marks:
+                wpart = min(b[2] - b[0], max(0, done))
+                done -= b[2] - b[0]
+                if wpart <= 0:
+                    continue
+                ax = int((b[0] * self.k - r[0]) * sx)
+                ay = int((b[1] * self.k - r[1]) * sx)
+                bx = int(((b[0] + wpart) * self.k - r[0]) * sx)
+                by = int((b[3] * self.k - r[1]) * sx)
+                ax, bx = max(0, ax), min(iw, bx)
+                ay, by = max(0, ay), min(ih, by)
+                if bx > ax and by > ay:
+                    inner[ay:by, ax:bx] *= np.array([1.0, 0.86, 0.3], np.float32)
+        win = np.zeros((wh, ww, 4), np.uint8)
+        win[..., 3] = 255
+        win[:bar, :, :3] = (38, 40, 46)
+        for k, c in enumerate([(237, 106, 94), (245, 191, 79), (97, 197, 84)]):
+            cv2.circle(win, (30 + k * 26, bar // 2), 8, c + (255,), -1, cv2.LINE_AA)
+        cv2.rectangle(win, (130, 12), (ww - 130, bar - 12), (62, 64, 72, 255), -1)
+        dom = text_sprite(self.meta.get("domain", ""), R.FONT_SEMI, 26, (220, 222, 228), shadow=False)
+        dy0 = bar // 2 - dom.shape[0] // 2
+        dx0 = ww // 2 - dom.shape[1] // 2
+        sub = win[max(0, dy0):dy0 + dom.shape[0], dx0:dx0 + dom.shape[1]]
+        a = dom[:sub.shape[0], :sub.shape[1], 3:4].astype(np.float32) / 255
+        sub[..., :3] = (sub[..., :3] * (1 - a) + dom[:sub.shape[0], :sub.shape[1], :3] * a).astype(np.uint8)
+        win[bar:, :, :3] = (np.clip(inner, 0, 1) * 255).astype(np.uint8)
+        p = ease_out(prog(t, 0.0, 0.5))
+        side = 1 if self.seed % 2 else -1
+        win = perspective(win, tilt_y=side * 16 * (1 - p), tilt_x=6 * (1 - p))
+        sc = 0.92 + 0.05 * u
+        y = H / 2 + 20 + 120 * (1 - p)
+        drop_shadow(f, win, W / 2, y, sc, p)
+        blit(f, win, W / 2, y, scale=sc, alpha=min(1, p * 1.6))
+        return f
+
+
 class EndShot(Shot):
     """Ecran de fin : place pour les elements YouTube (video suivante + s'abonner)."""
 
@@ -1052,7 +1284,8 @@ class EndShot(Shot):
 
 # ordre important : un plan "boxes" peut aussi avoir un "count", un plan "bars" un "title"...
 KINDS = [("endscreen", EndShot), ("clip", ClipShot), ("boxes", BoxesShot), ("bars", BarsShot), ("cols", ColsShot), ("map", MapShot),
-         ("phone", PhoneShot), ("line", LineShot), ("news", NewsShot), ("timeline", TimelineShot), ("split", SplitShot), ("words", WordsShot),
+         ("phone", PhoneShot), ("line", LineShot), ("news", NewsShot), ("screen", ScreenShot),
+         ("collage", CollageShot), ("card", CardShot), ("timeline", TimelineShot), ("split", SplitShot), ("words", WordsShot),
          ("count", CountShot), ("title", TitleShot), ("img", ImgShot)]
 
 
@@ -1105,6 +1338,21 @@ def find_cue(words, phrase, after):
         if toks[i:i + len(target)] == target:
             return words[i]["s"]
     return None
+
+
+def vary(shots):
+    """Regle du modele : deux plans de suite ne doivent jamais se ressembler.
+    Photo apres photo -> la 2e devient une carte 3D ; texte apres texte -> la 2e change de mise en page."""
+    prev = None
+    for sh in shots:
+        s = sh["spec"]
+        kind = kind_of(s)[0]
+        if kind == "img" and not s.get("card") and not s.get("big") and prev == ("img", False):
+            s["card"] = True
+        if kind == "words" and prev and prev[0] == "words" and not prev[1]:
+            s["_alt"] = True
+        cur_alt = bool(s.get("_alt")) if kind == "words" else bool(s.get("card"))
+        prev = (kind if not s.get("card") else "card", cur_alt)
 
 
 def plan_shots(scenes, timing):
@@ -1167,6 +1415,7 @@ def plan_shots(scenes, timing):
     for a, b in zip(shots, shots[1:]):
         a["t1"] = b["t0"]
     shots[-1]["t1"] = timing["duration"]
+    vary(shots)
     return shots, missing
 
 
@@ -1248,6 +1497,26 @@ def main():
                     credits[cand["id"]] = cand
             if "clip" not in assets:
                 print(f"   video manquante pour le plan {i} ({spec['clip']})")
+        if isinstance(spec.get("collage"), list):
+            for k, ref in enumerate(spec["collage"]):
+                cand = resolve(pools, ref)
+                pic = finder.fetch(cand) if cand else None
+                if pic:
+                    assets[f"img{k}"] = pic["file"]
+                    credits[cand["id"]] = cand
+                else:
+                    print(f"   photo manquante pour le plan {i} ({ref})")
+        if isinstance(spec.get("screen"), str):
+            sidx = vdir / "screens" / "index.json"
+            meta = json.loads(sidx.read_text()).get(spec["screen"]) if sidx.exists() else None
+            if meta:
+                assets["screen"] = str(vdir / "screens" / meta["file"])
+                spec["_screen"] = meta
+                credits["screen:" + spec["screen"]] = {"id": "screen:" + spec["screen"], "title": meta["domain"],
+                                                      "author": meta["domain"], "license": "screenshot (commentary)",
+                                                      "page": meta["url"], "url": meta["url"], "source": "Screenshot"}
+            else:
+                print(f"   capture manquante pour le plan {i} ({spec['screen']})")
         if "split" in spec:
             spec.setdefault("pick0", spec["split"][0])
             spec.setdefault("pick1", spec["split"][1])
