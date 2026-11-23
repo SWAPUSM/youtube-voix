@@ -47,7 +47,7 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,Anton,104,&H0040D6FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,7,3,2,60,60,430,1
-Style: Title,Anton,86,&H00FFFFFF,&H00FFFFFF,&H004224E8,&H004224E8,0,0,0,0,100,100,1,0,3,18,0,8,70,70,250,1
+Style: Title,Anton,104,&H00FFFFFF,&H00FFFFFF,&H004224E8,&H004224E8,0,0,0,0,100,100,1,0,3,18,0,8,70,70,250,1
 Style: End,Anton,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB4000000,0,0,0,0,100,100,1,0,3,24,0,5,80,80,0,1
 
 [Events]
@@ -79,22 +79,23 @@ def main(name):
     made = []
     for sh in scenes.get("shorts", []):
         a = 0.0 if sh["from"] == 1 else paras[sh["from"]]["start"] - 0.15
-        b = paras[sh["to"]]["end"] + 2.2          # + la carte de fin
+        b = paras[sh["to"]]["end"] - 0.5 + 2.2    # on coupe avant la transition suivante, + la carte de fin
         dur = b - a
         words = [w for w in timing["words"] if a <= w["s"] < b - 2.2]
         ass = work / f"short_{sh['key']}.ass"
         build_ass(ass, sh["title"], words, a, dur, channel)
         out = work / f"short_{sh['key']}.mp4"
         fg_y = 540
-        vf = (f"[0:v]split[a][b];"
+        body = dur - 2.2
+        vf = (f"[0:v]trim=0:{body:.2f},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=2.2,split[a][b];"
               f"[a]scale=-2:1920,crop=1080:1920,boxblur=24:2,eq=brightness=-0.18[bg];"
               f"[b]scale=1300:-2,crop=1080:ih,setsar=1[fg];"
               f"[bg][fg]overlay=0:{fg_y}[v];"
               f"[v]ass={ass}:fontsdir={FONT_DIR}[out]")
+        vf += f";[0:a]atrim=0:{body:.2f},asetpts=PTS-STARTPTS,apad=pad_dur=2.2[aud]"
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a:.2f}", "-t", f"{dur:.2f}", "-i", str(src),
-               "-filter_complex", vf, "-map", "[out]", "-map", "0:a", "-c:v", "libx264", "-preset", "medium",
-               "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-af",
-               f"afade=t=out:st={dur - 0.6:.2f}:d=0.6", "-movflags", "+faststart", str(out)]
+               "-filter_complex", vf, "-map", "[out]", "-map", "[aud]", "-c:v", "libx264", "-preset", "medium",
+               "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out)]
         subprocess.run(cmd, check=True)
         made.append(out)
         print(f"short {sh['key']}: {dur:.0f}s -> {out}")
