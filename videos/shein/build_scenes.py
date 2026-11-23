@@ -556,10 +556,10 @@ INTRO = [
 P[1][0]["speed"] = P[1][0].get("speed", 1.0) * 1.6
 
 SHORTS = [
-    {"key": "france", "title": "France vs Shein", "from": 1, "to": 6},
-    {"key": "cheap", "title": "How Shein makes\\Nclothes this cheap", "from": 17, "to": 19},
-    {"key": "75hours", "title": "75 hours a week\\Nfor your clothes", "from": 33, "to": 35},
-    {"key": "crash", "title": "Shein lost $74 billion\\Nin value", "from": 47, "to": 50},
+    {"key": "france", "title": "France vs Shein", "from": 1, "to": 8},
+    {"key": "cheap", "title": "How Shein makes\\Nclothes this cheap", "from": 16, "to": 21},
+    {"key": "75hours", "title": "75 hours a week\\Nfor your clothes", "from": 31, "to": 35},
+    {"key": "crash", "title": "Shein lost $74 billion\\Nin value", "from": 46, "to": 53},
 ]
 
 PALETTE = [[1, [60, 110, 220]], [14, [40, 170, 120]], [28, [235, 175, 40]], [32, [220, 40, 60]],
