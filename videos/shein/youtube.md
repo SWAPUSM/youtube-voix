@@ -14,12 +14,12 @@ How did a wedding dress website from Nanjing beat the giants of fashion, with no
 
 Chapters:
 00:00 Intro
-00:42 The invisible founder
-02:06 The secret
-04:03 The customers
-05:54 The hidden cost
-07:12 The loophole
-08:46 The fall
+00:45 The invisible founder
+02:09 The secret
+04:05 The customers
+05:57 The hidden cost
+07:15 The loophole
+08:48 The fall
 
 Sources:
 - Shein IPO prospectus figures (revenue, profit, active customers): https://kr-asia.com/shein-launches-hong-kong-public-offering-with-its-efficiency-model-in-focus
@@ -36,7 +36,7 @@ Sources:
 
 Narration: AI voice (Kokoro).
 
-Photos and footage (CC BY, CC0, public domain) via Wikimedia Commons and Flickr, by: CreatorsCloud, erin, Fred Romero from Paris, France, pbs.org (screenshot, Diliff, Wide Awake!, ajay_suresh, DMCGN, 22004349, Ubahnverleih, Kurt Kaiser, Wonderlane, the Dronalist, à vous de voir, Ingolfson, Shixart1985, Serpstat, energepic.com, David Shankbone, Walking China, Billie Grace Ward from New York, USA, JoslynLM, Tareq Salahuddin from Dhaka, Bangladesh, NeONBRAND neonbrand, shein.com (screenshot, Ente75, Nesnad, nationalgalleryofart, Greg Walters, FILMING CORK, livesmart, cogdogblog, Zarateman, AlexKopeykin, chayka1270, C40115, Nick Saltmarsh, domdomegg, Mike Mozart from Funny YouTube, USA, Daniel Aufgang, USAID U.S. Agency for International Deve, rheins, Jakub Hałun, Rawpixel Ltd, Victor Sergeevich, Marie-Lan Nguyen, Anthony Quintano from Mount Laurel, Unit, shankar s. from Dubai, united arab emira, Jeff Pinilla, SYG_Anime, Meanwell Packaging, Eden, Janine and Jim, Wilfredor, fortune.com (screenshot, MuhammadAhmad10, KWUGN Mingsa MaMau, EqualStock, dianakuehn30010, Hassas_Arts, Eaktas06, Wikideas1, freestocks.org freestocks, CBP Photography, Anibal Trejo, whitehouse.gov (screenshot, small Jia, Ktkvtsh, Jean-Luc Perréard, Matt Moloney, Caltrain, abc7.com (AP) (screenshot, Dariusz Sankowski, Joe deSousa, gofurxp, tomalauphi, Balon Greyjoy, gren, TungArt7, npr.org (screenshot, nappa, Smallbones, Zoltan Kluger, Adam Jones from Kelowna, BC, Canada, Dairui Chen tallnut, Bert Brothers. Map: Natural Earth.
+Photos and footage (CC BY, CC0, public domain) via Wikimedia Commons and Flickr, by: DMCGN, pbs.org (screenshot, CreatorsCloud, erin, Fred Romero from Paris, France, Diliff, Wide Awake!, ajay_suresh, 22004349, Ubahnverleih, Kurt Kaiser, Wonderlane, the Dronalist, à vous de voir, Ingolfson, Shixart1985, Serpstat, energepic.com, David Shankbone, Walking China, Billie Grace Ward from New York, USA, JoslynLM, Tareq Salahuddin from Dhaka, Bangladesh, NeONBRAND neonbrand, shein.com (screenshot, Ente75, Nesnad, nationalgalleryofart, Greg Walters, FILMING CORK, livesmart, cogdogblog, Zarateman, AlexKopeykin, chayka1270, C40115, Nick Saltmarsh, domdomegg, Mike Mozart from Funny YouTube, USA, Daniel Aufgang, USAID U.S. Agency for International Deve, rheins, Jakub Hałun, Rawpixel Ltd, Victor Sergeevich, Marie-Lan Nguyen, Anthony Quintano from Mount Laurel, Unit, shankar s. from Dubai, united arab emira, Jeff Pinilla, SYG_Anime, Meanwell Packaging, Eden, Janine and Jim, Wilfredor, fortune.com (screenshot, MuhammadAhmad10, KWUGN Mingsa MaMau, EqualStock, dianakuehn30010, Hassas_Arts, Eaktas06, Wikideas1, freestocks.org freestocks, CBP Photography, Anibal Trejo, whitehouse.gov (screenshot, small Jia, Ktkvtsh, Jean-Luc Perréard, Matt Moloney, Caltrain, abc7.com (AP) (screenshot, Dariusz Sankowski, Joe deSousa, gofurxp, tomalauphi, Balon Greyjoy, gren, TungArt7, npr.org (screenshot, nappa, Smallbones, Zoltan Kluger, Adam Jones from Kelowna, BC, Canada, Dairui Chen tallnut, Bert Brothers. Map: Natural Earth.
 
 Narration: AI voice (Kokoro). Music and sound effects: original.
 

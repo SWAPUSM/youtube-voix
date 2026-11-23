@@ -4,14 +4,15 @@ Images sous licence libre (domaine public, CC0 ou CC BY).
 
 Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette video.
 
+- "Salon Shein w Galerii Młociny w Warszawie.jpg" by DMCGN (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Salon_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg
+- "pbs.org" by pbs.org (screenshot (commentary)), Screenshot: https://www.pbs.org/newshour/world/france-suspends-access-to-shein-online-platform-as-the-retailer-opens-its-first-store-in-paris
+- "Kolejka do salonu Shein w Galerii Młociny w Warszawie.jpg" by DMCGN (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kolejka_do_salonu_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg
 - "Empty Streets of Paris COVID19.webm" by CreatorsCloud (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Empty_Streets_of_Paris_COVID19.webm
 - "Soldes at BHV!.jpg" by erin (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Soldes_at_BHV!.jpg
 - "Paris - Ministère de l'Économie et des Finances (22923209770).jpg" by Fred Romero from Paris, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paris_-_Minist%C3%A8re_de_l%27%C3%89conomie_et_des_Finances_(22923209770).jpg
-- "pbs.org" by pbs.org (screenshot (commentary)), Screenshot: https://www.pbs.org/newshour/world/france-suspends-access-to-shein-online-platform-as-the-retailer-opens-its-first-store-in-paris
 - "Hong Kong Skyline Restitch - Dec 2007.jpg" by Diliff (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_Restitch_-_Dec_2007.jpg
 - "Zara store at Ayala Center Cebu (2024-02-25).jpg" by Wide Awake! (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zara_store_at_Ayala_Center_Cebu_(2024-02-25).jpg
 - "H & M - Store (51396227419)" by ajay_suresh (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=109173686
-- "Salon Shein w Galerii Młociny w Warszawie.jpg" by DMCGN (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Salon_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg
 - "sketch, pencil, fashion design, drawing, fashion, design, artist, art, paper" by 22004349 (Pixabay License), Pixabay: https://pixabay.com/videos/id-77021/
 - "Nähmaschine Slomo Seite.webm" by Ubahnverleih (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:N%C3%A4hmaschine_Slomo_Seite.webm
 - "Clothing store downtown Boston.jpg" by Kurt Kaiser (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Clothing_store_downtown_Boston.jpg
@@ -105,8 +106,8 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "npr.org" by npr.org (screenshot (commentary)), Screenshot: https://www.npr.org/2026/09/01/g-s1-141410/shein-ipo-hong-kong-stock-exchange
 - "Electronic stock board in Yaesu, Tokyo 2007" by nappa (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=33488290
 - "File:Why they call it Crossroads, PA.jpg" by Smallbones (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=41469437
+- "Walking China, Guangzhou Metro Station, GuangZhou Underground Station Shopping Mall at Rush Hour.webm" by Walking China (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Walking_China,_Guangzhou_Metro_Station,_GuangZhou_Underground_Station_Shopping_Mall_at_Rush_Hour.webm
 - "THE SEWING WORKSHOP AT KIBBUTZ YAGUR. המתפרה בקיבוץ יגור.D403-182.jpg" by Zoltan Kluger (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:THE_SEWING_WORKSHOP_AT_KIBBUTZ_YAGUR._%D7%94%D7%9E%D7%AA%D7%A4%D7%A8%D7%94_%D7%91%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%99%D7%92%D7%95%D7%A8.D403-182.jpg
 - "Interior of Catholic Church Genocide Memorial Site with Piled Clothes of Victims - Nyamata - Rwanda.jpg" by Adam Jones from Kelowna, BC, Canada (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Interior_of_Catholic_Church_Genocide_Memorial_Site_with_Piled_Clothes_of_Victims_-_Nyamata_-_Rwanda.jpg
 - "Guangzhou at night - 2017.jpg" by Dairui Chen tallnut (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Guangzhou_at_night_-_2017.jpg
-- "Kolejka do salonu Shein w Galerii Młociny w Warszawie.jpg" by DMCGN (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kolejka_do_salonu_Shein_w_Galerii_M%C5%82ociny_w_Warszawie.jpg
 - "航拍維港天星小輪2020.webm" by Bert Brothers (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%E8%88%AA%E6%8B%8D%E7%B6%AD%E6%B8%AF%E5%A4%A9%E6%98%9F%E5%B0%8F%E8%BC%AA2020.webm
