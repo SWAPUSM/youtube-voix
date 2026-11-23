@@ -239,6 +239,8 @@ def sfx_events(shots):
                 ev.append((t0 + cues.get(f"c{k}", 0.05 + 0.35 * k), "pop", 0.8))
         if kind == "card" and s.get("circle"):
             ev.append((t0 + cues.get("circle", 0.6), "whoosh", 0.6))
+        if s.get("style") == "stamp" and s.get("big"):
+            ev.append((t0 + cues.get("big", 0.05), "impact", 1.3))
         if s.get("drop"):
             ev.append((t0, "impact", 1.1))
         prev_kind = kind

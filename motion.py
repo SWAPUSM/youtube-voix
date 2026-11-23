@@ -305,7 +305,7 @@ def draw_big(frame, big, sub, t, start, color=None, style="band"):
             blit(frame, ss, 96 + ss.shape[1] / 2, y + spr.shape[0] / 2 + 10, alpha=ps)
         return
     if style == "stamp":    # tampon rouge penche
-        spr = text_sprite(text.upper(), R.FONT_ANTON, 170, RED, shadow=False, max_w=1500)
+        spr = text_sprite(text.upper(), R.FONT_ANTON, 240, RED, shadow=False, max_w=1700)
         pad = 40
         card = np.zeros((spr.shape[0] + pad, spr.shape[1] + pad * 2, 4), np.uint8)
         cv2.rectangle(card, (8, 8), (card.shape[1] - 9, card.shape[0] - 9), (232, 36, 66, 255), 12)
@@ -916,7 +916,7 @@ class ClipShot(Shot):
             return
         avail = max(0.5, float(self.s.get("_clipdur", 10)) - self.s.get("start", 0))
         need = self.dur + 0.3
-        speed = min(1.0, avail / need)                       # ralenti si la video est trop courte
+        speed = min(float(self.s.get("speed", 1.0)), avail / need)   # accelere si demande, ralenti si trop courte
         tmp = Path(src).with_name(f"seg_{self.seed:04d}.mp4")
         vf = (f"setpts=PTS/{speed:.4f},scale={W}:{H}:force_original_aspect_ratio=increase,"
               f"crop={W}:{H},fps={FPS},eq=contrast=1.06:saturation=0.95")
@@ -1128,7 +1128,7 @@ class CardShot(Shot):
                     pts.append((cx + r * math.cos(a) * (1 + 0.04 * math.sin(a * 3)), cy + r * math.sin(a)))
                 cv2.polylines(view, [np.array(pts, np.int32)], False, (0.91, 0.14, 0.26), 9, cv2.LINE_AA)
         card = rgba_card(view)
-        p = ease_out(prog(t, 0.0, 0.5))
+        p = ease_out(prog(t, 0.0, min(0.5, self.dur * 0.3)))
         card = perspective(card, tilt_y=side * (14 * (1 - p) + 5 * math.sin(u * math.pi)), tilt_x=3 * (1 - u))
         sc = 0.98 + 0.04 * u
         x = W / 2 + side * 40 * (1 - u)
@@ -1258,7 +1258,7 @@ class ScreenShot(Shot):
         a = dom[:sub.shape[0], :sub.shape[1], 3:4].astype(np.float32) / 255
         sub[..., :3] = (sub[..., :3] * (1 - a) + dom[:sub.shape[0], :sub.shape[1], :3] * a).astype(np.uint8)
         win[bar:, :, :3] = (np.clip(inner, 0, 1) * 255).astype(np.uint8)
-        p = ease_out(prog(t, 0.0, 0.5))
+        p = ease_out(prog(t, 0.0, min(0.5, self.dur * 0.3)))
         side = 1 if self.seed % 2 else -1
         win = perspective(win, tilt_y=side * 16 * (1 - p), tilt_x=6 * (1 - p))
         sc = 0.92 + 0.05 * u
@@ -1421,6 +1421,21 @@ def plan_shots(scenes, timing):
     for a, b in zip(shots, shots[1:]):
         a["t1"] = b["t0"]
     shots[-1]["t1"] = timing["duration"]
+    # ouverture choc sans voix : plans a duree fixe avant la premiere phrase
+    intro = scenes.get("intro") or []
+    if intro and shots:
+        end = min(p["start"] for p in timing["paragraphs"])
+        shots[0]["t0"] = end
+        tot = sum(x.get("dur", 0.6) for x in intro)
+        t, scale = 0.0, end / max(tot, 0.01)
+        pre = []
+        for k, spec in enumerate(intro):
+            d = spec.get("dur", 0.6) * scale
+            cues = {kk: float(v) for kk, v in (spec.get("cues") or {}).items()}
+            pre.append({"spec": spec, "t0": t, "t1": t + d, "p": 1, "key": f"0.{k}", "cues": dict(cues, _w=[])})
+            t += d
+        pre[-1]["t1"] = end
+        shots[:0] = pre
     vary(shots)
     return shots, missing
 

@@ -545,6 +545,23 @@ P[2][1]["cues"].pop("c0", None)
 
 P[44][4] = words(["Protesters outside."], at="Protesters", size=150)
 
+# v6 : ouverture choc (sans voix, ~2,6 s) : tampon SUSPENDED, article, file d'attente, courbe qui s'ecroule
+INTRO = [
+    {"img": True, "pick": "real:shein_store:0", "big": "SUSPENDED", "style": "stamp", "cues": {"big": 0.05},
+     "dur": 0.8},
+    {"screen": "pbs_france", "tight": True, "cues": {"mark": 0.1}, "dur": 0.6},
+    {"img": True, "card": True, "pick": "real:shein_store:1", "dur": 0.55},
+    dict(crash_line({"p0": 0.0, "p1": 0.12, "p2": 0.3}, title_txt="$100B → $26B"), dur=0.65),
+]
+P[1][0]["speed"] = P[1][0].get("speed", 1.0) * 1.6
+
+SHORTS = [
+    {"key": "france", "title": "France vs Shein", "from": 1, "to": 6},
+    {"key": "cheap", "title": "How Shein makes\\Nclothes this cheap", "from": 17, "to": 19},
+    {"key": "75hours", "title": "75 hours a week\\Nfor your clothes", "from": 33, "to": 35},
+    {"key": "crash", "title": "Shein lost $74 billion\\Nin value", "from": 47, "to": 50},
+]
+
 PALETTE = [[1, [60, 110, 220]], [14, [40, 170, 120]], [28, [235, 175, 40]], [32, [220, 40, 60]],
            [38, [240, 120, 40]], [43, [220, 40, 60]], [46, [150, 160, 185]], [51, [60, 110, 220]]]
 
@@ -574,7 +591,7 @@ def check(scenes, script):
 
 if __name__ == "__main__":
     scenes = [{"p": k, "shots": P[k]} for k in sorted(P)]
-    data = {"engine": "motion", "ready": True, "crf": 22, "music": MUSIC, "palette": PALETTE,
+    data = {"engine": "motion", "ready": True, "crf": 22, "music": MUSIC, "palette": PALETTE, "intro": INTRO, "shorts": SHORTS,
             "outro": 16, "channel": "Asian Business Empires",
             "title": "How Shein Beat Zara and H&M (And Why the World Turned Against It)",
             "titles": ["How Shein Beat Zara and H&M (And Why the World Turned Against It)",

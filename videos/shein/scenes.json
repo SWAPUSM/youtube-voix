@@ -106,6 +106,85 @@
    ]
   ]
  ],
+ "intro": [
+  {
+   "img": true,
+   "pick": "real:shein_store:0",
+   "big": "SUSPENDED",
+   "style": "stamp",
+   "cues": {
+    "big": 0.05
+   },
+   "dur": 0.8
+  },
+  {
+   "screen": "pbs_france",
+   "tight": true,
+   "cues": {
+    "mark": 0.1
+   },
+   "dur": 0.6
+  },
+  {
+   "img": true,
+   "card": true,
+   "pick": "real:shein_store:1",
+   "dur": 0.55
+  },
+  {
+   "line": [
+    {
+     "label": "2022",
+     "value": 100,
+     "text": "~$100B"
+    },
+    {
+     "label": "2023",
+     "value": 66,
+     "text": "~$66B"
+    },
+    {
+     "label": "2026",
+     "value": 26,
+     "text": "~$26B"
+    }
+   ],
+   "crash": 1,
+   "title": "$100B → $26B",
+   "cues": {
+    "p0": 0.0,
+    "p1": 0.12,
+    "p2": 0.3
+   },
+   "dur": 0.65
+  }
+ ],
+ "shorts": [
+  {
+   "key": "france",
+   "title": "France vs Shein",
+   "from": 1,
+   "to": 6
+  },
+  {
+   "key": "cheap",
+   "title": "How Shein makes\\Nclothes this cheap",
+   "from": 17,
+   "to": 19
+  },
+  {
+   "key": "75hours",
+   "title": "75 hours a week\\Nfor your clothes",
+   "from": 33,
+   "to": 35
+  },
+  {
+   "key": "crash",
+   "title": "Shein lost $74 billion\\Nin value",
+   "from": 47,
+   "to": 50
+  }
+ ],
  "outro": 16,
  "channel": "Asian Business Empires",
  "title": "How Shein Beat Zara and H&M (And Why the World Turned Against It)",
@@ -202,7 +281,8 @@
     {
      "clip": "clips_old:paris:2",
      "start": 20,
-     "label": "Paris · November 2025"
+     "label": "Paris · November 2025",
+     "speed": 1.6
     },
     {
      "img": true,

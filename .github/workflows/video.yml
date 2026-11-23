@@ -51,7 +51,7 @@ jobs:
             [ -f "scripts/$n.txt" ] || continue
             if grep -q '"ready": false' "$f"; then echo "$n : photos pas encore choisies"; continue; fi
             if [ -n "$INPUT" ] && [ "$INPUT" != "$n" ]; then continue; fi
-            h=$(cat "$f" "scripts/$n.txt" render.py motion.py audio_fx.py | sha1sum | cut -c1-12)
+            h=$(cat "$f" "scripts/$n.txt" render.py motion.py audio_fx.py shorts.py | sha1sum | cut -c1-12)
             if [ "$FORCE" = "true" ] || [ "$(cat "videos/$n/rendered.txt" 2>/dev/null)" != "$h" ]; then
               names="$names $n"
             fi
@@ -97,10 +97,12 @@ jobs:
           for n in ${{ steps.pick.outputs.names }}; do
             if grep -q '"engine": "motion"' "videos/$n/scenes.json"; then
               python motion.py "$n"
+              python qa.py "$n" || true
+              python shorts.py "$n" || echo "Shorts impossibles pour $n"
             else
               python render.py "$n"
             fi
-            cat "videos/$n/scenes.json" "scripts/$n.txt" render.py motion.py audio_fx.py | sha1sum | cut -c1-12 > "videos/$n/rendered.txt"
+            cat "videos/$n/scenes.json" "scripts/$n.txt" render.py motion.py audio_fx.py shorts.py | sha1sum | cut -c1-12 > "videos/$n/rendered.txt"
           done
 
       - name: Enregistrer les fichiers
@@ -125,7 +127,7 @@ jobs:
             files="work/$n/$n.mp4"
             [ -f "videos/$n/thumbnail.png" ] && files="$files videos/$n/thumbnail.png"
             [ -f "videos/$n/$n.srt" ] && files="$files videos/$n/$n.srt"
-            for f in videos/$n/thumbnail_*.png videos/$n/youtube.md; do [ -f "$f" ] && files="$files $f"; done
+            for f in videos/$n/thumbnail_*.png videos/$n/youtube.md work/$n/short_*.mp4; do [ -f "$f" ] && files="$files $f"; done
             notes="videos/$n/description.md"
             [ -f "$notes" ] || { echo "Video $n" > /tmp/notes.md; notes=/tmp/notes.md; }
             gh release create "$tag" $files --title "Video $n ($tag)" --notes-file "$notes" --target main
