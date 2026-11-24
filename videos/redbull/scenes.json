@@ -1,0 +1,2496 @@
+{
+ "engine": "motion",
+ "ready": true,
+ "crf": 22,
+ "music": [
+  {
+   "p": 1,
+   "mood": "tense"
+  },
+  {
+   "p": 6,
+   "mood": "calm"
+  },
+  {
+   "p": 14,
+   "mood": "build"
+  },
+  {
+   "p": 28,
+   "mood": "peak"
+  },
+  {
+   "p": 33,
+   "mood": "dark"
+  },
+  {
+   "p": 39,
+   "mood": "build"
+  },
+  {
+   "p": 43,
+   "mood": "peak"
+  },
+  {
+   "p": 55,
+   "mood": "tense"
+  },
+  {
+   "p": 64,
+   "mood": "dark"
+  },
+  {
+   "p": 69,
+   "mood": "calm"
+  },
+  {
+   "p": 74,
+   "mood": "build"
+  }
+ ],
+ "palette": [
+  [
+   1,
+   [
+    220,
+    40,
+    60
+   ]
+  ],
+  [
+   6,
+   [
+    40,
+    170,
+    120
+   ]
+  ],
+  [
+   14,
+   [
+    60,
+    110,
+    220
+   ]
+  ],
+  [
+   28,
+   [
+    235,
+    175,
+    40
+   ]
+  ],
+  [
+   33,
+   [
+    220,
+    40,
+    60
+   ]
+  ],
+  [
+   39,
+   [
+    60,
+    110,
+    220
+   ]
+  ],
+  [
+   55,
+   [
+    235,
+    175,
+    40
+   ]
+  ],
+  [
+   64,
+   [
+    150,
+    160,
+    185
+   ]
+  ],
+  [
+   69,
+   [
+    220,
+    40,
+    60
+   ]
+  ]
+ ],
+ "shorts": [
+  {
+   "key": "thai",
+   "title": "Red Bull is secretly\\NThai",
+   "from": 1,
+   "to": 5
+  },
+  {
+   "key": "origin",
+   "title": "How a $500,000 deal\\Ncreated Red Bull",
+   "from": 13,
+   "to": 21
+  },
+  {
+   "key": "banned",
+   "title": "When France\\Nbanned Red Bull",
+   "from": 33,
+   "to": 38
+  },
+  {
+   "key": "stratos",
+   "title": "The most watched\\Nad in history",
+   "from": 43,
+   "to": 48
+  }
+ ],
+ "outro": 16,
+ "channel": "Hidden Empires",
+ "title": "Red Bull Is Secretly Thai: The Hidden Empire Behind the Can",
+ "titles": [
+  "Red Bull Is Secretly Thai: The Hidden Empire Behind the Can",
+  "How a Thai Truck Driver Tonic Became Red Bull",
+  "The Thai Family That Secretly Owns Red Bull"
+ ],
+ "description": "Red Bull sold almost 14 billion cans in 2025. But the biggest share of the company doesn't belong to an Austrian. It belongs to a family in Thailand, now the richest in the country.\n\nHow a cheap tonic for Thai truck drivers, Krating Daeng, became one of the most powerful brands on Earth: a jet-lagged toothpaste salesman, a $500,000 deal, the famous 2%, bans in Europe, the Stratos space jump, Formula One, football clubs, a power struggle after Dietrich Mateschitz's death, and the shadow over the Yoovidhya fortune.",
+ "tags": [
+  "Red Bull",
+  "Krating Daeng",
+  "Dietrich Mateschitz",
+  "Chaleo Yoovidhya",
+  "Chalerm Yoovidhya",
+  "Red Bull Stratos",
+  "Red Bull Racing",
+  "energy drinks",
+  "business documentary",
+  "Thailand",
+  "marketing",
+  "Asian business"
+ ],
+ "thumbnails": [
+  {
+   "style": "photo",
+   "pick": "real:redbull_car:0",
+   "dark": 0.45,
+   "lines": [
+    {
+     "text": "RED BULL",
+     "x": 60,
+     "y": 40,
+     "size": 170,
+     "color": [
+      232,
+      36,
+      66
+     ]
+    },
+    {
+     "text": "IS SECRETLY",
+     "x": 60,
+     "y": 240,
+     "size": 120
+    },
+    {
+     "text": "*THAI*",
+     "x": 60,
+     "y": 380,
+     "size": 240
+    }
+   ]
+  },
+  {
+   "style": "crash",
+   "lines": [
+    {
+     "text": "51%",
+     "x": 60,
+     "y": 40,
+     "size": 260,
+     "color": [
+      232,
+      36,
+      66
+     ]
+    },
+    {
+     "text": "OWNED IN",
+     "x": 60,
+     "y": 330,
+     "size": 120
+    },
+    {
+     "text": "*THAILAND*",
+     "x": 60,
+     "y": 460,
+     "size": 170
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "p": 1,
+   "shots": [
+    {
+     "clip": "clips:bangkok:0",
+     "start": 3,
+     "label": "Somewhere in the world"
+    },
+    {
+     "clip": "clips:party:2",
+     "start": 5,
+     "at": "opens a can"
+    },
+    {
+     "clip": "clips:thai_market:0",
+     "start": 2,
+     "big": "Thailand",
+     "cues": {
+      "big": "Thailand"
+     },
+     "at": "a family in Thailand"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:fuschl:0",
+     "label": "Fuschl am See · Austria",
+     "big": "Not Austria",
+     "cues": {
+      "big": "Not in Austria"
+     }
+    },
+    {
+     "map": {
+      "from": [
+       -20,
+       20,
+       140,
+       65
+      ],
+      "to": [
+       92,
+       4,
+       110,
+       22
+      ],
+      "highlight": [
+       "Thailand"
+      ],
+      "move_time": 1.2
+     },
+     "at": "In Thailand.",
+     "label": "Thailand"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "shots": [
+    {
+     "bars": [
+      {
+       "label": "Mateschitz",
+       "value": 49,
+       "text": "49%"
+      },
+      {
+       "label": "Yoovidhya family",
+       "value": 49,
+       "text": "49%",
+       "highlight": true
+      },
+      {
+       "label": "Chalerm Yoovidhya",
+       "value": 2,
+       "text": "2%",
+       "highlight": true
+      }
+     ],
+     "title": "Red Bull GmbH",
+     "cues": {
+      "b0": "That family",
+      "b1": "fifty one",
+      "b2": "percent"
+     }
+    },
+    {
+     "screen": "forbes_thai",
+     "cues": {
+      "mark": "richest family"
+     },
+     "at": "And today,"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "shots": [
+    {
+     "count": {
+      "to": 14,
+      "suffix": " billion",
+      "time": 1.4
+     },
+     "kicker": "Cans sold in 2025",
+     "source": "Red Bull",
+     "cues": {
+      "count": "fourteen billion"
+     }
+    },
+    {
+     "clip": "clips:earth_space:3",
+     "start": 2,
+     "big": "1+ can per person on Earth",
+     "cues": {
+      "big": "every person"
+     },
+     "at": "That's more"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "shots": [
+    {
+     "clip": "clips:truck_night:4",
+     "start": 3,
+     "label": "A cheap tonic for truck drivers"
+    },
+    {
+     "clip": "clips:racecar:3",
+     "start": 2,
+     "big": "A global empire",
+     "cues": {
+      "big": "most powerful"
+     },
+     "at": "one of the most powerful"
+    },
+    {
+     "words": [
+      "Why does almost *no one*",
+      "know where it comes from?"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "almost none",
+      "w1": "where it really"
+     },
+     "at": "And why"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "shots": [
+    {
+     "title": "The red bull of Bangkok",
+     "kicker": "Chapter 1"
+    },
+    {
+     "clip": "clips:rural_thai:3",
+     "start": 1,
+     "label": "Rural Thailand",
+     "at": "rural Thailand"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "shots": [
+    {
+     "clip": "clips:rural_thai:0",
+     "start": 4,
+     "label": "Chaleo Yoovidhya"
+    },
+    {
+     "map": {
+      "from": [
+       70,
+       0,
+       140,
+       45
+      ],
+      "to": [
+       95,
+       5,
+       125,
+       30
+      ],
+      "highlight": [
+       "China",
+       "Thailand"
+      ],
+      "move_time": 1.2
+     },
+     "at": "Chinese immigrants",
+     "label": "Hainan → Thailand"
+    },
+    {
+     "clip": "clips:ducks:1",
+     "start": 5,
+     "at": "His parents raised ducks"
+    },
+    {
+     "words": [
+      "No money.",
+      "*No plan.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "no money",
+      "w1": "no plan"
+     },
+     "at": "There was no money,"
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "shots": [
+    {
+     "clip": "clips:thai_market:2",
+     "start": 2,
+     "label": "A salesman"
+    },
+    {
+     "clip": "clips:pills:1",
+     "start": 2,
+     "big": "Antibiotics",
+     "cues": {
+      "big": "antibiotics"
+     },
+     "at": "selling antibiotics"
+    },
+    {
+     "clip": "clips:bangkok:5",
+     "start": 2,
+     "at": "He learned"
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1960,
+       1976,
+       1982,
+       1984,
+       1987
+      ],
+      "from": 1960,
+      "focus": 1960,
+      "caption": "TC Pharmaceuticals"
+     },
+     "cues": {
+      "move": "In"
+     }
+    },
+    {
+     "clip": "clips:pills:0",
+     "start": 1,
+     "at": "Cough syrups,"
+    },
+    {
+     "clip": "clips:thai_market:3",
+     "start": 3,
+     "at": "Nothing that"
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1976,
+       1982,
+       1984,
+       1987,
+       2012,
+       2022
+      ],
+      "from": 1976,
+      "focus": 1976,
+      "caption": "Something new"
+     },
+     "cues": {
+      "move": "Then,"
+     }
+    },
+    {
+     "words": [
+      "Caffeine.",
+      "Taurine.",
+      "*B vitamins.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "caffeine,",
+      "w1": "taurine",
+      "w2": "B vitamins."
+     },
+     "at": "A sweet,"
+    },
+    {
+     "screen": "wiki_krating",
+     "cues": {
+      "mark": "small brown"
+     },
+     "at": "It came"
+    }
+   ]
+  },
+  {
+   "p": 11,
+   "shots": [
+    {
+     "title": "KRATING DAENG",
+     "size": 230,
+     "glow": true,
+     "drop": true,
+     "kicker": "1976"
+    },
+    {
+     "words": [
+      "กระทิงแดง",
+      "*= Red Bull*"
+     ],
+     "size": 150,
+     "cues": {
+      "w1": "red bull."
+     },
+     "at": "In Thai,"
+    }
+   ]
+  },
+  {
+   "p": 12,
+   "shots": [
+    {
+     "words": [
+      "Not students.",
+      "Not athletes."
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "not students",
+      "w1": "athletes."
+     }
+    },
+    {
+     "clip": "clips:truck_night:0",
+     "start": 2,
+     "label": "Night shifts",
+     "at": "They were truck drivers"
+    },
+    {
+     "clip": "clips:workers:0",
+     "start": 1,
+     "at": "Construction workers."
+    },
+    {
+     "clip": "clips:rural_thai:5",
+     "start": 2,
+     "at": "Farmers."
+    },
+    {
+     "clip": "clips:workers:5",
+     "start": 3,
+     "big": "Stay awake",
+     "cues": {
+      "big": "stay awake"
+     },
+     "at": "People who needed"
+    },
+    {
+     "clip": "clips:night_road:0",
+     "start": 1,
+     "at": "And for them,"
+    }
+   ]
+  },
+  {
+   "p": 13,
+   "shots": [
+    {
+     "clip": "clips:bangkok:2",
+     "start": 3,
+     "label": "Southeast Asia"
+    },
+    {
+     "clip": "clips:plane:1",
+     "start": 4,
+     "big": "Bangkok",
+     "cues": {
+      "big": "Bangkok."
+     },
+     "at": "Until a jet"
+    }
+   ]
+  },
+  {
+   "p": 14,
+   "shots": [
+    {
+     "title": "The toothpaste salesman",
+     "kicker": "Chapter 2"
+    },
+    {
+     "news": {
+      "source": "Profile",
+      "headline": "Dietrich Mateschitz, international marketing director at Blendax",
+      "mark": "Blendax",
+      "date": "Early 1980s"
+     },
+     "cues": {
+      "mark": "Blendax,"
+     },
+     "at": "In the early"
+    },
+    {
+     "clip": "clips:pills:0",
+     "start": 5,
+     "label": "Toothpaste & cosmetics",
+     "at": "a German company"
+    },
+    {
+     "clip": "clips:bangkok_night:2",
+     "start": 2,
+     "label": "Always travelling",
+     "at": "He travelled"
+    }
+   ]
+  },
+  {
+   "p": 15,
+   "shots": [
+    {
+     "clip": "clips:night_road:5",
+     "start": 2,
+     "big": "Close to 40",
+     "cues": {
+      "big": "close to forty."
+     }
+    },
+    {
+     "words": [
+      "The next *ten years*",
+      "like the last ten?"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "next ten years",
+      "w1": "last ten?"
+     },
+     "at": "Did he want"
+    }
+   ]
+  },
+  {
+   "p": 16,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1976,
+       1982,
+       1984,
+       1987,
+       2012,
+       2022
+      ],
+      "from": 1976,
+      "focus": 1982,
+      "caption": "A business trip to Thailand"
+     },
+     "cues": {
+      "move": "In"
+     }
+    },
+    {
+     "clip": "clips:bangkok_night:0",
+     "start": 3,
+     "at": "Mateschitz tried"
+    },
+    {
+     "words": [
+      "“One glass,",
+      "and the jet lag *was gone*.”"
+     ],
+     "size": 130,
+     "source": "Dietrich Mateschitz",
+     "cues": {
+      "w0": "one glass,",
+      "w1": "was gone."
+     },
+     "at": "He would later"
+    }
+   ]
+  },
+  {
+   "p": 17,
+   "shots": [
+    {
+     "clip": "clips:thai_market:0",
+     "start": 8,
+     "label": "Asia"
+    },
+    {
+     "cols": [
+      {
+       "big": "Asia",
+       "sub": "a huge business"
+      },
+      {
+       "big": "Europe",
+       "sub": "didn't exist",
+       "highlight": true
+      }
+     ],
+     "at": "In Asia,",
+     "cues": {
+      "c0": "In Asia,",
+      "c1": "In Europe,"
+     }
+    }
+   ]
+  },
+  {
+   "p": 18,
+   "shots": [
+    {
+     "clip": "clips:bangkok:4",
+     "start": 2,
+     "big": "The man who made it",
+     "cues": {
+      "big": "the man"
+     }
+    }
+   ]
+  },
+  {
+   "p": 19,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1976,
+       1982,
+       1984,
+       1987,
+       2012,
+       2022
+      ],
+      "from": 1982,
+      "focus": 1984,
+      "caption": "The deal"
+     },
+     "cues": {
+      "move": "In"
+     }
+    },
+    {
+     "clip": "clips:ducks:4",
+     "start": 10,
+     "big": "The deal",
+     "cues": {
+      "big": "made a deal."
+     },
+     "at": "the toothpaste"
+    }
+   ]
+  },
+  {
+   "p": 20,
+   "shots": [
+    {
+     "count": {
+      "to": 500000,
+      "prefix": "$",
+      "time": 1.2
+     },
+     "kicker": "Each partner put in",
+     "cues": {
+      "count": "five hundred"
+     }
+    },
+    {
+     "bars": [
+      {
+       "label": "Mateschitz",
+       "value": 49,
+       "text": "49%"
+      },
+      {
+       "label": "Yoovidhya family",
+       "value": 49,
+       "text": "49%",
+       "highlight": true
+      },
+      {
+       "label": "Chalerm Yoovidhya",
+       "value": 2,
+       "text": "2%",
+       "highlight": true
+      }
+     ],
+     "title": "Who owns Red Bull",
+     "cues": {
+      "b0": "forty nine",
+      "b1": "percent",
+      "b2": "last two"
+     },
+     "at": "Each took"
+    },
+    {
+     "img": true,
+     "pick": "real:fuschl:0",
+     "label": "Fuschl am See · Austria",
+     "move": "push",
+     "at": "based in"
+    },
+    {
+     "clip": "clips:austria:4",
+     "start": 14,
+     "big": "2% · Chalerm",
+     "cues": {
+      "big": "Chalerm."
+     },
+     "at": "The last two"
+    }
+   ]
+  },
+  {
+   "p": 21,
+   "shots": [
+    {
+     "words": [
+      "Remember",
+      "*that 2%.*"
+     ],
+     "size": 170,
+     "style": "stamp",
+     "cues": {
+      "w0": "Remember",
+      "w1": "two percent."
+     }
+    }
+   ]
+  },
+  {
+   "p": 22,
+   "shots": [
+    {
+     "clip": "clips:bangkok_night:2",
+     "start": 3,
+     "label": "Chaleo · in the background"
+    },
+    {
+     "clip": "clips:austria:0",
+     "start": 2,
+     "label": "Mateschitz · runs the business",
+     "at": "Mateschitz would run"
+    }
+   ]
+  },
+  {
+   "p": 23,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "1984"
+      },
+      {
+       "big": "1987",
+       "highlight": true
+      }
+     ],
+     "title": "Almost three years",
+     "cues": {
+      "c0": "almost three",
+      "c1": "No launch."
+     }
+    },
+    {
+     "words": [
+      "No launch.",
+      "*No sales.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "No launch.",
+      "w1": "No sales."
+     },
+     "at": "No launch."
+    }
+   ]
+  },
+  {
+   "p": 24,
+   "shots": [
+    {
+     "clip": "clips:austria:4",
+     "start": 3,
+     "label": "Fuschl am See"
+    },
+    {
+     "clip": "clips:pills:2",
+     "start": 3,
+     "big": "Made fizzy",
+     "cues": {
+      "big": "made fizzy."
+     },
+     "at": "The formula"
+    },
+    {
+     "clip": "clips:thai_market:2",
+     "start": 8,
+     "label": "Goodbye, brown bottle",
+     "at": "The brown bottle"
+    },
+    {
+     "img": true,
+     "card": true,
+     "pick": "real:redbull_car:0",
+     "label": "The slim silver and blue can",
+     "at": "tall,"
+    },
+    {
+     "clip": "clips:bangkok:2",
+     "start": 12,
+     "big": "Two bulls · one sun",
+     "cues": {
+      "big": "yellow sun,"
+     },
+     "at": "The logo,"
+    }
+   ]
+  },
+  {
+   "p": 25,
+   "shots": [
+    {
+     "clip": "clips:stock:2",
+     "start": 2,
+     "big": "Market research",
+     "sub": "went terribly",
+     "cues": {
+      "big": "market research"
+     }
+    }
+   ]
+  },
+  {
+   "p": 26,
+   "shots": [
+    {
+     "clip": "clips:pills:1",
+     "start": 6,
+     "big": "“Like medicine”",
+     "cues": {
+      "big": "medicine."
+     }
+    },
+    {
+     "cols": [
+      {
+       "big": "Odd",
+       "sub": "taste"
+      },
+      {
+       "big": "$$$",
+       "sub": "more than a Coke"
+      },
+      {
+       "big": "Tiny",
+       "sub": "can"
+      }
+     ],
+     "at": "A drink",
+     "cues": {
+      "c0": "tastes odd,",
+      "c1": "costs more",
+      "c2": "tiny can."
+     }
+    },
+    {
+     "words": [
+      "On paper:",
+      "*a disaster.*"
+     ],
+     "size": 160,
+     "style": "stamp",
+     "cues": {
+      "w0": "paper,",
+      "w1": "disaster."
+     },
+     "at": "On paper,"
+    }
+   ]
+  },
+  {
+   "p": 27,
+   "shots": [
+    {
+     "clip": "clips:night_road:5",
+     "start": 8,
+     "big": "“There is no market for Red Bull.”",
+     "cues": {
+      "big": "no market"
+     }
+    },
+    {
+     "words": [
+      "*“But we will create one.”*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "create one."
+     },
+     "at": "But we will"
+    }
+   ]
+  },
+  {
+   "p": 28,
+   "shots": [
+    {
+     "title": "No market? Create one.",
+     "kicker": "Chapter 3"
+    },
+    {
+     "timeline": {
+      "years": [
+       1976,
+       1982,
+       1984,
+       1987,
+       2012,
+       2022
+      ],
+      "from": 1984,
+      "focus": 1987,
+      "caption": "April 1, 1987 · Austria"
+     },
+     "cues": {
+      "move": "April"
+     },
+     "at": "On April"
+    },
+    {
+     "clip": "clips:austria:4",
+     "start": 8,
+     "big": "Not cheap",
+     "cues": {
+      "big": "the opposite."
+     },
+     "at": "And instead"
+    }
+   ]
+  },
+  {
+   "p": 29,
+   "shots": [
+    {
+     "bars": [
+      {
+       "label": "Soft drink",
+       "value": 1,
+       "text": "$"
+      },
+      {
+       "label": "Red Bull",
+       "value": 2.2,
+       "text": "$$$",
+       "highlight": true
+      }
+     ],
+     "title": "Price",
+     "cues": {
+      "b0": "He priced",
+      "b1": "far above"
+     }
+    },
+    {
+     "clip": "clips:party:4",
+     "start": 5,
+     "big": "Not a soda",
+     "cues": {
+      "big": "not a soda."
+     },
+     "at": "This is not"
+    }
+   ]
+  },
+  {
+   "p": 30,
+   "shots": [
+    {
+     "words": [
+      "It broke",
+      "*every rule.*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "broke",
+      "w1": "every rule."
+     }
+    }
+   ]
+  },
+  {
+   "p": 31,
+   "shots": [
+    {
+     "clip": "clips:bangkok:2",
+     "start": 10,
+     "big": "No big TV ads",
+     "cues": {
+      "big": "no big TV"
+     }
+    },
+    {
+     "clip": "clips:campus:5",
+     "start": 2,
+     "label": "Where young people were",
+     "at": "Instead, Red Bull"
+    },
+    {
+     "clip": "clips:party:0",
+     "start": 3,
+     "big": "Free cases",
+     "cues": {
+      "big": "free cases"
+     },
+     "at": "Students were recruited"
+    },
+    {
+     "img": true,
+     "card": true,
+     "pick": "real:redbull_car:0",
+     "label": "A Red Bull Mini with a giant can",
+     "at": "Small cars"
+    },
+    {
+     "clip": "clips:extreme:5",
+     "start": 40,
+     "label": "Free drinks, on the spot",
+     "at": "drove around"
+    }
+   ]
+  },
+  {
+   "p": 32,
+   "shots": [
+    {
+     "clip": "clips:party:4",
+     "start": 1,
+     "label": "Clubbers"
+    },
+    {
+     "clip": "clips:campus:0",
+     "start": 2,
+     "at": "students before"
+    },
+    {
+     "clip": "clips:night_road:0",
+     "start": 5,
+     "at": "and drivers"
+    },
+    {
+     "words": [
+      "He let them",
+      "*discover it.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "let them",
+      "w1": "discover it,"
+     },
+     "at": "Mateschitz didn't"
+    }
+   ]
+  },
+  {
+   "p": 33,
+   "shots": [
+    {
+     "title": "Banned",
+     "drop": true,
+     "kicker": "Chapter 4"
+    }
+   ]
+  },
+  {
+   "p": 34,
+   "shots": [
+    {
+     "map": {
+      "from": [
+       -15,
+       35,
+       35,
+       72
+      ],
+      "to": [
+       -10,
+       40,
+       32,
+       72
+      ],
+      "highlight": [
+       "Norway",
+       "Denmark",
+       "France"
+      ],
+      "move_time": 1.0
+     },
+     "label": "Europe",
+     "cues": {
+      "highlight": "Norway"
+     }
+    },
+    {
+     "screen": "france_ban",
+     "cues": {
+      "mark": "twelve years."
+     },
+     "at": "And France"
+    }
+   ]
+  },
+  {
+   "p": 35,
+   "shots": [
+    {
+     "clip": "clips:pills:0",
+     "start": 4,
+     "big": "Caffeine + taurine",
+     "cues": {
+      "big": "taurine."
+     }
+    },
+    {
+     "news": {
+      "source": "France",
+      "headline": "Red Bull sold without taurine in France",
+      "mark": "without taurine",
+      "date": "1996 - 2008"
+     },
+     "cues": {
+      "mark": "different version"
+     },
+     "at": "Red Bull was forced"
+    },
+    {
+     "clip": "clips:police:4",
+     "start": 2,
+     "big": "“Dangerous”",
+     "cues": {
+      "big": "dangerous,"
+     },
+     "at": "Rumours spread"
+    }
+   ]
+  },
+  {
+   "p": 36,
+   "shots": [
+    {
+     "words": [
+      "The end?",
+      "*Fuel.*"
+     ],
+     "size": 170,
+     "style": "stamp",
+     "cues": {
+      "w0": "the end.",
+      "w1": "fuel."
+     }
+    }
+   ]
+  },
+  {
+   "p": 37,
+   "shots": [
+    {
+     "clip": "clips:party:2",
+     "start": 30
+    },
+    {
+     "words": [
+      "Forbidden.",
+      "Extreme.",
+      "*A little bit dangerous.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "Forbidden.",
+      "w1": "Extreme.",
+      "w2": "dangerous."
+     },
+     "at": "Forbidden."
+    }
+   ]
+  },
+  {
+   "p": 38,
+   "shots": [
+    {
+     "map": {
+      "from": [
+       -10,
+       30,
+       40,
+       65
+      ],
+      "to": [
+       -130,
+       -10,
+       130,
+       65
+      ],
+      "highlight": [
+       "Austria",
+       "Singapore",
+       "Hungary",
+       "United Kingdom",
+       "Germany",
+       "United States of America"
+      ],
+      "move_time": 2.0
+     },
+     "label": "Red Bull goes global",
+     "cues": {
+      "highlight": "Singapore"
+     }
+    },
+    {
+     "timeline": {
+      "years": [
+       1987,
+       1997,
+       2008,
+       2012,
+       2025
+      ],
+      "from": 1997,
+      "focus": 2008,
+      "caption": "France gives in"
+     },
+     "cues": {
+      "move": "eight,"
+     },
+     "at": "In two thousand eight,"
+    }
+   ]
+  },
+  {
+   "p": 39,
+   "shots": [
+    {
+     "title": "Not a drink company",
+     "kicker": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "p": 40,
+   "shots": [
+    {
+     "clip": "clips:extreme:1",
+     "start": 3,
+     "label": "Mateschitz's idea"
+    },
+    {
+     "words": [
+      "People don't remember an ad.",
+      "*They remember a moment.*"
+     ],
+     "size": 110,
+     "cues": {
+      "w0": "an ad.",
+      "w1": "a moment."
+     },
+     "at": "People don't"
+    }
+   ]
+  },
+  {
+   "p": 41,
+   "shots": [
+    {
+     "clip": "clips:cliff:2",
+     "start": 0,
+     "label": "Cliff diving",
+     "at": "Cliff diving."
+    },
+    {
+     "clip": "clips:airshow:0",
+     "start": 2,
+     "label": "Air races",
+     "at": "Air races."
+    },
+    {
+     "collage": [
+      "real:flugtag:4",
+      "real:flugtag:7",
+      "real:flugtag:3"
+     ],
+     "labels": [
+      "Flugtag",
+      "",
+      ""
+     ],
+     "at": "Crazy flying",
+     "cues": {
+      "c1": "jumped off",
+      "c2": "homemade"
+     }
+    },
+    {
+     "clip": "clips:extreme:4",
+     "start": 10,
+     "label": "Filmed, edited, given away",
+     "at": "Every event"
+    }
+   ]
+  },
+  {
+   "p": 42,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1987,
+       2007,
+       2012,
+       2025
+      ],
+      "from": 1987,
+      "focus": 2007,
+      "caption": "Red Bull Media House"
+     },
+     "cues": {
+      "move": "In"
+     }
+    },
+    {
+     "clip": "clips:extreme:5",
+     "start": 20,
+     "big": "A media company",
+     "cues": {
+      "big": "full production"
+     },
+     "at": "a full production"
+    },
+    {
+     "screen": "rb_site",
+     "at": "and later,"
+    }
+   ]
+  },
+  {
+   "p": 43,
+   "shots": [
+    {
+     "clip": "clips:earth_space:0",
+     "start": 1,
+     "big": "The biggest moment",
+     "cues": {
+      "big": "biggest moment"
+     }
+    }
+   ]
+  },
+  {
+   "p": 44,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1987,
+       2007,
+       2012,
+       2025
+      ],
+      "from": 2007,
+      "focus": 2012,
+      "caption": "October 14, 2012"
+     },
+     "cues": {
+      "move": "October"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:stratos:0",
+     "label": "The Red Bull Stratos capsule and suit · museum",
+     "move": "push",
+     "at": "an Austrian skydiver"
+    },
+    {
+     "count": {
+      "to": 39,
+      "suffix": " km",
+      "time": 1.2
+     },
+     "kicker": "Above New Mexico",
+     "cues": {
+      "count": "thirty nine"
+     },
+     "at": "almost thirty"
+    }
+   ]
+  },
+  {
+   "p": 45,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "5",
+       "sub": "years"
+      },
+      {
+       "big": "$20M",
+       "sub": "budget"
+      }
+     ],
+     "cues": {
+      "c0": "five years",
+      "c1": "twenty million"
+     }
+    },
+    {
+     "count": {
+      "to": 8,
+      "suffix": "M+",
+      "time": 1.0,
+      "color": [
+       232,
+       36,
+       66
+      ]
+     },
+     "kicker": "Watching live on YouTube",
+     "cues": {
+      "count": "eight million"
+     },
+     "at": "More than eight"
+    },
+    {
+     "screen": "yt_stratos",
+     "cues": {
+      "mark": "biggest live"
+     },
+     "at": "At the time,"
+    }
+   ]
+  },
+  {
+   "p": 46,
+   "shots": [
+    {
+     "clip": "clips:earth_space:3",
+     "start": 4,
+     "big": "He jumped.",
+     "cues": {
+      "big": "Baumgartner jumped."
+     }
+    },
+    {
+     "clip": "clips:parachute:3",
+     "start": 3,
+     "big": "4+ minutes",
+     "cues": {
+      "big": "four minutes,"
+     },
+     "at": "He fell"
+    },
+    {
+     "words": [
+      "Faster than",
+      "*the speed of sound.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "break",
+      "w1": "speed of sound"
+     },
+     "at": "and became"
+    }
+   ]
+  },
+  {
+   "p": 47,
+   "shots": [
+    {
+     "img": true,
+     "card": true,
+     "pick": "real:stratos:0",
+     "label": "On the suit, on the capsule"
+    },
+    {
+     "words": [
+      "*One logo.*"
+     ],
+     "size": 200,
+     "style": "stamp",
+     "cues": {
+      "w0": "one logo."
+     },
+     "at": "there was"
+    }
+   ]
+  },
+  {
+   "p": 48,
+   "shots": [
+    {
+     "screen": "guinness_stratos",
+     "cues": {
+      "mark": "largest audience"
+     }
+    },
+    {
+     "words": [
+      "The biggest ad",
+      "*nobody felt was an ad.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "most people",
+      "w1": "watching an ad."
+     },
+     "at": "And most people"
+    }
+   ]
+  },
+  {
+   "p": 49,
+   "shots": [
+    {
+     "clip": "clips:stadium:3",
+     "start": 2,
+     "big": "Sports teams",
+     "cues": {
+      "big": "sports teams"
+     }
+    }
+   ]
+  },
+  {
+   "p": 50,
+   "shots": [
+    {
+     "img": true,
+     "card": true,
+     "pick": "real:jaguar_f1:2",
+     "label": "Jaguar F1 · 2004"
+    },
+    {
+     "img": true,
+     "pick": "real:rbr_car:2",
+     "label": "Red Bull Racing",
+     "move": "push",
+     "at": "turned it into"
+    },
+    {
+     "words": [
+      "“The party team.”"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "party team"
+     },
+     "at": "The paddock laughed"
+    }
+   ]
+  },
+  {
+   "p": 51,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       2005,
+       2010,
+       2013,
+       2021,
+       2024
+      ],
+      "from": 2005,
+      "focus": 2010,
+      "caption": "They stopped laughing"
+     },
+     "cues": {
+      "move": "They"
+     }
+    },
+    {
+     "img": true,
+     "card": true,
+     "pick": "real:vettel:6",
+     "label": "Sebastian Vettel · 2010-2013",
+     "at": "Sebastian Vettel"
+    },
+    {
+     "img": true,
+     "pick": "real:verstappen:1",
+     "label": "Max Verstappen · 2021-2024",
+     "move": "push",
+     "at": "Max Verstappen"
+    },
+    {
+     "cols": [
+      {
+       "big": "8",
+       "sub": "drivers' titles"
+      },
+      {
+       "big": "6",
+       "sub": "constructors' titles"
+      }
+     ],
+     "at": "Eight drivers'",
+     "cues": {
+      "c0": "Eight",
+      "c1": "six constructors'"
+     }
+    }
+   ]
+  },
+  {
+   "p": 52,
+   "shots": [
+    {
+     "map": {
+      "from": [
+       -120,
+       -40,
+       40,
+       65
+      ],
+      "to": [
+       -110,
+       -35,
+       30,
+       62
+      ],
+      "highlight": [
+       "Austria",
+       "Germany",
+       "United States of America",
+       "Brazil"
+      ],
+      "move_time": 1.2
+     },
+     "label": "Red Bull football",
+     "cues": {
+      "highlight": "Austria,"
+     }
+    },
+    {
+     "collage": [
+      "real:leipzig:1",
+      "real:ny_arena:1",
+      "real:ny_arena:2"
+     ],
+     "labels": [
+      "Leipzig",
+      "New York",
+      "Red Bull Arena"
+     ],
+     "at": "Salzburg.",
+     "cues": {
+      "c0": "Leipzig.",
+      "c1": "New York.",
+      "c2": "Bragantino."
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:ny_arena:4",
+     "label": "Two bulls on every badge",
+     "at": "Each one"
+    }
+   ]
+  },
+  {
+   "p": 53,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "900+",
+       "sub": "athletes and teams"
+      },
+      {
+       "big": "2",
+       "sub": "Formula One teams"
+      }
+     ],
+     "cues": {
+      "c0": "nine hundred",
+      "c1": "two Formula"
+     }
+    },
+    {
+     "clip": "clips:extreme:2",
+     "start": 3,
+     "big": "A media company that sells drinks",
+     "cues": {
+      "big": "media company"
+     },
+     "at": "It is often"
+    }
+   ]
+  },
+  {
+   "p": 54,
+   "shots": [
+    {
+     "clip": "clips:party:2",
+     "start": 15,
+     "label": "2025"
+    },
+    {
+     "screen": "rb_company",
+     "cues": {
+      "mark": "fourteen billion"
+     },
+     "at": "In twenty twenty five,"
+    },
+    {
+     "count": {
+      "to": 12.2,
+      "prefix": "€",
+      "suffix": "B",
+      "dec": 1,
+      "time": 1.2
+     },
+     "kicker": "Record revenue · 2025",
+     "source": "Red Bull",
+     "cues": {
+      "count": "twelve point"
+     },
+     "at": "Revenue reached"
+    }
+   ]
+  },
+  {
+   "p": 55,
+   "shots": [
+    {
+     "title": "The hidden owners",
+     "drop": true,
+     "kicker": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "p": 56,
+   "shots": [
+    {
+     "clip": "clips:austria:0",
+     "start": 6,
+     "label": "Fuschl am See"
+    },
+    {
+     "words": [
+      "The Austrian billionaire.",
+      "*The genius marketer.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "Austrian billionaire.",
+      "w1": "genius marketer."
+     },
+     "at": "The Austrian"
+    }
+   ]
+  },
+  {
+   "p": 57,
+   "shots": [
+    {
+     "bars": [
+      {
+       "label": "Mateschitz",
+       "value": 49,
+       "text": "49%"
+      },
+      {
+       "label": "Yoovidhya family",
+       "value": 49,
+       "text": "49%",
+       "highlight": true
+      },
+      {
+       "label": "Chalerm Yoovidhya",
+       "value": 2,
+       "text": "2%",
+       "highlight": true
+      }
+     ],
+     "title": "Remember the deal",
+     "cues": {
+      "b0": "Mateschitz owned",
+      "b1": "Yoovidhya family"
+     }
+    },
+    {
+     "clip": "clips:bangkok_night:2",
+     "start": 12,
+     "big": "2% · Chalerm",
+     "cues": {
+      "big": "Chalerm."
+     },
+     "at": "And that last"
+    }
+   ]
+  },
+  {
+   "p": 58,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "49%",
+       "sub": "Austria"
+      },
+      {
+       "big": "51%",
+       "sub": "Thailand",
+       "highlight": true
+      }
+     ],
+     "cues": {
+      "c1": "the majority."
+     },
+     "title": "Together"
+    }
+   ]
+  },
+  {
+   "p": 59,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1976,
+       1982,
+       1984,
+       1987,
+       2012,
+       2022
+      ],
+      "from": 1987,
+      "focus": 2012,
+      "caption": "Chaleo dies"
+     },
+     "cues": {
+      "move": "Chaleo"
+     }
+    },
+    {
+     "clip": "clips:austria:0",
+     "start": 12,
+     "big": "October 2022",
+     "cues": {
+      "big": "October"
+     },
+     "at": "Mateschitz died"
+    },
+    {
+     "words": [
+      "Mark Mateschitz",
+      "*inherits 49%*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "Mark,",
+      "w1": "forty nine"
+     },
+     "at": "His only son,"
+    }
+   ]
+  },
+  {
+   "p": 60,
+   "shots": [
+    {
+     "clip": "clips:racecar:1",
+     "start": 1,
+     "big": "Not the power",
+     "cues": {
+      "big": "power."
+     }
+    },
+    {
+     "words": [
+      "3 managers",
+      "take over"
+     ],
+     "size": 150,
+     "style": "side",
+     "cues": {
+      "w0": "Three managers",
+      "w1": "took over"
+     },
+     "at": "Three managers"
+    },
+    {
+     "screen": "autosport_2pct",
+     "cues": {
+      "mark": "Thai family,"
+     },
+     "at": "And the Thai"
+    }
+   ]
+  },
+  {
+   "p": 61,
+   "shots": [
+    {
+     "clip": "clips:racecar:1",
+     "start": 4,
+     "label": "A struggle for control"
+    },
+    {
+     "screen": "horner_fired",
+     "cues": {
+      "mark": "fired"
+     },
+     "at": "In July"
+    },
+    {
+     "img": true,
+     "card": true,
+     "pick": "real:horner:4",
+     "label": "Christian Horner",
+     "at": "the man who"
+    },
+    {
+     "img": true,
+     "pick": "real:verstappen:3",
+     "label": "Red Bull Racing, 2025",
+     "move": "push",
+     "at": "According to"
+    },
+    {
+     "clip": "clips:racecar:3",
+     "start": 2,
+     "label": "Red Bull's owners",
+     "at": "Mark Mateschitz,"
+    }
+   ]
+  },
+  {
+   "p": 62,
+   "shots": [
+    {
+     "clip": "clips:bangkok_night:2",
+     "start": 6,
+     "big": "At the centre",
+     "cues": {
+      "big": "the centre"
+     }
+    }
+   ]
+  },
+  {
+   "p": 63,
+   "shots": [
+    {
+     "count": {
+      "to": 47,
+      "prefix": "$",
+      "suffix": "B",
+      "time": 1.4,
+      "color": [
+       232,
+       36,
+       66
+      ]
+     },
+     "kicker": "Chalerm Yoovidhya & family",
+     "source": "Forbes",
+     "cues": {
+      "count": "forty seven"
+     }
+    },
+    {
+     "screen": "forbes_thai",
+     "cues": {
+      "mark": "richest family"
+     },
+     "at": "The richest family"
+    }
+   ]
+  },
+  {
+   "p": 64,
+   "shots": [
+    {
+     "title": "The shadow",
+     "drop": true,
+     "kicker": "Chapter 7"
+    }
+   ]
+  },
+  {
+   "p": 65,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       2012,
+       2017,
+       2020,
+       2025,
+       2026
+      ],
+      "from": 2012,
+      "focus": 2012,
+      "caption": "Bangkok, September 2012"
+     },
+     "cues": {
+      "move": "In"
+     }
+    },
+    {
+     "clip": "clips:sportscar:0",
+     "start": 2,
+     "label": "Vorayuth “Boss” Yoovidhya",
+     "at": "his grandson"
+    },
+    {
+     "clip": "clips:police:2",
+     "start": 0,
+     "big": "Accused",
+     "cues": {
+      "big": "accused"
+     },
+     "at": "was accused"
+    },
+    {
+     "clip": "clips:night_road:5",
+     "start": 4,
+     "at": "The officer was killed."
+    }
+   ]
+  },
+  {
+   "p": 66,
+   "shots": [
+    {
+     "words": [
+      "Never stood",
+      "*trial.*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "never stood",
+      "w1": "trial."
+     }
+    },
+    {
+     "clip": "clips:plane:1",
+     "start": 25,
+     "label": "Left the country",
+     "at": "He missed"
+    },
+    {
+     "news": {
+      "source": "Bangkok",
+      "headline": "Prosecutors drop charges against Red Bull heir",
+      "mark": "drop charges",
+      "date": "2020"
+     },
+     "cues": {
+      "mark": "dropped"
+     },
+     "at": "In twenty twenty,"
+    },
+    {
+     "clip": "clips:bangkok:4",
+     "start": 8,
+     "big": "Case reopened",
+     "cues": {
+      "big": "reopened."
+     },
+     "at": "After the public"
+    }
+   ]
+  },
+  {
+   "p": 67,
+   "shots": [
+    {
+     "screen": "prosecutors",
+     "cues": {
+      "mark": "two former"
+     }
+    },
+    {
+     "clip": "clips:bangkok:2",
+     "start": 20,
+     "big": "Still not back",
+     "cues": {
+      "big": "still not"
+     },
+     "at": "Boss himself"
+    }
+   ]
+  },
+  {
+   "p": 68,
+   "shots": [
+    {
+     "clip": "clips:bangkok_night:0",
+     "start": 8
+    },
+    {
+     "words": [
+      "The law",
+      "*and the very rich.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "the law",
+      "w1": "very rich."
+     },
+     "at": "how differently"
+    }
+   ]
+  },
+  {
+   "p": 69,
+   "shots": [
+    {
+     "title": "The original drink",
+     "kicker": "Chapter 8"
+    },
+    {
+     "clip": "clips:thai_market:2",
+     "start": 6,
+     "at": "The little brown"
+    }
+   ]
+  },
+  {
+   "p": 70,
+   "shots": [
+    {
+     "screen": "wiki_krating",
+     "cues": {
+      "mark": "still cheap,"
+     }
+    },
+    {
+     "bars": [
+      {
+       "label": "M-150",
+       "value": 50,
+       "text": "#1"
+      },
+      {
+       "label": "Krating Daeng",
+       "value": 15,
+       "text": "#3",
+       "highlight": true
+      }
+     ],
+     "title": "Energy drinks in Thailand",
+     "at": "But in its own",
+     "cues": {
+      "b0": "lost first",
+      "b1": "years ago"
+     },
+     "note": "Market position, mid-2010s"
+    }
+   ]
+  },
+  {
+   "p": 71,
+   "shots": [
+    {
+     "clip": "clips:thai_market:0",
+     "start": 20,
+     "big": "A drink",
+     "cues": {
+      "big": "stayed a drink."
+     }
+    },
+    {
+     "clip": "clips:austria:4",
+     "start": 12,
+     "big": "An empire",
+     "cues": {
+      "big": "empire."
+     },
+     "at": "The Austrian"
+    }
+   ]
+  },
+  {
+   "p": 72,
+   "shots": [
+    {
+     "clip": "clips:party:0",
+     "start": 20,
+     "big": "Not the taste",
+     "cues": {
+      "big": "taste."
+     }
+    },
+    {
+     "words": [
+      "*A story.*"
+     ],
+     "size": 200,
+     "style": "stamp",
+     "cues": {
+      "w0": "story."
+     },
+     "at": "It was a story."
+    },
+    {
+     "words": [
+      "Wings.",
+      "Danger.",
+      "*Freedom.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Wings.",
+      "w1": "Danger.",
+      "w2": "Freedom."
+     },
+     "at": "Wings."
+    },
+    {
+     "img": true,
+     "card": true,
+     "pick": "real:redbull_car:0",
+     "label": "A small silver can",
+     "at": "Sold in"
+    }
+   ]
+  },
+  {
+   "p": 73,
+   "shots": [
+    {
+     "clip": "clips:truck_night:4",
+     "start": 10,
+     "label": "A tonic for truck drivers"
+    },
+    {
+     "clip": "clips:ducks:4",
+     "start": 3,
+     "big": "Half of it",
+     "cues": {
+      "big": "half of it."
+     },
+     "at": "And the son"
+    }
+   ]
+  },
+  {
+   "p": 74,
+   "shots": [
+    {
+     "count": {
+      "to": 14,
+      "suffix": " billion",
+      "time": 1.4
+     },
+     "kicker": "Times a year",
+     "cues": {
+      "count": "fourteen billion"
+     }
+    },
+    {
+     "clip": "clips:party:4",
+     "start": 3,
+     "at": "someone pays"
+    }
+   ]
+  },
+  {
+   "p": 75,
+   "shots": [
+    {
+     "bars": [
+      {
+       "label": "Mateschitz",
+       "value": 49,
+       "text": "49%"
+      },
+      {
+       "label": "Yoovidhya family",
+       "value": 49,
+       "text": "49%",
+       "highlight": true
+      },
+      {
+       "label": "Chalerm Yoovidhya",
+       "value": 2,
+       "text": "2%",
+       "highlight": true
+      }
+     ],
+     "title": "Who gets the biggest share",
+     "cues": {
+      "b1": "biggest share",
+      "b2": "a family"
+     }
+    },
+    {
+     "clip": "clips:thai_market:0",
+     "start": 12,
+     "big": "Thailand",
+     "cues": {
+      "big": "Thailand."
+     },
+     "at": "belongs to"
+    }
+   ]
+  },
+  {
+   "p": 76,
+   "shots": [
+    {
+     "clip": "clips:bangkok_night:2",
+     "start": 20,
+     "big": "Hidden empires",
+     "cues": {
+      "big": "hidden empires"
+     }
+    },
+    {
+     "title": "Subscribe",
+     "kicker": "Hidden Empires",
+     "at": "subscribe."
+    }
+   ]
+  }
+ ]
+}
