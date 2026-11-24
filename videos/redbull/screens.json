@@ -1,0 +1,87 @@
+[
+ {
+  "key": "rb_company",
+  "url": "https://www.redbull.com/int-en/energydrink/company-profile",
+  "mark": "13.969 billion",
+  "domain": "redbull.com"
+ },
+ {
+  "key": "bloomberg_cans",
+  "url": "https://www.bloomberg.com/news/articles/2026-01-21/red-bull-lifts-can-sales-at-fastest-past-since-pandemic-sn-says",
+  "mark": "almost 14 billion cans",
+  "domain": "bloomberg.com"
+ },
+ {
+  "key": "forbes_thai",
+  "url": "https://www.nationthailand.com/business/economy/40068430",
+  "mark": "US$47 billion",
+  "domain": "nationthailand.com"
+ },
+ {
+  "key": "nation_dynasty",
+  "url": "https://www.nationthailand.com/business/corporate/40052372",
+  "mark": "49% stake",
+  "domain": "nationthailand.com"
+ },
+ {
+  "key": "wiki_krating",
+  "url": "https://en.wikipedia.org/wiki/Krating_Daeng",
+  "mark": "rural Thai labourers",
+  "domain": "wikipedia.org"
+ },
+ {
+  "key": "bevnet_chaleo",
+  "url": "https://www.bevnet.com/news/2012/red-bull-co-founder-chaleo-yoovidhya-is-dead",
+  "mark": "slim can",
+  "domain": "bevnet.com"
+ },
+ {
+  "key": "france_ban",
+  "url": "https://www.ausfoodnews.com.au/?p=703",
+  "mark": "twelve year ban",
+  "domain": "ausfoodnews.com.au"
+ },
+ {
+  "key": "guinness_stratos",
+  "url": "https://www.guinnessworldrecords.com/world-records/107056-largest-audience-for-a-livestream-ad",
+  "mark": "8,000,000",
+  "domain": "guinnessworldrecords.com"
+ },
+ {
+  "key": "yt_stratos",
+  "url": "https://youtube.googleblog.com/2012/10/mission-complete-red-bull-stratos-lands.html",
+  "mark": "more than 8 million",
+  "domain": "youtube.googleblog.com"
+ },
+ {
+  "key": "horner_fired",
+  "url": "https://www.grandprix.com/news/red-bull-fires-horner-after-20-years-in-charge.html",
+  "mark": "fired",
+  "domain": "grandprix.com"
+ },
+ {
+  "key": "autosport_2pct",
+  "url": "https://www.autosport.com/f1/news/the-2-club-has-there-been-a-hidden-power-shift-at-red-bull/10741283/",
+  "mark": "51%",
+  "domain": "autosport.com"
+ },
+ {
+  "key": "prosecutors",
+  "url": "https://www.nationthailand.com/news/general/40049090",
+  "mark": "jailed",
+  "domain": "nationthailand.com"
+ },
+ {
+  "key": "khaosod_boss",
+  "url": "https://www.khaosodenglish.com/news/2025/04/22/thai-ex-prosecutors-jailed-for-red-bull-heir-crash-cover-up/",
+  "mark": "",
+  "domain": "khaosodenglish.com"
+ },
+ {
+  "key": "rb_site",
+  "url": "https://www.redbull.com/int-en/",
+  "mark": "",
+  "domain": "redbull.com",
+  "keep_images": true
+ }
+]
