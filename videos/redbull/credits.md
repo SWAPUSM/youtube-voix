@@ -6,7 +6,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 
 - "asia, thailand, bangkok, traffic, traffic jam, city, taxi, motorbike, circulatio" by Expatsiam (Pixabay License), Pixabay: https://pixabay.com/videos/id-31787/
 - "dj, techno, music, club, disco, party, entertainment, nightlife, dance, nightclu" by Vimeo-Free-Videos (Pixabay License), Pixabay: https://pixabay.com/videos/id-1257/
-- "seoul, people, night, city, illuminated, urban, market, tourism, crowd, street, " by RafterJr72 (Pixabay License), Pixabay: https://pixabay.com/videos/id-23258/
+- "bangkok, thailand, city, asia, road, bottling, traffic, pedestrians, street, bui" by Expatsiam (Pixabay License), Pixabay: https://pixabay.com/videos/id-30949/
 - "WW-Fuschl am See-025.JPG" by Schermy (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:WW-Fuschl_am_See-025.JPG
 - "nationthailand.com" by nationthailand.com (screenshot (commentary)), Screenshot: https://www.nationthailand.com/business/economy/40068430
 - "planet earth, space, universe, planet, earth, satellite view, space exploration," by Spaceandbeyond (Pixabay License), Pixabay: https://pixabay.com/videos/id-20763/
@@ -17,7 +17,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "duck, bird, goose, white, animal, nature, farm, beak, that, feather, pets, birds" by Engin_Akyurt (Pixabay License), Pixabay: https://pixabay.com/videos/id-98087/
 - "pad thai, pasta, thai, cooking, asian, dish, lunch, cuisine, food, dinner, cultu" by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-5637/
 - "pills, medicine, pharmacy, medical, health, vitamins, pharmaceutical, cure, caps" by MuhammadAhmad10 (Pixabay License), Pixabay: https://pixabay.com/videos/id-377600/
-- "bangkok, thailand, city, asia, road, bottling, traffic, pedestrians, street, bui" by Expatsiam (Pixabay License), Pixabay: https://pixabay.com/videos/id-30949/
 - "pills, medicine, pharmacy, medical, pill, disease, capsule, tablets, medication," by MarandaP (Pixabay License), Pixabay: https://pixabay.com/videos/id-40948/
 - "india, people, asia, street, asian, person, culture, city, town, road, busy, cro" by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-1643/
 - "wikipedia.org" by wikipedia.org (screenshot (commentary)), Screenshot: https://en.wikipedia.org/wiki/Krating_Daeng
@@ -25,7 +24,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "worker, car, building, shovel, pour in, builder, wheelbarrow, construction, fill" by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-67460/
 - "rice field, mountains, green, nature, outdoor, thailand, asia, travel, chaingmai" by thakerng (Pixabay License), Pixabay: https://pixabay.com/videos/id-84886/
 - "work, worker, repair, workers, builder, people, business, industry, professional" by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-40813/
-- "traffic, lights, city, street, night, cars, blurred, bokeh, urban, city street, " by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-1042/
 - "asia, thailand, bangkok, traffic, busy, crowded, car, traffic jam, road, quick, " by wcw6900 (Pixabay License), Pixabay: https://pixabay.com/videos/id-23712/
 - "landing, jet, plane, aircraft, flight, airport, travel, aviation, technology, sk" by Stuck1 (Pixabay License), Pixabay: https://pixabay.com/videos/id-32945/
 - "tower, building, road, cityscape, metropolis, bangkok, thailand, city, asia, arc" by skyscrappers (Pixabay License), Pixabay: https://pixabay.com/videos/id-86350/
@@ -43,6 +41,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "dj, techno, music, club, disco, party, entertainment, nightlife, dance, nightclu" by Vimeo-Free-Videos (Pixabay License), Pixabay: https://pixabay.com/videos/id-1258/
 - "Freestyle BMX.webm" by VideoVidio (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Freestyle_BMX.webm
 - "active, stroll, edinburgh, university, university of edinburgh, campus, beautifu" by Media_Hopper_Studio (Pixabay License), Pixabay: https://pixabay.com/videos/id-369787/
+- "traffic, lights, city, street, night, cars, blurred, bokeh, urban, city street, " by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-1042/
 - "ausfoodnews.com.au" by ausfoodnews.com.au (screenshot (commentary)), Screenshot: https://www.ausfoodnews.com.au/?p=703
 - "road, autobahn, motorway, highway, transportation, car, traffic, travel, asphalt" by VariousPhotography (Pixabay License), Pixabay: https://pixabay.com/videos/id-11018/
 - "bmx, wheel, bicycle, sports, competition, ride, young people, championship, stun" by ptra (Pixabay License), Pixabay: https://pixabay.com/videos/id-16293/
@@ -68,7 +67,6 @@ DeE J LuX - Lost Emotions - The Folklorist ft YDS Psycho Rmx - cc-by 3.0 (music 
 - "Red Bull Arena Panorama cropped.jpg" by Markus Unger (CC BY 2.5), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Red_Bull_Arena_Panorama_cropped.jpg
 - "Red Bull Arena ESC.jpg" by Sam Szapucki (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Red_Bull_Arena_ESC.jpg
 - "Red Bull Arena exterior.jpg" by Paul Lowry (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Red_Bull_Arena_exterior.jpg
-- "Red Bull Arena TV camera perch.jpg" by Sam Szapucki (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Red_Bull_Arena_TV_camera_perch.jpg
 - "bmx, bike, sport, bicycle, lifestyle, barcelona, street, people, spain" by Tbabai (Pixabay License), Pixabay: https://pixabay.com/videos/id-244958/
 - "redbull.com" by redbull.com (screenshot (commentary)), Screenshot: https://www.redbull.com/int-en/energydrink/company-profile
 - "car racing, motor race, auto race, speedway, daytona, racing cars, cars, speed, " by Vimeo-Free-Videos (Pixabay License), Pixabay: https://pixabay.com/videos/id-372/
