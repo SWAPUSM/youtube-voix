@@ -1,7036 +1,7076 @@
 {
- "duration": 651.875,
- "script_hash": "6d72ac34e2af",
+ "duration": 649.275,
+ "script_hash": "8319cc0c531b",
  "voice": "am_fenrir",
  "paragraphs": [
   {
    "index": 1,
    "text": "The day Shein opened its first permanent store, in the heart of Paris, the French government moved to suspend its website.",
-   "start": 2.6,
-   "end": 10.625
+   "start": 0.0,
+   "end": 8.025
   },
   {
    "index": 2,
    "text": "Just a few years earlier, investors had valued Shein at one hundred billion dollars. More than Zara and H&M combined.",
-   "start": 10.625,
-   "end": 19.6
+   "start": 8.025,
+   "end": 17.0
   },
   {
    "index": 3,
    "text": "When it finally went public, it was worth barely a quarter of that.",
-   "start": 19.95,
-   "end": 24.675
+   "start": 17.35,
+   "end": 22.075
   },
   {
    "index": 4,
    "text": "No famous designers. No factories of its own. And for most of its life, not a single store.",
-   "start": 24.675,
-   "end": 31.225
+   "start": 22.075,
+   "end": 28.625
   },
   {
    "index": 5,
    "text": "So how did a wedding dress website from China beat the giants of fashion? And why did the world turn against it?",
-   "start": 31.225,
-   "end": 38.675
+   "start": 28.625,
+   "end": 36.075
   },
   {
    "index": 6,
    "text": "Most people have never heard the name of the man behind it. But chances are, you've worn his clothes.",
-   "start": 38.675,
-   "end": 45.425
+   "start": 36.075,
+   "end": 42.825
   },
   {
    "index": 7,
    "text": "His name is Xu Yangtian. In the West, he goes by Chris Xu, or Sky Xu. And for a billionaire who built one of the most downloaded shopping apps in the world, he is almost invisible. Very few photos. Almost no interviews.",
-   "start": 45.425,
-   "end": 60.175
+   "start": 42.825,
+   "end": 57.575
   },
   {
    "index": 8,
    "text": "What we do know is this. Xu was not a fashion designer. He was a search engine expert. His job was to understand what people type into Google, and how to make a website show up first.",
-   "start": 60.175,
-   "end": 71.8
+   "start": 57.575,
+   "end": 69.2
   },
   {
    "index": 9,
    "text": "In October 2008, right in the middle of the global financial crisis, he started a small online business in Nanjing that sold Chinese products to customers abroad. And one product sold better than almost anything else: wedding dresses.",
-   "start": 71.8,
-   "end": 87.4
+   "start": 69.2,
+   "end": 84.8
   },
   {
    "index": 10,
    "text": "Think about it. A wedding dress in America could cost thousands of dollars. A factory in China could make something that looked similar for a fraction of that price. All Xu had to do was put it in front of the right people online. And that was his specialty.",
-   "start": 87.4,
-   "end": 102.95
+   "start": 84.8,
+   "end": 100.35
   },
   {
    "index": 11,
    "text": "The business soon became a website called SheInside. It started with wedding dresses, then moved into everyday women's clothing. In 2015, the name was shortened to something easier to remember, easier to say, and easier to sell anywhere in the world.",
-   "start": 102.95,
-   "end": 119.075
+   "start": 100.35,
+   "end": 116.475
   },
   {
    "index": 12,
    "text": "Shein.",
-   "start": 119.575,
-   "end": 121.575
+   "start": 116.975,
+   "end": 118.975
   },
   {
    "index": 13,
    "text": "That same year, the company moved its base to Guangzhou, in the south of China. And that move would change everything.",
-   "start": 121.575,
-   "end": 129.225
+   "start": 118.975,
+   "end": 126.625
   },
   {
    "index": 14,
    "text": "To understand why, you need to understand how fashion used to work.",
-   "start": 129.225,
-   "end": 133.9
+   "start": 126.625,
+   "end": 131.3
   },
   {
    "index": 15,
    "text": "For decades, the biggest brands worked months in advance. Designers would guess what people would want next season. Factories would produce thousands of pieces of every design. Then the clothes were shipped to stores around the world. And if nobody bought them? They were discounted, dumped, or destroyed.",
-   "start": 133.9,
-   "end": 151.175
+   "start": 131.3,
+   "end": 148.575
   },
   {
    "index": 16,
    "text": "Zara changed the game in the nineteen nineties by moving much faster than everyone else. That was called fast fashion.",
-   "start": 151.175,
-   "end": 159.075
+   "start": 148.575,
+   "end": 156.475
   },
   {
    "index": 17,
    "text": "Shein took the idea and pushed it to the extreme. And the way it did it was simple, and brutal.",
-   "start": 159.075,
-   "end": 165.35
+   "start": 156.475,
+   "end": 162.75
   },
   {
    "index": 18,
    "text": "Here is the trick. When Shein launches a new item, it only makes a tiny first batch. Between one hundred and two hundred pieces. That's it. By comparison, Zara is reported to start new designs at around five hundred pieces, and many traditional brands order thousands.",
-   "start": 165.35,
-   "end": 182.15
+   "start": 162.75,
+   "end": 179.55
   },
   {
    "index": 19,
    "text": "Then Shein watches. Clicks, saves, purchases, all in real time. If an item sells, the system automatically orders more. If it flops, production stops. Almost no risk. Almost no unsold stock.",
-   "start": 182.15,
-   "end": 195.425
+   "start": 179.55,
+   "end": 192.825
   },
   {
    "index": 20,
    "text": "And it does this on a scale nobody had seen before. According to its own figures, Shein now adds around four thousand seven hundred new designs every single day, made by a network of more than seven thousand five hundred manufacturers, mostly in China.",
-   "start": 195.425,
-   "end": 211.575
+   "start": 192.825,
+   "end": 208.975
   },
   {
    "index": 21,
    "text": "Four thousand seven hundred. Every day. Zara, the original king of fast fashion, is reported to release around twenty thousand new designs in a whole year. Shein can do that in less than a week.",
-   "start": 211.575,
-   "end": 224.475
+   "start": 208.975,
+   "end": 221.875
   },
   {
    "index": 22,
    "text": "This only works because of where Shein is based. Around Guangzhou, fabric mills, dye houses, pattern makers and sewing workshops are packed so close together that a new item can go from idea to finished product in a matter of days. Thousands of small factories work for Shein in the area. Some locals even call one neighborhood Shein Village.",
-   "start": 224.475,
-   "end": 244.125
+   "start": 221.875,
+   "end": 241.525
   },
   {
    "index": 23,
    "text": "So Shein had the speed. Now it needed the customers.",
-   "start": 244.125,
-   "end": 248.0
+   "start": 241.525,
+   "end": 245.4
   },
   {
    "index": 24,
    "text": "And this is where Xu's background as an online marketing expert paid off.",
-   "start": 248.0,
-   "end": 253.2
+   "start": 245.4,
+   "end": 250.6
   },
   {
    "index": 25,
    "text": "Shein didn't spend its money on shop windows or billboards. It went straight to the phones of teenagers and young women. It sent free clothes to thousands of influencers, big and small. It made shopping feel like a game, with points, flash sales and daily deals.",
-   "start": 253.2,
-   "end": 269.525
+   "start": 250.6,
+   "end": 266.925
   },
   {
    "index": 26,
    "text": "Then TikTok exploded. And a new kind of video went viral: the Shein haul. Someone opens a huge bag full of clothes that cost almost nothing, and tries them on one by one. Millions of people watched these videos, and every single one was free advertising.",
-   "start": 269.525,
-   "end": 286.025
+   "start": 266.925,
+   "end": 283.425
   },
   {
    "index": 27,
    "text": "Then, in 2020, the world shut down. Stores closed. Everyone was at home, on their phones, shopping online. It was the perfect moment for a company that only existed online.",
-   "start": 286.025,
-   "end": 298.575
+   "start": 283.425,
+   "end": 295.975
   },
   {
    "index": 28,
    "text": "Shein's sales more than tripled in 2020, to about ten billion dollars. In some months, its app was downloaded more than Amazon's in the United States. By 2022, one study found that Shein had become the biggest fast fashion seller in America, with about twenty eight percent of the market, ahead of H&M, Zara and Forever 21.",
-   "start": 298.575,
-   "end": 318.35
+   "start": 295.975,
+   "end": 315.75
   },
   {
    "index": 29,
    "text": "And in April 2022, it raised money from investors at a valuation of around one hundred billion dollars.",
-   "start": 318.35,
-   "end": 326.25
+   "start": 315.75,
+   "end": 323.65
   },
   {
    "index": 30,
    "text": "At that moment, Shein was worth more than Zara's parent company and H&M combined. It was one of the most valuable private companies on Earth, behind only names like ByteDance, the owner of TikTok, and SpaceX.",
-   "start": 326.25,
-   "end": 340.55
+   "start": 323.65,
+   "end": 337.95
   },
   {
    "index": 31,
    "text": "A wedding dress website from Nanjing had beaten the biggest names in fashion. But it was about to learn that being this big comes at a price.",
-   "start": 340.55,
-   "end": 349.975
+   "start": 337.95,
+   "end": 347.375
   },
   {
    "index": 32,
    "text": "But the higher Shein climbed, the more people asked one simple question. How can clothes possibly be this cheap?",
-   "start": 349.975,
-   "end": 357.375
+   "start": 347.375,
+   "end": 354.775
   },
   {
    "index": 33,
    "text": "In 2021, a Swiss human rights group called Public Eye sent researchers to Guangzhou to talk to workers in factories that made clothes for Shein. Workers described twelve hour days and weeks of about seventy five hours, with sometimes only one day off a month. That would break Chinese labor law, and Shein's own rules for its suppliers.",
-   "start": 357.375,
-   "end": 377.325
+   "start": 354.775,
+   "end": 374.725
   },
   {
    "index": 34,
    "text": "Shein promised to improve things. But in 2024, Public Eye went back. After interviewing workers at six factories, it said seventy five hour weeks still seemed to be common.",
-   "start": 377.325,
-   "end": 389.475
+   "start": 374.725,
+   "end": 386.875
   },
   {
    "index": 35,
    "text": "Shein pushed back. It said the report was based on only thirteen people, and that it had made significant progress on conditions in its supply chain. But in its own report that same year, the company admitted that its audits had found two cases of child labor among its suppliers. It said it suspended those suppliers and fixed the situations.",
-   "start": 389.475,
-   "end": 409.25
+   "start": 386.875,
+   "end": 406.65
   },
   {
    "index": 36,
    "text": "Then there were the designers. Independent artists and brands have repeatedly accused Shein of copying their work and selling it for a few dollars. Shein has faced a long list of lawsuits over it.",
-   "start": 409.25,
-   "end": 421.825
+   "start": 406.65,
+   "end": 419.225
   },
   {
    "index": 37,
    "text": "And there was the environment. Clothes this cheap are easy to buy, and just as easy to throw away. To critics, Shein became the symbol of everything wrong with fast fashion.",
-   "start": 421.825,
-   "end": 432.95
+   "start": 419.225,
+   "end": 430.35
   },
   {
    "index": 38,
    "text": "But none of that stopped people from shopping. What finally hurt Shein was something much more boring. A customs rule.",
-   "start": 432.95,
-   "end": 440.525
+   "start": 430.35,
+   "end": 437.925
   },
   {
    "index": 39,
    "text": "For almost ninety years, the United States had a rule called de minimis. Any package worth less than eight hundred dollars could enter the country without paying import taxes.",
-   "start": 440.525,
-   "end": 452.1
+   "start": 437.925,
+   "end": 449.5
   },
   {
    "index": 40,
    "text": "For Shein, this was gold. Instead of shipping big containers to warehouses, it sent millions of small packages straight from China to customers' doors. Tax free.",
-   "start": 452.1,
-   "end": 462.975
+   "start": 449.5,
+   "end": 460.375
   },
   {
    "index": 41,
    "text": "At one point, as many as four million of these small packages were arriving in the United States every day, many of them from Shein and its rival Temu.",
-   "start": 462.975,
-   "end": 472.9
+   "start": 460.375,
+   "end": 470.3
   },
   {
    "index": 42,
    "text": "Then, on May 2nd, 2025, the rule ended for goods from China. Suddenly, every small package faced heavy tariffs. Shein had to raise its prices. And Europe started moving in the same direction, with new fees on cheap parcels.",
-   "start": 472.9,
-   "end": 488.575
+   "start": 470.3,
+   "end": 485.975
   },
   {
    "index": 43,
    "text": "Then came France. And the day this story started with.",
-   "start": 488.975,
-   "end": 492.85
+   "start": 486.375,
+   "end": 490.25
   },
   {
    "index": 44,
    "text": "In November 2025, Shein opened its first permanent physical store in the world, inside a famous department store in the heart of Paris. Hundreds of shoppers lined up. Protesters gathered outside. And on the very same day, the French government announced it was starting a procedure to suspend Shein's website.",
-   "start": 492.85,
-   "end": 511.35
+   "start": 490.25,
+   "end": 508.75
   },
   {
    "index": 45,
    "text": "The reason? French authorities had found illegal products, including childlike sex dolls and illegal weapons, being sold by outside sellers on Shein's marketplace. Shein said it removed the listings and suspended its marketplace in France. But the damage to its image was done.",
-   "start": 511.35,
-   "end": 528.9
+   "start": 508.75,
+   "end": 526.3
   },
   {
    "index": 46,
    "text": "And all of this showed up where it hurts the most. In the numbers.",
-   "start": 528.9,
-   "end": 533.1
+   "start": 526.3,
+   "end": 530.5
   },
   {
    "index": 47,
    "text": "In 2023, investors had already cut Shein's valuation to about sixty six billion dollars. When the company finally revealed its accounts, they showed that revenue was still growing, to forty one point eight billion dollars in 2025. But profit had dropped by almost forty percent. And in the first three months of 2026, Shein actually lost money, ninety nine million dollars, partly because of an accounting charge.",
-   "start": 533.1,
-   "end": 554.6
+   "start": 530.5,
+   "end": 552.0
   },
   {
    "index": 48,
    "text": "For years, Shein had tried to list its shares on the New York Stock Exchange. Then in London. Both attempts went nowhere.",
-   "start": 554.6,
-   "end": 562.8
+   "start": 552.0,
+   "end": 560.2
   },
   {
    "index": 49,
    "text": "In the end, it went back home, to Hong Kong.",
-   "start": 562.8,
-   "end": 566.0
+   "start": 560.2,
+   "end": 563.4
   },
   {
    "index": 50,
    "text": "On September 1st, 2026, Shein finally became a public company. Its value: around twenty six billion dollars. About a quarter of what it was worth just four years earlier. And on its very first day of trading, the shares fell by as much as ten percent before recovering some of the losses.",
-   "start": 566.4,
-   "end": 584.25
+   "start": 563.8,
+   "end": 581.65
   },
   {
    "index": 51,
    "text": "So, did Shein win or lose?",
-   "start": 584.25,
-   "end": 586.75
+   "start": 581.65,
+   "end": 584.15
   },
   {
    "index": 52,
    "text": "It depends on how you look at it.",
-   "start": 586.75,
-   "end": 589.225
+   "start": 584.15,
+   "end": 586.625
   },
   {
    "index": 53,
    "text": "Shein proved that a company with no factories, no stores and no famous designers could beat the biggest brands in fashion, using nothing but data, speed and a phone screen. Rivals across the industry have studied its model, and some are trying to copy it.",
-   "start": 589.225,
-   "end": 605.3
+   "start": 586.625,
+   "end": 602.7
   },
   {
    "index": 54,
    "text": "But Shein also proved that cheap always has a cost. Sometimes it's paid by workers. Sometimes by designers. Sometimes by the planet. And in the end, some of that cost came back to Shein itself.",
-   "start": 605.3,
-   "end": 618.575
+   "start": 602.7,
+   "end": 615.975
   },
   {
    "index": 55,
    "text": "Twenty six billion dollars is still a giant company. Shein still serves hundreds of millions of customers in about one hundred and sixty countries. It is far from dead.",
-   "start": 618.575,
-   "end": 629.725
+   "start": 615.975,
+   "end": 627.125
   },
   {
    "index": 56,
    "text": "But the days when it looked unstoppable are over.",
-   "start": 630.025,
-   "end": 633.6
+   "start": 627.425,
+   "end": 631.0
   },
   {
    "index": 57,
    "text": "The real question now is this: will people keep buying a five dollar dress once they know the full story behind it?",
-   "start": 633.6,
-   "end": 641.525
+   "start": 631.0,
+   "end": 638.925
   },
   {
    "index": 58,
    "text": "Let me know what you think in the comments. And if you want more stories about the hidden empires of Asian business, subscribe, because the next one is even crazier.",
-   "start": 641.525,
-   "end": 651.875
+   "start": 638.925,
+   "end": 649.275
   }
  ],
  "words": [
   {
    "w": "The",
-   "s": 2.775,
-   "e": 2.888
+   "s": 0.175,
+   "e": 0.287
   },
   {
    "w": "day",
-   "s": 2.888,
-   "e": 3.2
+   "s": 0.287,
+   "e": 0.6
   },
   {
    "w": "Shein",
-   "s": 3.2,
-   "e": 3.638
+   "s": 0.6,
+   "e": 1.038
   },
   {
    "w": "opened",
-   "s": 3.638,
-   "e": 4.0
+   "s": 1.038,
+   "e": 1.4
   },
   {
    "w": "its",
-   "s": 4.0,
-   "e": 4.213
+   "s": 1.4,
+   "e": 1.613
   },
   {
    "w": "first",
-   "s": 4.213,
-   "e": 4.588
+   "s": 1.613,
+   "e": 1.988
   },
   {
    "w": "permanent",
-   "s": 4.588,
-   "e": 5.088
+   "s": 1.988,
+   "e": 2.487
   },
   {
    "w": "store,",
-   "s": 5.088,
-   "e": 5.525
+   "s": 2.487,
+   "e": 2.925
   },
   {
    "w": "in",
-   "s": 5.6,
-   "e": 5.688
+   "s": 3.0,
+   "e": 3.087
   },
   {
    "w": "the",
-   "s": 5.688,
-   "e": 5.775
+   "s": 3.087,
+   "e": 3.175
   },
   {
    "w": "heart",
-   "s": 5.775,
-   "e": 6.013
+   "s": 3.175,
+   "e": 3.413
   },
   {
    "w": "of",
-   "s": 6.013,
-   "e": 6.138
+   "s": 3.413,
+   "e": 3.538
   },
   {
    "w": "Paris,",
-   "s": 6.138,
-   "e": 6.75
+   "s": 3.538,
+   "e": 4.15
   },
   {
    "w": "the",
-   "s": 6.825,
-   "e": 6.963
+   "s": 4.225,
+   "e": 4.362
   },
   {
    "w": "French",
-   "s": 6.963,
-   "e": 7.325
+   "s": 4.362,
+   "e": 4.725
   },
   {
    "w": "government",
-   "s": 7.325,
-   "e": 7.838
+   "s": 4.725,
+   "e": 5.237
   },
   {
    "w": "moved",
-   "s": 7.838,
-   "e": 8.225
+   "s": 5.237,
+   "e": 5.625
   },
   {
    "w": "to",
-   "s": 8.225,
-   "e": 8.35
+   "s": 5.625,
+   "e": 5.75
   },
   {
    "w": "suspend",
-   "s": 8.35,
-   "e": 8.863
+   "s": 5.75,
+   "e": 6.263
   },
   {
    "w": "its",
-   "s": 8.863,
-   "e": 9.05
+   "s": 6.263,
+   "e": 6.45
   },
   {
    "w": "website.",
-   "s": 9.05,
-   "e": 9.925
+   "s": 6.45,
+   "e": 7.325
   },
   {
    "w": "Just",
-   "s": 10.85,
-   "e": 11.062
+   "s": 8.25,
+   "e": 8.463
   },
   {
    "w": "a",
-   "s": 11.062,
-   "e": 11.125
+   "s": 8.463,
+   "e": 8.525
   },
   {
    "w": "few",
-   "s": 11.125,
-   "e": 11.35
+   "s": 8.525,
+   "e": 8.75
   },
   {
    "w": "years",
-   "s": 11.35,
-   "e": 11.65
+   "s": 8.75,
+   "e": 9.05
   },
   {
    "w": "earlier,",
-   "s": 11.65,
-   "e": 12.15
+   "s": 9.05,
+   "e": 9.55
   },
   {
    "w": "investors",
-   "s": 12.225,
-   "e": 12.863
+   "s": 9.625,
+   "e": 10.262
   },
   {
    "w": "had",
-   "s": 12.863,
-   "e": 13.025
+   "s": 10.262,
+   "e": 10.425
   },
   {
    "w": "valued",
-   "s": 13.025,
-   "e": 13.5
+   "s": 10.425,
+   "e": 10.9
   },
   {
    "w": "Shein",
-   "s": 13.5,
-   "e": 13.938
+   "s": 10.9,
+   "e": 11.338
   },
   {
    "w": "at",
-   "s": 13.938,
-   "e": 14.075
+   "s": 11.338,
+   "e": 11.475
   },
   {
    "w": "one",
-   "s": 14.075,
-   "e": 14.3
+   "s": 11.475,
+   "e": 11.7
   },
   {
    "w": "hundred",
-   "s": 14.3,
-   "e": 14.738
+   "s": 11.7,
+   "e": 12.137
   },
   {
    "w": "billion",
-   "s": 14.738,
-   "e": 15.15
+   "s": 12.137,
+   "e": 12.55
   },
   {
    "w": "dollars.",
-   "s": 15.15,
-   "e": 15.85
+   "s": 12.55,
+   "e": 13.25
   },
   {
    "w": "More",
-   "s": 15.963,
-   "e": 16.225
+   "s": 13.363,
+   "e": 13.625
   },
   {
    "w": "than",
-   "s": 16.225,
-   "e": 16.413
+   "s": 13.625,
+   "e": 13.812
   },
   {
    "w": "Zara",
-   "s": 16.413,
-   "e": 16.9
+   "s": 13.812,
+   "e": 14.3
   },
   {
    "w": "and",
-   "s": 16.9,
-   "e": 17.062
+   "s": 14.3,
+   "e": 14.463
   },
   {
    "w": "H&M",
-   "s": 17.062,
-   "e": 17.925
+   "s": 14.463,
+   "e": 15.325
   },
   {
    "w": "combined.",
-   "s": 17.925,
-   "e": 18.9
+   "s": 15.325,
+   "e": 16.3
   },
   {
    "w": "When",
-   "s": 20.125,
-   "e": 20.238
+   "s": 17.525,
+   "e": 17.638
   },
   {
    "w": "it",
-   "s": 20.238,
-   "e": 20.363
+   "s": 17.638,
+   "e": 17.763
   },
   {
    "w": "finally",
-   "s": 20.363,
-   "e": 20.8
+   "s": 17.763,
+   "e": 18.2
   },
   {
    "w": "went",
-   "s": 20.8,
-   "e": 21.025
+   "s": 18.2,
+   "e": 18.425
   },
   {
    "w": "public,",
-   "s": 21.025,
-   "e": 21.55
+   "s": 18.425,
+   "e": 18.95
   },
   {
    "w": "it",
-   "s": 21.65,
-   "e": 21.762
+   "s": 19.05,
+   "e": 19.163
   },
   {
    "w": "was",
-   "s": 21.762,
-   "e": 21.938
+   "s": 19.163,
+   "e": 19.338
   },
   {
    "w": "worth",
-   "s": 21.938,
-   "e": 22.287
+   "s": 19.338,
+   "e": 19.688
   },
   {
    "w": "barely",
-   "s": 22.287,
-   "e": 22.7
+   "s": 19.688,
+   "e": 20.1
   },
   {
    "w": "a",
-   "s": 22.7,
-   "e": 22.812
+   "s": 20.1,
+   "e": 20.213
   },
   {
    "w": "quarter",
-   "s": 22.812,
-   "e": 23.212
+   "s": 20.213,
+   "e": 20.613
   },
   {
    "w": "of",
-   "s": 23.212,
-   "e": 23.3
+   "s": 20.613,
+   "e": 20.7
   },
   {
    "w": "that.",
-   "s": 23.3,
-   "e": 23.95
+   "s": 20.7,
+   "e": 21.35
   },
   {
    "w": "No",
-   "s": 24.875,
-   "e": 25.125
+   "s": 22.275,
+   "e": 22.525
   },
   {
    "w": "famous",
-   "s": 25.125,
-   "e": 25.55
+   "s": 22.525,
+   "e": 22.95
   },
   {
    "w": "designers.",
-   "s": 25.55,
-   "e": 26.225
+   "s": 22.95,
+   "e": 23.625
   },
   {
    "w": "No",
-   "s": 26.312,
-   "e": 26.588
+   "s": 23.712,
+   "e": 23.988
   },
   {
    "w": "factories",
-   "s": 26.588,
-   "e": 27.163
+   "s": 23.988,
+   "e": 24.562
   },
   {
    "w": "of",
-   "s": 27.163,
-   "e": 27.238
+   "s": 24.562,
+   "e": 24.637
   },
   {
    "w": "its",
-   "s": 27.238,
-   "e": 27.4
+   "s": 24.637,
+   "e": 24.8
   },
   {
    "w": "own.",
-   "s": 27.4,
-   "e": 27.85
+   "s": 24.8,
+   "e": 25.25
   },
   {
    "w": "And",
-   "s": 27.925,
-   "e": 28.075
+   "s": 25.325,
+   "e": 25.475
   },
   {
    "w": "for",
-   "s": 28.075,
-   "e": 28.2
+   "s": 25.475,
+   "e": 25.6
   },
   {
    "w": "most",
-   "s": 28.2,
-   "e": 28.438
+   "s": 25.6,
+   "e": 25.837
   },
   {
    "w": "of",
-   "s": 28.438,
-   "e": 28.512
+   "s": 25.837,
+   "e": 25.912
   },
   {
    "w": "its",
-   "s": 28.512,
-   "e": 28.7
+   "s": 25.912,
+   "e": 26.1
   },
   {
    "w": "life,",
-   "s": 28.7,
-   "e": 29.0
+   "s": 26.1,
+   "e": 26.4
   },
   {
    "w": "not",
-   "s": 29.05,
-   "e": 29.263
+   "s": 26.45,
+   "e": 26.663
   },
   {
    "w": "a",
-   "s": 29.263,
-   "e": 29.363
+   "s": 26.663,
+   "e": 26.762
   },
   {
    "w": "single",
-   "s": 29.363,
-   "e": 29.763
+   "s": 26.762,
+   "e": 27.163
   },
   {
    "w": "store.",
-   "s": 29.763,
-   "e": 30.525
+   "s": 27.163,
+   "e": 27.925
   },
   {
    "w": "So",
-   "s": 31.425,
-   "e": 31.6
+   "s": 28.825,
+   "e": 29.0
   },
   {
    "w": "how",
-   "s": 31.6,
-   "e": 31.8
+   "s": 29.0,
+   "e": 29.2
   },
   {
    "w": "did",
-   "s": 31.8,
-   "e": 31.95
+   "s": 29.2,
+   "e": 29.35
   },
   {
    "w": "a",
-   "s": 31.95,
-   "e": 32.075
+   "s": 29.35,
+   "e": 29.475
   },
   {
    "w": "wedding",
-   "s": 32.075,
-   "e": 32.512
+   "s": 29.475,
+   "e": 29.912
   },
   {
    "w": "dress",
-   "s": 32.512,
-   "e": 32.887
+   "s": 29.912,
+   "e": 30.287
   },
   {
    "w": "website",
-   "s": 32.887,
-   "e": 33.4
+   "s": 30.287,
+   "e": 30.8
   },
   {
    "w": "from",
-   "s": 33.4,
-   "e": 33.625
+   "s": 30.8,
+   "e": 31.025
   },
   {
    "w": "China",
-   "s": 33.625,
-   "e": 34.037
+   "s": 31.025,
+   "e": 31.437
   },
   {
    "w": "beat",
-   "s": 34.037,
-   "e": 34.35
+   "s": 31.437,
+   "e": 31.75
   },
   {
    "w": "the",
-   "s": 34.35,
-   "e": 34.487
+   "s": 31.75,
+   "e": 31.887
   },
   {
    "w": "giants",
-   "s": 34.487,
-   "e": 34.862
+   "s": 31.887,
+   "e": 32.262
   },
   {
    "w": "of",
-   "s": 34.862,
-   "e": 34.987
+   "s": 32.262,
+   "e": 32.387
   },
   {
    "w": "fashion?",
-   "s": 34.987,
-   "e": 35.65
+   "s": 32.387,
+   "e": 33.05
   },
   {
    "w": "And",
-   "s": 35.75,
-   "e": 35.912
+   "s": 33.15,
+   "e": 33.312
   },
   {
    "w": "why",
-   "s": 35.912,
-   "e": 36.225
+   "s": 33.312,
+   "e": 33.625
   },
   {
    "w": "did",
-   "s": 36.225,
-   "e": 36.362
+   "s": 33.625,
+   "e": 33.762
   },
   {
    "w": "the",
-   "s": 36.362,
-   "e": 36.45
+   "s": 33.762,
+   "e": 33.85
   },
   {
    "w": "world",
-   "s": 36.45,
-   "e": 36.812
+   "s": 33.85,
+   "e": 34.212
   },
   {
    "w": "turn",
-   "s": 36.812,
-   "e": 37.1
+   "s": 34.212,
+   "e": 34.5
   },
   {
    "w": "against",
-   "s": 37.1,
-   "e": 37.5
+   "s": 34.5,
+   "e": 34.9
   },
   {
    "w": "it?",
-   "s": 37.5,
-   "e": 37.975
+   "s": 34.9,
+   "e": 35.375
   },
   {
    "w": "Most",
-   "s": 38.875,
-   "e": 39.175
+   "s": 36.275,
+   "e": 36.575
   },
   {
    "w": "people",
-   "s": 39.175,
-   "e": 39.525
+   "s": 36.575,
+   "e": 36.925
   },
   {
    "w": "have",
-   "s": 39.525,
-   "e": 39.737
+   "s": 36.925,
+   "e": 37.138
   },
   {
    "w": "never",
-   "s": 39.737,
-   "e": 40.075
+   "s": 37.138,
+   "e": 37.475
   },
   {
    "w": "heard",
-   "s": 40.075,
-   "e": 40.337
+   "s": 37.475,
+   "e": 37.738
   },
   {
    "w": "the",
-   "s": 40.337,
-   "e": 40.45
+   "s": 37.738,
+   "e": 37.85
   },
   {
    "w": "name",
-   "s": 40.45,
-   "e": 40.762
+   "s": 37.85,
+   "e": 38.163
   },
   {
    "w": "of",
-   "s": 40.762,
-   "e": 40.837
+   "s": 38.163,
+   "e": 38.238
   },
   {
    "w": "the",
-   "s": 40.837,
-   "e": 40.925
+   "s": 38.238,
+   "e": 38.325
   },
   {
    "w": "man",
-   "s": 40.925,
-   "e": 41.275
+   "s": 38.325,
+   "e": 38.675
   },
   {
    "w": "behind",
-   "s": 41.275,
-   "e": 41.725
+   "s": 38.675,
+   "e": 39.125
   },
   {
    "w": "it.",
-   "s": 41.725,
-   "e": 42.0
+   "s": 39.125,
+   "e": 39.4
   },
   {
    "w": "But",
-   "s": 42.075,
-   "e": 42.237
+   "s": 39.475,
+   "e": 39.638
   },
   {
    "w": "chances",
-   "s": 42.237,
-   "e": 42.775
+   "s": 39.638,
+   "e": 40.175
   },
   {
    "w": "are,",
-   "s": 42.775,
-   "e": 43.05
+   "s": 40.175,
+   "e": 40.45
   },
   {
    "w": "you've",
-   "s": 43.125,
-   "e": 43.337
+   "s": 40.525,
+   "e": 40.738
   },
   {
    "w": "worn",
-   "s": 43.337,
-   "e": 43.637
+   "s": 40.738,
+   "e": 41.038
   },
   {
    "w": "his",
-   "s": 43.637,
-   "e": 43.812
+   "s": 41.038,
+   "e": 41.213
   },
   {
    "w": "clothes.",
-   "s": 43.812,
-   "e": 44.725
+   "s": 41.213,
+   "e": 42.125
   },
   {
    "w": "His",
-   "s": 45.65,
-   "e": 45.85
+   "s": 43.05,
+   "e": 43.25
   },
   {
    "w": "name",
-   "s": 45.85,
-   "e": 46.212
+   "s": 43.25,
+   "e": 43.613
   },
   {
    "w": "is",
-   "s": 46.212,
-   "e": 46.438
+   "s": 43.613,
+   "e": 43.838
   },
   {
    "w": "Xu",
-   "s": 46.438,
-   "e": 46.712
+   "s": 43.838,
+   "e": 44.113
   },
   {
    "w": "Yangtian.",
-   "s": 46.712,
-   "e": 47.5
+   "s": 44.113,
+   "e": 44.9
   },
   {
    "w": "In",
-   "s": 47.6,
-   "e": 47.712
+   "s": 45.0,
+   "e": 45.113
   },
   {
    "w": "the",
-   "s": 47.712,
-   "e": 47.812
+   "s": 45.113,
+   "e": 45.213
   },
   {
    "w": "West,",
-   "s": 47.812,
-   "e": 48.2
+   "s": 45.213,
+   "e": 45.6
   },
   {
    "w": "he",
-   "s": 48.237,
-   "e": 48.375
+   "s": 45.638,
+   "e": 45.775
   },
   {
    "w": "goes",
-   "s": 48.375,
-   "e": 48.725
+   "s": 45.775,
+   "e": 46.125
   },
   {
    "w": "by",
-   "s": 48.725,
-   "e": 48.938
+   "s": 46.125,
+   "e": 46.338
   },
   {
    "w": "Chris",
-   "s": 48.938,
-   "e": 49.287
+   "s": 46.338,
+   "e": 46.688
   },
   {
    "w": "Xu,",
-   "s": 49.287,
-   "e": 49.675
+   "s": 46.688,
+   "e": 47.075
   },
   {
    "w": "or",
-   "s": 49.75,
-   "e": 49.95
+   "s": 47.15,
+   "e": 47.35
   },
   {
    "w": "Sky",
-   "s": 49.95,
-   "e": 50.387
+   "s": 47.35,
+   "e": 47.788
   },
   {
    "w": "Xu.",
-   "s": 50.387,
-   "e": 50.9
+   "s": 47.788,
+   "e": 48.3
   },
   {
    "w": "And",
-   "s": 51.05,
-   "e": 51.2
+   "s": 48.45,
+   "e": 48.6
   },
   {
    "w": "for",
-   "s": 51.2,
-   "e": 51.35
+   "s": 48.6,
+   "e": 48.75
   },
   {
    "w": "a",
-   "s": 51.35,
-   "e": 51.462
+   "s": 48.75,
+   "e": 48.863
   },
   {
    "w": "billionaire",
-   "s": 51.462,
-   "e": 52.075
+   "s": 48.863,
+   "e": 49.475
   },
   {
    "w": "who",
-   "s": 52.075,
-   "e": 52.237
+   "s": 49.475,
+   "e": 49.638
   },
   {
    "w": "built",
-   "s": 52.237,
-   "e": 52.525
+   "s": 49.638,
+   "e": 49.925
   },
   {
    "w": "one",
-   "s": 52.525,
-   "e": 52.662
+   "s": 49.925,
+   "e": 50.062
   },
   {
    "w": "of",
-   "s": 52.662,
-   "e": 52.737
+   "s": 50.062,
+   "e": 50.138
   },
   {
    "w": "the",
-   "s": 52.737,
-   "e": 52.825
+   "s": 50.138,
+   "e": 50.225
   },
   {
    "w": "most",
-   "s": 52.825,
-   "e": 53.112
+   "s": 50.225,
+   "e": 50.513
   },
   {
    "w": "downloaded",
-   "s": 53.112,
-   "e": 53.787
+   "s": 50.513,
+   "e": 51.188
   },
   {
    "w": "shopping",
-   "s": 53.787,
-   "e": 54.225
+   "s": 51.188,
+   "e": 51.625
   },
   {
    "w": "apps",
-   "s": 54.225,
-   "e": 54.5
+   "s": 51.625,
+   "e": 51.9
   },
   {
    "w": "in",
-   "s": 54.5,
-   "e": 54.587
+   "s": 51.9,
+   "e": 51.988
   },
   {
    "w": "the",
-   "s": 54.587,
-   "e": 54.675
+   "s": 51.988,
+   "e": 52.075
   },
   {
    "w": "world,",
-   "s": 54.675,
-   "e": 55.025
+   "s": 52.075,
+   "e": 52.425
   },
   {
    "w": "he",
-   "s": 55.075,
-   "e": 55.225
+   "s": 52.475,
+   "e": 52.625
   },
   {
    "w": "is",
-   "s": 55.225,
-   "e": 55.387
+   "s": 52.625,
+   "e": 52.788
   },
   {
    "w": "almost",
-   "s": 55.387,
-   "e": 55.875
+   "s": 52.788,
+   "e": 53.275
   },
   {
    "w": "invisible.",
-   "s": 55.875,
-   "e": 56.575
+   "s": 53.275,
+   "e": 53.975
   },
   {
    "w": "Very",
-   "s": 56.688,
-   "e": 56.987
+   "s": 54.088,
+   "e": 54.388
   },
   {
    "w": "few",
-   "s": 56.987,
-   "e": 57.237
+   "s": 54.388,
+   "e": 54.638
   },
   {
    "w": "photos.",
-   "s": 57.237,
-   "e": 57.75
+   "s": 54.638,
+   "e": 55.15
   },
   {
    "w": "Almost",
-   "s": 57.825,
-   "e": 58.225
+   "s": 55.225,
+   "e": 55.625
   },
   {
    "w": "no",
-   "s": 58.225,
-   "e": 58.425
+   "s": 55.625,
+   "e": 55.825
   },
   {
    "w": "interviews.",
-   "s": 58.425,
-   "e": 59.475
+   "s": 55.825,
+   "e": 56.875
   },
   {
    "w": "What",
-   "s": 60.375,
-   "e": 60.5
+   "s": 57.775,
+   "e": 57.9
   },
   {
    "w": "we",
-   "s": 60.5,
-   "e": 60.662
+   "s": 57.9,
+   "e": 58.062
   },
   {
    "w": "do",
-   "s": 60.662,
-   "e": 60.85
+   "s": 58.062,
+   "e": 58.25
   },
   {
    "w": "know",
-   "s": 60.85,
-   "e": 61.137
+   "s": 58.25,
+   "e": 58.538
   },
   {
    "w": "is",
-   "s": 61.137,
-   "e": 61.3
+   "s": 58.538,
+   "e": 58.7
   },
   {
    "w": "this.",
-   "s": 61.3,
-   "e": 61.75
+   "s": 58.7,
+   "e": 59.15
   },
   {
    "w": "Xu",
-   "s": 61.875,
-   "e": 62.125
+   "s": 59.275,
+   "e": 59.525
   },
   {
    "w": "was",
-   "s": 62.125,
-   "e": 62.3
+   "s": 59.525,
+   "e": 59.7
   },
   {
    "w": "not",
-   "s": 62.3,
-   "e": 62.512
+   "s": 59.7,
+   "e": 59.913
   },
   {
    "w": "a",
-   "s": 62.512,
-   "e": 62.612
+   "s": 59.913,
+   "e": 60.013
   },
   {
    "w": "fashion",
-   "s": 62.612,
-   "e": 63.025
+   "s": 60.013,
+   "e": 60.425
   },
   {
    "w": "designer.",
-   "s": 63.025,
-   "e": 63.5
+   "s": 60.425,
+   "e": 60.9
   },
   {
    "w": "He",
-   "s": 63.575,
-   "e": 63.725
+   "s": 60.975,
+   "e": 61.125
   },
   {
    "w": "was",
-   "s": 63.725,
-   "e": 63.875
+   "s": 61.125,
+   "e": 61.275
   },
   {
    "w": "a",
-   "s": 63.875,
-   "e": 64.0
+   "s": 61.275,
+   "e": 61.4
   },
   {
    "w": "search",
-   "s": 64.0,
-   "e": 64.388
+   "s": 61.4,
+   "e": 61.788
   },
   {
    "w": "engine",
-   "s": 64.388,
-   "e": 64.8
+   "s": 61.788,
+   "e": 62.2
   },
   {
    "w": "expert.",
-   "s": 64.8,
-   "e": 65.5
+   "s": 62.2,
+   "e": 62.9
   },
   {
    "w": "His",
-   "s": 65.575,
-   "e": 65.812
+   "s": 62.975,
+   "e": 63.213
   },
   {
    "w": "job",
-   "s": 65.812,
-   "e": 66.2
+   "s": 63.213,
+   "e": 63.6
   },
   {
    "w": "was",
-   "s": 66.2,
-   "e": 66.375
+   "s": 63.6,
+   "e": 63.775
   },
   {
    "w": "to",
-   "s": 66.375,
-   "e": 66.5
+   "s": 63.775,
+   "e": 63.9
   },
   {
    "w": "understand",
-   "s": 66.5,
-   "e": 67.125
+   "s": 63.9,
+   "e": 64.525
   },
   {
    "w": "what",
-   "s": 67.125,
-   "e": 67.275
+   "s": 64.525,
+   "e": 64.675
   },
   {
    "w": "people",
-   "s": 67.275,
-   "e": 67.612
+   "s": 64.675,
+   "e": 65.013
   },
   {
    "w": "type",
-   "s": 67.612,
-   "e": 67.912
+   "s": 65.013,
+   "e": 65.312
   },
   {
    "w": "into",
-   "s": 67.912,
-   "e": 68.162
+   "s": 65.312,
+   "e": 65.562
   },
   {
    "w": "Google,",
-   "s": 68.162,
-   "e": 68.55
+   "s": 65.562,
+   "e": 65.95
   },
   {
    "w": "and",
-   "s": 68.6,
-   "e": 68.725
+   "s": 66.0,
+   "e": 66.125
   },
   {
    "w": "how",
-   "s": 68.725,
-   "e": 68.925
+   "s": 66.125,
+   "e": 66.325
   },
   {
    "w": "to",
-   "s": 68.925,
-   "e": 69.013
+   "s": 66.325,
+   "e": 66.413
   },
   {
    "w": "make",
-   "s": 69.013,
-   "e": 69.2
+   "s": 66.413,
+   "e": 66.6
   },
   {
    "w": "a",
-   "s": 69.2,
-   "e": 69.312
+   "s": 66.6,
+   "e": 66.713
   },
   {
    "w": "website",
-   "s": 69.312,
-   "e": 69.837
+   "s": 66.713,
+   "e": 67.237
   },
   {
    "w": "show",
-   "s": 69.837,
-   "e": 70.075
+   "s": 67.237,
+   "e": 67.475
   },
   {
    "w": "up",
-   "s": 70.075,
-   "e": 70.287
+   "s": 67.475,
+   "e": 67.688
   },
   {
    "w": "first.",
-   "s": 70.287,
-   "e": 71.1
+   "s": 67.688,
+   "e": 68.5
   },
   {
    "w": "In",
-   "s": 72.05,
-   "e": 72.15
+   "s": 69.45,
+   "e": 69.55
   },
   {
    "w": "October",
-   "s": 72.15,
-   "e": 72.587
+   "s": 69.55,
+   "e": 69.987
   },
   {
    "w": "2008,",
-   "s": 72.587,
-   "e": 73.425
+   "s": 69.987,
+   "e": 70.825
   },
   {
    "w": "right",
-   "s": 73.513,
-   "e": 73.825
+   "s": 70.913,
+   "e": 71.225
   },
   {
    "w": "in",
-   "s": 73.825,
-   "e": 73.912
+   "s": 71.225,
+   "e": 71.312
   },
   {
    "w": "the",
-   "s": 73.912,
-   "e": 74.0
+   "s": 71.312,
+   "e": 71.4
   },
   {
    "w": "middle",
-   "s": 74.0,
-   "e": 74.287
+   "s": 71.4,
+   "e": 71.688
   },
   {
    "w": "of",
-   "s": 74.287,
-   "e": 74.362
+   "s": 71.688,
+   "e": 71.763
   },
   {
    "w": "the",
-   "s": 74.362,
-   "e": 74.462
+   "s": 71.763,
+   "e": 71.862
   },
   {
    "w": "global",
-   "s": 74.462,
-   "e": 74.85
+   "s": 71.862,
+   "e": 72.25
   },
   {
    "w": "financial",
-   "s": 74.85,
-   "e": 75.35
+   "s": 72.25,
+   "e": 72.75
   },
   {
    "w": "crisis,",
-   "s": 75.35,
-   "e": 75.875
+   "s": 72.75,
+   "e": 73.275
   },
   {
    "w": "he",
-   "s": 75.95,
-   "e": 76.075
+   "s": 73.35,
+   "e": 73.475
   },
   {
    "w": "started",
-   "s": 76.075,
-   "e": 76.45
+   "s": 73.475,
+   "e": 73.85
   },
   {
    "w": "a",
-   "s": 76.45,
-   "e": 76.587
+   "s": 73.85,
+   "e": 73.987
   },
   {
    "w": "small",
-   "s": 76.587,
-   "e": 77.087
+   "s": 73.987,
+   "e": 74.487
   },
   {
    "w": "online",
-   "s": 77.087,
-   "e": 77.662
+   "s": 74.487,
+   "e": 75.062
   },
   {
    "w": "business",
-   "s": 77.662,
-   "e": 78.15
+   "s": 75.062,
+   "e": 75.55
   },
   {
    "w": "in",
-   "s": 78.15,
-   "e": 78.3
+   "s": 75.55,
+   "e": 75.7
   },
   {
    "w": "Nanjing",
-   "s": 78.3,
-   "e": 78.925
+   "s": 75.7,
+   "e": 76.325
   },
   {
    "w": "that",
-   "s": 78.925,
-   "e": 79.15
+   "s": 76.325,
+   "e": 76.55
   },
   {
    "w": "sold",
-   "s": 79.15,
-   "e": 79.537
+   "s": 76.55,
+   "e": 76.938
   },
   {
    "w": "Chinese",
-   "s": 79.537,
-   "e": 80.062
+   "s": 76.938,
+   "e": 77.463
   },
   {
    "w": "products",
-   "s": 80.062,
-   "e": 80.6
+   "s": 77.463,
+   "e": 78.0
   },
   {
    "w": "to",
-   "s": 80.6,
-   "e": 80.725
+   "s": 78.0,
+   "e": 78.125
   },
   {
    "w": "customers",
-   "s": 80.725,
-   "e": 81.275
+   "s": 78.125,
+   "e": 78.675
   },
   {
    "w": "abroad.",
-   "s": 81.275,
-   "e": 82.0
+   "s": 78.675,
+   "e": 79.4
   },
   {
    "w": "And",
-   "s": 82.1,
-   "e": 82.275
+   "s": 79.5,
+   "e": 79.675
   },
   {
    "w": "one",
-   "s": 82.275,
-   "e": 82.5
+   "s": 79.675,
+   "e": 79.9
   },
   {
    "w": "product",
-   "s": 82.5,
-   "e": 82.987
+   "s": 79.9,
+   "e": 80.388
   },
   {
    "w": "sold",
-   "s": 82.987,
-   "e": 83.362
+   "s": 80.388,
+   "e": 80.763
   },
   {
    "w": "better",
-   "s": 83.362,
-   "e": 83.7
+   "s": 80.763,
+   "e": 81.1
   },
   {
    "w": "than",
-   "s": 83.7,
-   "e": 83.85
+   "s": 81.1,
+   "e": 81.25
   },
   {
    "w": "almost",
-   "s": 83.85,
-   "e": 84.312
+   "s": 81.25,
+   "e": 81.713
   },
   {
    "w": "anything",
-   "s": 84.312,
-   "e": 84.75
+   "s": 81.713,
+   "e": 82.15
   },
   {
    "w": "else:",
-   "s": 84.75,
-   "e": 85.25
+   "s": 82.15,
+   "e": 82.65
   },
   {
    "w": "wedding",
-   "s": 85.362,
-   "e": 85.725
+   "s": 82.763,
+   "e": 83.125
   },
   {
    "w": "dresses.",
-   "s": 85.725,
-   "e": 86.7
+   "s": 83.125,
+   "e": 84.1
   },
   {
    "w": "Think",
-   "s": 87.65,
-   "e": 87.825
+   "s": 85.05,
+   "e": 85.225
   },
   {
    "w": "about",
-   "s": 87.825,
-   "e": 88.125
+   "s": 85.225,
+   "e": 85.525
   },
   {
    "w": "it.",
-   "s": 88.125,
-   "e": 88.3
+   "s": 85.525,
+   "e": 85.7
   },
   {
    "w": "A",
-   "s": 88.388,
-   "e": 88.513
+   "s": 85.788,
+   "e": 85.913
   },
   {
    "w": "wedding",
-   "s": 88.513,
-   "e": 88.888
+   "s": 85.913,
+   "e": 86.288
   },
   {
    "w": "dress",
-   "s": 88.888,
-   "e": 89.275
+   "s": 86.288,
+   "e": 86.675
   },
   {
    "w": "in",
-   "s": 89.275,
-   "e": 89.375
+   "s": 86.675,
+   "e": 86.775
   },
   {
    "w": "America",
-   "s": 89.375,
-   "e": 89.925
+   "s": 86.775,
+   "e": 87.325
   },
   {
    "w": "could",
-   "s": 89.925,
-   "e": 90.138
+   "s": 87.325,
+   "e": 87.538
   },
   {
    "w": "cost",
-   "s": 90.138,
-   "e": 90.562
+   "s": 87.538,
+   "e": 87.963
   },
   {
    "w": "thousands",
-   "s": 90.562,
-   "e": 91.113
+   "s": 87.963,
+   "e": 88.513
   },
   {
    "w": "of",
-   "s": 91.113,
-   "e": 91.238
+   "s": 88.513,
+   "e": 88.638
   },
   {
    "w": "dollars.",
-   "s": 91.238,
-   "e": 91.95
+   "s": 88.638,
+   "e": 89.35
   },
   {
    "w": "A",
-   "s": 92.062,
-   "e": 92.188
+   "s": 89.463,
+   "e": 89.588
   },
   {
    "w": "factory",
-   "s": 92.188,
-   "e": 92.7
+   "s": 89.588,
+   "e": 90.1
   },
   {
    "w": "in",
-   "s": 92.7,
-   "e": 92.863
+   "s": 90.1,
+   "e": 90.263
   },
   {
    "w": "China",
-   "s": 92.863,
-   "e": 93.275
+   "s": 90.263,
+   "e": 90.675
   },
   {
    "w": "could",
-   "s": 93.275,
-   "e": 93.45
+   "s": 90.675,
+   "e": 90.85
   },
   {
    "w": "make",
-   "s": 93.45,
-   "e": 93.675
+   "s": 90.85,
+   "e": 91.075
   },
   {
    "w": "something",
-   "s": 93.675,
-   "e": 94.1
+   "s": 91.075,
+   "e": 91.5
   },
   {
    "w": "that",
-   "s": 94.1,
-   "e": 94.3
+   "s": 91.5,
+   "e": 91.7
   },
   {
    "w": "looked",
-   "s": 94.3,
-   "e": 94.562
+   "s": 91.7,
+   "e": 91.963
   },
   {
    "w": "similar",
-   "s": 94.562,
-   "e": 95.0
+   "s": 91.963,
+   "e": 92.4
   },
   {
    "w": "for",
-   "s": 95.0,
-   "e": 95.15
+   "s": 92.4,
+   "e": 92.55
   },
   {
    "w": "a",
-   "s": 95.15,
-   "e": 95.263
+   "s": 92.55,
+   "e": 92.663
   },
   {
    "w": "fraction",
-   "s": 95.263,
-   "e": 95.763
+   "s": 92.663,
+   "e": 93.163
   },
   {
    "w": "of",
-   "s": 95.763,
-   "e": 95.85
+   "s": 93.163,
+   "e": 93.25
   },
   {
    "w": "that",
-   "s": 95.85,
-   "e": 96.1
+   "s": 93.25,
+   "e": 93.5
   },
   {
    "w": "price.",
-   "s": 96.1,
-   "e": 96.725
+   "s": 93.5,
+   "e": 94.125
   },
   {
    "w": "All",
-   "s": 96.863,
-   "e": 97.188
+   "s": 94.263,
+   "e": 94.588
   },
   {
    "w": "Xu",
-   "s": 97.188,
-   "e": 97.475
+   "s": 94.588,
+   "e": 94.875
   },
   {
    "w": "had",
-   "s": 97.475,
-   "e": 97.675
+   "s": 94.875,
+   "e": 95.075
   },
   {
    "w": "to",
-   "s": 97.675,
-   "e": 97.8
+   "s": 95.075,
+   "e": 95.2
   },
   {
    "w": "do",
-   "s": 97.8,
-   "e": 98.025
+   "s": 95.2,
+   "e": 95.425
   },
   {
    "w": "was",
-   "s": 98.025,
-   "e": 98.213
+   "s": 95.425,
+   "e": 95.613
   },
   {
    "w": "put",
-   "s": 98.213,
-   "e": 98.388
+   "s": 95.613,
+   "e": 95.788
   },
   {
    "w": "it",
-   "s": 98.388,
-   "e": 98.475
+   "s": 95.788,
+   "e": 95.875
   },
   {
    "w": "in",
-   "s": 98.475,
-   "e": 98.638
+   "s": 95.875,
+   "e": 96.038
   },
   {
    "w": "front",
-   "s": 98.638,
-   "e": 98.888
+   "s": 96.038,
+   "e": 96.288
   },
   {
    "w": "of",
-   "s": 98.888,
-   "e": 98.963
+   "s": 96.288,
+   "e": 96.363
   },
   {
    "w": "the",
-   "s": 98.963,
-   "e": 99.088
+   "s": 96.363,
+   "e": 96.488
   },
   {
    "w": "right",
-   "s": 99.088,
-   "e": 99.375
+   "s": 96.488,
+   "e": 96.775
   },
   {
    "w": "people",
-   "s": 99.375,
-   "e": 99.725
+   "s": 96.775,
+   "e": 97.125
   },
   {
    "w": "online.",
-   "s": 99.725,
-   "e": 100.425
+   "s": 97.125,
+   "e": 97.825
   },
   {
    "w": "And",
-   "s": 100.5,
-   "e": 100.65
+   "s": 97.9,
+   "e": 98.05
   },
   {
    "w": "that",
-   "s": 100.65,
-   "e": 100.9
+   "s": 98.05,
+   "e": 98.3
   },
   {
    "w": "was",
-   "s": 100.9,
-   "e": 101.062
+   "s": 98.3,
+   "e": 98.463
   },
   {
    "w": "his",
-   "s": 101.062,
-   "e": 101.2
+   "s": 98.463,
+   "e": 98.6
   },
   {
    "w": "specialty.",
-   "s": 101.2,
-   "e": 102.275
+   "s": 98.6,
+   "e": 99.675
   },
   {
    "w": "The",
-   "s": 103.175,
-   "e": 103.288
+   "s": 100.575,
+   "e": 100.688
   },
   {
    "w": "business",
-   "s": 103.288,
-   "e": 103.75
+   "s": 100.688,
+   "e": 101.15
   },
   {
    "w": "soon",
-   "s": 103.75,
-   "e": 104.075
+   "s": 101.15,
+   "e": 101.475
   },
   {
    "w": "became",
-   "s": 104.075,
-   "e": 104.45
+   "s": 101.475,
+   "e": 101.85
   },
   {
    "w": "a",
-   "s": 104.45,
-   "e": 104.55
+   "s": 101.85,
+   "e": 101.95
   },
   {
    "w": "website",
-   "s": 104.55,
-   "e": 105.05
+   "s": 101.95,
+   "e": 102.45
   },
   {
    "w": "called",
-   "s": 105.05,
-   "e": 105.388
+   "s": 102.45,
+   "e": 102.788
   },
   {
    "w": "SheInside.",
-   "s": 105.388,
-   "e": 106.375
+   "s": 102.788,
+   "e": 103.775
   },
   {
    "w": "It",
-   "s": 106.475,
-   "e": 106.675
+   "s": 103.875,
+   "e": 104.075
   },
   {
    "w": "started",
-   "s": 106.675,
-   "e": 107.1
+   "s": 104.075,
+   "e": 104.5
   },
   {
    "w": "with",
-   "s": 107.1,
-   "e": 107.288
+   "s": 104.5,
+   "e": 104.688
   },
   {
    "w": "wedding",
-   "s": 107.288,
-   "e": 107.625
+   "s": 104.688,
+   "e": 105.025
   },
   {
    "w": "dresses,",
-   "s": 107.625,
-   "e": 108.15
+   "s": 105.025,
+   "e": 105.55
   },
   {
    "w": "then",
-   "s": 108.2,
-   "e": 108.463
+   "s": 105.6,
+   "e": 105.863
   },
   {
    "w": "moved",
-   "s": 108.463,
-   "e": 108.862
+   "s": 105.863,
+   "e": 106.263
   },
   {
    "w": "into",
-   "s": 108.862,
-   "e": 109.15
+   "s": 106.263,
+   "e": 106.55
   },
   {
    "w": "everyday",
-   "s": 109.15,
-   "e": 109.713
+   "s": 106.55,
+   "e": 107.113
   },
   {
    "w": "women's",
-   "s": 109.713,
-   "e": 110.112
+   "s": 107.113,
+   "e": 107.513
   },
   {
    "w": "clothing.",
-   "s": 110.112,
-   "e": 110.8
+   "s": 107.513,
+   "e": 108.2
   },
   {
    "w": "In",
-   "s": 110.913,
-   "e": 111.05
+   "s": 108.313,
+   "e": 108.45
   },
   {
    "w": "2015,",
-   "s": 111.05,
-   "e": 111.85
+   "s": 108.45,
+   "e": 109.25
   },
   {
    "w": "the",
-   "s": 111.9,
-   "e": 112.025
+   "s": 109.3,
+   "e": 109.425
   },
   {
    "w": "name",
-   "s": 112.025,
-   "e": 112.35
+   "s": 109.425,
+   "e": 109.75
   },
   {
    "w": "was",
-   "s": 112.35,
-   "e": 112.525
+   "s": 109.75,
+   "e": 109.925
   },
   {
    "w": "shortened",
-   "s": 112.525,
-   "e": 112.925
+   "s": 109.925,
+   "e": 110.325
   },
   {
    "w": "to",
-   "s": 112.925,
-   "e": 113.05
+   "s": 110.325,
+   "e": 110.45
   },
   {
    "w": "something",
-   "s": 113.05,
-   "e": 113.475
+   "s": 110.45,
+   "e": 110.875
   },
   {
    "w": "easier",
-   "s": 113.475,
-   "e": 113.95
+   "s": 110.875,
+   "e": 111.35
   },
   {
    "w": "to",
-   "s": 113.95,
-   "e": 114.075
+   "s": 111.35,
+   "e": 111.475
   },
   {
    "w": "remember,",
-   "s": 114.075,
-   "e": 114.675
+   "s": 111.475,
+   "e": 112.075
   },
   {
    "w": "easier",
-   "s": 114.775,
-   "e": 115.225
+   "s": 112.175,
+   "e": 112.625
   },
   {
    "w": "to",
-   "s": 115.225,
-   "e": 115.362
+   "s": 112.625,
+   "e": 112.763
   },
   {
    "w": "say,",
-   "s": 115.362,
-   "e": 115.75
+   "s": 112.763,
+   "e": 113.15
   },
   {
    "w": "and",
-   "s": 115.85,
-   "e": 116.013
+   "s": 113.25,
+   "e": 113.413
   },
   {
    "w": "easier",
-   "s": 116.013,
-   "e": 116.45
+   "s": 113.413,
+   "e": 113.85
   },
   {
    "w": "to",
-   "s": 116.45,
-   "e": 116.588
+   "s": 113.85,
+   "e": 113.988
   },
   {
    "w": "sell",
-   "s": 116.588,
-   "e": 116.913
+   "s": 113.988,
+   "e": 114.313
   },
   {
    "w": "anywhere",
-   "s": 116.913,
-   "e": 117.425
+   "s": 114.313,
+   "e": 114.825
   },
   {
    "w": "in",
-   "s": 117.425,
-   "e": 117.513
+   "s": 114.825,
+   "e": 114.913
   },
   {
    "w": "the",
-   "s": 117.513,
-   "e": 117.6
+   "s": 114.913,
+   "e": 115.0
   },
   {
    "w": "world.",
-   "s": 117.6,
-   "e": 118.375
+   "s": 115.0,
+   "e": 115.775
   },
   {
    "w": "Shein.",
-   "s": 119.8,
-   "e": 120.45
+   "s": 117.2,
+   "e": 117.85
   },
   {
    "w": "That",
-   "s": 121.775,
-   "e": 122.038
+   "s": 119.175,
+   "e": 119.438
   },
   {
    "w": "same",
-   "s": 122.038,
-   "e": 122.325
+   "s": 119.438,
+   "e": 119.725
   },
   {
    "w": "year,",
-   "s": 122.325,
-   "e": 122.55
+   "s": 119.725,
+   "e": 119.95
   },
   {
    "w": "the",
-   "s": 122.588,
-   "e": 122.675
+   "s": 119.988,
+   "e": 120.075
   },
   {
    "w": "company",
-   "s": 122.675,
-   "e": 123.163
+   "s": 120.075,
+   "e": 120.563
   },
   {
    "w": "moved",
-   "s": 123.163,
-   "e": 123.463
+   "s": 120.563,
+   "e": 120.863
   },
   {
    "w": "its",
-   "s": 123.463,
-   "e": 123.663
+   "s": 120.863,
+   "e": 121.063
   },
   {
    "w": "base",
-   "s": 123.663,
-   "e": 124.0
+   "s": 121.063,
+   "e": 121.4
   },
   {
    "w": "to",
-   "s": 124.0,
-   "e": 124.125
+   "s": 121.4,
+   "e": 121.525
   },
   {
    "w": "Guangzhou,",
-   "s": 124.125,
-   "e": 124.8
+   "s": 121.525,
+   "e": 122.2
   },
   {
    "w": "in",
-   "s": 124.875,
-   "e": 124.963
+   "s": 122.275,
+   "e": 122.363
   },
   {
    "w": "the",
-   "s": 124.963,
-   "e": 125.088
+   "s": 122.363,
+   "e": 122.488
   },
   {
    "w": "south",
-   "s": 125.088,
-   "e": 125.388
+   "s": 122.488,
+   "e": 122.788
   },
   {
    "w": "of",
-   "s": 125.388,
-   "e": 125.513
+   "s": 122.788,
+   "e": 122.913
   },
   {
    "w": "China.",
-   "s": 125.513,
-   "e": 126.125
+   "s": 122.913,
+   "e": 123.525
   },
   {
    "w": "And",
-   "s": 126.25,
-   "e": 126.425
+   "s": 123.65,
+   "e": 123.825
   },
   {
    "w": "that",
-   "s": 126.425,
-   "e": 126.675
+   "s": 123.825,
+   "e": 124.075
   },
   {
    "w": "move",
-   "s": 126.675,
-   "e": 127.025
+   "s": 124.075,
+   "e": 124.425
   },
   {
    "w": "would",
-   "s": 127.025,
-   "e": 127.213
+   "s": 124.425,
+   "e": 124.613
   },
   {
    "w": "change",
-   "s": 127.213,
-   "e": 127.638
+   "s": 124.613,
+   "e": 125.038
   },
   {
    "w": "everything.",
-   "s": 127.638,
-   "e": 128.525
+   "s": 125.038,
+   "e": 125.925
   },
   {
    "w": "To",
-   "s": 129.4,
-   "e": 129.525
+   "s": 126.8,
+   "e": 126.925
   },
   {
    "w": "understand",
-   "s": 129.525,
-   "e": 130.112
+   "s": 126.925,
+   "e": 127.513
   },
   {
    "w": "why,",
-   "s": 130.112,
-   "e": 130.5
+   "s": 127.513,
+   "e": 127.9
   },
   {
    "w": "you",
-   "s": 130.6,
-   "e": 130.75
+   "s": 128.0,
+   "e": 128.15
   },
   {
    "w": "need",
-   "s": 130.75,
-   "e": 130.938
+   "s": 128.15,
+   "e": 128.338
   },
   {
    "w": "to",
-   "s": 130.938,
-   "e": 131.05
+   "s": 128.338,
+   "e": 128.45
   },
   {
    "w": "understand",
-   "s": 131.05,
-   "e": 131.6
+   "s": 128.45,
+   "e": 129.0
   },
   {
    "w": "how",
-   "s": 131.6,
-   "e": 131.8
+   "s": 129.0,
+   "e": 129.2
   },
   {
    "w": "fashion",
-   "s": 131.8,
-   "e": 132.275
+   "s": 129.2,
+   "e": 129.675
   },
   {
    "w": "used",
-   "s": 132.275,
-   "e": 132.487
+   "s": 129.675,
+   "e": 129.888
   },
   {
    "w": "to",
-   "s": 132.487,
-   "e": 132.6
+   "s": 129.888,
+   "e": 130.0
   },
   {
    "w": "work.",
-   "s": 132.6,
-   "e": 133.2
+   "s": 130.0,
+   "e": 130.6
   },
   {
    "w": "For",
-   "s": 134.1,
-   "e": 134.225
+   "s": 131.5,
+   "e": 131.625
   },
   {
    "w": "decades,",
-   "s": 134.225,
-   "e": 134.75
+   "s": 131.625,
+   "e": 132.15
   },
   {
    "w": "the",
-   "s": 134.787,
-   "e": 134.887
+   "s": 132.188,
+   "e": 132.288
   },
   {
    "w": "biggest",
-   "s": 134.887,
-   "e": 135.275
+   "s": 132.288,
+   "e": 132.675
   },
   {
    "w": "brands",
-   "s": 135.275,
-   "e": 135.7
+   "s": 132.675,
+   "e": 133.1
   },
   {
    "w": "worked",
-   "s": 135.7,
-   "e": 136.012
+   "s": 133.1,
+   "e": 133.413
   },
   {
    "w": "months",
-   "s": 136.012,
-   "e": 136.4
+   "s": 133.413,
+   "e": 133.8
   },
   {
    "w": "in",
-   "s": 136.4,
-   "e": 136.5
+   "s": 133.8,
+   "e": 133.9
   },
   {
    "w": "advance.",
-   "s": 136.5,
-   "e": 137.2
+   "s": 133.9,
+   "e": 134.6
   },
   {
    "w": "Designers",
-   "s": 137.3,
-   "e": 137.875
+   "s": 134.7,
+   "e": 135.275
   },
   {
    "w": "would",
-   "s": 137.875,
-   "e": 138.05
+   "s": 135.275,
+   "e": 135.45
   },
   {
    "w": "guess",
-   "s": 138.05,
-   "e": 138.35
+   "s": 135.45,
+   "e": 135.75
   },
   {
    "w": "what",
-   "s": 138.35,
-   "e": 138.5
+   "s": 135.75,
+   "e": 135.9
   },
   {
    "w": "people",
-   "s": 138.5,
-   "e": 138.875
+   "s": 135.9,
+   "e": 136.275
   },
   {
    "w": "would",
-   "s": 138.875,
-   "e": 139.05
+   "s": 136.275,
+   "e": 136.45
   },
   {
    "w": "want",
-   "s": 139.05,
-   "e": 139.3
+   "s": 136.45,
+   "e": 136.7
   },
   {
    "w": "next",
-   "s": 139.3,
-   "e": 139.587
+   "s": 136.7,
+   "e": 136.988
   },
   {
    "w": "season.",
-   "s": 139.587,
-   "e": 140.25
+   "s": 136.988,
+   "e": 137.65
   },
   {
    "w": "Factories",
-   "s": 140.362,
-   "e": 140.95
+   "s": 137.763,
+   "e": 138.35
   },
   {
    "w": "would",
-   "s": 140.95,
-   "e": 141.075
+   "s": 138.35,
+   "e": 138.475
   },
   {
    "w": "produce",
-   "s": 141.075,
-   "e": 141.512
+   "s": 138.475,
+   "e": 138.913
   },
   {
    "w": "thousands",
-   "s": 141.512,
-   "e": 141.962
+   "s": 138.913,
+   "e": 139.363
   },
   {
    "w": "of",
-   "s": 141.962,
-   "e": 142.087
+   "s": 139.363,
+   "e": 139.488
   },
   {
    "w": "pieces",
-   "s": 142.087,
-   "e": 142.55
+   "s": 139.488,
+   "e": 139.95
   },
   {
    "w": "of",
-   "s": 142.55,
-   "e": 142.687
+   "s": 139.95,
+   "e": 140.088
   },
   {
    "w": "every",
-   "s": 142.687,
-   "e": 143.0
+   "s": 140.088,
+   "e": 140.4
   },
   {
    "w": "design.",
-   "s": 143.0,
-   "e": 143.675
+   "s": 140.4,
+   "e": 141.075
   },
   {
    "w": "Then",
-   "s": 143.775,
-   "e": 143.962
+   "s": 141.175,
+   "e": 141.363
   },
   {
    "w": "the",
-   "s": 143.962,
-   "e": 144.062
+   "s": 141.363,
+   "e": 141.463
   },
   {
    "w": "clothes",
-   "s": 144.062,
-   "e": 144.525
+   "s": 141.463,
+   "e": 141.925
   },
   {
    "w": "were",
-   "s": 144.525,
-   "e": 144.7
+   "s": 141.925,
+   "e": 142.1
   },
   {
    "w": "shipped",
-   "s": 144.7,
-   "e": 145.0
+   "s": 142.1,
+   "e": 142.4
   },
   {
    "w": "to",
-   "s": 145.0,
-   "e": 145.137
+   "s": 142.4,
+   "e": 142.538
   },
   {
    "w": "stores",
-   "s": 145.137,
-   "e": 145.6
+   "s": 142.538,
+   "e": 143.0
   },
   {
    "w": "around",
-   "s": 145.6,
-   "e": 145.887
+   "s": 143.0,
+   "e": 143.288
   },
   {
    "w": "the",
-   "s": 145.887,
-   "e": 145.975
+   "s": 143.288,
+   "e": 143.375
   },
   {
    "w": "world.",
-   "s": 145.975,
-   "e": 146.475
+   "s": 143.375,
+   "e": 143.875
   },
   {
    "w": "And",
-   "s": 146.55,
-   "e": 146.687
+   "s": 143.95,
+   "e": 144.088
   },
   {
    "w": "if",
-   "s": 146.687,
-   "e": 146.825
+   "s": 144.088,
+   "e": 144.225
   },
   {
    "w": "nobody",
-   "s": 146.825,
-   "e": 147.2
+   "s": 144.225,
+   "e": 144.6
   },
   {
    "w": "bought",
-   "s": 147.2,
-   "e": 147.475
+   "s": 144.6,
+   "e": 144.875
   },
   {
    "w": "them?",
-   "s": 147.475,
-   "e": 147.725
+   "s": 144.875,
+   "e": 145.125
   },
   {
    "w": "They",
-   "s": 147.8,
-   "e": 147.925
+   "s": 145.2,
+   "e": 145.325
   },
   {
    "w": "were",
-   "s": 147.925,
-   "e": 148.075
+   "s": 145.325,
+   "e": 145.475
   },
   {
    "w": "discounted,",
-   "s": 148.075,
-   "e": 148.725
+   "s": 145.475,
+   "e": 146.125
   },
   {
    "w": "dumped,",
-   "s": 148.812,
-   "e": 149.175
+   "s": 146.213,
+   "e": 146.575
   },
   {
    "w": "or",
-   "s": 149.25,
-   "e": 149.4
+   "s": 146.65,
+   "e": 146.8
   },
   {
    "w": "destroyed.",
-   "s": 149.4,
-   "e": 150.45
+   "s": 146.8,
+   "e": 147.85
   },
   {
    "w": "Zara",
-   "s": 151.4,
-   "e": 151.737
+   "s": 148.8,
+   "e": 149.137
   },
   {
    "w": "changed",
-   "s": 151.737,
-   "e": 152.137
+   "s": 149.137,
+   "e": 149.537
   },
   {
    "w": "the",
-   "s": 152.137,
-   "e": 152.225
+   "s": 149.537,
+   "e": 149.625
   },
   {
    "w": "game",
-   "s": 152.225,
-   "e": 152.575
+   "s": 149.625,
+   "e": 149.975
   },
   {
    "w": "in",
-   "s": 152.575,
-   "e": 152.662
+   "s": 149.975,
+   "e": 150.062
   },
   {
    "w": "the",
-   "s": 152.662,
-   "e": 152.75
+   "s": 150.062,
+   "e": 150.15
   },
   {
    "w": "nineteen",
-   "s": 152.75,
-   "e": 153.225
+   "s": 150.15,
+   "e": 150.625
   },
   {
    "w": "nineties",
-   "s": 153.225,
-   "e": 153.725
+   "s": 150.625,
+   "e": 151.125
   },
   {
    "w": "by",
-   "s": 153.725,
-   "e": 153.912
+   "s": 151.125,
+   "e": 151.312
   },
   {
    "w": "moving",
-   "s": 153.912,
-   "e": 154.275
+   "s": 151.312,
+   "e": 151.675
   },
   {
    "w": "much",
-   "s": 154.275,
-   "e": 154.562
+   "s": 151.675,
+   "e": 151.962
   },
   {
    "w": "faster",
-   "s": 154.562,
-   "e": 155.075
+   "s": 151.962,
+   "e": 152.475
   },
   {
    "w": "than",
-   "s": 155.075,
-   "e": 155.262
+   "s": 152.475,
+   "e": 152.662
   },
   {
    "w": "everyone",
-   "s": 155.262,
-   "e": 155.725
+   "s": 152.662,
+   "e": 153.125
   },
   {
    "w": "else.",
-   "s": 155.725,
-   "e": 156.225
+   "s": 153.125,
+   "e": 153.625
   },
   {
    "w": "That",
-   "s": 156.337,
-   "e": 156.625
+   "s": 153.737,
+   "e": 154.025
   },
   {
    "w": "was",
-   "s": 156.625,
-   "e": 156.8
+   "s": 154.025,
+   "e": 154.2
   },
   {
    "w": "called",
-   "s": 156.8,
-   "e": 157.15
+   "s": 154.2,
+   "e": 154.55
   },
   {
    "w": "fast",
-   "s": 157.15,
-   "e": 157.575
+   "s": 154.55,
+   "e": 154.975
   },
   {
    "w": "fashion.",
-   "s": 157.575,
-   "e": 158.4
+   "s": 154.975,
+   "e": 155.8
   },
   {
    "w": "Shein",
-   "s": 159.325,
-   "e": 159.687
+   "s": 156.725,
+   "e": 157.087
   },
   {
    "w": "took",
-   "s": 159.687,
-   "e": 159.9
+   "s": 157.087,
+   "e": 157.3
   },
   {
    "w": "the",
-   "s": 159.9,
-   "e": 160.075
+   "s": 157.3,
+   "e": 157.475
   },
   {
    "w": "idea",
-   "s": 160.075,
-   "e": 160.525
+   "s": 157.475,
+   "e": 157.925
   },
   {
    "w": "and",
-   "s": 160.525,
-   "e": 160.662
+   "s": 157.925,
+   "e": 158.062
   },
   {
    "w": "pushed",
-   "s": 160.662,
-   "e": 160.975
+   "s": 158.062,
+   "e": 158.375
   },
   {
    "w": "it",
-   "s": 160.975,
-   "e": 161.1
+   "s": 158.375,
+   "e": 158.5
   },
   {
    "w": "to",
-   "s": 161.1,
-   "e": 161.187
+   "s": 158.5,
+   "e": 158.587
   },
   {
    "w": "the",
-   "s": 161.187,
-   "e": 161.325
+   "s": 158.587,
+   "e": 158.725
   },
   {
    "w": "extreme.",
-   "s": 161.325,
-   "e": 162.125
+   "s": 158.725,
+   "e": 159.525
   },
   {
    "w": "And",
-   "s": 162.225,
-   "e": 162.362
+   "s": 159.625,
+   "e": 159.762
   },
   {
    "w": "the",
-   "s": 162.362,
-   "e": 162.45
+   "s": 159.762,
+   "e": 159.85
   },
   {
    "w": "way",
-   "s": 162.45,
-   "e": 162.65
+   "s": 159.85,
+   "e": 160.05
   },
   {
    "w": "it",
-   "s": 162.65,
-   "e": 162.775
+   "s": 160.05,
+   "e": 160.175
   },
   {
    "w": "did",
-   "s": 162.775,
-   "e": 162.962
+   "s": 160.175,
+   "e": 160.362
   },
   {
    "w": "it",
-   "s": 162.962,
-   "e": 163.05
+   "s": 160.362,
+   "e": 160.45
   },
   {
    "w": "was",
-   "s": 163.05,
-   "e": 163.25
+   "s": 160.45,
+   "e": 160.65
   },
   {
    "w": "simple,",
-   "s": 163.25,
-   "e": 163.7
+   "s": 160.65,
+   "e": 161.1
   },
   {
    "w": "and",
-   "s": 163.75,
-   "e": 163.912
+   "s": 161.15,
+   "e": 161.312
   },
   {
    "w": "brutal.",
-   "s": 163.912,
-   "e": 164.65
+   "s": 161.312,
+   "e": 162.05
   },
   {
    "w": "Here",
-   "s": 165.575,
-   "e": 165.775
+   "s": 162.975,
+   "e": 163.175
   },
   {
    "w": "is",
-   "s": 165.775,
-   "e": 165.925
+   "s": 163.175,
+   "e": 163.325
   },
   {
    "w": "the",
-   "s": 165.925,
-   "e": 166.037
+   "s": 163.325,
+   "e": 163.437
   },
   {
    "w": "trick.",
-   "s": 166.037,
-   "e": 166.55
+   "s": 163.437,
+   "e": 163.95
   },
   {
    "w": "When",
-   "s": 166.625,
-   "e": 166.85
+   "s": 164.025,
+   "e": 164.25
   },
   {
    "w": "Shein",
-   "s": 166.85,
-   "e": 167.225
+   "s": 164.25,
+   "e": 164.625
   },
   {
    "w": "launches",
-   "s": 167.225,
-   "e": 167.7
+   "s": 164.625,
+   "e": 165.1
   },
   {
    "w": "a",
-   "s": 167.7,
-   "e": 167.812
+   "s": 165.1,
+   "e": 165.212
   },
   {
    "w": "new",
-   "s": 167.812,
-   "e": 168.037
+   "s": 165.212,
+   "e": 165.437
   },
   {
    "w": "item,",
-   "s": 168.037,
-   "e": 168.4
+   "s": 165.437,
+   "e": 165.8
   },
   {
    "w": "it",
-   "s": 168.45,
-   "e": 168.55
+   "s": 165.85,
+   "e": 165.95
   },
   {
    "w": "only",
-   "s": 168.55,
-   "e": 168.85
+   "s": 165.95,
+   "e": 166.25
   },
   {
    "w": "makes",
-   "s": 168.85,
-   "e": 169.125
+   "s": 166.25,
+   "e": 166.525
   },
   {
    "w": "a",
-   "s": 169.125,
-   "e": 169.237
+   "s": 166.525,
+   "e": 166.637
   },
   {
    "w": "tiny",
-   "s": 169.237,
-   "e": 169.687
+   "s": 166.637,
+   "e": 167.087
   },
   {
    "w": "first",
-   "s": 169.687,
-   "e": 170.05
+   "s": 167.087,
+   "e": 167.45
   },
   {
    "w": "batch.",
-   "s": 170.05,
-   "e": 170.6
+   "s": 167.45,
+   "e": 168.0
   },
   {
    "w": "Between",
-   "s": 170.7,
-   "e": 171.05
+   "s": 168.1,
+   "e": 168.45
   },
   {
    "w": "one",
-   "s": 171.05,
-   "e": 171.275
+   "s": 168.45,
+   "e": 168.675
   },
   {
    "w": "hundred",
-   "s": 171.275,
-   "e": 171.7
+   "s": 168.675,
+   "e": 169.1
   },
   {
    "w": "and",
-   "s": 171.7,
-   "e": 171.837
+   "s": 169.1,
+   "e": 169.237
   },
   {
    "w": "two",
-   "s": 171.837,
-   "e": 172.05
+   "s": 169.237,
+   "e": 169.45
   },
   {
    "w": "hundred",
-   "s": 172.05,
-   "e": 172.4
+   "s": 169.45,
+   "e": 169.8
   },
   {
    "w": "pieces.",
-   "s": 172.4,
-   "e": 173.05
+   "s": 169.8,
+   "e": 170.45
   },
   {
    "w": "That's",
-   "s": 173.125,
-   "e": 173.45
+   "s": 170.525,
+   "e": 170.85
   },
   {
    "w": "it.",
-   "s": 173.45,
-   "e": 173.75
+   "s": 170.85,
+   "e": 171.15
   },
   {
    "w": "By",
-   "s": 173.825,
-   "e": 174.0
+   "s": 171.225,
+   "e": 171.4
   },
   {
    "w": "comparison,",
-   "s": 174.0,
-   "e": 174.7
+   "s": 171.4,
+   "e": 172.1
   },
   {
    "w": "Zara",
-   "s": 174.787,
-   "e": 175.175
+   "s": 172.187,
+   "e": 172.575
   },
   {
    "w": "is",
-   "s": 175.175,
-   "e": 175.325
+   "s": 172.575,
+   "e": 172.725
   },
   {
    "w": "reported",
-   "s": 175.325,
-   "e": 175.787
+   "s": 172.725,
+   "e": 173.187
   },
   {
    "w": "to",
-   "s": 175.787,
-   "e": 175.9
+   "s": 173.187,
+   "e": 173.3
   },
   {
    "w": "start",
-   "s": 175.9,
-   "e": 176.237
+   "s": 173.3,
+   "e": 173.637
   },
   {
    "w": "new",
-   "s": 176.237,
-   "e": 176.425
+   "s": 173.637,
+   "e": 173.825
   },
   {
    "w": "designs",
-   "s": 176.425,
-   "e": 177.025
+   "s": 173.825,
+   "e": 174.425
   },
   {
    "w": "at",
-   "s": 177.025,
-   "e": 177.125
+   "s": 174.425,
+   "e": 174.525
   },
   {
    "w": "around",
-   "s": 177.125,
-   "e": 177.525
+   "s": 174.525,
+   "e": 174.925
   },
   {
    "w": "five",
-   "s": 177.525,
-   "e": 177.875
+   "s": 174.925,
+   "e": 175.275
   },
   {
    "w": "hundred",
-   "s": 177.875,
-   "e": 178.225
+   "s": 175.275,
+   "e": 175.625
   },
   {
    "w": "pieces,",
-   "s": 178.225,
-   "e": 178.725
+   "s": 175.625,
+   "e": 176.125
   },
   {
    "w": "and",
-   "s": 178.775,
-   "e": 178.9
+   "s": 176.175,
+   "e": 176.3
   },
   {
    "w": "many",
-   "s": 178.9,
-   "e": 179.15
+   "s": 176.3,
+   "e": 176.55
   },
   {
    "w": "traditional",
-   "s": 179.15,
-   "e": 179.65
+   "s": 176.55,
+   "e": 177.05
   },
   {
    "w": "brands",
-   "s": 179.65,
-   "e": 180.125
+   "s": 177.05,
+   "e": 177.525
   },
   {
    "w": "order",
-   "s": 180.125,
-   "e": 180.387
+   "s": 177.525,
+   "e": 177.787
   },
   {
    "w": "thousands.",
-   "s": 180.387,
-   "e": 181.45
+   "s": 177.787,
+   "e": 178.85
   },
   {
    "w": "Then",
-   "s": 182.375,
-   "e": 182.6
+   "s": 179.775,
+   "e": 180.0
   },
   {
    "w": "Shein",
-   "s": 182.6,
-   "e": 182.95
+   "s": 180.0,
+   "e": 180.35
   },
   {
    "w": "watches.",
-   "s": 182.95,
-   "e": 183.55
+   "s": 180.35,
+   "e": 180.95
   },
   {
    "w": "Clicks,",
-   "s": 183.637,
-   "e": 184.0
+   "s": 181.037,
+   "e": 181.4
   },
   {
    "w": "saves,",
-   "s": 184.087,
-   "e": 184.575
+   "s": 181.487,
+   "e": 181.975
   },
   {
    "w": "purchases,",
-   "s": 184.625,
-   "e": 185.225
+   "s": 182.025,
+   "e": 182.625
   },
   {
    "w": "all",
-   "s": 185.3,
-   "e": 185.55
+   "s": 182.7,
+   "e": 182.95
   },
   {
    "w": "in",
-   "s": 185.55,
-   "e": 185.7
+   "s": 182.95,
+   "e": 183.1
   },
   {
    "w": "real",
-   "s": 185.7,
-   "e": 185.987
+   "s": 183.1,
+   "e": 183.387
   },
   {
    "w": "time.",
-   "s": 185.987,
-   "e": 186.425
+   "s": 183.387,
+   "e": 183.825
   },
   {
    "w": "If",
-   "s": 186.5,
-   "e": 186.637
+   "s": 183.9,
+   "e": 184.037
   },
   {
    "w": "an",
-   "s": 186.637,
-   "e": 186.762
+   "s": 184.037,
+   "e": 184.162
   },
   {
    "w": "item",
-   "s": 186.762,
-   "e": 187.137
+   "s": 184.162,
+   "e": 184.537
   },
   {
    "w": "sells,",
-   "s": 187.137,
-   "e": 187.5
+   "s": 184.537,
+   "e": 184.9
   },
   {
    "w": "the",
-   "s": 187.537,
-   "e": 187.662
+   "s": 184.937,
+   "e": 185.062
   },
   {
    "w": "system",
-   "s": 187.662,
-   "e": 188.062
+   "s": 185.062,
+   "e": 185.462
   },
   {
    "w": "automatically",
-   "s": 188.062,
-   "e": 188.862
+   "s": 185.462,
+   "e": 186.262
   },
   {
    "w": "orders",
-   "s": 188.862,
-   "e": 189.287
+   "s": 186.262,
+   "e": 186.687
   },
   {
    "w": "more.",
-   "s": 189.287,
-   "e": 189.625
+   "s": 186.687,
+   "e": 187.025
   },
   {
    "w": "If",
-   "s": 189.662,
-   "e": 189.787
+   "s": 187.062,
+   "e": 187.187
   },
   {
    "w": "it",
-   "s": 189.787,
-   "e": 189.937
+   "s": 187.187,
+   "e": 187.337
   },
   {
    "w": "flops,",
-   "s": 189.937,
-   "e": 190.35
+   "s": 187.337,
+   "e": 187.75
   },
   {
    "w": "production",
-   "s": 190.4,
-   "e": 190.9
+   "s": 187.8,
+   "e": 188.3
   },
   {
    "w": "stops.",
-   "s": 190.9,
-   "e": 191.475
+   "s": 188.3,
+   "e": 188.875
   },
   {
    "w": "Almost",
-   "s": 191.575,
-   "e": 191.975
+   "s": 188.975,
+   "e": 189.375
   },
   {
    "w": "no",
-   "s": 191.975,
-   "e": 192.212
+   "s": 189.375,
+   "e": 189.612
   },
   {
    "w": "risk.",
-   "s": 192.212,
-   "e": 192.625
+   "s": 189.612,
+   "e": 190.025
   },
   {
    "w": "Almost",
-   "s": 192.7,
-   "e": 193.1
+   "s": 190.1,
+   "e": 190.5
   },
   {
    "w": "no",
-   "s": 193.1,
-   "e": 193.3
+   "s": 190.5,
+   "e": 190.7
   },
   {
    "w": "unsold",
-   "s": 193.3,
-   "e": 193.912
+   "s": 190.7,
+   "e": 191.312
   },
   {
    "w": "stock.",
-   "s": 193.912,
-   "e": 194.725
+   "s": 191.312,
+   "e": 192.125
   },
   {
    "w": "And",
-   "s": 195.625,
-   "e": 195.762
+   "s": 193.025,
+   "e": 193.162
   },
   {
    "w": "it",
-   "s": 195.762,
-   "e": 195.85
+   "s": 193.162,
+   "e": 193.25
   },
   {
    "w": "does",
-   "s": 195.85,
-   "e": 196.075
+   "s": 193.25,
+   "e": 193.475
   },
   {
    "w": "this",
-   "s": 196.075,
-   "e": 196.35
+   "s": 193.475,
+   "e": 193.75
   },
   {
    "w": "on",
-   "s": 196.35,
-   "e": 196.5
+   "s": 193.75,
+   "e": 193.9
   },
   {
    "w": "a",
-   "s": 196.5,
-   "e": 196.612
+   "s": 193.9,
+   "e": 194.012
   },
   {
    "w": "scale",
-   "s": 196.612,
-   "e": 197.025
+   "s": 194.012,
+   "e": 194.425
   },
   {
    "w": "nobody",
-   "s": 197.025,
-   "e": 197.525
+   "s": 194.425,
+   "e": 194.925
   },
   {
    "w": "had",
-   "s": 197.525,
-   "e": 197.712
+   "s": 194.925,
+   "e": 195.112
   },
   {
    "w": "seen",
-   "s": 197.712,
-   "e": 198.025
+   "s": 195.112,
+   "e": 195.425
   },
   {
    "w": "before.",
-   "s": 198.025,
-   "e": 198.8
+   "s": 195.425,
+   "e": 196.2
   },
   {
    "w": "According",
-   "s": 198.937,
-   "e": 199.375
+   "s": 196.337,
+   "e": 196.775
   },
   {
    "w": "to",
-   "s": 199.375,
-   "e": 199.525
+   "s": 196.775,
+   "e": 196.925
   },
   {
    "w": "its",
-   "s": 199.525,
-   "e": 199.7
+   "s": 196.925,
+   "e": 197.1
   },
   {
    "w": "own",
-   "s": 199.7,
-   "e": 199.962
+   "s": 197.1,
+   "e": 197.362
   },
   {
    "w": "figures,",
-   "s": 199.962,
-   "e": 200.45
+   "s": 197.362,
+   "e": 197.85
   },
   {
    "w": "Shein",
-   "s": 200.55,
-   "e": 200.95
+   "s": 197.95,
+   "e": 198.35
   },
   {
    "w": "now",
-   "s": 200.95,
-   "e": 201.237
+   "s": 198.35,
+   "e": 198.637
   },
   {
    "w": "adds",
-   "s": 201.237,
-   "e": 201.55
+   "s": 198.637,
+   "e": 198.95
   },
   {
    "w": "around",
-   "s": 201.55,
-   "e": 201.975
+   "s": 198.95,
+   "e": 199.375
   },
   {
    "w": "four",
-   "s": 201.975,
-   "e": 202.312
+   "s": 199.375,
+   "e": 199.712
   },
   {
    "w": "thousand",
-   "s": 202.312,
-   "e": 202.762
+   "s": 199.712,
+   "e": 200.162
   },
   {
    "w": "seven",
-   "s": 202.762,
-   "e": 203.075
+   "s": 200.162,
+   "e": 200.475
   },
   {
    "w": "hundred",
-   "s": 203.075,
-   "e": 203.45
+   "s": 200.475,
+   "e": 200.85
   },
   {
    "w": "new",
-   "s": 203.45,
-   "e": 203.625
+   "s": 200.85,
+   "e": 201.025
   },
   {
    "w": "designs",
-   "s": 203.625,
-   "e": 204.237
+   "s": 201.025,
+   "e": 201.637
   },
   {
    "w": "every",
-   "s": 204.237,
-   "e": 204.6
+   "s": 201.637,
+   "e": 202.0
   },
   {
    "w": "single",
-   "s": 204.6,
-   "e": 205.025
+   "s": 202.0,
+   "e": 202.425
   },
   {
    "w": "day,",
-   "s": 205.025,
-   "e": 205.4
+   "s": 202.425,
+   "e": 202.8
   },
   {
    "w": "made",
-   "s": 205.475,
-   "e": 205.725
+   "s": 202.875,
+   "e": 203.125
   },
   {
    "w": "by",
-   "s": 205.725,
-   "e": 205.9
+   "s": 203.125,
+   "e": 203.3
   },
   {
    "w": "a",
-   "s": 205.9,
-   "e": 206.0
+   "s": 203.3,
+   "e": 203.4
   },
   {
    "w": "network",
-   "s": 206.0,
-   "e": 206.412
+   "s": 203.4,
+   "e": 203.812
   },
   {
    "w": "of",
-   "s": 206.412,
-   "e": 206.525
+   "s": 203.812,
+   "e": 203.925
   },
   {
    "w": "more",
-   "s": 206.525,
-   "e": 206.75
+   "s": 203.925,
+   "e": 204.15
   },
   {
    "w": "than",
-   "s": 206.75,
-   "e": 206.95
+   "s": 204.15,
+   "e": 204.35
   },
   {
    "w": "seven",
-   "s": 206.95,
-   "e": 207.337
+   "s": 204.35,
+   "e": 204.737
   },
   {
    "w": "thousand",
-   "s": 207.337,
-   "e": 207.762
+   "s": 204.737,
+   "e": 205.162
   },
   {
    "w": "five",
-   "s": 207.762,
-   "e": 208.062
+   "s": 205.162,
+   "e": 205.462
   },
   {
    "w": "hundred",
-   "s": 208.062,
-   "e": 208.4
+   "s": 205.462,
+   "e": 205.8
   },
   {
    "w": "manufacturers,",
-   "s": 208.4,
-   "e": 209.35
+   "s": 205.8,
+   "e": 206.75
   },
   {
    "w": "mostly",
-   "s": 209.437,
-   "e": 209.875
+   "s": 206.837,
+   "e": 207.275
   },
   {
    "w": "in",
-   "s": 209.875,
-   "e": 210.037
+   "s": 207.275,
+   "e": 207.437
   },
   {
    "w": "China.",
-   "s": 210.037,
-   "e": 210.875
+   "s": 207.437,
+   "e": 208.275
   },
   {
    "w": "Four",
-   "s": 211.85,
-   "e": 212.1
+   "s": 209.25,
+   "e": 209.5
   },
   {
    "w": "thousand",
-   "s": 212.1,
-   "e": 212.5
+   "s": 209.5,
+   "e": 209.9
   },
   {
    "w": "seven",
-   "s": 212.5,
-   "e": 212.825
+   "s": 209.9,
+   "e": 210.225
   },
   {
    "w": "hundred.",
-   "s": 212.825,
-   "e": 213.325
+   "s": 210.225,
+   "e": 210.725
   },
   {
    "w": "Every",
-   "s": 213.425,
-   "e": 213.75
+   "s": 210.825,
+   "e": 211.15
   },
   {
    "w": "day.",
-   "s": 213.75,
-   "e": 214.275
+   "s": 211.15,
+   "e": 211.675
   },
   {
    "w": "Zara,",
-   "s": 214.425,
-   "e": 214.925
+   "s": 211.825,
+   "e": 212.325
   },
   {
    "w": "the",
-   "s": 215.0,
-   "e": 215.15
+   "s": 212.4,
+   "e": 212.55
   },
   {
    "w": "original",
-   "s": 215.15,
-   "e": 215.637
+   "s": 212.55,
+   "e": 213.037
   },
   {
    "w": "king",
-   "s": 215.637,
-   "e": 215.925
+   "s": 213.037,
+   "e": 213.325
   },
   {
    "w": "of",
-   "s": 215.925,
-   "e": 216.062
+   "s": 213.325,
+   "e": 213.462
   },
   {
    "w": "fast",
-   "s": 216.062,
-   "e": 216.487
+   "s": 213.462,
+   "e": 213.887
   },
   {
    "w": "fashion,",
-   "s": 216.487,
-   "e": 216.95
+   "s": 213.887,
+   "e": 214.35
   },
   {
    "w": "is",
-   "s": 217.0,
-   "e": 217.15
+   "s": 214.4,
+   "e": 214.55
   },
   {
    "w": "reported",
-   "s": 217.15,
-   "e": 217.65
+   "s": 214.55,
+   "e": 215.05
   },
   {
    "w": "to",
-   "s": 217.65,
-   "e": 217.775
+   "s": 215.05,
+   "e": 215.175
   },
   {
    "w": "release",
-   "s": 217.775,
-   "e": 218.175
+   "s": 215.175,
+   "e": 215.575
   },
   {
    "w": "around",
-   "s": 218.175,
-   "e": 218.562
+   "s": 215.575,
+   "e": 215.962
   },
   {
    "w": "twenty",
-   "s": 218.562,
-   "e": 218.937
+   "s": 215.962,
+   "e": 216.337
   },
   {
    "w": "thousand",
-   "s": 218.937,
-   "e": 219.4
+   "s": 216.337,
+   "e": 216.8
   },
   {
    "w": "new",
-   "s": 219.4,
-   "e": 219.575
+   "s": 216.8,
+   "e": 216.975
   },
   {
    "w": "designs",
-   "s": 219.575,
-   "e": 220.175
+   "s": 216.975,
+   "e": 217.575
   },
   {
    "w": "in",
-   "s": 220.175,
-   "e": 220.275
+   "s": 217.575,
+   "e": 217.675
   },
   {
    "w": "a",
-   "s": 220.275,
-   "e": 220.375
+   "s": 217.675,
+   "e": 217.775
   },
   {
    "w": "whole",
-   "s": 220.375,
-   "e": 220.662
+   "s": 217.775,
+   "e": 218.062
   },
   {
    "w": "year.",
-   "s": 220.662,
-   "e": 221.225
+   "s": 218.062,
+   "e": 218.625
   },
   {
    "w": "Shein",
-   "s": 221.35,
-   "e": 221.775
+   "s": 218.75,
+   "e": 219.175
   },
   {
    "w": "can",
-   "s": 221.775,
-   "e": 221.975
+   "s": 219.175,
+   "e": 219.375
   },
   {
    "w": "do",
-   "s": 221.975,
-   "e": 222.15
+   "s": 219.375,
+   "e": 219.55
   },
   {
    "w": "that",
-   "s": 222.15,
-   "e": 222.4
+   "s": 219.55,
+   "e": 219.8
   },
   {
    "w": "in",
-   "s": 222.4,
-   "e": 222.55
+   "s": 219.8,
+   "e": 219.95
   },
   {
    "w": "less",
-   "s": 222.55,
-   "e": 222.85
+   "s": 219.95,
+   "e": 220.25
   },
   {
    "w": "than",
-   "s": 222.85,
-   "e": 222.975
+   "s": 220.25,
+   "e": 220.375
   },
   {
    "w": "a",
-   "s": 222.975,
-   "e": 223.075
+   "s": 220.375,
+   "e": 220.475
   },
   {
    "w": "week.",
-   "s": 223.075,
-   "e": 223.775
+   "s": 220.475,
+   "e": 221.175
   },
   {
    "w": "This",
-   "s": 224.65,
-   "e": 224.825
+   "s": 222.05,
+   "e": 222.225
   },
   {
    "w": "only",
-   "s": 224.825,
-   "e": 225.125
+   "s": 222.225,
+   "e": 222.525
   },
   {
    "w": "works",
-   "s": 225.125,
-   "e": 225.425
+   "s": 222.525,
+   "e": 222.825
   },
   {
    "w": "because",
-   "s": 225.425,
-   "e": 225.712
+   "s": 222.825,
+   "e": 223.112
   },
   {
    "w": "of",
-   "s": 225.712,
-   "e": 225.8
+   "s": 223.112,
+   "e": 223.2
   },
   {
    "w": "where",
-   "s": 225.8,
-   "e": 226.05
+   "s": 223.2,
+   "e": 223.45
   },
   {
    "w": "Shein",
-   "s": 226.05,
-   "e": 226.4
+   "s": 223.45,
+   "e": 223.8
   },
   {
    "w": "is",
-   "s": 226.4,
-   "e": 226.55
+   "s": 223.8,
+   "e": 223.95
   },
   {
    "w": "based.",
-   "s": 226.55,
-   "e": 227.15
+   "s": 223.95,
+   "e": 224.55
   },
   {
    "w": "Around",
-   "s": 227.262,
-   "e": 227.625
+   "s": 224.662,
+   "e": 225.025
   },
   {
    "w": "Guangzhou,",
-   "s": 227.625,
-   "e": 228.25
+   "s": 225.025,
+   "e": 225.65
   },
   {
    "w": "fabric",
-   "s": 228.337,
-   "e": 228.775
+   "s": 225.737,
+   "e": 226.175
   },
   {
    "w": "mills,",
-   "s": 228.775,
-   "e": 229.1
+   "s": 226.175,
+   "e": 226.5
   },
   {
    "w": "dye",
-   "s": 229.15,
-   "e": 229.4
+   "s": 226.55,
+   "e": 226.8
   },
   {
    "w": "houses,",
-   "s": 229.4,
-   "e": 229.875
+   "s": 226.8,
+   "e": 227.275
   },
   {
    "w": "pattern",
-   "s": 229.925,
-   "e": 230.3
+   "s": 227.325,
+   "e": 227.7
   },
   {
    "w": "makers",
-   "s": 230.3,
-   "e": 230.725
+   "s": 227.7,
+   "e": 228.125
   },
   {
    "w": "and",
-   "s": 230.725,
-   "e": 230.862
+   "s": 228.125,
+   "e": 228.262
   },
   {
    "w": "sewing",
-   "s": 230.862,
-   "e": 231.2
+   "s": 228.262,
+   "e": 228.6
   },
   {
    "w": "workshops",
-   "s": 231.2,
-   "e": 231.687
+   "s": 228.6,
+   "e": 229.087
   },
   {
    "w": "are",
-   "s": 231.687,
-   "e": 231.787
+   "s": 229.087,
+   "e": 229.187
   },
   {
    "w": "packed",
-   "s": 231.787,
-   "e": 232.137
+   "s": 229.187,
+   "e": 229.537
   },
   {
    "w": "so",
-   "s": 232.137,
-   "e": 232.362
+   "s": 229.537,
+   "e": 229.762
   },
   {
    "w": "close",
-   "s": 232.362,
-   "e": 232.65
+   "s": 229.762,
+   "e": 230.05
   },
   {
    "w": "together",
-   "s": 232.65,
-   "e": 233.075
+   "s": 230.05,
+   "e": 230.475
   },
   {
    "w": "that",
-   "s": 233.075,
-   "e": 233.212
+   "s": 230.475,
+   "e": 230.612
   },
   {
    "w": "a",
-   "s": 233.212,
-   "e": 233.312
+   "s": 230.612,
+   "e": 230.712
   },
   {
    "w": "new",
-   "s": 233.312,
-   "e": 233.537
+   "s": 230.712,
+   "e": 230.937
   },
   {
    "w": "item",
-   "s": 233.537,
-   "e": 233.875
+   "s": 230.937,
+   "e": 231.275
   },
   {
    "w": "can",
-   "s": 233.875,
-   "e": 234.025
+   "s": 231.275,
+   "e": 231.425
   },
   {
    "w": "go",
-   "s": 234.025,
-   "e": 234.2
+   "s": 231.425,
+   "e": 231.6
   },
   {
    "w": "from",
-   "s": 234.2,
-   "e": 234.412
+   "s": 231.6,
+   "e": 231.812
   },
   {
    "w": "idea",
-   "s": 234.412,
-   "e": 234.825
+   "s": 231.812,
+   "e": 232.225
   },
   {
    "w": "to",
-   "s": 234.825,
-   "e": 234.962
+   "s": 232.225,
+   "e": 232.362
   },
   {
    "w": "finished",
-   "s": 234.962,
-   "e": 235.3
+   "s": 232.362,
+   "e": 232.7
   },
   {
    "w": "product",
-   "s": 235.3,
-   "e": 235.775
+   "s": 232.7,
+   "e": 233.175
   },
   {
    "w": "in",
-   "s": 235.775,
-   "e": 235.862
+   "s": 233.175,
+   "e": 233.262
   },
   {
    "w": "a",
-   "s": 235.862,
-   "e": 235.925
+   "s": 233.262,
+   "e": 233.325
   },
   {
    "w": "matter",
-   "s": 235.925,
-   "e": 236.237
+   "s": 233.325,
+   "e": 233.637
   },
   {
    "w": "of",
-   "s": 236.237,
-   "e": 236.325
+   "s": 233.637,
+   "e": 233.725
   },
   {
    "w": "days.",
-   "s": 236.325,
-   "e": 237.075
+   "s": 233.725,
+   "e": 234.475
   },
   {
    "w": "Thousands",
-   "s": 237.212,
-   "e": 237.662
+   "s": 234.612,
+   "e": 235.062
   },
   {
    "w": "of",
-   "s": 237.662,
-   "e": 237.762
+   "s": 235.062,
+   "e": 235.162
   },
   {
    "w": "small",
-   "s": 237.762,
-   "e": 238.162
+   "s": 235.162,
+   "e": 235.562
   },
   {
    "w": "factories",
-   "s": 238.162,
-   "e": 238.75
+   "s": 235.562,
+   "e": 236.15
   },
   {
    "w": "work",
-   "s": 238.75,
-   "e": 239.0
+   "s": 236.15,
+   "e": 236.4
   },
   {
    "w": "for",
-   "s": 239.0,
-   "e": 239.175
+   "s": 236.4,
+   "e": 236.575
   },
   {
    "w": "Shein",
-   "s": 239.175,
-   "e": 239.512
+   "s": 236.575,
+   "e": 236.912
   },
   {
    "w": "in",
-   "s": 239.512,
-   "e": 239.587
+   "s": 236.912,
+   "e": 236.987
   },
   {
    "w": "the",
-   "s": 239.587,
-   "e": 239.7
+   "s": 236.987,
+   "e": 237.1
   },
   {
    "w": "area.",
-   "s": 239.7,
-   "e": 240.2
+   "s": 237.1,
+   "e": 237.6
   },
   {
    "w": "Some",
-   "s": 240.312,
-   "e": 240.55
+   "s": 237.712,
+   "e": 237.95
   },
   {
    "w": "locals",
-   "s": 240.55,
-   "e": 240.95
+   "s": 237.95,
+   "e": 238.35
   },
   {
    "w": "even",
-   "s": 240.95,
-   "e": 241.25
+   "s": 238.35,
+   "e": 238.65
   },
   {
    "w": "call",
-   "s": 241.25,
-   "e": 241.537
+   "s": 238.65,
+   "e": 238.937
   },
   {
    "w": "one",
-   "s": 241.537,
-   "e": 241.8
+   "s": 238.937,
+   "e": 239.2
   },
   {
    "w": "neighborhood",
-   "s": 241.8,
-   "e": 242.312
+   "s": 239.2,
+   "e": 239.712
   },
   {
    "w": "Shein",
-   "s": 242.312,
-   "e": 242.65
+   "s": 239.712,
+   "e": 240.05
   },
   {
    "w": "Village.",
-   "s": 242.65,
-   "e": 243.425
+   "s": 240.05,
+   "e": 240.825
   },
   {
    "w": "So",
-   "s": 244.3,
-   "e": 244.487
+   "s": 241.7,
+   "e": 241.887
   },
   {
    "w": "Shein",
-   "s": 244.487,
-   "e": 244.825
+   "s": 241.887,
+   "e": 242.225
   },
   {
    "w": "had",
-   "s": 244.825,
-   "e": 244.987
+   "s": 242.225,
+   "e": 242.387
   },
   {
    "w": "the",
-   "s": 244.987,
-   "e": 245.075
+   "s": 242.387,
+   "e": 242.475
   },
   {
    "w": "speed.",
-   "s": 245.075,
-   "e": 245.625
+   "s": 242.475,
+   "e": 243.025
   },
   {
    "w": "Now",
-   "s": 245.737,
-   "e": 245.962
+   "s": 243.137,
+   "e": 243.362
   },
   {
    "w": "it",
-   "s": 245.962,
-   "e": 246.05
+   "s": 243.362,
+   "e": 243.45
   },
   {
    "w": "needed",
-   "s": 246.05,
-   "e": 246.312
+   "s": 243.45,
+   "e": 243.712
   },
   {
    "w": "the",
-   "s": 246.312,
-   "e": 246.4
+   "s": 243.712,
+   "e": 243.8
   },
   {
    "w": "customers.",
-   "s": 246.4,
-   "e": 247.275
+   "s": 243.8,
+   "e": 244.675
   },
   {
    "w": "And",
-   "s": 248.15,
-   "e": 248.287
+   "s": 245.55,
+   "e": 245.687
   },
   {
    "w": "this",
-   "s": 248.287,
-   "e": 248.5
+   "s": 245.687,
+   "e": 245.9
   },
   {
    "w": "is",
-   "s": 248.5,
-   "e": 248.65
+   "s": 245.9,
+   "e": 246.05
   },
   {
    "w": "where",
-   "s": 248.65,
-   "e": 248.875
+   "s": 246.05,
+   "e": 246.275
   },
   {
    "w": "Xu",
-   "s": 248.875,
-   "e": 249.125
+   "s": 246.275,
+   "e": 246.525
   },
   {
    "w": "'s",
-   "s": 249.125,
-   "e": 249.237
+   "s": 246.525,
+   "e": 246.637
   },
   {
    "w": "background",
-   "s": 249.237,
-   "e": 249.887
+   "s": 246.637,
+   "e": 247.287
   },
   {
    "w": "as",
-   "s": 249.887,
-   "e": 250.012
+   "s": 247.287,
+   "e": 247.412
   },
   {
    "w": "an",
-   "s": 250.012,
-   "e": 250.137
+   "s": 247.412,
+   "e": 247.537
   },
   {
    "w": "online",
-   "s": 250.137,
-   "e": 250.7
+   "s": 247.537,
+   "e": 248.1
   },
   {
    "w": "marketing",
-   "s": 250.7,
-   "e": 251.175
+   "s": 248.1,
+   "e": 248.575
   },
   {
    "w": "expert",
-   "s": 251.175,
-   "e": 251.675
+   "s": 248.575,
+   "e": 249.075
   },
   {
    "w": "paid",
-   "s": 251.675,
-   "e": 251.925
+   "s": 249.075,
+   "e": 249.325
   },
   {
    "w": "off.",
-   "s": 251.925,
-   "e": 252.5
+   "s": 249.325,
+   "e": 249.9
   },
   {
    "w": "Shein",
-   "s": 253.5,
-   "e": 253.85
+   "s": 250.9,
+   "e": 251.25
   },
   {
    "w": "didn't",
-   "s": 253.85,
-   "e": 254.075
+   "s": 251.25,
+   "e": 251.475
   },
   {
    "w": "spend",
-   "s": 254.075,
-   "e": 254.362
+   "s": 251.475,
+   "e": 251.762
   },
   {
    "w": "its",
-   "s": 254.362,
-   "e": 254.525
+   "s": 251.762,
+   "e": 251.925
   },
   {
    "w": "money",
-   "s": 254.525,
-   "e": 254.85
+   "s": 251.925,
+   "e": 252.25
   },
   {
    "w": "on",
-   "s": 254.85,
-   "e": 255.075
+   "s": 252.25,
+   "e": 252.475
   },
   {
    "w": "shop",
-   "s": 255.075,
-   "e": 255.412
+   "s": 252.475,
+   "e": 252.812
   },
   {
    "w": "windows",
-   "s": 255.412,
-   "e": 255.975
+   "s": 252.812,
+   "e": 253.375
   },
   {
    "w": "or",
-   "s": 255.975,
-   "e": 256.137
+   "s": 253.375,
+   "e": 253.537
   },
   {
    "w": "billboards.",
-   "s": 256.137,
-   "e": 256.975
+   "s": 253.537,
+   "e": 254.375
   },
   {
    "w": "It",
-   "s": 257.05,
-   "e": 257.187
+   "s": 254.45,
+   "e": 254.587
   },
   {
    "w": "went",
-   "s": 257.187,
-   "e": 257.362
+   "s": 254.587,
+   "e": 254.762
   },
   {
    "w": "straight",
-   "s": 257.362,
-   "e": 257.675
+   "s": 254.762,
+   "e": 255.075
   },
   {
    "w": "to",
-   "s": 257.675,
-   "e": 257.762
+   "s": 255.075,
+   "e": 255.162
   },
   {
    "w": "the",
-   "s": 257.762,
-   "e": 257.887
+   "s": 255.162,
+   "e": 255.287
   },
   {
    "w": "phones",
-   "s": 257.887,
-   "e": 258.312
+   "s": 255.287,
+   "e": 255.712
   },
   {
    "w": "of",
-   "s": 258.312,
-   "e": 258.437
+   "s": 255.712,
+   "e": 255.837
   },
   {
    "w": "teenagers",
-   "s": 258.437,
-   "e": 259.075
+   "s": 255.837,
+   "e": 256.475
   },
   {
    "w": "and",
-   "s": 259.075,
-   "e": 259.2
+   "s": 256.475,
+   "e": 256.6
   },
   {
    "w": "young",
-   "s": 259.2,
-   "e": 259.425
+   "s": 256.6,
+   "e": 256.825
   },
   {
    "w": "women.",
-   "s": 259.425,
-   "e": 260.0
+   "s": 256.825,
+   "e": 257.4
   },
   {
    "w": "It",
-   "s": 260.1,
-   "e": 260.275
+   "s": 257.5,
+   "e": 257.675
   },
   {
    "w": "sent",
-   "s": 260.275,
-   "e": 260.537
+   "s": 257.675,
+   "e": 257.937
   },
   {
    "w": "free",
-   "s": 260.537,
-   "e": 260.787
+   "s": 257.937,
+   "e": 258.187
   },
   {
    "w": "clothes",
-   "s": 260.787,
-   "e": 261.3
+   "s": 258.187,
+   "e": 258.7
   },
   {
    "w": "to",
-   "s": 261.3,
-   "e": 261.437
+   "s": 258.7,
+   "e": 258.837
   },
   {
    "w": "thousands",
-   "s": 261.437,
-   "e": 261.887
+   "s": 258.837,
+   "e": 259.287
   },
   {
    "w": "of",
-   "s": 261.887,
-   "e": 261.975
+   "s": 259.287,
+   "e": 259.375
   },
   {
    "w": "influencers,",
-   "s": 261.975,
-   "e": 262.75
+   "s": 259.375,
+   "e": 260.15
   },
   {
    "w": "big",
-   "s": 262.812,
-   "e": 263.125
+   "s": 260.212,
+   "e": 260.525
   },
   {
    "w": "and",
-   "s": 263.125,
-   "e": 263.287
+   "s": 260.525,
+   "e": 260.687
   },
   {
    "w": "small.",
-   "s": 263.287,
-   "e": 263.975
+   "s": 260.687,
+   "e": 261.375
   },
   {
    "w": "It",
-   "s": 264.075,
-   "e": 264.212
+   "s": 261.475,
+   "e": 261.612
   },
   {
    "w": "made",
-   "s": 264.212,
-   "e": 264.437
+   "s": 261.612,
+   "e": 261.837
   },
   {
    "w": "shopping",
-   "s": 264.437,
-   "e": 264.887
+   "s": 261.837,
+   "e": 262.287
   },
   {
    "w": "feel",
-   "s": 264.887,
-   "e": 265.15
+   "s": 262.287,
+   "e": 262.55
   },
   {
    "w": "like",
-   "s": 265.15,
-   "e": 265.337
+   "s": 262.55,
+   "e": 262.737
   },
   {
    "w": "a",
-   "s": 265.337,
-   "e": 265.437
+   "s": 262.737,
+   "e": 262.837
   },
   {
    "w": "game,",
-   "s": 265.437,
-   "e": 265.825
+   "s": 262.837,
+   "e": 263.225
   },
   {
    "w": "with",
-   "s": 265.875,
-   "e": 266.062
+   "s": 263.275,
+   "e": 263.462
   },
   {
    "w": "points,",
-   "s": 266.062,
-   "e": 266.5
+   "s": 263.462,
+   "e": 263.9
   },
   {
    "w": "flash",
-   "s": 266.587,
-   "e": 266.987
+   "s": 263.987,
+   "e": 264.387
   },
   {
    "w": "sales",
-   "s": 266.987,
-   "e": 267.45
+   "s": 264.387,
+   "e": 264.85
   },
   {
    "w": "and",
-   "s": 267.45,
-   "e": 267.575
+   "s": 264.85,
+   "e": 264.975
   },
   {
    "w": "daily",
-   "s": 267.575,
-   "e": 267.95
+   "s": 264.975,
+   "e": 265.35
   },
   {
    "w": "deals.",
-   "s": 267.95,
-   "e": 268.825
+   "s": 265.35,
+   "e": 266.225
   },
   {
    "w": "Then",
-   "s": 269.75,
-   "e": 269.962
+   "s": 267.15,
+   "e": 267.362
   },
   {
    "w": "TikTok",
-   "s": 269.962,
-   "e": 270.55
+   "s": 267.362,
+   "e": 267.95
   },
   {
    "w": "exploded.",
-   "s": 270.55,
-   "e": 271.325
+   "s": 267.95,
+   "e": 268.725
   },
   {
    "w": "And",
-   "s": 271.4,
-   "e": 271.537
+   "s": 268.8,
+   "e": 268.937
   },
   {
    "w": "a",
-   "s": 271.537,
-   "e": 271.6
+   "s": 268.937,
+   "e": 269.0
   },
   {
    "w": "new",
-   "s": 271.6,
-   "e": 271.775
+   "s": 269.0,
+   "e": 269.175
   },
   {
    "w": "kind",
-   "s": 271.775,
-   "e": 271.987
+   "s": 269.175,
+   "e": 269.387
   },
   {
    "w": "of",
-   "s": 271.987,
-   "e": 272.075
+   "s": 269.387,
+   "e": 269.475
   },
   {
    "w": "video",
-   "s": 272.075,
-   "e": 272.475
+   "s": 269.475,
+   "e": 269.875
   },
   {
    "w": "went",
-   "s": 272.475,
-   "e": 272.687
+   "s": 269.875,
+   "e": 270.087
   },
   {
    "w": "viral:",
-   "s": 272.687,
-   "e": 273.2
+   "s": 270.087,
+   "e": 270.6
   },
   {
    "w": "the",
-   "s": 273.275,
-   "e": 273.412
+   "s": 270.675,
+   "e": 270.812
   },
   {
    "w": "Shein",
-   "s": 273.412,
-   "e": 273.775
+   "s": 270.812,
+   "e": 271.175
   },
   {
    "w": "haul.",
-   "s": 273.775,
-   "e": 274.325
+   "s": 271.175,
+   "e": 271.725
   },
   {
    "w": "Someone",
-   "s": 274.437,
-   "e": 274.8
+   "s": 271.837,
+   "e": 272.2
   },
   {
    "w": "opens",
-   "s": 274.8,
-   "e": 275.2
+   "s": 272.2,
+   "e": 272.6
   },
   {
    "w": "a",
-   "s": 275.2,
-   "e": 275.325
+   "s": 272.6,
+   "e": 272.725
   },
   {
    "w": "huge",
-   "s": 275.325,
-   "e": 275.787
+   "s": 272.725,
+   "e": 273.187
   },
   {
    "w": "bag",
-   "s": 275.787,
-   "e": 276.162
+   "s": 273.187,
+   "e": 273.562
   },
   {
    "w": "full",
-   "s": 276.162,
-   "e": 276.337
+   "s": 273.562,
+   "e": 273.737
   },
   {
    "w": "of",
-   "s": 276.337,
-   "e": 276.462
+   "s": 273.737,
+   "e": 273.862
   },
   {
    "w": "clothes",
-   "s": 276.462,
-   "e": 277.0
+   "s": 273.862,
+   "e": 274.4
   },
   {
    "w": "that",
-   "s": 277.0,
-   "e": 277.15
+   "s": 274.4,
+   "e": 274.55
   },
   {
    "w": "cost",
-   "s": 277.15,
-   "e": 277.525
+   "s": 274.55,
+   "e": 274.925
   },
   {
    "w": "almost",
-   "s": 277.525,
-   "e": 278.0
+   "s": 274.925,
+   "e": 275.4
   },
   {
    "w": "nothing,",
-   "s": 278.0,
-   "e": 278.375
+   "s": 275.4,
+   "e": 275.775
   },
   {
    "w": "and",
-   "s": 278.412,
-   "e": 278.537
+   "s": 275.812,
+   "e": 275.937
   },
   {
    "w": "tries",
-   "s": 278.537,
-   "e": 278.925
+   "s": 275.937,
+   "e": 276.325
   },
   {
    "w": "them",
-   "s": 278.925,
-   "e": 279.125
+   "s": 276.325,
+   "e": 276.525
   },
   {
    "w": "on",
-   "s": 279.125,
-   "e": 279.325
+   "s": 276.525,
+   "e": 276.725
   },
   {
    "w": "one",
-   "s": 279.325,
-   "e": 279.55
+   "s": 276.725,
+   "e": 276.95
   },
   {
    "w": "by",
-   "s": 279.55,
-   "e": 279.762
+   "s": 276.95,
+   "e": 277.162
   },
   {
    "w": "one.",
-   "s": 279.762,
-   "e": 280.3
+   "s": 277.162,
+   "e": 277.7
   },
   {
    "w": "Millions",
-   "s": 280.45,
-   "e": 280.937
+   "s": 277.85,
+   "e": 278.337
   },
   {
    "w": "of",
-   "s": 280.937,
-   "e": 281.025
+   "s": 278.337,
+   "e": 278.425
   },
   {
    "w": "people",
-   "s": 281.025,
-   "e": 281.412
+   "s": 278.425,
+   "e": 278.812
   },
   {
    "w": "watched",
-   "s": 281.412,
-   "e": 281.8
+   "s": 278.812,
+   "e": 279.2
   },
   {
    "w": "these",
-   "s": 281.8,
-   "e": 282.025
+   "s": 279.2,
+   "e": 279.425
   },
   {
    "w": "videos,",
-   "s": 282.025,
-   "e": 282.5
+   "s": 279.425,
+   "e": 279.9
   },
   {
    "w": "and",
-   "s": 282.55,
-   "e": 282.687
+   "s": 279.95,
+   "e": 280.087
   },
   {
    "w": "every",
-   "s": 282.687,
-   "e": 283.025
+   "s": 280.087,
+   "e": 280.425
   },
   {
    "w": "single",
-   "s": 283.025,
-   "e": 283.45
+   "s": 280.425,
+   "e": 280.85
   },
   {
    "w": "one",
-   "s": 283.45,
-   "e": 283.675
+   "s": 280.85,
+   "e": 281.075
   },
   {
    "w": "was",
-   "s": 283.675,
-   "e": 283.862
+   "s": 281.075,
+   "e": 281.262
   },
   {
    "w": "free",
-   "s": 283.862,
-   "e": 284.162
+   "s": 281.262,
+   "e": 281.562
   },
   {
    "w": "advertising.",
-   "s": 284.162,
-   "e": 285.325
+   "s": 281.562,
+   "e": 282.725
   },
   {
    "w": "Then,",
-   "s": 286.3,
-   "e": 286.575
+   "s": 283.7,
+   "e": 283.975
   },
   {
    "w": "in",
-   "s": 286.612,
-   "e": 286.725
+   "s": 284.012,
+   "e": 284.125
   },
   {
    "w": "2020,",
-   "s": 286.725,
-   "e": 287.425
+   "s": 284.125,
+   "e": 284.825
   },
   {
    "w": "the",
-   "s": 287.475,
-   "e": 287.612
+   "s": 284.875,
+   "e": 285.012
   },
   {
    "w": "world",
-   "s": 287.612,
-   "e": 287.987
+   "s": 285.012,
+   "e": 285.387
   },
   {
    "w": "shut",
-   "s": 287.987,
-   "e": 288.25
+   "s": 285.387,
+   "e": 285.65
   },
   {
    "w": "down.",
-   "s": 288.25,
-   "e": 288.825
+   "s": 285.65,
+   "e": 286.225
   },
   {
    "w": "Stores",
-   "s": 288.937,
-   "e": 289.412
+   "s": 286.337,
+   "e": 286.812
   },
   {
    "w": "closed.",
-   "s": 289.412,
-   "e": 290.1
+   "s": 286.812,
+   "e": 287.5
   },
   {
    "w": "Everyone",
-   "s": 290.212,
-   "e": 290.725
+   "s": 287.612,
+   "e": 288.125
   },
   {
    "w": "was",
-   "s": 290.725,
-   "e": 290.925
+   "s": 288.125,
+   "e": 288.325
   },
   {
    "w": "at",
-   "s": 290.925,
-   "e": 291.062
+   "s": 288.325,
+   "e": 288.462
   },
   {
    "w": "home,",
-   "s": 291.062,
-   "e": 291.45
+   "s": 288.462,
+   "e": 288.85
   },
   {
    "w": "on",
-   "s": 291.487,
-   "e": 291.65
+   "s": 288.887,
+   "e": 289.05
   },
   {
    "w": "their",
-   "s": 291.65,
-   "e": 291.862
+   "s": 289.05,
+   "e": 289.262
   },
   {
    "w": "phones,",
-   "s": 291.862,
-   "e": 292.375
+   "s": 289.262,
+   "e": 289.775
   },
   {
    "w": "shopping",
-   "s": 292.462,
-   "e": 292.9
+   "s": 289.862,
+   "e": 290.3
   },
   {
    "w": "online.",
-   "s": 292.9,
-   "e": 293.675
+   "s": 290.3,
+   "e": 291.075
   },
   {
    "w": "It",
-   "s": 293.775,
-   "e": 293.912
+   "s": 291.175,
+   "e": 291.312
   },
   {
    "w": "was",
-   "s": 293.912,
-   "e": 294.075
+   "s": 291.312,
+   "e": 291.475
   },
   {
    "w": "the",
-   "s": 294.075,
-   "e": 294.212
+   "s": 291.475,
+   "e": 291.612
   },
   {
    "w": "perfect",
-   "s": 294.212,
-   "e": 294.7
+   "s": 291.612,
+   "e": 292.1
   },
   {
    "w": "moment",
-   "s": 294.7,
-   "e": 295.025
+   "s": 292.1,
+   "e": 292.425
   },
   {
    "w": "for",
-   "s": 295.025,
-   "e": 295.175
+   "s": 292.425,
+   "e": 292.575
   },
   {
    "w": "a",
-   "s": 295.175,
-   "e": 295.275
+   "s": 292.575,
+   "e": 292.675
   },
   {
    "w": "company",
-   "s": 295.275,
-   "e": 295.75
+   "s": 292.675,
+   "e": 293.15
   },
   {
    "w": "that",
-   "s": 295.75,
-   "e": 295.937
+   "s": 293.15,
+   "e": 293.337
   },
   {
    "w": "only",
-   "s": 295.937,
-   "e": 296.325
+   "s": 293.337,
+   "e": 293.725
   },
   {
    "w": "existed",
-   "s": 296.325,
-   "e": 296.875
+   "s": 293.725,
+   "e": 294.275
   },
   {
    "w": "online.",
-   "s": 296.875,
-   "e": 297.875
+   "s": 294.275,
+   "e": 295.275
   },
   {
    "w": "Shein's",
-   "s": 298.825,
-   "e": 299.187
+   "s": 296.225,
+   "e": 296.587
   },
   {
    "w": "sales",
-   "s": 299.187,
-   "e": 299.6
+   "s": 296.587,
+   "e": 297.0
   },
   {
    "w": "more",
-   "s": 299.6,
-   "e": 299.812
+   "s": 297.0,
+   "e": 297.212
   },
   {
    "w": "than",
-   "s": 299.812,
-   "e": 299.975
+   "s": 297.212,
+   "e": 297.375
   },
   {
    "w": "tripled",
-   "s": 299.975,
-   "e": 300.337
+   "s": 297.375,
+   "e": 297.737
   },
   {
    "w": "in",
-   "s": 300.337,
-   "e": 300.425
+   "s": 297.737,
+   "e": 297.825
   },
   {
    "w": "2020,",
-   "s": 300.425,
-   "e": 301.075
+   "s": 297.825,
+   "e": 298.475
   },
   {
    "w": "to",
-   "s": 301.125,
-   "e": 301.262
+   "s": 298.525,
+   "e": 298.662
   },
   {
    "w": "about",
-   "s": 301.262,
-   "e": 301.587
+   "s": 298.662,
+   "e": 298.987
   },
   {
    "w": "ten",
-   "s": 301.587,
-   "e": 301.862
+   "s": 298.987,
+   "e": 299.262
   },
   {
    "w": "billion",
-   "s": 301.862,
-   "e": 302.25
+   "s": 299.262,
+   "e": 299.65
   },
   {
    "w": "dollars.",
-   "s": 302.25,
-   "e": 302.975
+   "s": 299.65,
+   "e": 300.375
   },
   {
    "w": "In",
-   "s": 303.075,
-   "e": 303.237
+   "s": 300.475,
+   "e": 300.637
   },
   {
    "w": "some",
-   "s": 303.237,
-   "e": 303.45
+   "s": 300.637,
+   "e": 300.85
   },
   {
    "w": "months,",
-   "s": 303.45,
-   "e": 303.75
+   "s": 300.85,
+   "e": 301.15
   },
   {
    "w": "its",
-   "s": 303.8,
-   "e": 303.975
+   "s": 301.2,
+   "e": 301.375
   },
   {
    "w": "app",
-   "s": 303.975,
-   "e": 304.187
+   "s": 301.375,
+   "e": 301.587
   },
   {
    "w": "was",
-   "s": 304.187,
-   "e": 304.362
+   "s": 301.587,
+   "e": 301.762
   },
   {
    "w": "downloaded",
-   "s": 304.362,
-   "e": 304.95
+   "s": 301.762,
+   "e": 302.35
   },
   {
    "w": "more",
-   "s": 304.95,
-   "e": 305.162
+   "s": 302.35,
+   "e": 302.562
   },
   {
    "w": "than",
-   "s": 305.162,
-   "e": 305.312
+   "s": 302.562,
+   "e": 302.712
   },
   {
    "w": "Amazon's",
-   "s": 305.312,
-   "e": 305.937
+   "s": 302.712,
+   "e": 303.337
   },
   {
    "w": "in",
-   "s": 305.937,
-   "e": 306.012
+   "s": 303.337,
+   "e": 303.412
   },
   {
    "w": "the",
-   "s": 306.012,
-   "e": 306.1
+   "s": 303.412,
+   "e": 303.5
   },
   {
    "w": "United",
-   "s": 306.1,
-   "e": 306.525
+   "s": 303.5,
+   "e": 303.925
   },
   {
    "w": "States.",
-   "s": 306.525,
-   "e": 307.25
+   "s": 303.925,
+   "e": 304.65
   },
   {
    "w": "By",
-   "s": 307.35,
-   "e": 307.475
+   "s": 304.75,
+   "e": 304.875
   },
   {
    "w": "2022,",
-   "s": 307.475,
-   "e": 308.35
+   "s": 304.875,
+   "e": 305.75
   },
   {
    "w": "one",
-   "s": 308.425,
-   "e": 308.65
+   "s": 305.825,
+   "e": 306.05
   },
   {
    "w": "study",
-   "s": 308.65,
-   "e": 308.95
+   "s": 306.05,
+   "e": 306.35
   },
   {
    "w": "found",
-   "s": 308.95,
-   "e": 309.237
+   "s": 306.35,
+   "e": 306.637
   },
   {
    "w": "that",
-   "s": 309.237,
-   "e": 309.4
+   "s": 306.637,
+   "e": 306.8
   },
   {
    "w": "Shein",
-   "s": 309.4,
-   "e": 309.737
+   "s": 306.8,
+   "e": 307.137
   },
   {
    "w": "had",
-   "s": 309.737,
-   "e": 309.837
+   "s": 307.137,
+   "e": 307.237
   },
   {
    "w": "become",
-   "s": 309.837,
-   "e": 310.137
+   "s": 307.237,
+   "e": 307.537
   },
   {
    "w": "the",
-   "s": 310.137,
-   "e": 310.237
+   "s": 307.537,
+   "e": 307.637
   },
   {
    "w": "biggest",
-   "s": 310.237,
-   "e": 310.612
+   "s": 307.637,
+   "e": 308.012
   },
   {
    "w": "fast",
-   "s": 310.612,
-   "e": 310.975
+   "s": 308.012,
+   "e": 308.375
   },
   {
    "w": "fashion",
-   "s": 310.975,
-   "e": 311.4
+   "s": 308.375,
+   "e": 308.8
   },
   {
    "w": "seller",
-   "s": 311.4,
-   "e": 311.712
+   "s": 308.8,
+   "e": 309.112
   },
   {
    "w": "in",
-   "s": 311.712,
-   "e": 311.8
+   "s": 309.112,
+   "e": 309.2
   },
   {
    "w": "America,",
-   "s": 311.8,
-   "e": 312.45
+   "s": 309.2,
+   "e": 309.85
   },
   {
    "w": "with",
-   "s": 312.55,
-   "e": 312.687
+   "s": 309.95,
+   "e": 310.087
   },
   {
    "w": "about",
-   "s": 312.687,
-   "e": 312.962
+   "s": 310.087,
+   "e": 310.362
   },
   {
    "w": "twenty",
-   "s": 312.962,
-   "e": 313.3
+   "s": 310.362,
+   "e": 310.7
   },
   {
    "w": "eight",
-   "s": 313.3,
-   "e": 313.475
+   "s": 310.7,
+   "e": 310.875
   },
   {
    "w": "percent",
-   "s": 313.475,
-   "e": 313.812
+   "s": 310.875,
+   "e": 311.212
   },
   {
    "w": "of",
-   "s": 313.812,
-   "e": 313.887
+   "s": 311.212,
+   "e": 311.287
   },
   {
    "w": "the",
-   "s": 313.887,
-   "e": 313.975
+   "s": 311.287,
+   "e": 311.375
   },
   {
    "w": "market,",
-   "s": 313.975,
-   "e": 314.4
+   "s": 311.375,
+   "e": 311.8
   },
   {
    "w": "ahead",
-   "s": 314.45,
-   "e": 314.687
+   "s": 311.85,
+   "e": 312.087
   },
   {
    "w": "of",
-   "s": 314.687,
-   "e": 314.812
+   "s": 312.087,
+   "e": 312.212
   },
   {
    "w": "H&M,",
-   "s": 314.812,
-   "e": 315.625
+   "s": 312.212,
+   "e": 313.025
   },
   {
    "w": "Zara",
-   "s": 315.712,
-   "e": 316.187
+   "s": 313.112,
+   "e": 313.587
   },
   {
    "w": "and",
-   "s": 316.187,
-   "e": 316.325
+   "s": 313.587,
+   "e": 313.725
   },
   {
    "w": "Forever",
-   "s": 316.325,
-   "e": 316.675
+   "s": 313.725,
+   "e": 314.075
   },
   {
    "w": "21.",
-   "s": 316.675,
-   "e": 317.65
+   "s": 314.075,
+   "e": 315.05
   },
   {
    "w": "And",
-   "s": 318.525,
-   "e": 318.662
+   "s": 315.925,
+   "e": 316.062
   },
   {
    "w": "in",
-   "s": 318.662,
-   "e": 318.775
+   "s": 316.062,
+   "e": 316.175
   },
   {
    "w": "April",
-   "s": 318.775,
-   "e": 319.162
+   "s": 316.175,
+   "e": 316.562
   },
   {
    "w": "2022,",
-   "s": 319.162,
-   "e": 320.2
+   "s": 316.562,
+   "e": 317.6
   },
   {
    "w": "it",
-   "s": 320.312,
-   "e": 320.487
+   "s": 317.712,
+   "e": 317.887
   },
   {
    "w": "raised",
-   "s": 320.487,
-   "e": 320.912
+   "s": 317.887,
+   "e": 318.312
   },
   {
    "w": "money",
-   "s": 320.912,
-   "e": 321.25
+   "s": 318.312,
+   "e": 318.65
   },
   {
    "w": "from",
-   "s": 321.25,
-   "e": 321.425
+   "s": 318.65,
+   "e": 318.825
   },
   {
    "w": "investors",
-   "s": 321.425,
-   "e": 322.137
+   "s": 318.825,
+   "e": 319.537
   },
   {
    "w": "at",
-   "s": 322.137,
-   "e": 322.237
+   "s": 319.537,
+   "e": 319.637
   },
   {
    "w": "a",
-   "s": 322.237,
-   "e": 322.3
+   "s": 319.637,
+   "e": 319.7
   },
   {
    "w": "valuation",
-   "s": 322.3,
-   "e": 323.05
+   "s": 319.7,
+   "e": 320.45
   },
   {
    "w": "of",
-   "s": 323.05,
-   "e": 323.15
+   "s": 320.45,
+   "e": 320.55
   },
   {
    "w": "around",
-   "s": 323.15,
-   "e": 323.562
+   "s": 320.55,
+   "e": 320.962
   },
   {
    "w": "one",
-   "s": 323.562,
-   "e": 323.8
+   "s": 320.962,
+   "e": 321.2
   },
   {
    "w": "hundred",
-   "s": 323.8,
-   "e": 324.237
+   "s": 321.2,
+   "e": 321.637
   },
   {
    "w": "billion",
-   "s": 324.237,
-   "e": 324.65
+   "s": 321.637,
+   "e": 322.05
   },
   {
    "w": "dollars.",
-   "s": 324.65,
-   "e": 325.55
+   "s": 322.05,
+   "e": 322.95
   },
   {
    "w": "At",
-   "s": 326.45,
-   "e": 326.6
+   "s": 323.85,
+   "e": 324.0
   },
   {
    "w": "that",
-   "s": 326.6,
-   "e": 326.825
+   "s": 324.0,
+   "e": 324.225
   },
   {
    "w": "moment,",
-   "s": 326.825,
-   "e": 327.2
+   "s": 324.225,
+   "e": 324.6
   },
   {
    "w": "Shein",
-   "s": 327.3,
-   "e": 327.725
+   "s": 324.7,
+   "e": 325.125
   },
   {
    "w": "was",
-   "s": 327.725,
-   "e": 327.912
+   "s": 325.125,
+   "e": 325.312
   },
   {
    "w": "worth",
-   "s": 327.912,
-   "e": 328.262
+   "s": 325.312,
+   "e": 325.662
   },
   {
    "w": "more",
-   "s": 328.262,
-   "e": 328.55
+   "s": 325.662,
+   "e": 325.95
   },
   {
    "w": "than",
-   "s": 328.55,
-   "e": 328.737
+   "s": 325.95,
+   "e": 326.137
   },
   {
    "w": "Zara's",
-   "s": 328.737,
-   "e": 329.187
+   "s": 326.137,
+   "e": 326.587
   },
   {
    "w": "parent",
-   "s": 329.187,
-   "e": 329.525
+   "s": 326.587,
+   "e": 326.925
   },
   {
    "w": "company",
-   "s": 329.525,
-   "e": 330.0
+   "s": 326.925,
+   "e": 327.4
   },
   {
    "w": "and",
-   "s": 330.0,
-   "e": 330.175
+   "s": 327.4,
+   "e": 327.575
   },
   {
    "w": "H&M",
-   "s": 330.175,
-   "e": 331.025
+   "s": 327.575,
+   "e": 328.425
   },
   {
    "w": "combined.",
-   "s": 331.025,
-   "e": 331.85
+   "s": 328.425,
+   "e": 329.25
   },
   {
    "w": "It",
-   "s": 331.95,
-   "e": 332.087
+   "s": 329.35,
+   "e": 329.487
   },
   {
    "w": "was",
-   "s": 332.087,
-   "e": 332.25
+   "s": 329.487,
+   "e": 329.65
   },
   {
    "w": "one",
-   "s": 332.25,
-   "e": 332.412
+   "s": 329.65,
+   "e": 329.812
   },
   {
    "w": "of",
-   "s": 332.412,
-   "e": 332.487
+   "s": 329.812,
+   "e": 329.887
   },
   {
    "w": "the",
-   "s": 332.487,
-   "e": 332.575
+   "s": 329.887,
+   "e": 329.975
   },
   {
    "w": "most",
-   "s": 332.575,
-   "e": 332.862
+   "s": 329.975,
+   "e": 330.262
   },
   {
    "w": "valuable",
-   "s": 332.862,
-   "e": 333.437
+   "s": 330.262,
+   "e": 330.837
   },
   {
    "w": "private",
-   "s": 333.437,
-   "e": 333.825
+   "s": 330.837,
+   "e": 331.225
   },
   {
    "w": "companies",
-   "s": 333.825,
-   "e": 334.35
+   "s": 331.225,
+   "e": 331.75
   },
   {
    "w": "on",
-   "s": 334.35,
-   "e": 334.562
+   "s": 331.75,
+   "e": 331.962
   },
   {
    "w": "Earth,",
-   "s": 334.562,
-   "e": 334.975
+   "s": 331.962,
+   "e": 332.375
   },
   {
    "w": "behind",
-   "s": 335.05,
-   "e": 335.55
+   "s": 332.45,
+   "e": 332.95
   },
   {
    "w": "only",
-   "s": 335.55,
-   "e": 335.85
+   "s": 332.95,
+   "e": 333.25
   },
   {
    "w": "names",
-   "s": 335.85,
-   "e": 336.25
+   "s": 333.25,
+   "e": 333.65
   },
   {
    "w": "like",
-   "s": 336.25,
-   "e": 336.475
+   "s": 333.65,
+   "e": 333.875
   },
   {
    "w": "ByteDance,",
-   "s": 336.475,
-   "e": 337.15
+   "s": 333.875,
+   "e": 334.55
   },
   {
    "w": "the",
-   "s": 337.2,
-   "e": 337.362
+   "s": 334.6,
+   "e": 334.762
   },
   {
    "w": "owner",
-   "s": 337.362,
-   "e": 337.75
+   "s": 334.762,
+   "e": 335.15
   },
   {
    "w": "of",
-   "s": 337.75,
-   "e": 337.912
+   "s": 335.15,
+   "e": 335.312
   },
   {
    "w": "TikTok,",
-   "s": 337.912,
-   "e": 338.55
+   "s": 335.312,
+   "e": 335.95
   },
   {
    "w": "and",
-   "s": 338.6,
-   "e": 338.737
+   "s": 336.0,
+   "e": 336.137
   },
   {
    "w": "SpaceX.",
-   "s": 338.737,
-   "e": 339.9
+   "s": 336.137,
+   "e": 337.3
   },
   {
    "w": "A",
-   "s": 340.8,
-   "e": 340.925
+   "s": 338.2,
+   "e": 338.325
   },
   {
    "w": "wedding",
-   "s": 340.925,
-   "e": 341.362
+   "s": 338.325,
+   "e": 338.762
   },
   {
    "w": "dress",
-   "s": 341.362,
-   "e": 341.737
+   "s": 338.762,
+   "e": 339.137
   },
   {
    "w": "website",
-   "s": 341.737,
-   "e": 342.25
+   "s": 339.137,
+   "e": 339.65
   },
   {
    "w": "from",
-   "s": 342.25,
-   "e": 342.45
+   "s": 339.65,
+   "e": 339.85
   },
   {
    "w": "Nanjing",
-   "s": 342.45,
-   "e": 343.075
+   "s": 339.85,
+   "e": 340.475
   },
   {
    "w": "had",
-   "s": 343.075,
-   "e": 343.287
+   "s": 340.475,
+   "e": 340.687
   },
   {
    "w": "beaten",
-   "s": 343.287,
-   "e": 343.6
+   "s": 340.687,
+   "e": 341.0
   },
   {
    "w": "the",
-   "s": 343.6,
-   "e": 343.737
+   "s": 341.0,
+   "e": 341.137
   },
   {
    "w": "biggest",
-   "s": 343.737,
-   "e": 344.175
+   "s": 341.137,
+   "e": 341.575
   },
   {
    "w": "names",
-   "s": 344.175,
-   "e": 344.6
+   "s": 341.575,
+   "e": 342.0
   },
   {
    "w": "in",
-   "s": 344.6,
-   "e": 344.762
+   "s": 342.0,
+   "e": 342.162
   },
   {
    "w": "fashion.",
-   "s": 344.762,
-   "e": 345.55
+   "s": 342.162,
+   "e": 342.95
   },
   {
    "w": "But",
-   "s": 345.65,
-   "e": 345.787
+   "s": 343.05,
+   "e": 343.187
   },
   {
    "w": "it",
-   "s": 345.787,
-   "e": 345.862
+   "s": 343.187,
+   "e": 343.262
   },
   {
    "w": "was",
-   "s": 345.862,
-   "e": 346.0
+   "s": 343.262,
+   "e": 343.4
   },
   {
    "w": "about",
-   "s": 346.0,
-   "e": 346.325
+   "s": 343.4,
+   "e": 343.725
   },
   {
    "w": "to",
-   "s": 346.325,
-   "e": 346.462
+   "s": 343.725,
+   "e": 343.862
   },
   {
    "w": "learn",
-   "s": 346.462,
-   "e": 346.8
+   "s": 343.862,
+   "e": 344.2
   },
   {
    "w": "that",
-   "s": 346.8,
-   "e": 347.0
+   "s": 344.2,
+   "e": 344.4
   },
   {
    "w": "being",
-   "s": 347.0,
-   "e": 347.3
+   "s": 344.4,
+   "e": 344.7
   },
   {
    "w": "this",
-   "s": 347.3,
-   "e": 347.537
+   "s": 344.7,
+   "e": 344.937
   },
   {
    "w": "big",
-   "s": 347.537,
-   "e": 347.862
+   "s": 344.937,
+   "e": 345.262
   },
   {
    "w": "comes",
-   "s": 347.862,
-   "e": 348.225
+   "s": 345.262,
+   "e": 345.625
   },
   {
    "w": "at",
-   "s": 348.225,
-   "e": 348.312
+   "s": 345.625,
+   "e": 345.712
   },
   {
    "w": "a",
-   "s": 348.312,
-   "e": 348.387
+   "s": 345.712,
+   "e": 345.787
   },
   {
    "w": "price.",
-   "s": 348.387,
-   "e": 349.275
+   "s": 345.787,
+   "e": 346.675
   },
   {
    "w": "But",
-   "s": 350.15,
-   "e": 350.262
+   "s": 347.55,
+   "e": 347.662
   },
   {
    "w": "the",
-   "s": 350.262,
-   "e": 350.387
+   "s": 347.662,
+   "e": 347.787
   },
   {
    "w": "higher",
-   "s": 350.387,
-   "e": 350.8
+   "s": 347.787,
+   "e": 348.2
   },
   {
    "w": "Shein",
-   "s": 350.8,
-   "e": 351.212
+   "s": 348.2,
+   "e": 348.612
   },
   {
    "w": "climbed,",
-   "s": 351.212,
-   "e": 351.675
+   "s": 348.612,
+   "e": 349.075
   },
   {
    "w": "the",
-   "s": 351.725,
-   "e": 351.825
+   "s": 349.125,
+   "e": 349.225
   },
   {
    "w": "more",
-   "s": 351.825,
-   "e": 352.05
+   "s": 349.225,
+   "e": 349.45
   },
   {
    "w": "people",
-   "s": 352.05,
-   "e": 352.437
+   "s": 349.45,
+   "e": 349.837
   },
   {
    "w": "asked",
-   "s": 352.437,
-   "e": 352.837
+   "s": 349.837,
+   "e": 350.237
   },
   {
    "w": "one",
-   "s": 352.837,
-   "e": 353.162
+   "s": 350.237,
+   "e": 350.562
   },
   {
    "w": "simple",
-   "s": 353.162,
-   "e": 353.525
+   "s": 350.562,
+   "e": 350.925
   },
   {
    "w": "question.",
-   "s": 353.525,
-   "e": 354.2
+   "s": 350.925,
+   "e": 351.6
   },
   {
    "w": "How",
-   "s": 354.3,
-   "e": 354.5
+   "s": 351.7,
+   "e": 351.9
   },
   {
    "w": "can",
-   "s": 354.5,
-   "e": 354.712
+   "s": 351.9,
+   "e": 352.112
   },
   {
    "w": "clothes",
-   "s": 354.712,
-   "e": 355.137
+   "s": 352.112,
+   "e": 352.537
   },
   {
    "w": "possibly",
-   "s": 355.137,
-   "e": 355.7
+   "s": 352.537,
+   "e": 353.1
   },
   {
    "w": "be",
-   "s": 355.7,
-   "e": 355.85
+   "s": 353.1,
+   "e": 353.25
   },
   {
    "w": "this",
-   "s": 355.85,
-   "e": 356.062
+   "s": 353.25,
+   "e": 353.462
   },
   {
    "w": "cheap?",
-   "s": 356.062,
-   "e": 356.675
+   "s": 353.462,
+   "e": 354.075
   },
   {
    "w": "In",
-   "s": 357.575,
-   "e": 357.675
+   "s": 354.975,
+   "e": 355.075
   },
   {
    "w": "2021,",
-   "s": 357.675,
-   "e": 358.725
+   "s": 355.075,
+   "e": 356.125
   },
   {
    "w": "a",
-   "s": 358.825,
-   "e": 358.937
+   "s": 356.225,
+   "e": 356.337
   },
   {
    "w": "Swiss",
-   "s": 358.937,
-   "e": 359.25
+   "s": 356.337,
+   "e": 356.65
   },
   {
    "w": "human",
-   "s": 359.25,
-   "e": 359.6
+   "s": 356.65,
+   "e": 357.0
   },
   {
    "w": "rights",
-   "s": 359.6,
-   "e": 359.9
+   "s": 357.0,
+   "e": 357.3
   },
   {
    "w": "group",
-   "s": 359.9,
-   "e": 360.175
+   "s": 357.3,
+   "e": 357.575
   },
   {
    "w": "called",
-   "s": 360.175,
-   "e": 360.487
+   "s": 357.575,
+   "e": 357.887
   },
   {
    "w": "Public",
-   "s": 360.487,
-   "e": 360.912
+   "s": 357.887,
+   "e": 358.312
   },
   {
    "w": "Eye",
-   "s": 360.912,
-   "e": 361.162
+   "s": 358.312,
+   "e": 358.562
   },
   {
    "w": "sent",
-   "s": 361.162,
-   "e": 361.4
+   "s": 358.562,
+   "e": 358.8
   },
   {
    "w": "researchers",
-   "s": 361.4,
-   "e": 362.0
+   "s": 358.8,
+   "e": 359.4
   },
   {
    "w": "to",
-   "s": 362.0,
-   "e": 362.1
+   "s": 359.4,
+   "e": 359.5
   },
   {
    "w": "Guangzhou",
-   "s": 362.1,
-   "e": 362.6
+   "s": 359.5,
+   "e": 360.0
   },
   {
    "w": "to",
-   "s": 362.6,
-   "e": 362.7
+   "s": 360.0,
+   "e": 360.1
   },
   {
    "w": "talk",
-   "s": 362.7,
-   "e": 362.975
+   "s": 360.1,
+   "e": 360.375
   },
   {
    "w": "to",
-   "s": 362.975,
-   "e": 363.1
+   "s": 360.375,
+   "e": 360.5
   },
   {
    "w": "workers",
-   "s": 363.1,
-   "e": 363.5
+   "s": 360.5,
+   "e": 360.9
   },
   {
    "w": "in",
-   "s": 363.5,
-   "e": 363.662
+   "s": 360.9,
+   "e": 361.062
   },
   {
    "w": "factories",
-   "s": 363.662,
-   "e": 364.237
+   "s": 361.062,
+   "e": 361.637
   },
   {
    "w": "that",
-   "s": 364.237,
-   "e": 364.362
+   "s": 361.637,
+   "e": 361.762
   },
   {
    "w": "made",
-   "s": 364.362,
-   "e": 364.587
+   "s": 361.762,
+   "e": 361.987
   },
   {
    "w": "clothes",
-   "s": 364.587,
-   "e": 364.975
+   "s": 361.987,
+   "e": 362.375
   },
   {
    "w": "for",
-   "s": 364.975,
-   "e": 365.137
+   "s": 362.375,
+   "e": 362.537
   },
   {
    "w": "Shein.",
-   "s": 365.137,
-   "e": 365.8
+   "s": 362.537,
+   "e": 363.2
   },
   {
    "w": "Workers",
-   "s": 365.937,
-   "e": 366.375
+   "s": 363.337,
+   "e": 363.775
   },
   {
    "w": "described",
-   "s": 366.375,
-   "e": 366.887
+   "s": 363.775,
+   "e": 364.287
   },
   {
    "w": "twelve",
-   "s": 366.887,
-   "e": 367.237
+   "s": 364.287,
+   "e": 364.637
   },
   {
    "w": "hour",
-   "s": 367.237,
-   "e": 367.55
+   "s": 364.637,
+   "e": 364.95
   },
   {
    "w": "days",
-   "s": 367.55,
-   "e": 367.925
+   "s": 364.95,
+   "e": 365.325
   },
   {
    "w": "and",
-   "s": 367.925,
-   "e": 368.062
+   "s": 365.325,
+   "e": 365.462
   },
   {
    "w": "weeks",
-   "s": 368.062,
-   "e": 368.387
+   "s": 365.462,
+   "e": 365.787
   },
   {
    "w": "of",
-   "s": 368.387,
-   "e": 368.462
+   "s": 365.787,
+   "e": 365.862
   },
   {
    "w": "about",
-   "s": 368.462,
-   "e": 368.787
+   "s": 365.862,
+   "e": 366.187
   },
   {
    "w": "seventy",
-   "s": 368.787,
-   "e": 369.175
+   "s": 366.187,
+   "e": 366.575
   },
   {
    "w": "five",
-   "s": 369.175,
-   "e": 369.5
+   "s": 366.575,
+   "e": 366.9
   },
   {
    "w": "hours,",
-   "s": 369.5,
-   "e": 369.975
+   "s": 366.9,
+   "e": 367.375
   },
   {
    "w": "with",
-   "s": 370.05,
-   "e": 370.2
+   "s": 367.45,
+   "e": 367.6
   },
   {
    "w": "sometimes",
-   "s": 370.2,
-   "e": 370.775
+   "s": 367.6,
+   "e": 368.175
   },
   {
    "w": "only",
-   "s": 370.775,
-   "e": 371.087
+   "s": 368.175,
+   "e": 368.487
   },
   {
    "w": "one",
-   "s": 371.087,
-   "e": 371.325
+   "s": 368.487,
+   "e": 368.725
   },
   {
    "w": "day",
-   "s": 371.325,
-   "e": 371.525
+   "s": 368.725,
+   "e": 368.925
   },
   {
    "w": "off",
-   "s": 371.525,
-   "e": 371.687
+   "s": 368.925,
+   "e": 369.087
   },
   {
    "w": "a",
-   "s": 371.687,
-   "e": 371.75
+   "s": 369.087,
+   "e": 369.15
   },
   {
    "w": "month.",
-   "s": 371.75,
-   "e": 372.225
+   "s": 369.15,
+   "e": 369.625
   },
   {
    "w": "That",
-   "s": 372.325,
-   "e": 372.537
+   "s": 369.725,
+   "e": 369.937
   },
   {
    "w": "would",
-   "s": 372.537,
-   "e": 372.65
+   "s": 369.937,
+   "e": 370.05
   },
   {
    "w": "break",
-   "s": 372.65,
-   "e": 372.912
+   "s": 370.05,
+   "e": 370.312
   },
   {
    "w": "Chinese",
-   "s": 372.912,
-   "e": 373.425
+   "s": 370.312,
+   "e": 370.825
   },
   {
    "w": "labor",
-   "s": 373.425,
-   "e": 373.75
+   "s": 370.825,
+   "e": 371.15
   },
   {
    "w": "law,",
-   "s": 373.75,
-   "e": 374.025
+   "s": 371.15,
+   "e": 371.425
   },
   {
    "w": "and",
-   "s": 374.075,
-   "e": 374.225
+   "s": 371.475,
+   "e": 371.625
   },
   {
    "w": "Shein's",
-   "s": 374.225,
-   "e": 374.65
+   "s": 371.625,
+   "e": 372.05
   },
   {
    "w": "own",
-   "s": 374.65,
-   "e": 374.875
+   "s": 372.05,
+   "e": 372.275
   },
   {
    "w": "rules",
-   "s": 374.875,
-   "e": 375.3
+   "s": 372.275,
+   "e": 372.7
   },
   {
    "w": "for",
-   "s": 375.3,
+   "s": 372.7,
+   "e": 372.812
+  },
+  {
+   "w": "its",
+   "s": 372.812,
+   "e": 372.95
+  },
+  {
+   "w": "suppliers.",
+   "s": 372.95,
+   "e": 374.025
+  },
+  {
+   "w": "Shein",
+   "s": 375.025,
    "e": 375.412
   },
   {
-   "w": "its",
-   "s": 375.412,
-   "e": 375.55
-  },
-  {
-   "w": "suppliers.",
-   "s": 375.55,
-   "e": 376.625
-  },
-  {
-   "w": "Shein",
-   "s": 377.625,
-   "e": 378.012
-  },
-  {
    "w": "promised",
-   "s": 378.012,
-   "e": 378.45
+   "s": 375.412,
+   "e": 375.85
   },
   {
    "w": "to",
-   "s": 378.45,
-   "e": 378.6
+   "s": 375.85,
+   "e": 376.0
   },
   {
    "w": "improve",
-   "s": 378.6,
-   "e": 379.112
+   "s": 376.0,
+   "e": 376.512
   },
   {
    "w": "things.",
-   "s": 379.112,
-   "e": 379.7
+   "s": 376.512,
+   "e": 377.1
   },
   {
    "w": "But",
-   "s": 379.775,
-   "e": 379.912
+   "s": 377.175,
+   "e": 377.312
   },
   {
    "w": "in",
-   "s": 379.912,
-   "e": 380.0
+   "s": 377.312,
+   "e": 377.4
   },
   {
    "w": "2024,",
-   "s": 380.0,
-   "e": 381.05
+   "s": 377.4,
+   "e": 378.45
   },
   {
    "w": "Public",
-   "s": 381.137,
-   "e": 381.562
+   "s": 378.537,
+   "e": 378.962
   },
   {
    "w": "Eye",
-   "s": 381.562,
-   "e": 381.825
+   "s": 378.962,
+   "e": 379.225
   },
   {
    "w": "went",
-   "s": 381.825,
-   "e": 382.025
+   "s": 379.225,
+   "e": 379.425
   },
   {
    "w": "back.",
-   "s": 382.025,
-   "e": 382.625
+   "s": 379.425,
+   "e": 380.025
   },
   {
    "w": "After",
-   "s": 382.762,
-   "e": 383.075
+   "s": 380.162,
+   "e": 380.475
   },
   {
    "w": "interviewing",
-   "s": 383.075,
-   "e": 383.625
+   "s": 380.475,
+   "e": 381.025
   },
   {
    "w": "workers",
-   "s": 383.625,
-   "e": 384.075
+   "s": 381.025,
+   "e": 381.475
   },
   {
    "w": "at",
-   "s": 384.075,
-   "e": 384.237
+   "s": 381.475,
+   "e": 381.637
   },
   {
    "w": "six",
-   "s": 384.237,
-   "e": 384.55
+   "s": 381.637,
+   "e": 381.95
   },
   {
    "w": "factories,",
-   "s": 384.55,
-   "e": 385.125
+   "s": 381.95,
+   "e": 382.525
   },
   {
    "w": "it",
-   "s": 385.175,
-   "e": 385.3
+   "s": 382.575,
+   "e": 382.7
   },
   {
    "w": "said",
-   "s": 385.3,
-   "e": 385.55
+   "s": 382.7,
+   "e": 382.95
   },
   {
    "w": "seventy",
-   "s": 385.55,
-   "e": 385.962
+   "s": 382.95,
+   "e": 383.362
   },
   {
    "w": "five",
-   "s": 385.962,
-   "e": 386.337
+   "s": 383.362,
+   "e": 383.737
   },
   {
    "w": "hour",
-   "s": 386.337,
-   "e": 386.687
+   "s": 383.737,
+   "e": 384.087
   },
   {
    "w": "weeks",
-   "s": 386.687,
-   "e": 386.987
+   "s": 384.087,
+   "e": 384.387
   },
   {
    "w": "still",
-   "s": 386.987,
-   "e": 387.287
+   "s": 384.387,
+   "e": 384.687
   },
   {
    "w": "seemed",
-   "s": 387.287,
-   "e": 387.625
+   "s": 384.687,
+   "e": 385.025
   },
   {
    "w": "to",
-   "s": 387.625,
-   "e": 387.712
+   "s": 385.025,
+   "e": 385.112
   },
   {
    "w": "be",
-   "s": 387.712,
-   "e": 387.862
+   "s": 385.112,
+   "e": 385.262
   },
   {
    "w": "common.",
-   "s": 387.862,
-   "e": 388.775
+   "s": 385.262,
+   "e": 386.175
   },
   {
    "w": "Shein",
-   "s": 389.725,
-   "e": 390.075
+   "s": 387.125,
+   "e": 387.475
   },
   {
    "w": "pushed",
-   "s": 390.075,
-   "e": 390.375
+   "s": 387.475,
+   "e": 387.775
   },
   {
    "w": "back.",
-   "s": 390.375,
-   "e": 390.875
+   "s": 387.775,
+   "e": 388.275
   },
   {
    "w": "It",
-   "s": 390.975,
-   "e": 391.15
+   "s": 388.375,
+   "e": 388.55
   },
   {
    "w": "said",
-   "s": 391.15,
-   "e": 391.337
+   "s": 388.55,
+   "e": 388.737
   },
   {
    "w": "the",
-   "s": 391.337,
-   "e": 391.425
+   "s": 388.737,
+   "e": 388.825
   },
   {
    "w": "report",
-   "s": 391.425,
-   "e": 391.85
+   "s": 388.825,
+   "e": 389.25
   },
   {
    "w": "was",
-   "s": 391.85,
-   "e": 392.025
+   "s": 389.25,
+   "e": 389.425
   },
   {
    "w": "based",
-   "s": 392.025,
-   "e": 392.35
+   "s": 389.425,
+   "e": 389.75
   },
   {
    "w": "on",
-   "s": 392.35,
-   "e": 392.525
+   "s": 389.75,
+   "e": 389.925
   },
   {
    "w": "only",
-   "s": 392.525,
-   "e": 392.862
+   "s": 389.925,
+   "e": 390.262
   },
   {
    "w": "thirteen",
-   "s": 392.862,
-   "e": 393.375
+   "s": 390.262,
+   "e": 390.775
   },
   {
    "w": "people,",
-   "s": 393.375,
-   "e": 393.85
+   "s": 390.775,
+   "e": 391.25
   },
   {
    "w": "and",
-   "s": 393.925,
-   "e": 394.037
+   "s": 391.325,
+   "e": 391.437
   },
   {
    "w": "that",
-   "s": 394.037,
-   "e": 394.162
+   "s": 391.437,
+   "e": 391.562
   },
   {
    "w": "it",
-   "s": 394.162,
-   "e": 394.237
+   "s": 391.562,
+   "e": 391.637
   },
   {
    "w": "had",
-   "s": 394.237,
-   "e": 394.35
+   "s": 391.637,
+   "e": 391.75
   },
   {
    "w": "made",
-   "s": 394.35,
-   "e": 394.575
+   "s": 391.75,
+   "e": 391.975
   },
   {
    "w": "significant",
-   "s": 394.575,
-   "e": 395.212
+   "s": 391.975,
+   "e": 392.612
   },
   {
    "w": "progress",
-   "s": 395.212,
-   "e": 395.7
+   "s": 392.612,
+   "e": 393.1
   },
   {
    "w": "on",
-   "s": 395.7,
-   "e": 395.875
+   "s": 393.1,
+   "e": 393.275
   },
   {
    "w": "conditions",
-   "s": 395.875,
-   "e": 396.5
+   "s": 393.275,
+   "e": 393.9
   },
   {
    "w": "in",
-   "s": 396.5,
-   "e": 396.587
+   "s": 393.9,
+   "e": 393.987
   },
   {
    "w": "its",
-   "s": 396.587,
-   "e": 396.725
+   "s": 393.987,
+   "e": 394.125
   },
   {
    "w": "supply",
-   "s": 396.725,
-   "e": 397.137
+   "s": 394.125,
+   "e": 394.537
   },
   {
    "w": "chain.",
-   "s": 397.137,
-   "e": 397.775
+   "s": 394.537,
+   "e": 395.175
   },
   {
    "w": "But",
-   "s": 397.875,
-   "e": 398.025
+   "s": 395.275,
+   "e": 395.425
   },
   {
    "w": "in",
-   "s": 398.025,
-   "e": 398.112
+   "s": 395.425,
+   "e": 395.512
   },
   {
    "w": "its",
-   "s": 398.112,
-   "e": 398.312
+   "s": 395.512,
+   "e": 395.712
   },
   {
    "w": "own",
-   "s": 398.312,
-   "e": 398.575
+   "s": 395.712,
+   "e": 395.975
   },
   {
    "w": "report",
-   "s": 398.575,
-   "e": 399.0
+   "s": 395.975,
+   "e": 396.4
   },
   {
    "w": "that",
-   "s": 399.0,
-   "e": 399.262
+   "s": 396.4,
+   "e": 396.662
   },
   {
    "w": "same",
-   "s": 399.262,
-   "e": 399.55
+   "s": 396.662,
+   "e": 396.95
   },
   {
    "w": "year,",
-   "s": 399.55,
-   "e": 399.85
+   "s": 396.95,
+   "e": 397.25
   },
   {
    "w": "the",
-   "s": 399.925,
-   "e": 400.025
+   "s": 397.325,
+   "e": 397.425
   },
   {
    "w": "company",
-   "s": 400.025,
-   "e": 400.475
+   "s": 397.425,
+   "e": 397.875
   },
   {
    "w": "admitted",
-   "s": 400.475,
-   "e": 400.925
+   "s": 397.875,
+   "e": 398.325
   },
   {
    "w": "that",
-   "s": 400.925,
-   "e": 401.062
+   "s": 398.325,
+   "e": 398.462
   },
   {
    "w": "its",
-   "s": 401.062,
-   "e": 401.237
+   "s": 398.462,
+   "e": 398.637
   },
   {
    "w": "audits",
-   "s": 401.237,
-   "e": 401.587
+   "s": 398.637,
+   "e": 398.987
   },
   {
    "w": "had",
-   "s": 401.587,
-   "e": 401.75
+   "s": 398.987,
+   "e": 399.15
   },
   {
    "w": "found",
-   "s": 401.75,
-   "e": 402.087
+   "s": 399.15,
+   "e": 399.487
   },
   {
    "w": "two",
-   "s": 402.087,
-   "e": 402.337
+   "s": 399.487,
+   "e": 399.737
   },
   {
    "w": "cases",
-   "s": 402.337,
-   "e": 402.787
+   "s": 399.737,
+   "e": 400.187
   },
   {
    "w": "of",
-   "s": 402.787,
-   "e": 402.912
+   "s": 400.187,
+   "e": 400.312
   },
   {
    "w": "child",
-   "s": 402.912,
-   "e": 403.275
+   "s": 400.312,
+   "e": 400.675
   },
   {
    "w": "labor",
-   "s": 403.275,
-   "e": 403.65
+   "s": 400.675,
+   "e": 401.05
   },
   {
    "w": "among",
-   "s": 403.65,
-   "e": 403.887
+   "s": 401.05,
+   "e": 401.287
   },
   {
    "w": "its",
-   "s": 403.887,
-   "e": 404.0
+   "s": 401.287,
+   "e": 401.4
   },
   {
    "w": "suppliers.",
-   "s": 404.0,
-   "e": 404.95
+   "s": 401.4,
+   "e": 402.35
   },
   {
    "w": "It",
-   "s": 405.05,
-   "e": 405.225
+   "s": 402.45,
+   "e": 402.625
   },
   {
    "w": "said",
-   "s": 405.225,
-   "e": 405.387
+   "s": 402.625,
+   "e": 402.787
   },
   {
    "w": "it",
-   "s": 405.387,
-   "e": 405.475
+   "s": 402.787,
+   "e": 402.875
   },
   {
    "w": "suspended",
-   "s": 405.475,
-   "e": 406.025
+   "s": 402.875,
+   "e": 403.425
   },
   {
    "w": "those",
-   "s": 406.025,
-   "e": 406.25
+   "s": 403.425,
+   "e": 403.65
   },
   {
    "w": "suppliers",
-   "s": 406.25,
-   "e": 406.925
+   "s": 403.65,
+   "e": 404.325
   },
   {
    "w": "and",
-   "s": 406.925,
-   "e": 407.062
+   "s": 404.325,
+   "e": 404.462
   },
   {
    "w": "fixed",
-   "s": 407.062,
-   "e": 407.362
+   "s": 404.462,
+   "e": 404.762
   },
   {
    "w": "the",
-   "s": 407.362,
-   "e": 407.45
+   "s": 404.762,
+   "e": 404.85
   },
   {
    "w": "situations.",
-   "s": 407.45,
-   "e": 408.55
+   "s": 404.85,
+   "e": 405.95
   },
   {
    "w": "Then",
-   "s": 409.5,
-   "e": 409.7
+   "s": 406.9,
+   "e": 407.1
   },
   {
    "w": "there",
-   "s": 409.7,
-   "e": 409.875
+   "s": 407.1,
+   "e": 407.275
   },
   {
    "w": "were",
-   "s": 409.875,
-   "e": 410.025
+   "s": 407.275,
+   "e": 407.425
   },
   {
    "w": "the",
-   "s": 410.025,
-   "e": 410.125
+   "s": 407.425,
+   "e": 407.525
   },
   {
    "w": "designers.",
-   "s": 410.125,
-   "e": 410.925
+   "s": 407.525,
+   "e": 408.325
   },
   {
    "w": "Independent",
-   "s": 411.025,
-   "e": 411.687
+   "s": 408.425,
+   "e": 409.087
   },
   {
    "w": "artists",
-   "s": 411.687,
-   "e": 412.225
+   "s": 409.087,
+   "e": 409.625
   },
   {
    "w": "and",
-   "s": 412.225,
-   "e": 412.35
+   "s": 409.625,
+   "e": 409.75
   },
   {
    "w": "brands",
-   "s": 412.35,
-   "e": 412.85
+   "s": 409.75,
+   "e": 410.25
   },
   {
    "w": "have",
-   "s": 412.85,
-   "e": 413.05
+   "s": 410.25,
+   "e": 410.45
   },
   {
    "w": "repeatedly",
-   "s": 413.05,
-   "e": 413.725
+   "s": 410.45,
+   "e": 411.125
   },
   {
    "w": "accused",
-   "s": 413.725,
-   "e": 414.3
+   "s": 411.125,
+   "e": 411.7
   },
   {
    "w": "Shein",
-   "s": 414.3,
-   "e": 414.725
+   "s": 411.7,
+   "e": 412.125
   },
   {
    "w": "of",
-   "s": 414.725,
-   "e": 414.862
+   "s": 412.125,
+   "e": 412.262
   },
   {
    "w": "copying",
-   "s": 414.862,
-   "e": 415.35
+   "s": 412.262,
+   "e": 412.75
   },
   {
    "w": "their",
-   "s": 415.35,
-   "e": 415.55
+   "s": 412.75,
+   "e": 412.95
   },
   {
    "w": "work",
-   "s": 415.55,
-   "e": 415.85
+   "s": 412.95,
+   "e": 413.25
   },
   {
    "w": "and",
-   "s": 415.85,
-   "e": 416.0
+   "s": 413.25,
+   "e": 413.4
   },
   {
    "w": "selling",
-   "s": 416.0,
-   "e": 416.375
+   "s": 413.4,
+   "e": 413.775
   },
   {
    "w": "it",
-   "s": 416.375,
-   "e": 416.525
+   "s": 413.775,
+   "e": 413.925
   },
   {
    "w": "for",
-   "s": 416.525,
-   "e": 416.675
+   "s": 413.925,
+   "e": 414.075
   },
   {
    "w": "a",
-   "s": 416.675,
-   "e": 416.75
+   "s": 414.075,
+   "e": 414.15
   },
   {
    "w": "few",
-   "s": 416.75,
-   "e": 416.975
+   "s": 414.15,
+   "e": 414.375
   },
   {
    "w": "dollars.",
-   "s": 416.975,
-   "e": 417.75
+   "s": 414.375,
+   "e": 415.15
   },
   {
    "w": "Shein",
-   "s": 417.875,
-   "e": 418.3
+   "s": 415.275,
+   "e": 415.7
   },
   {
    "w": "has",
-   "s": 418.3,
-   "e": 418.512
+   "s": 415.7,
+   "e": 415.912
   },
   {
    "w": "faced",
-   "s": 418.512,
-   "e": 418.875
+   "s": 415.912,
+   "e": 416.275
   },
   {
    "w": "a",
-   "s": 418.875,
-   "e": 418.987
+   "s": 416.275,
+   "e": 416.387
   },
   {
    "w": "long",
-   "s": 418.987,
-   "e": 419.375
+   "s": 416.387,
+   "e": 416.775
   },
   {
    "w": "list",
-   "s": 419.375,
-   "e": 419.587
+   "s": 416.775,
+   "e": 416.987
   },
   {
    "w": "of",
-   "s": 419.587,
-   "e": 419.7
+   "s": 416.987,
+   "e": 417.1
   },
   {
    "w": "lawsuits",
-   "s": 419.7,
-   "e": 420.25
+   "s": 417.1,
+   "e": 417.65
   },
   {
    "w": "over",
-   "s": 420.25,
-   "e": 420.575
+   "s": 417.65,
+   "e": 417.975
   },
   {
    "w": "it.",
-   "s": 420.575,
-   "e": 421.125
+   "s": 417.975,
+   "e": 418.525
   },
   {
    "w": "And",
-   "s": 422.05,
-   "e": 422.187
+   "s": 419.45,
+   "e": 419.587
   },
   {
    "w": "there",
-   "s": 422.187,
-   "e": 422.375
+   "s": 419.587,
+   "e": 419.775
   },
   {
    "w": "was",
-   "s": 422.375,
-   "e": 422.575
+   "s": 419.775,
+   "e": 419.975
   },
   {
    "w": "the",
-   "s": 422.575,
-   "e": 422.725
+   "s": 419.975,
+   "e": 420.125
   },
   {
    "w": "environment.",
-   "s": 422.725,
-   "e": 423.5
+   "s": 420.125,
+   "e": 420.9
   },
   {
    "w": "Clothes",
-   "s": 423.612,
-   "e": 424.05
+   "s": 421.012,
+   "e": 421.45
   },
   {
    "w": "this",
-   "s": 424.05,
-   "e": 424.287
+   "s": 421.45,
+   "e": 421.687
   },
   {
    "w": "cheap",
-   "s": 424.287,
-   "e": 424.6
+   "s": 421.687,
+   "e": 422.0
   },
   {
    "w": "are",
-   "s": 424.6,
-   "e": 424.762
+   "s": 422.0,
+   "e": 422.162
   },
   {
    "w": "easy",
-   "s": 424.762,
-   "e": 425.1
+   "s": 422.162,
+   "e": 422.5
   },
   {
    "w": "to",
-   "s": 425.1,
-   "e": 425.225
+   "s": 422.5,
+   "e": 422.625
   },
   {
    "w": "buy,",
-   "s": 425.225,
-   "e": 425.525
+   "s": 422.625,
+   "e": 422.925
   },
   {
    "w": "and",
-   "s": 425.575,
-   "e": 425.7
+   "s": 422.975,
+   "e": 423.1
   },
   {
    "w": "just",
-   "s": 425.7,
-   "e": 425.975
+   "s": 423.1,
+   "e": 423.375
   },
   {
    "w": "as",
-   "s": 425.975,
-   "e": 426.162
+   "s": 423.375,
+   "e": 423.562
   },
   {
    "w": "easy",
-   "s": 426.162,
-   "e": 426.5
+   "s": 423.562,
+   "e": 423.9
   },
   {
    "w": "to",
-   "s": 426.5,
-   "e": 426.637
+   "s": 423.9,
+   "e": 424.037
   },
   {
    "w": "throw",
-   "s": 426.637,
-   "e": 426.95
+   "s": 424.037,
+   "e": 424.35
   },
   {
    "w": "away.",
-   "s": 426.95,
-   "e": 427.55
+   "s": 424.35,
+   "e": 424.95
   },
   {
    "w": "To",
-   "s": 427.65,
-   "e": 427.775
+   "s": 425.05,
+   "e": 425.175
   },
   {
    "w": "critics,",
-   "s": 427.775,
-   "e": 428.3
+   "s": 425.175,
+   "e": 425.7
   },
   {
    "w": "Shein",
-   "s": 428.425,
-   "e": 428.8
+   "s": 425.825,
+   "e": 426.2
   },
   {
    "w": "became",
-   "s": 428.8,
-   "e": 429.162
+   "s": 426.2,
+   "e": 426.562
   },
   {
    "w": "the",
-   "s": 429.162,
-   "e": 429.3
+   "s": 426.562,
+   "e": 426.7
   },
   {
    "w": "symbol",
-   "s": 429.3,
-   "e": 429.725
+   "s": 426.7,
+   "e": 427.125
   },
   {
    "w": "of",
-   "s": 429.725,
-   "e": 429.862
+   "s": 427.125,
+   "e": 427.262
   },
   {
    "w": "everything",
-   "s": 429.862,
-   "e": 430.387
+   "s": 427.262,
+   "e": 427.787
   },
   {
    "w": "wrong",
-   "s": 430.387,
-   "e": 430.775
+   "s": 427.787,
+   "e": 428.175
   },
   {
    "w": "with",
-   "s": 430.775,
-   "e": 430.962
+   "s": 428.175,
+   "e": 428.362
   },
   {
    "w": "fast",
-   "s": 430.962,
-   "e": 431.375
+   "s": 428.362,
+   "e": 428.775
   },
   {
    "w": "fashion.",
-   "s": 431.375,
-   "e": 432.25
+   "s": 428.775,
+   "e": 429.65
   },
   {
    "w": "But",
-   "s": 433.125,
-   "e": 433.25
+   "s": 430.525,
+   "e": 430.65
   },
   {
    "w": "none",
-   "s": 433.25,
-   "e": 433.437
+   "s": 430.65,
+   "e": 430.837
   },
   {
    "w": "of",
-   "s": 433.437,
-   "e": 433.525
+   "s": 430.837,
+   "e": 430.925
   },
   {
    "w": "that",
-   "s": 433.525,
-   "e": 433.775
+   "s": 430.925,
+   "e": 431.175
   },
   {
    "w": "stopped",
-   "s": 433.775,
-   "e": 434.125
+   "s": 431.175,
+   "e": 431.525
   },
   {
    "w": "people",
-   "s": 434.125,
-   "e": 434.475
+   "s": 431.525,
+   "e": 431.875
   },
   {
    "w": "from",
-   "s": 434.475,
-   "e": 434.687
+   "s": 431.875,
+   "e": 432.087
   },
   {
    "w": "shopping.",
-   "s": 434.687,
-   "e": 435.275
+   "s": 432.087,
+   "e": 432.675
   },
   {
    "w": "What",
-   "s": 435.375,
-   "e": 435.612
+   "s": 432.775,
+   "e": 433.012
   },
   {
    "w": "finally",
-   "s": 435.612,
-   "e": 436.1
+   "s": 433.012,
+   "e": 433.5
   },
   {
    "w": "hurt",
-   "s": 436.1,
-   "e": 436.4
+   "s": 433.5,
+   "e": 433.8
   },
   {
    "w": "Shein",
-   "s": 436.4,
-   "e": 436.825
+   "s": 433.8,
+   "e": 434.225
   },
   {
    "w": "was",
-   "s": 436.825,
-   "e": 436.95
+   "s": 434.225,
+   "e": 434.35
   },
   {
    "w": "something",
-   "s": 436.95,
-   "e": 437.325
+   "s": 434.35,
+   "e": 434.725
   },
   {
    "w": "much",
-   "s": 437.325,
-   "e": 437.575
+   "s": 434.725,
+   "e": 434.975
   },
   {
    "w": "more",
-   "s": 437.575,
-   "e": 437.812
+   "s": 434.975,
+   "e": 435.212
   },
   {
    "w": "boring.",
-   "s": 437.812,
-   "e": 438.35
+   "s": 435.212,
+   "e": 435.75
   },
   {
    "w": "A",
-   "s": 438.462,
-   "e": 438.575
+   "s": 435.862,
+   "e": 435.975
   },
   {
    "w": "customs",
-   "s": 438.575,
-   "e": 439.087
+   "s": 435.975,
+   "e": 436.487
   },
   {
    "w": "rule.",
-   "s": 439.087,
-   "e": 439.825
+   "s": 436.487,
+   "e": 437.225
   },
   {
    "w": "For",
-   "s": 440.75,
-   "e": 440.9
+   "s": 438.15,
+   "e": 438.3
   },
   {
    "w": "almost",
-   "s": 440.9,
-   "e": 441.387
+   "s": 438.3,
+   "e": 438.787
   },
   {
    "w": "ninety",
-   "s": 441.387,
-   "e": 441.787
+   "s": 438.787,
+   "e": 439.187
   },
   {
    "w": "years,",
-   "s": 441.787,
-   "e": 442.225
+   "s": 439.187,
+   "e": 439.625
   },
   {
    "w": "the",
-   "s": 442.275,
-   "e": 442.375
+   "s": 439.675,
+   "e": 439.775
   },
   {
    "w": "United",
-   "s": 442.375,
-   "e": 442.862
+   "s": 439.775,
+   "e": 440.262
   },
   {
    "w": "States",
-   "s": 442.862,
-   "e": 443.275
+   "s": 440.262,
+   "e": 440.675
   },
   {
    "w": "had",
-   "s": 443.275,
-   "e": 443.437
+   "s": 440.675,
+   "e": 440.837
   },
   {
    "w": "a",
-   "s": 443.437,
-   "e": 443.55
+   "s": 440.837,
+   "e": 440.95
   },
   {
    "w": "rule",
-   "s": 443.55,
-   "e": 443.962
+   "s": 440.95,
+   "e": 441.362
   },
   {
    "w": "called",
-   "s": 443.962,
-   "e": 444.362
+   "s": 441.362,
+   "e": 441.762
   },
   {
    "w": "de",
-   "s": 444.362,
-   "e": 444.562
+   "s": 441.762,
+   "e": 441.962
   },
   {
    "w": "minimis.",
-   "s": 444.562,
-   "e": 445.325
+   "s": 441.962,
+   "e": 442.725
   },
   {
    "w": "Any",
-   "s": 445.462,
-   "e": 445.787
+   "s": 442.862,
+   "e": 443.187
   },
   {
    "w": "package",
-   "s": 445.787,
-   "e": 446.25
+   "s": 443.187,
+   "e": 443.65
   },
   {
    "w": "worth",
-   "s": 446.25,
-   "e": 446.562
+   "s": 443.65,
+   "e": 443.962
   },
   {
    "w": "less",
-   "s": 446.562,
-   "e": 446.85
+   "s": 443.962,
+   "e": 444.25
   },
   {
    "w": "than",
-   "s": 446.85,
-   "e": 447.062
+   "s": 444.25,
+   "e": 444.462
   },
   {
    "w": "eight",
-   "s": 447.062,
-   "e": 447.3
+   "s": 444.462,
+   "e": 444.7
   },
   {
    "w": "hundred",
-   "s": 447.3,
-   "e": 447.675
+   "s": 444.7,
+   "e": 445.075
   },
   {
    "w": "dollars",
-   "s": 447.675,
-   "e": 448.175
+   "s": 445.075,
+   "e": 445.575
   },
   {
    "w": "could",
-   "s": 448.175,
-   "e": 448.375
+   "s": 445.575,
+   "e": 445.775
   },
   {
    "w": "enter",
-   "s": 448.375,
-   "e": 448.612
+   "s": 445.775,
+   "e": 446.012
   },
   {
    "w": "the",
-   "s": 448.612,
-   "e": 448.725
+   "s": 446.012,
+   "e": 446.125
   },
   {
    "w": "country",
-   "s": 448.725,
-   "e": 449.2
+   "s": 446.125,
+   "e": 446.6
   },
   {
    "w": "without",
-   "s": 449.2,
-   "e": 449.562
+   "s": 446.6,
+   "e": 446.962
   },
   {
    "w": "paying",
-   "s": 449.562,
-   "e": 449.95
+   "s": 446.962,
+   "e": 447.35
   },
   {
    "w": "import",
-   "s": 449.95,
-   "e": 450.4
+   "s": 447.35,
+   "e": 447.8
   },
   {
    "w": "taxes.",
-   "s": 450.4,
-   "e": 451.4
+   "s": 447.8,
+   "e": 448.8
   },
   {
    "w": "For",
-   "s": 452.325,
-   "e": 452.5
+   "s": 449.725,
+   "e": 449.9
   },
   {
    "w": "Shein,",
-   "s": 452.5,
-   "e": 452.925
+   "s": 449.9,
+   "e": 450.325
   },
   {
    "w": "this",
-   "s": 452.975,
-   "e": 453.2
+   "s": 450.375,
+   "e": 450.6
   },
   {
    "w": "was",
-   "s": 453.2,
-   "e": 453.412
+   "s": 450.6,
+   "e": 450.812
   },
   {
    "w": "gold.",
-   "s": 453.412,
-   "e": 454.0
+   "s": 450.812,
+   "e": 451.4
   },
   {
    "w": "Instead",
-   "s": 454.1,
-   "e": 454.437
+   "s": 451.5,
+   "e": 451.837
   },
   {
    "w": "of",
-   "s": 454.437,
-   "e": 454.575
+   "s": 451.837,
+   "e": 451.975
   },
   {
    "w": "shipping",
-   "s": 454.575,
-   "e": 454.962
+   "s": 451.975,
+   "e": 452.362
   },
   {
    "w": "big",
-   "s": 454.962,
-   "e": 455.2
+   "s": 452.362,
+   "e": 452.6
   },
   {
    "w": "containers",
-   "s": 455.2,
-   "e": 455.8
+   "s": 452.6,
+   "e": 453.2
   },
   {
    "w": "to",
-   "s": 455.8,
-   "e": 455.925
+   "s": 453.2,
+   "e": 453.325
   },
   {
    "w": "warehouses,",
-   "s": 455.925,
-   "e": 456.625
+   "s": 453.325,
+   "e": 454.025
   },
   {
    "w": "it",
-   "s": 456.7,
-   "e": 456.85
+   "s": 454.1,
+   "e": 454.25
   },
   {
    "w": "sent",
-   "s": 456.85,
-   "e": 457.15
+   "s": 454.25,
+   "e": 454.55
   },
   {
    "w": "millions",
-   "s": 457.15,
-   "e": 457.637
+   "s": 454.55,
+   "e": 455.037
   },
   {
    "w": "of",
-   "s": 457.637,
-   "e": 457.762
+   "s": 455.037,
+   "e": 455.162
   },
   {
    "w": "small",
-   "s": 457.762,
-   "e": 458.162
+   "s": 455.162,
+   "e": 455.562
   },
   {
    "w": "packages",
-   "s": 458.162,
-   "e": 458.762
+   "s": 455.562,
+   "e": 456.162
   },
   {
    "w": "straight",
-   "s": 458.762,
-   "e": 459.1
+   "s": 456.162,
+   "e": 456.5
   },
   {
    "w": "from",
-   "s": 459.1,
-   "e": 459.312
+   "s": 456.5,
+   "e": 456.712
   },
   {
    "w": "China",
-   "s": 459.312,
-   "e": 459.725
+   "s": 456.712,
+   "e": 457.125
   },
   {
    "w": "to",
-   "s": 459.725,
-   "e": 459.85
+   "s": 457.125,
+   "e": 457.25
   },
   {
    "w": "customers'",
-   "s": 459.85,
-   "e": 460.412
+   "s": 457.25,
+   "e": 457.812
   },
   {
    "w": "doors.",
-   "s": 460.412,
-   "e": 461.0
+   "s": 457.812,
+   "e": 458.4
   },
   {
    "w": "Tax",
-   "s": 461.112,
-   "e": 461.512
+   "s": 458.512,
+   "e": 458.912
   },
   {
    "w": "free.",
-   "s": 461.512,
-   "e": 462.275
+   "s": 458.912,
+   "e": 459.675
   },
   {
    "w": "At",
-   "s": 463.175,
-   "e": 463.35
+   "s": 460.575,
+   "e": 460.75
   },
   {
    "w": "one",
-   "s": 463.35,
-   "e": 463.587
+   "s": 460.75,
+   "e": 460.987
   },
   {
    "w": "point,",
-   "s": 463.587,
-   "e": 463.925
+   "s": 460.987,
+   "e": 461.325
   },
   {
    "w": "as",
-   "s": 464.012,
-   "e": 464.187
+   "s": 461.412,
+   "e": 461.587
   },
   {
    "w": "many",
-   "s": 464.187,
-   "e": 464.475
+   "s": 461.587,
+   "e": 461.875
   },
   {
    "w": "as",
-   "s": 464.475,
-   "e": 464.662
+   "s": 461.875,
+   "e": 462.062
   },
   {
    "w": "four",
-   "s": 464.662,
-   "e": 464.937
+   "s": 462.062,
+   "e": 462.337
   },
   {
    "w": "million",
-   "s": 464.937,
-   "e": 465.312
+   "s": 462.337,
+   "e": 462.712
   },
   {
    "w": "of",
-   "s": 465.312,
-   "e": 465.4
+   "s": 462.712,
+   "e": 462.8
   },
   {
    "w": "these",
-   "s": 465.4,
-   "e": 465.662
+   "s": 462.8,
+   "e": 463.062
   },
   {
    "w": "small",
-   "s": 465.662,
-   "e": 466.062
+   "s": 463.062,
+   "e": 463.462
   },
   {
    "w": "packages",
-   "s": 466.062,
-   "e": 466.65
+   "s": 463.462,
+   "e": 464.05
   },
   {
    "w": "were",
-   "s": 466.65,
-   "e": 466.825
+   "s": 464.05,
+   "e": 464.225
   },
   {
    "w": "arriving",
-   "s": 466.825,
-   "e": 467.375
+   "s": 464.225,
+   "e": 464.775
   },
   {
    "w": "in",
-   "s": 467.375,
-   "e": 467.462
+   "s": 464.775,
+   "e": 464.862
   },
   {
    "w": "the",
-   "s": 467.462,
-   "e": 467.55
+   "s": 464.862,
+   "e": 464.95
   },
   {
    "w": "United",
-   "s": 467.55,
-   "e": 468.0
+   "s": 464.95,
+   "e": 465.4
   },
   {
    "w": "States",
-   "s": 468.0,
-   "e": 468.412
+   "s": 465.4,
+   "e": 465.812
   },
   {
    "w": "every",
-   "s": 468.412,
-   "e": 468.75
+   "s": 465.812,
+   "e": 466.15
   },
   {
    "w": "day,",
-   "s": 468.75,
-   "e": 469.2
+   "s": 466.15,
+   "e": 466.6
   },
   {
    "w": "many",
-   "s": 469.337,
-   "e": 469.612
+   "s": 466.737,
+   "e": 467.012
   },
   {
    "w": "of",
-   "s": 469.612,
-   "e": 469.7
+   "s": 467.012,
+   "e": 467.1
   },
   {
    "w": "them",
-   "s": 469.7,
-   "e": 469.925
+   "s": 467.1,
+   "e": 467.325
   },
   {
    "w": "from",
-   "s": 469.925,
-   "e": 470.162
+   "s": 467.325,
+   "e": 467.562
   },
   {
    "w": "Shein",
-   "s": 470.162,
-   "e": 470.687
+   "s": 467.562,
+   "e": 468.087
   },
   {
    "w": "and",
-   "s": 470.687,
-   "e": 470.812
+   "s": 468.087,
+   "e": 468.212
   },
   {
    "w": "its",
-   "s": 470.812,
-   "e": 471.012
+   "s": 468.212,
+   "e": 468.412
   },
   {
    "w": "rival",
-   "s": 471.012,
-   "e": 471.437
+   "s": 468.412,
+   "e": 468.837
   },
   {
    "w": "Temu.",
-   "s": 471.437,
-   "e": 472.2
+   "s": 468.837,
+   "e": 469.6
   },
   {
    "w": "Then,",
-   "s": 473.2,
-   "e": 473.5
+   "s": 470.6,
+   "e": 470.9
   },
   {
    "w": "on",
-   "s": 473.575,
-   "e": 473.775
+   "s": 470.975,
+   "e": 471.175
   },
   {
    "w": "May",
-   "s": 473.775,
-   "e": 474.025
+   "s": 471.175,
+   "e": 471.425
   },
   {
    "w": "2nd,",
-   "s": 474.025,
-   "e": 474.425
+   "s": 471.425,
+   "e": 471.825
   },
   {
    "w": "2025,",
-   "s": 474.475,
-   "e": 475.45
+   "s": 471.875,
+   "e": 472.85
   },
   {
    "w": "the",
-   "s": 475.5,
-   "e": 475.637
+   "s": 472.9,
+   "e": 473.037
   },
   {
    "w": "rule",
-   "s": 475.637,
-   "e": 476.012
+   "s": 473.037,
+   "e": 473.412
   },
   {
    "w": "ended",
-   "s": 476.012,
-   "e": 476.375
+   "s": 473.412,
+   "e": 473.775
   },
   {
    "w": "for",
-   "s": 476.375,
-   "e": 476.537
+   "s": 473.775,
+   "e": 473.937
   },
   {
    "w": "goods",
-   "s": 476.537,
-   "e": 476.9
+   "s": 473.937,
+   "e": 474.3
   },
   {
    "w": "from",
-   "s": 476.9,
-   "e": 477.112
+   "s": 474.3,
+   "e": 474.512
   },
   {
    "w": "China.",
-   "s": 477.112,
-   "e": 477.675
+   "s": 474.512,
+   "e": 475.075
   },
   {
    "w": "Suddenly,",
-   "s": 477.825,
-   "e": 478.3
+   "s": 475.225,
+   "e": 475.7
   },
   {
    "w": "every",
-   "s": 478.375,
-   "e": 478.75
+   "s": 475.775,
+   "e": 476.15
   },
   {
    "w": "small",
-   "s": 478.75,
-   "e": 479.162
+   "s": 476.15,
+   "e": 476.562
   },
   {
    "w": "package",
-   "s": 479.162,
-   "e": 479.662
+   "s": 476.562,
+   "e": 477.062
   },
   {
    "w": "faced",
-   "s": 479.662,
-   "e": 480.025
+   "s": 477.062,
+   "e": 477.425
   },
   {
    "w": "heavy",
-   "s": 480.025,
-   "e": 480.337
+   "s": 477.425,
+   "e": 477.737
   },
   {
    "w": "tariffs.",
-   "s": 480.337,
-   "e": 481.125
+   "s": 477.737,
+   "e": 478.525
   },
   {
    "w": "Shein",
-   "s": 481.25,
-   "e": 481.65
+   "s": 478.65,
+   "e": 479.05
   },
   {
    "w": "had",
-   "s": 481.65,
-   "e": 481.85
+   "s": 479.05,
+   "e": 479.25
   },
   {
    "w": "to",
-   "s": 481.85,
-   "e": 481.975
+   "s": 479.25,
+   "e": 479.375
   },
   {
    "w": "raise",
-   "s": 481.975,
-   "e": 482.287
+   "s": 479.375,
+   "e": 479.687
   },
   {
    "w": "its",
-   "s": 482.287,
-   "e": 482.475
+   "s": 479.687,
+   "e": 479.875
   },
   {
    "w": "prices.",
-   "s": 482.475,
-   "e": 483.2
+   "s": 479.875,
+   "e": 480.6
   },
   {
    "w": "And",
-   "s": 483.275,
-   "e": 483.425
+   "s": 480.675,
+   "e": 480.825
   },
   {
    "w": "Europe",
-   "s": 483.425,
-   "e": 483.75
+   "s": 480.825,
+   "e": 481.15
   },
   {
    "w": "started",
-   "s": 483.75,
-   "e": 484.162
+   "s": 481.15,
+   "e": 481.562
   },
   {
    "w": "moving",
-   "s": 484.162,
-   "e": 484.512
+   "s": 481.562,
+   "e": 481.912
   },
   {
    "w": "in",
-   "s": 484.512,
-   "e": 484.587
+   "s": 481.912,
+   "e": 481.987
   },
   {
    "w": "the",
-   "s": 484.587,
-   "e": 484.687
+   "s": 481.987,
+   "e": 482.087
   },
   {
    "w": "same",
-   "s": 484.687,
-   "e": 485.0
+   "s": 482.087,
+   "e": 482.4
   },
   {
    "w": "direction,",
-   "s": 485.0,
-   "e": 485.525
+   "s": 482.4,
+   "e": 482.925
   },
   {
    "w": "with",
-   "s": 485.562,
-   "e": 485.737
+   "s": 482.962,
+   "e": 483.137
   },
   {
    "w": "new",
-   "s": 485.737,
-   "e": 485.975
+   "s": 483.137,
+   "e": 483.375
   },
   {
    "w": "fees",
-   "s": 485.975,
-   "e": 486.375
+   "s": 483.375,
+   "e": 483.775
   },
   {
    "w": "on",
-   "s": 486.375,
-   "e": 486.587
+   "s": 483.775,
+   "e": 483.987
   },
   {
    "w": "cheap",
-   "s": 486.587,
-   "e": 486.85
+   "s": 483.987,
+   "e": 484.25
   },
   {
    "w": "parcels.",
-   "s": 486.85,
-   "e": 487.875
+   "s": 484.25,
+   "e": 485.275
   },
   {
    "w": "Then",
-   "s": 489.15,
-   "e": 489.35
+   "s": 486.55,
+   "e": 486.75
   },
   {
    "w": "came",
-   "s": 489.35,
-   "e": 489.612
+   "s": 486.75,
+   "e": 487.012
   },
   {
    "w": "France.",
-   "s": 489.612,
-   "e": 490.1
+   "s": 487.012,
+   "e": 487.5
   },
   {
    "w": "And",
-   "s": 490.175,
-   "e": 490.312
+   "s": 487.575,
+   "e": 487.712
   },
   {
    "w": "the",
-   "s": 490.312,
-   "e": 490.4
+   "s": 487.712,
+   "e": 487.8
   },
   {
    "w": "day",
-   "s": 490.4,
-   "e": 490.65
+   "s": 487.8,
+   "e": 488.05
   },
   {
    "w": "this",
-   "s": 490.65,
-   "e": 490.825
+   "s": 488.05,
+   "e": 488.225
   },
   {
    "w": "story",
-   "s": 490.825,
-   "e": 491.2
+   "s": 488.225,
+   "e": 488.6
   },
   {
    "w": "started",
-   "s": 491.2,
-   "e": 491.6
+   "s": 488.6,
+   "e": 489.0
   },
   {
    "w": "with.",
-   "s": 491.6,
-   "e": 492.125
+   "s": 489.0,
+   "e": 489.525
   },
   {
    "w": "In",
-   "s": 493.05,
-   "e": 493.112
+   "s": 490.45,
+   "e": 490.512
   },
   {
    "w": "November",
-   "s": 493.112,
-   "e": 493.55
+   "s": 490.512,
+   "e": 490.95
   },
   {
    "w": "2025,",
-   "s": 493.55,
-   "e": 494.575
+   "s": 490.95,
+   "e": 491.975
   },
   {
    "w": "Shein",
-   "s": 494.662,
-   "e": 495.025
+   "s": 492.062,
+   "e": 492.425
   },
   {
    "w": "opened",
-   "s": 495.025,
-   "e": 495.375
+   "s": 492.425,
+   "e": 492.775
   },
   {
    "w": "its",
-   "s": 495.375,
-   "e": 495.587
+   "s": 492.775,
+   "e": 492.987
   },
   {
    "w": "first",
-   "s": 495.587,
-   "e": 495.937
+   "s": 492.987,
+   "e": 493.337
   },
   {
    "w": "permanent",
-   "s": 495.937,
-   "e": 496.437
+   "s": 493.337,
+   "e": 493.837
   },
   {
    "w": "physical",
-   "s": 496.437,
-   "e": 496.862
+   "s": 493.837,
+   "e": 494.262
   },
   {
    "w": "store",
-   "s": 496.862,
-   "e": 497.212
+   "s": 494.262,
+   "e": 494.612
   },
   {
    "w": "in",
-   "s": 497.212,
+   "s": 494.612,
+   "e": 494.687
+  },
+  {
+   "w": "the",
+   "s": 494.687,
+   "e": 494.775
+  },
+  {
+   "w": "world,",
+   "s": 494.775,
+   "e": 495.25
+  },
+  {
+   "w": "inside",
+   "s": 495.35,
+   "e": 495.787
+  },
+  {
+   "w": "a",
+   "s": 495.787,
+   "e": 495.9
+  },
+  {
+   "w": "famous",
+   "s": 495.9,
+   "e": 496.325
+  },
+  {
+   "w": "department",
+   "s": 496.325,
+   "e": 496.85
+  },
+  {
+   "w": "store",
+   "s": 496.85,
+   "e": 497.2
+  },
+  {
+   "w": "in",
+   "s": 497.2,
    "e": 497.287
   },
   {
@@ -7039,2154 +7079,2114 @@
    "e": 497.375
   },
   {
-   "w": "world,",
-   "s": 497.375,
-   "e": 497.85
-  },
-  {
-   "w": "inside",
-   "s": 497.95,
-   "e": 498.387
-  },
-  {
-   "w": "a",
-   "s": 498.387,
-   "e": 498.5
-  },
-  {
-   "w": "famous",
-   "s": 498.5,
-   "e": 498.925
-  },
-  {
-   "w": "department",
-   "s": 498.925,
-   "e": 499.45
-  },
-  {
-   "w": "store",
-   "s": 499.45,
-   "e": 499.8
-  },
-  {
-   "w": "in",
-   "s": 499.8,
-   "e": 499.887
-  },
-  {
-   "w": "the",
-   "s": 499.887,
-   "e": 499.975
-  },
-  {
    "w": "heart",
-   "s": 499.975,
-   "e": 500.212
+   "s": 497.375,
+   "e": 497.612
   },
   {
    "w": "of",
-   "s": 500.212,
-   "e": 500.337
+   "s": 497.612,
+   "e": 497.737
   },
   {
    "w": "Paris.",
-   "s": 500.337,
-   "e": 501.1
+   "s": 497.737,
+   "e": 498.5
   },
   {
    "w": "Hundreds",
-   "s": 501.237,
-   "e": 501.687
+   "s": 498.637,
+   "e": 499.087
   },
   {
    "w": "of",
-   "s": 501.687,
-   "e": 501.812
+   "s": 499.087,
+   "e": 499.212
   },
   {
    "w": "shoppers",
-   "s": 501.812,
-   "e": 502.3
+   "s": 499.212,
+   "e": 499.7
   },
   {
    "w": "lined",
-   "s": 502.3,
-   "e": 502.612
+   "s": 499.7,
+   "e": 500.012
   },
   {
    "w": "up.",
-   "s": 502.612,
-   "e": 502.975
+   "s": 500.012,
+   "e": 500.375
   },
   {
    "w": "Protesters",
-   "s": 503.087,
-   "e": 503.75
+   "s": 500.487,
+   "e": 501.15
   },
   {
    "w": "gathered",
-   "s": 503.75,
-   "e": 504.15
+   "s": 501.15,
+   "e": 501.55
   },
   {
    "w": "outside.",
-   "s": 504.15,
-   "e": 504.975
+   "s": 501.55,
+   "e": 502.375
   },
   {
    "w": "And",
-   "s": 505.05,
-   "e": 505.187
+   "s": 502.45,
+   "e": 502.587
   },
   {
    "w": "on",
-   "s": 505.187,
-   "e": 505.287
+   "s": 502.587,
+   "e": 502.687
   },
   {
    "w": "the",
-   "s": 505.287,
-   "e": 505.375
+   "s": 502.687,
+   "e": 502.775
   },
   {
    "w": "very",
-   "s": 505.375,
-   "e": 505.687
+   "s": 502.775,
+   "e": 503.087
   },
   {
    "w": "same",
-   "s": 505.687,
-   "e": 506.025
+   "s": 503.087,
+   "e": 503.425
   },
   {
    "w": "day,",
-   "s": 506.025,
-   "e": 506.325
+   "s": 503.425,
+   "e": 503.725
   },
   {
    "w": "the",
-   "s": 506.362,
-   "e": 506.462
+   "s": 503.762,
+   "e": 503.862
   },
   {
    "w": "French",
-   "s": 506.462,
-   "e": 506.775
+   "s": 503.862,
+   "e": 504.175
   },
   {
    "w": "government",
-   "s": 506.775,
-   "e": 507.2
+   "s": 504.175,
+   "e": 504.6
   },
   {
    "w": "announced",
-   "s": 507.2,
-   "e": 507.612
+   "s": 504.6,
+   "e": 505.012
   },
   {
    "w": "it",
-   "s": 507.612,
-   "e": 507.687
+   "s": 505.012,
+   "e": 505.087
   },
   {
    "w": "was",
-   "s": 507.687,
-   "e": 507.8
+   "s": 505.087,
+   "e": 505.2
   },
   {
    "w": "starting",
-   "s": 507.8,
-   "e": 508.187
+   "s": 505.2,
+   "e": 505.587
   },
   {
    "w": "a",
-   "s": 508.187,
-   "e": 508.25
+   "s": 505.587,
+   "e": 505.65
   },
   {
    "w": "procedure",
-   "s": 508.25,
-   "e": 508.75
+   "s": 505.65,
+   "e": 506.15
   },
   {
    "w": "to",
-   "s": 508.75,
-   "e": 508.875
+   "s": 506.15,
+   "e": 506.275
   },
   {
    "w": "suspend",
-   "s": 508.875,
-   "e": 509.4
+   "s": 506.275,
+   "e": 506.8
   },
   {
    "w": "Shein's",
-   "s": 509.4,
-   "e": 509.825
+   "s": 506.8,
+   "e": 507.225
   },
   {
    "w": "website.",
-   "s": 509.825,
-   "e": 510.65
+   "s": 507.225,
+   "e": 508.05
   },
   {
    "w": "The",
-   "s": 511.55,
-   "e": 511.65
+   "s": 508.95,
+   "e": 509.05
   },
   {
    "w": "reason?",
-   "s": 511.65,
-   "e": 512.175
+   "s": 509.05,
+   "e": 509.575
   },
   {
    "w": "French",
-   "s": 512.287,
-   "e": 512.6
+   "s": 509.687,
+   "e": 510.0
   },
   {
    "w": "authorities",
-   "s": 512.6,
-   "e": 513.225
+   "s": 510.0,
+   "e": 510.625
   },
   {
    "w": "had",
-   "s": 513.225,
-   "e": 513.412
+   "s": 510.625,
+   "e": 510.812
   },
   {
    "w": "found",
-   "s": 513.412,
-   "e": 513.725
+   "s": 510.812,
+   "e": 511.125
   },
   {
    "w": "illegal",
-   "s": 513.725,
-   "e": 514.175
+   "s": 511.125,
+   "e": 511.575
   },
   {
    "w": "products,",
-   "s": 514.175,
-   "e": 514.7
+   "s": 511.575,
+   "e": 512.1
   },
   {
    "w": "including",
-   "s": 514.737,
-   "e": 515.25
+   "s": 512.137,
+   "e": 512.65
   },
   {
    "w": "childlike",
-   "s": 515.25,
-   "e": 515.887
+   "s": 512.65,
+   "e": 513.287
   },
   {
    "w": "sex",
-   "s": 515.887,
-   "e": 516.2
+   "s": 513.287,
+   "e": 513.6
   },
   {
    "w": "dolls",
-   "s": 516.2,
-   "e": 516.625
+   "s": 513.6,
+   "e": 514.025
   },
   {
    "w": "and",
-   "s": 516.625,
-   "e": 516.75
+   "s": 514.025,
+   "e": 514.15
   },
   {
    "w": "illegal",
-   "s": 516.75,
-   "e": 517.2
+   "s": 514.15,
+   "e": 514.6
   },
   {
    "w": "weapons,",
-   "s": 517.2,
-   "e": 517.625
+   "s": 514.6,
+   "e": 515.025
   },
   {
    "w": "being",
-   "s": 517.675,
-   "e": 517.987
+   "s": 515.075,
+   "e": 515.387
   },
   {
    "w": "sold",
-   "s": 517.987,
-   "e": 518.375
+   "s": 515.387,
+   "e": 515.775
   },
   {
    "w": "by",
-   "s": 518.375,
-   "e": 518.587
+   "s": 515.775,
+   "e": 515.987
   },
   {
    "w": "outside",
-   "s": 518.587,
-   "e": 519.212
+   "s": 515.987,
+   "e": 516.612
   },
   {
    "w": "sellers",
-   "s": 519.212,
-   "e": 519.65
+   "s": 516.612,
+   "e": 517.05
   },
   {
    "w": "on",
-   "s": 519.65,
-   "e": 519.875
+   "s": 517.05,
+   "e": 517.275
   },
   {
    "w": "Shein's",
-   "s": 519.875,
-   "e": 520.325
+   "s": 517.275,
+   "e": 517.725
   },
   {
    "w": "marketplace.",
-   "s": 520.325,
-   "e": 521.3
+   "s": 517.725,
+   "e": 518.7
   },
   {
    "w": "Shein",
-   "s": 521.45,
-   "e": 521.862
+   "s": 518.85,
+   "e": 519.262
   },
   {
    "w": "said",
-   "s": 521.862,
-   "e": 522.087
+   "s": 519.262,
+   "e": 519.487
   },
   {
    "w": "it",
-   "s": 522.087,
-   "e": 522.225
+   "s": 519.487,
+   "e": 519.625
   },
   {
    "w": "removed",
-   "s": 522.225,
-   "e": 522.7
+   "s": 519.625,
+   "e": 520.1
   },
   {
    "w": "the",
-   "s": 522.7,
-   "e": 522.8
+   "s": 520.1,
+   "e": 520.2
   },
   {
    "w": "listings",
-   "s": 522.8,
-   "e": 523.325
+   "s": 520.2,
+   "e": 520.725
   },
   {
    "w": "and",
-   "s": 523.325,
-   "e": 523.45
+   "s": 520.725,
+   "e": 520.85
   },
   {
    "w": "suspended",
-   "s": 523.45,
-   "e": 524.012
+   "s": 520.85,
+   "e": 521.412
   },
   {
    "w": "its",
-   "s": 524.012,
-   "e": 524.2
+   "s": 521.412,
+   "e": 521.6
   },
   {
    "w": "marketplace",
-   "s": 524.2,
-   "e": 524.85
+   "s": 521.6,
+   "e": 522.25
   },
   {
    "w": "in",
-   "s": 524.85,
-   "e": 525.012
+   "s": 522.25,
+   "e": 522.412
   },
   {
    "w": "France.",
-   "s": 525.012,
-   "e": 525.7
+   "s": 522.412,
+   "e": 523.1
   },
   {
    "w": "But",
-   "s": 525.8,
-   "e": 525.937
+   "s": 523.2,
+   "e": 523.337
   },
   {
    "w": "the",
-   "s": 525.937,
-   "e": 526.037
+   "s": 523.337,
+   "e": 523.437
   },
   {
    "w": "damage",
-   "s": 526.037,
-   "e": 526.55
+   "s": 523.437,
+   "e": 523.95
   },
   {
    "w": "to",
-   "s": 526.55,
-   "e": 526.7
+   "s": 523.95,
+   "e": 524.1
   },
   {
    "w": "its",
-   "s": 526.7,
-   "e": 526.9
+   "s": 524.1,
+   "e": 524.3
   },
   {
    "w": "image",
-   "s": 526.9,
-   "e": 527.275
+   "s": 524.3,
+   "e": 524.675
   },
   {
    "w": "was",
-   "s": 527.275,
-   "e": 527.475
+   "s": 524.675,
+   "e": 524.875
   },
   {
    "w": "done.",
-   "s": 527.475,
-   "e": 528.2
+   "s": 524.875,
+   "e": 525.6
   },
   {
    "w": "And",
-   "s": 529.05,
-   "e": 529.187
+   "s": 526.45,
+   "e": 526.587
   },
   {
    "w": "all",
-   "s": 529.187,
-   "e": 529.387
+   "s": 526.587,
+   "e": 526.787
   },
   {
    "w": "of",
-   "s": 529.387,
-   "e": 529.475
+   "s": 526.787,
+   "e": 526.875
   },
   {
    "w": "this",
-   "s": 529.475,
-   "e": 529.687
+   "s": 526.875,
+   "e": 527.087
   },
   {
    "w": "showed",
-   "s": 529.687,
-   "e": 529.937
+   "s": 527.087,
+   "e": 527.337
   },
   {
    "w": "up",
-   "s": 529.937,
-   "e": 530.125
+   "s": 527.337,
+   "e": 527.525
   },
   {
    "w": "where",
-   "s": 530.125,
-   "e": 530.287
+   "s": 527.525,
+   "e": 527.687
   },
   {
    "w": "it",
-   "s": 530.287,
-   "e": 530.375
+   "s": 527.687,
+   "e": 527.775
   },
   {
    "w": "hurts",
-   "s": 530.375,
-   "e": 530.675
+   "s": 527.775,
+   "e": 528.075
   },
   {
    "w": "the",
-   "s": 530.675,
-   "e": 530.775
+   "s": 528.075,
+   "e": 528.175
   },
   {
    "w": "most.",
-   "s": 530.775,
-   "e": 531.275
+   "s": 528.175,
+   "e": 528.675
   },
   {
    "w": "In",
-   "s": 531.387,
-   "e": 531.512
+   "s": 528.787,
+   "e": 528.912
   },
   {
    "w": "the",
-   "s": 531.512,
-   "e": 531.6
+   "s": 528.912,
+   "e": 529.0
   },
   {
    "w": "numbers.",
-   "s": 531.6,
-   "e": 532.4
+   "s": 529.0,
+   "e": 529.8
   },
   {
    "w": "In",
-   "s": 533.275,
-   "e": 533.35
+   "s": 530.675,
+   "e": 530.75
   },
   {
    "w": "2023,",
-   "s": 533.35,
-   "e": 534.2
+   "s": 530.75,
+   "e": 531.6
   },
   {
    "w": "investors",
-   "s": 534.3,
-   "e": 534.812
+   "s": 531.7,
+   "e": 532.212
   },
   {
    "w": "had",
-   "s": 534.812,
-   "e": 534.925
+   "s": 532.212,
+   "e": 532.325
   },
   {
    "w": "already",
-   "s": 534.925,
-   "e": 535.3
+   "s": 532.325,
+   "e": 532.7
   },
   {
    "w": "cut",
-   "s": 535.3,
-   "e": 535.525
+   "s": 532.7,
+   "e": 532.925
   },
   {
    "w": "Shein's",
-   "s": 535.525,
-   "e": 535.85
+   "s": 532.925,
+   "e": 533.25
   },
   {
    "w": "valuation",
-   "s": 535.85,
-   "e": 536.45
+   "s": 533.25,
+   "e": 533.85
   },
   {
    "w": "to",
-   "s": 536.45,
-   "e": 536.562
+   "s": 533.85,
+   "e": 533.962
   },
   {
    "w": "about",
-   "s": 536.562,
-   "e": 536.837
+   "s": 533.962,
+   "e": 534.237
   },
   {
    "w": "sixty",
-   "s": 536.837,
-   "e": 537.2
+   "s": 534.237,
+   "e": 534.6
   },
   {
    "w": "six",
-   "s": 537.2,
-   "e": 537.45
+   "s": 534.6,
+   "e": 534.85
   },
   {
    "w": "billion",
-   "s": 537.45,
-   "e": 537.775
+   "s": 534.85,
+   "e": 535.175
   },
   {
    "w": "dollars.",
-   "s": 537.775,
-   "e": 538.45
+   "s": 535.175,
+   "e": 535.85
   },
   {
    "w": "When",
-   "s": 538.525,
-   "e": 538.662
+   "s": 535.925,
+   "e": 536.062
   },
   {
    "w": "the",
-   "s": 538.662,
-   "e": 538.75
+   "s": 536.062,
+   "e": 536.15
   },
   {
    "w": "company",
-   "s": 538.75,
-   "e": 539.087
+   "s": 536.15,
+   "e": 536.487
   },
   {
    "w": "finally",
-   "s": 539.087,
-   "e": 539.475
+   "s": 536.487,
+   "e": 536.875
   },
   {
    "w": "revealed",
-   "s": 539.475,
-   "e": 539.812
+   "s": 536.875,
+   "e": 537.212
   },
   {
    "w": "its",
-   "s": 539.812,
-   "e": 539.912
+   "s": 537.212,
+   "e": 537.312
   },
   {
    "w": "accounts,",
-   "s": 539.912,
-   "e": 540.375
+   "s": 537.312,
+   "e": 537.775
   },
   {
    "w": "they",
-   "s": 540.45,
-   "e": 540.612
+   "s": 537.85,
+   "e": 538.012
   },
   {
    "w": "showed",
-   "s": 540.612,
-   "e": 540.862
+   "s": 538.012,
+   "e": 538.262
   },
   {
    "w": "that",
-   "s": 540.862,
-   "e": 540.975
+   "s": 538.262,
+   "e": 538.375
   },
   {
    "w": "revenue",
-   "s": 540.975,
-   "e": 541.237
+   "s": 538.375,
+   "e": 538.637
   },
   {
    "w": "was",
-   "s": 541.237,
-   "e": 541.337
+   "s": 538.637,
+   "e": 538.737
   },
   {
    "w": "still",
-   "s": 541.337,
-   "e": 541.575
+   "s": 538.737,
+   "e": 538.975
   },
   {
    "w": "growing,",
-   "s": 541.575,
-   "e": 541.925
+   "s": 538.975,
+   "e": 539.325
   },
   {
    "w": "to",
-   "s": 541.975,
-   "e": 542.1
+   "s": 539.375,
+   "e": 539.5
   },
   {
    "w": "forty",
-   "s": 542.1,
-   "e": 542.375
+   "s": 539.5,
+   "e": 539.775
   },
   {
    "w": "one",
-   "s": 542.375,
-   "e": 542.6
+   "s": 539.775,
+   "e": 540.0
   },
   {
    "w": "point",
-   "s": 542.6,
-   "e": 542.85
+   "s": 540.0,
+   "e": 540.25
   },
   {
    "w": "eight",
-   "s": 542.85,
-   "e": 543.05
+   "s": 540.25,
+   "e": 540.45
   },
   {
    "w": "billion",
-   "s": 543.05,
-   "e": 543.35
+   "s": 540.45,
+   "e": 540.75
   },
   {
    "w": "dollars",
-   "s": 543.35,
-   "e": 543.712
+   "s": 540.75,
+   "e": 541.112
   },
   {
    "w": "in",
-   "s": 543.712,
-   "e": 543.8
+   "s": 541.112,
+   "e": 541.2
   },
   {
    "w": "2025.",
-   "s": 543.8,
-   "e": 544.825
+   "s": 541.2,
+   "e": 542.225
   },
   {
    "w": "But",
-   "s": 544.925,
-   "e": 545.075
+   "s": 542.325,
+   "e": 542.475
   },
   {
    "w": "profit",
-   "s": 545.075,
-   "e": 545.412
+   "s": 542.475,
+   "e": 542.812
   },
   {
    "w": "had",
-   "s": 545.412,
-   "e": 545.525
+   "s": 542.812,
+   "e": 542.925
   },
   {
    "w": "dropped",
-   "s": 545.525,
-   "e": 545.787
+   "s": 542.925,
+   "e": 543.187
   },
   {
    "w": "by",
-   "s": 545.787,
-   "e": 545.925
+   "s": 543.187,
+   "e": 543.325
   },
   {
    "w": "almost",
-   "s": 545.925,
-   "e": 546.275
+   "s": 543.325,
+   "e": 543.675
   },
   {
    "w": "forty",
-   "s": 546.275,
-   "e": 546.55
+   "s": 543.675,
+   "e": 543.95
   },
   {
    "w": "percent.",
-   "s": 546.55,
-   "e": 547.2
+   "s": 543.95,
+   "e": 544.6
   },
   {
    "w": "And",
-   "s": 547.262,
-   "e": 547.387
+   "s": 544.662,
+   "e": 544.787
   },
   {
    "w": "in",
-   "s": 547.387,
-   "e": 547.462
+   "s": 544.787,
+   "e": 544.862
   },
   {
    "w": "the",
-   "s": 547.462,
-   "e": 547.55
+   "s": 544.862,
+   "e": 544.95
   },
   {
    "w": "first",
-   "s": 547.55,
-   "e": 547.775
+   "s": 544.95,
+   "e": 545.175
   },
   {
    "w": "three",
-   "s": 547.775,
-   "e": 547.912
+   "s": 545.175,
+   "e": 545.312
   },
   {
    "w": "months",
-   "s": 547.912,
-   "e": 548.087
+   "s": 545.312,
+   "e": 545.487
   },
   {
    "w": "of",
-   "s": 548.087,
-   "e": 548.175
+   "s": 545.487,
+   "e": 545.575
   },
   {
    "w": "2026,",
-   "s": 548.175,
-   "e": 548.975
+   "s": 545.575,
+   "e": 546.375
   },
   {
    "w": "Shein",
-   "s": 549.05,
-   "e": 549.325
+   "s": 546.45,
+   "e": 546.725
   },
   {
    "w": "actually",
-   "s": 549.325,
-   "e": 549.725
+   "s": 546.725,
+   "e": 547.125
   },
   {
    "w": "lost",
-   "s": 549.725,
-   "e": 550.05
+   "s": 547.125,
+   "e": 547.45
   },
   {
    "w": "money,",
-   "s": 550.05,
-   "e": 550.35
+   "s": 547.45,
+   "e": 547.75
   },
   {
    "w": "ninety",
-   "s": 550.4,
-   "e": 550.725
+   "s": 547.8,
+   "e": 548.125
   },
   {
    "w": "nine",
-   "s": 550.725,
-   "e": 550.975
+   "s": 548.125,
+   "e": 548.375
   },
   {
    "w": "million",
-   "s": 550.975,
-   "e": 551.3
+   "s": 548.375,
+   "e": 548.7
   },
   {
    "w": "dollars,",
-   "s": 551.3,
-   "e": 551.775
+   "s": 548.7,
+   "e": 549.175
   },
   {
    "w": "partly",
-   "s": 551.85,
-   "e": 552.25
+   "s": 549.25,
+   "e": 549.65
   },
   {
    "w": "because",
-   "s": 552.25,
-   "e": 552.587
+   "s": 549.65,
+   "e": 549.987
   },
   {
    "w": "of",
-   "s": 552.587,
-   "e": 552.662
+   "s": 549.987,
+   "e": 550.062
   },
   {
    "w": "an",
-   "s": 552.662,
-   "e": 552.737
+   "s": 550.062,
+   "e": 550.137
   },
   {
    "w": "accounting",
-   "s": 552.737,
-   "e": 553.2
+   "s": 550.137,
+   "e": 550.6
   },
   {
    "w": "charge.",
-   "s": 553.2,
-   "e": 553.875
+   "s": 550.6,
+   "e": 551.275
   },
   {
    "w": "For",
-   "s": 554.8,
-   "e": 554.962
+   "s": 552.2,
+   "e": 552.362
   },
   {
    "w": "years,",
-   "s": 554.962,
-   "e": 555.4
+   "s": 552.362,
+   "e": 552.8
   },
   {
    "w": "Shein",
-   "s": 555.462,
-   "e": 555.825
+   "s": 552.862,
+   "e": 553.225
   },
   {
    "w": "had",
-   "s": 555.825,
-   "e": 555.95
+   "s": 553.225,
+   "e": 553.35
   },
   {
    "w": "tried",
-   "s": 555.95,
-   "e": 556.212
+   "s": 553.35,
+   "e": 553.612
   },
   {
    "w": "to",
-   "s": 556.212,
-   "e": 556.325
+   "s": 553.612,
+   "e": 553.725
   },
   {
    "w": "list",
-   "s": 556.325,
-   "e": 556.55
+   "s": 553.725,
+   "e": 553.95
   },
   {
    "w": "its",
-   "s": 556.55,
-   "e": 556.737
+   "s": 553.95,
+   "e": 554.137
   },
   {
    "w": "shares",
-   "s": 556.737,
-   "e": 557.162
+   "s": 554.137,
+   "e": 554.562
   },
   {
    "w": "on",
-   "s": 557.162,
-   "e": 557.262
+   "s": 554.562,
+   "e": 554.662
   },
   {
    "w": "the",
-   "s": 557.262,
-   "e": 557.35
+   "s": 554.662,
+   "e": 554.75
   },
   {
    "w": "New",
-   "s": 557.35,
-   "e": 557.525
+   "s": 554.75,
+   "e": 554.925
   },
   {
    "w": "York",
-   "s": 557.525,
-   "e": 557.8
+   "s": 554.925,
+   "e": 555.2
   },
   {
    "w": "Stock",
-   "s": 557.8,
-   "e": 558.125
+   "s": 555.2,
+   "e": 555.525
   },
   {
    "w": "Exchange.",
-   "s": 558.125,
-   "e": 558.875
+   "s": 555.525,
+   "e": 556.275
   },
   {
    "w": "Then",
-   "s": 559.012,
-   "e": 559.425
+   "s": 556.412,
+   "e": 556.825
   },
   {
    "w": "in",
-   "s": 559.425,
-   "e": 559.6
+   "s": 556.825,
+   "e": 557.0
   },
   {
    "w": "London.",
-   "s": 559.6,
-   "e": 560.225
+   "s": 557.0,
+   "e": 557.625
   },
   {
    "w": "Both",
-   "s": 560.337,
-   "e": 560.625
+   "s": 557.737,
+   "e": 558.025
   },
   {
    "w": "attempts",
-   "s": 560.625,
-   "e": 561.05
+   "s": 558.025,
+   "e": 558.45
   },
   {
    "w": "went",
-   "s": 561.05,
-   "e": 561.225
+   "s": 558.45,
+   "e": 558.625
   },
   {
    "w": "nowhere.",
-   "s": 561.225,
-   "e": 562.1
+   "s": 558.625,
+   "e": 559.5
   },
   {
    "w": "In",
-   "s": 562.975,
-   "e": 563.062
+   "s": 560.375,
+   "e": 560.462
   },
   {
    "w": "the",
-   "s": 563.062,
-   "e": 563.2
+   "s": 560.462,
+   "e": 560.6
   },
   {
    "w": "end,",
-   "s": 563.2,
-   "e": 563.4
+   "s": 560.6,
+   "e": 560.8
   },
   {
    "w": "it",
-   "s": 563.437,
-   "e": 563.512
+   "s": 560.837,
+   "e": 560.912
   },
   {
    "w": "went",
-   "s": 563.512,
-   "e": 563.662
+   "s": 560.912,
+   "e": 561.062
   },
   {
    "w": "back",
-   "s": 563.662,
-   "e": 563.925
+   "s": 561.062,
+   "e": 561.325
   },
   {
    "w": "home,",
-   "s": 563.925,
-   "e": 564.225
+   "s": 561.325,
+   "e": 561.625
   },
   {
    "w": "to",
-   "s": 564.275,
-   "e": 564.4
+   "s": 561.675,
+   "e": 561.8
   },
   {
    "w": "Hong",
-   "s": 564.4,
-   "e": 564.675
+   "s": 561.8,
+   "e": 562.075
   },
   {
    "w": "Kong.",
-   "s": 564.675,
-   "e": 565.3
+   "s": 562.075,
+   "e": 562.7
   },
   {
    "w": "On",
-   "s": 566.575,
-   "e": 566.7
+   "s": 563.975,
+   "e": 564.1
   },
   {
    "w": "September",
-   "s": 566.7,
-   "e": 567.237
+   "s": 564.1,
+   "e": 564.637
   },
   {
    "w": "1st,",
-   "s": 567.237,
-   "e": 567.575
+   "s": 564.637,
+   "e": 564.975
   },
   {
    "w": "2026,",
-   "s": 567.65,
-   "e": 568.55
+   "s": 565.05,
+   "e": 565.95
   },
   {
    "w": "Shein",
-   "s": 568.637,
-   "e": 569.05
+   "s": 566.037,
+   "e": 566.45
   },
   {
    "w": "finally",
-   "s": 569.05,
-   "e": 569.525
+   "s": 566.45,
+   "e": 566.925
   },
   {
    "w": "became",
-   "s": 569.525,
-   "e": 569.887
+   "s": 566.925,
+   "e": 567.287
   },
   {
    "w": "a",
-   "s": 569.887,
-   "e": 569.95
+   "s": 567.287,
+   "e": 567.35
   },
   {
    "w": "public",
-   "s": 569.95,
-   "e": 570.35
+   "s": 567.35,
+   "e": 567.75
   },
   {
    "w": "company.",
-   "s": 570.35,
-   "e": 571.05
+   "s": 567.75,
+   "e": 568.45
   },
   {
    "w": "Its",
-   "s": 571.15,
-   "e": 571.4
+   "s": 568.55,
+   "e": 568.8
   },
   {
    "w": "value:",
-   "s": 571.4,
-   "e": 571.925
+   "s": 568.8,
+   "e": 569.325
   },
   {
    "w": "around",
-   "s": 572.025,
-   "e": 572.412
+   "s": 569.425,
+   "e": 569.812
   },
   {
    "w": "twenty",
-   "s": 572.412,
-   "e": 572.737
+   "s": 569.812,
+   "e": 570.137
   },
   {
    "w": "six",
-   "s": 572.737,
-   "e": 573.037
+   "s": 570.137,
+   "e": 570.437
   },
   {
    "w": "billion",
-   "s": 573.037,
-   "e": 573.45
+   "s": 570.437,
+   "e": 570.85
   },
   {
    "w": "dollars.",
-   "s": 573.45,
-   "e": 574.125
+   "s": 570.85,
+   "e": 571.525
   },
   {
    "w": "About",
-   "s": 574.2,
-   "e": 574.412
+   "s": 571.6,
+   "e": 571.812
   },
   {
    "w": "a",
-   "s": 574.412,
-   "e": 574.487
+   "s": 571.812,
+   "e": 571.887
   },
   {
    "w": "quarter",
-   "s": 574.487,
-   "e": 574.95
+   "s": 571.887,
+   "e": 572.35
   },
   {
    "w": "of",
-   "s": 574.95,
-   "e": 575.05
+   "s": 572.35,
+   "e": 572.45
   },
   {
    "w": "what",
-   "s": 575.05,
-   "e": 575.187
+   "s": 572.45,
+   "e": 572.587
   },
   {
    "w": "it",
-   "s": 575.187,
-   "e": 575.262
+   "s": 572.587,
+   "e": 572.662
   },
   {
    "w": "was",
-   "s": 575.262,
-   "e": 575.437
+   "s": 572.662,
+   "e": 572.837
   },
   {
    "w": "worth",
-   "s": 575.437,
-   "e": 575.75
+   "s": 572.837,
+   "e": 573.15
   },
   {
    "w": "just",
-   "s": 575.75,
-   "e": 576.037
+   "s": 573.15,
+   "e": 573.437
   },
   {
    "w": "four",
-   "s": 576.037,
-   "e": 576.325
+   "s": 573.437,
+   "e": 573.725
   },
   {
    "w": "years",
-   "s": 576.325,
-   "e": 576.625
+   "s": 573.725,
+   "e": 574.025
   },
   {
    "w": "earlier.",
-   "s": 576.625,
-   "e": 577.35
+   "s": 574.025,
+   "e": 574.75
   },
   {
    "w": "And",
-   "s": 577.425,
-   "e": 577.562
+   "s": 574.825,
+   "e": 574.962
   },
   {
    "w": "on",
-   "s": 577.562,
-   "e": 577.662
+   "s": 574.962,
+   "e": 575.062
   },
   {
    "w": "its",
-   "s": 577.662,
-   "e": 577.8
+   "s": 575.062,
+   "e": 575.2
   },
   {
    "w": "very",
-   "s": 577.8,
-   "e": 578.087
+   "s": 575.2,
+   "e": 575.487
   },
   {
    "w": "first",
-   "s": 578.087,
-   "e": 578.362
+   "s": 575.487,
+   "e": 575.762
   },
   {
    "w": "day",
-   "s": 578.362,
-   "e": 578.537
+   "s": 575.762,
+   "e": 575.937
   },
   {
    "w": "of",
-   "s": 578.537,
-   "e": 578.625
+   "s": 575.937,
+   "e": 576.025
   },
   {
    "w": "trading,",
-   "s": 578.625,
-   "e": 579.05
+   "s": 576.025,
+   "e": 576.45
   },
   {
    "w": "the",
-   "s": 579.087,
-   "e": 579.212
+   "s": 576.487,
+   "e": 576.612
   },
   {
    "w": "shares",
-   "s": 579.212,
-   "e": 579.6
+   "s": 576.612,
+   "e": 577.0
   },
   {
    "w": "fell",
-   "s": 579.6,
-   "e": 579.825
+   "s": 577.0,
+   "e": 577.225
   },
   {
    "w": "by",
-   "s": 579.825,
-   "e": 580.05
+   "s": 577.225,
+   "e": 577.45
   },
   {
    "w": "as",
-   "s": 580.05,
-   "e": 580.212
+   "s": 577.45,
+   "e": 577.612
   },
   {
    "w": "much",
-   "s": 580.212,
-   "e": 580.475
+   "s": 577.612,
+   "e": 577.875
   },
   {
    "w": "as",
-   "s": 580.475,
-   "e": 580.637
+   "s": 577.875,
+   "e": 578.037
   },
   {
    "w": "ten",
-   "s": 580.637,
-   "e": 580.9
+   "s": 578.037,
+   "e": 578.3
   },
   {
    "w": "percent",
-   "s": 580.9,
-   "e": 581.35
+   "s": 578.3,
+   "e": 578.75
   },
   {
    "w": "before",
-   "s": 581.35,
-   "e": 581.7
+   "s": 578.75,
+   "e": 579.1
   },
   {
    "w": "recovering",
-   "s": 581.7,
-   "e": 582.25
+   "s": 579.1,
+   "e": 579.65
   },
   {
    "w": "some",
-   "s": 582.25,
-   "e": 582.412
+   "s": 579.65,
+   "e": 579.812
   },
   {
    "w": "of",
-   "s": 582.412,
-   "e": 582.487
+   "s": 579.812,
+   "e": 579.887
   },
   {
    "w": "the",
-   "s": 582.487,
-   "e": 582.575
+   "s": 579.887,
+   "e": 579.975
   },
   {
    "w": "losses.",
-   "s": 582.575,
-   "e": 583.55
+   "s": 579.975,
+   "e": 580.95
   },
   {
    "w": "So,",
-   "s": 584.425,
-   "e": 584.525
+   "s": 581.825,
+   "e": 581.925
   },
   {
    "w": "did",
-   "s": 584.562,
-   "e": 584.725
+   "s": 581.962,
+   "e": 582.125
   },
   {
    "w": "Shein",
-   "s": 584.725,
-   "e": 585.025
+   "s": 582.125,
+   "e": 582.425
   },
   {
    "w": "win",
-   "s": 585.025,
-   "e": 585.25
+   "s": 582.425,
+   "e": 582.65
   },
   {
    "w": "or",
-   "s": 585.25,
-   "e": 585.4
+   "s": 582.65,
+   "e": 582.8
   },
   {
    "w": "lose?",
-   "s": 585.4,
-   "e": 586.025
+   "s": 582.8,
+   "e": 583.425
   },
   {
    "w": "It",
-   "s": 586.9,
-   "e": 586.987
+   "s": 584.3,
+   "e": 584.387
   },
   {
    "w": "depends",
-   "s": 586.987,
-   "e": 587.312
+   "s": 584.387,
+   "e": 584.712
   },
   {
    "w": "on",
-   "s": 587.312,
-   "e": 587.425
+   "s": 584.712,
+   "e": 584.825
   },
   {
    "w": "how",
-   "s": 587.425,
-   "e": 587.625
+   "s": 584.825,
+   "e": 585.025
   },
   {
    "w": "you",
-   "s": 587.625,
-   "e": 587.775
+   "s": 585.025,
+   "e": 585.175
   },
   {
    "w": "look",
-   "s": 587.775,
-   "e": 587.987
+   "s": 585.175,
+   "e": 585.387
   },
   {
    "w": "at",
-   "s": 587.987,
-   "e": 588.125
+   "s": 585.387,
+   "e": 585.525
   },
   {
    "w": "it.",
-   "s": 588.125,
-   "e": 588.525
+   "s": 585.525,
+   "e": 585.925
   },
   {
    "w": "Shein",
-   "s": 589.525,
-   "e": 589.862
+   "s": 586.925,
+   "e": 587.262
   },
   {
    "w": "proved",
-   "s": 589.862,
-   "e": 590.275
+   "s": 587.262,
+   "e": 587.675
   },
   {
    "w": "that",
-   "s": 590.275,
-   "e": 590.412
+   "s": 587.675,
+   "e": 587.812
   },
   {
    "w": "a",
-   "s": 590.412,
-   "e": 590.512
+   "s": 587.812,
+   "e": 587.912
   },
   {
    "w": "company",
-   "s": 590.512,
-   "e": 591.0
+   "s": 587.912,
+   "e": 588.4
   },
   {
    "w": "with",
-   "s": 591.0,
-   "e": 591.175
+   "s": 588.4,
+   "e": 588.575
   },
   {
    "w": "no",
-   "s": 591.175,
-   "e": 591.412
+   "s": 588.575,
+   "e": 588.812
   },
   {
    "w": "factories,",
-   "s": 591.412,
-   "e": 592.075
+   "s": 588.812,
+   "e": 589.475
   },
   {
    "w": "no",
-   "s": 592.162,
-   "e": 592.437
+   "s": 589.562,
+   "e": 589.837
   },
   {
    "w": "stores",
-   "s": 592.437,
-   "e": 592.975
+   "s": 589.837,
+   "e": 590.375
   },
   {
    "w": "and",
-   "s": 592.975,
-   "e": 593.1
+   "s": 590.375,
+   "e": 590.5
   },
   {
    "w": "no",
-   "s": 593.1,
-   "e": 593.35
+   "s": 590.5,
+   "e": 590.75
   },
   {
    "w": "famous",
-   "s": 593.35,
-   "e": 593.775
+   "s": 590.75,
+   "e": 591.175
   },
   {
    "w": "designers",
-   "s": 593.775,
-   "e": 594.35
+   "s": 591.175,
+   "e": 591.75
   },
   {
    "w": "could",
-   "s": 594.35,
-   "e": 594.537
+   "s": 591.75,
+   "e": 591.937
   },
   {
    "w": "beat",
-   "s": 594.537,
-   "e": 594.8
+   "s": 591.937,
+   "e": 592.2
   },
   {
    "w": "the",
-   "s": 594.8,
-   "e": 594.937
+   "s": 592.2,
+   "e": 592.337
   },
   {
    "w": "biggest",
-   "s": 594.937,
-   "e": 595.3
+   "s": 592.337,
+   "e": 592.7
   },
   {
    "w": "brands",
-   "s": 595.3,
-   "e": 595.675
+   "s": 592.7,
+   "e": 593.075
   },
   {
    "w": "in",
-   "s": 595.675,
-   "e": 595.837
+   "s": 593.075,
+   "e": 593.237
   },
   {
    "w": "fashion,",
-   "s": 595.837,
-   "e": 596.425
+   "s": 593.237,
+   "e": 593.825
   },
   {
    "w": "using",
-   "s": 596.5,
-   "e": 596.862
+   "s": 593.9,
+   "e": 594.262
   },
   {
    "w": "nothing",
-   "s": 596.862,
-   "e": 597.275
+   "s": 594.262,
+   "e": 594.675
   },
   {
    "w": "but",
-   "s": 597.275,
-   "e": 597.462
+   "s": 594.675,
+   "e": 594.862
   },
   {
    "w": "data,",
-   "s": 597.462,
-   "e": 597.9
+   "s": 594.862,
+   "e": 595.3
   },
   {
    "w": "speed",
-   "s": 598.0,
-   "e": 598.5
+   "s": 595.4,
+   "e": 595.9
   },
   {
    "w": "and",
-   "s": 598.5,
-   "e": 598.612
+   "s": 595.9,
+   "e": 596.012
   },
   {
    "w": "a",
-   "s": 598.612,
-   "e": 598.712
+   "s": 596.012,
+   "e": 596.112
   },
   {
    "w": "phone",
-   "s": 598.712,
-   "e": 599.062
+   "s": 596.112,
+   "e": 596.462
   },
   {
    "w": "screen.",
-   "s": 599.062,
-   "e": 599.875
+   "s": 596.462,
+   "e": 597.275
   },
   {
    "w": "Rivals",
-   "s": 600.037,
-   "e": 600.55
+   "s": 597.437,
+   "e": 597.95
   },
   {
    "w": "across",
-   "s": 600.55,
-   "e": 600.912
+   "s": 597.95,
+   "e": 598.312
   },
   {
    "w": "the",
-   "s": 600.912,
-   "e": 601.05
+   "s": 598.312,
+   "e": 598.45
   },
   {
    "w": "industry",
-   "s": 601.05,
-   "e": 601.525
+   "s": 598.45,
+   "e": 598.925
   },
   {
    "w": "have",
-   "s": 601.525,
-   "e": 601.7
+   "s": 598.925,
+   "e": 599.1
   },
   {
    "w": "studied",
-   "s": 601.7,
-   "e": 602.062
+   "s": 599.1,
+   "e": 599.462
   },
   {
    "w": "its",
-   "s": 602.062,
-   "e": 602.25
+   "s": 599.462,
+   "e": 599.65
   },
   {
    "w": "model,",
-   "s": 602.25,
-   "e": 602.625
+   "s": 599.65,
+   "e": 600.025
   },
   {
    "w": "and",
-   "s": 602.7,
-   "e": 602.837
+   "s": 600.1,
+   "e": 600.237
   },
   {
    "w": "some",
-   "s": 602.837,
-   "e": 603.1
+   "s": 600.237,
+   "e": 600.5
   },
   {
    "w": "are",
-   "s": 603.1,
-   "e": 603.225
+   "s": 600.5,
+   "e": 600.625
   },
   {
    "w": "trying",
-   "s": 603.225,
-   "e": 603.587
+   "s": 600.625,
+   "e": 600.987
   },
   {
    "w": "to",
-   "s": 603.587,
-   "e": 603.675
+   "s": 600.987,
+   "e": 601.075
   },
   {
    "w": "copy",
-   "s": 603.675,
-   "e": 604.05
+   "s": 601.075,
+   "e": 601.45
   },
   {
    "w": "it.",
-   "s": 604.05,
-   "e": 604.6
+   "s": 601.45,
+   "e": 602.0
   },
   {
    "w": "But",
-   "s": 605.5,
-   "e": 605.675
+   "s": 602.9,
+   "e": 603.075
   },
   {
    "w": "Shein",
-   "s": 605.675,
-   "e": 606.087
+   "s": 603.075,
+   "e": 603.487
   },
   {
    "w": "also",
-   "s": 606.087,
-   "e": 606.487
+   "s": 603.487,
+   "e": 603.887
   },
   {
    "w": "proved",
-   "s": 606.487,
-   "e": 606.925
+   "s": 603.887,
+   "e": 604.325
   },
   {
    "w": "that",
-   "s": 606.925,
-   "e": 607.15
+   "s": 604.325,
+   "e": 604.55
   },
   {
    "w": "cheap",
-   "s": 607.15,
-   "e": 607.487
+   "s": 604.55,
+   "e": 604.887
   },
   {
    "w": "always",
-   "s": 607.487,
-   "e": 607.962
+   "s": 604.887,
+   "e": 605.362
   },
   {
    "w": "has",
-   "s": 607.962,
-   "e": 608.112
+   "s": 605.362,
+   "e": 605.512
   },
   {
    "w": "a",
-   "s": 608.112,
-   "e": 608.212
+   "s": 605.512,
+   "e": 605.612
   },
   {
    "w": "cost.",
-   "s": 608.212,
-   "e": 608.85
+   "s": 605.612,
+   "e": 606.25
   },
   {
    "w": "Sometimes",
-   "s": 608.962,
-   "e": 609.55
+   "s": 606.362,
+   "e": 606.95
   },
   {
    "w": "it's",
-   "s": 609.55,
-   "e": 609.762
+   "s": 606.95,
+   "e": 607.162
   },
   {
    "w": "paid",
-   "s": 609.762,
-   "e": 610.125
+   "s": 607.162,
+   "e": 607.525
   },
   {
    "w": "by",
-   "s": 610.125,
-   "e": 610.337
+   "s": 607.525,
+   "e": 607.737
   },
   {
    "w": "workers.",
-   "s": 610.337,
-   "e": 611.0
+   "s": 607.737,
+   "e": 608.4
   },
   {
    "w": "Sometimes",
-   "s": 611.112,
-   "e": 611.75
+   "s": 608.512,
+   "e": 609.15
   },
   {
    "w": "by",
-   "s": 611.75,
-   "e": 611.925
+   "s": 609.15,
+   "e": 609.325
   },
   {
    "w": "designers.",
-   "s": 611.925,
-   "e": 612.675
+   "s": 609.325,
+   "e": 610.075
   },
   {
    "w": "Sometimes",
-   "s": 612.762,
-   "e": 613.4
+   "s": 610.162,
+   "e": 610.8
   },
   {
    "w": "by",
-   "s": 613.4,
-   "e": 613.575
+   "s": 610.8,
+   "e": 610.975
   },
   {
    "w": "the",
-   "s": 613.575,
-   "e": 613.675
+   "s": 610.975,
+   "e": 611.075
   },
   {
    "w": "planet.",
-   "s": 613.675,
-   "e": 614.275
+   "s": 611.075,
+   "e": 611.675
   },
   {
    "w": "And",
-   "s": 614.35,
-   "e": 614.512
+   "s": 611.75,
+   "e": 611.912
   },
   {
    "w": "in",
-   "s": 614.512,
-   "e": 614.587
+   "s": 611.912,
+   "e": 611.987
   },
   {
    "w": "the",
-   "s": 614.587,
-   "e": 614.725
+   "s": 611.987,
+   "e": 612.125
   },
   {
    "w": "end,",
-   "s": 614.725,
-   "e": 615.05
+   "s": 612.125,
+   "e": 612.45
   },
   {
    "w": "some",
-   "s": 615.1,
-   "e": 615.287
+   "s": 612.5,
+   "e": 612.687
   },
   {
    "w": "of",
-   "s": 615.287,
-   "e": 615.375
+   "s": 612.687,
+   "e": 612.775
   },
   {
    "w": "that",
-   "s": 615.375,
-   "e": 615.637
+   "s": 612.775,
+   "e": 613.037
   },
   {
    "w": "cost",
-   "s": 615.637,
-   "e": 616.025
+   "s": 613.037,
+   "e": 613.425
   },
   {
    "w": "came",
-   "s": 616.025,
-   "e": 616.275
+   "s": 613.425,
+   "e": 613.675
   },
   {
    "w": "back",
-   "s": 616.275,
-   "e": 616.55
+   "s": 613.675,
+   "e": 613.95
   },
   {
    "w": "to",
-   "s": 616.55,
-   "e": 616.688
+   "s": 613.95,
+   "e": 614.087
   },
   {
    "w": "Shein",
-   "s": 616.688,
-   "e": 617.0
+   "s": 614.087,
+   "e": 614.4
   },
   {
    "w": "itself.",
-   "s": 617.0,
-   "e": 617.875
+   "s": 614.4,
+   "e": 615.275
   },
   {
    "w": "Twenty",
-   "s": 618.8,
-   "e": 619.088
+   "s": 616.2,
+   "e": 616.488
   },
   {
    "w": "six",
-   "s": 619.088,
-   "e": 619.413
+   "s": 616.488,
+   "e": 616.812
   },
   {
    "w": "billion",
-   "s": 619.413,
-   "e": 619.825
+   "s": 616.812,
+   "e": 617.225
   },
   {
    "w": "dollars",
-   "s": 619.825,
-   "e": 620.325
+   "s": 617.225,
+   "e": 617.725
   },
   {
    "w": "is",
-   "s": 620.325,
-   "e": 620.45
+   "s": 617.725,
+   "e": 617.85
   },
   {
    "w": "still",
-   "s": 620.45,
-   "e": 620.725
+   "s": 617.85,
+   "e": 618.125
   },
   {
    "w": "a",
-   "s": 620.725,
-   "e": 620.838
+   "s": 618.125,
+   "e": 618.238
   },
   {
    "w": "giant",
-   "s": 620.838,
-   "e": 621.2
+   "s": 618.238,
+   "e": 618.6
   },
   {
    "w": "company.",
-   "s": 621.2,
-   "e": 621.875
+   "s": 618.6,
+   "e": 619.275
   },
   {
    "w": "Shein",
-   "s": 622.0,
-   "e": 622.413
+   "s": 619.4,
+   "e": 619.812
   },
   {
    "w": "still",
-   "s": 622.413,
-   "e": 622.738
+   "s": 619.812,
+   "e": 620.138
   },
   {
    "w": "serves",
-   "s": 622.738,
-   "e": 623.138
+   "s": 620.138,
+   "e": 620.538
   },
   {
    "w": "hundreds",
-   "s": 623.138,
-   "e": 623.625
+   "s": 620.538,
+   "e": 621.025
   },
   {
    "w": "of",
-   "s": 623.625,
-   "e": 623.788
+   "s": 621.025,
+   "e": 621.188
   },
   {
    "w": "millions",
-   "s": 623.788,
-   "e": 624.213
+   "s": 621.188,
+   "e": 621.613
   },
   {
    "w": "of",
-   "s": 624.213,
-   "e": 624.338
+   "s": 621.613,
+   "e": 621.738
   },
   {
    "w": "customers",
-   "s": 624.338,
-   "e": 624.963
+   "s": 621.738,
+   "e": 622.363
   },
   {
    "w": "in",
-   "s": 624.963,
-   "e": 625.125
+   "s": 622.363,
+   "e": 622.525
   },
   {
    "w": "about",
-   "s": 625.125,
-   "e": 625.463
+   "s": 622.525,
+   "e": 622.863
   },
   {
    "w": "one",
-   "s": 625.463,
-   "e": 625.738
+   "s": 622.863,
+   "e": 623.138
   },
   {
    "w": "hundred",
-   "s": 625.738,
-   "e": 626.175
+   "s": 623.138,
+   "e": 623.575
   },
   {
    "w": "and",
-   "s": 626.175,
-   "e": 626.312
+   "s": 623.575,
+   "e": 623.712
   },
   {
    "w": "sixty",
-   "s": 626.312,
-   "e": 626.675
+   "s": 623.712,
+   "e": 624.075
   },
   {
    "w": "countries.",
-   "s": 626.675,
-   "e": 627.4
+   "s": 624.075,
+   "e": 624.8
   },
   {
    "w": "It",
-   "s": 627.475,
-   "e": 627.625
+   "s": 624.875,
+   "e": 625.025
   },
   {
    "w": "is",
-   "s": 627.625,
-   "e": 627.788
+   "s": 625.025,
+   "e": 625.188
   },
   {
    "w": "far",
-   "s": 627.788,
-   "e": 628.05
+   "s": 625.188,
+   "e": 625.45
   },
   {
    "w": "from",
-   "s": 628.05,
-   "e": 628.263
+   "s": 625.45,
+   "e": 625.663
   },
   {
    "w": "dead.",
-   "s": 628.263,
-   "e": 629.025
+   "s": 625.663,
+   "e": 626.425
   },
   {
    "w": "But",
-   "s": 630.2,
-   "e": 630.313
+   "s": 627.6,
+   "e": 627.713
   },
   {
    "w": "the",
-   "s": 630.313,
-   "e": 630.438
+   "s": 627.713,
+   "e": 627.838
   },
   {
    "w": "days",
-   "s": 630.438,
-   "e": 630.813
+   "s": 627.838,
+   "e": 628.213
   },
   {
    "w": "when",
-   "s": 630.813,
-   "e": 630.938
+   "s": 628.213,
+   "e": 628.338
   },
   {
    "w": "it",
-   "s": 630.938,
-   "e": 631.025
+   "s": 628.338,
+   "e": 628.425
   },
   {
    "w": "looked",
-   "s": 631.025,
-   "e": 631.288
+   "s": 628.425,
+   "e": 628.688
   },
   {
    "w": "unstoppable",
-   "s": 631.288,
-   "e": 632.05
+   "s": 628.688,
+   "e": 629.45
   },
   {
    "w": "are",
-   "s": 632.05,
-   "e": 632.2
+   "s": 629.45,
+   "e": 629.6
   },
   {
    "w": "over.",
-   "s": 632.2,
-   "e": 632.875
+   "s": 629.6,
+   "e": 630.275
   },
   {
    "w": "The",
-   "s": 633.8,
-   "e": 633.913
+   "s": 631.2,
+   "e": 631.313
   },
   {
    "w": "real",
-   "s": 633.913,
-   "e": 634.2
+   "s": 631.313,
+   "e": 631.6
   },
   {
    "w": "question",
-   "s": 634.2,
-   "e": 634.675
+   "s": 631.6,
+   "e": 632.075
   },
   {
    "w": "now",
-   "s": 634.675,
-   "e": 634.988
+   "s": 632.075,
+   "e": 632.388
   },
   {
    "w": "is",
-   "s": 634.988,
-   "e": 635.15
+   "s": 632.388,
+   "e": 632.55
   },
   {
    "w": "this:",
-   "s": 635.15,
-   "e": 635.6
+   "s": 632.55,
+   "e": 633.0
   },
   {
    "w": "will",
-   "s": 635.7,
-   "e": 635.9
+   "s": 633.1,
+   "e": 633.3
   },
   {
    "w": "people",
-   "s": 635.9,
-   "e": 636.263
+   "s": 633.3,
+   "e": 633.663
   },
   {
    "w": "keep",
-   "s": 636.263,
-   "e": 636.55
+   "s": 633.663,
+   "e": 633.95
   },
   {
    "w": "buying",
-   "s": 636.55,
-   "e": 636.925
+   "s": 633.95,
+   "e": 634.325
   },
   {
    "w": "a",
-   "s": 636.925,
-   "e": 637.063
+   "s": 634.325,
+   "e": 634.463
   },
   {
    "w": "five",
-   "s": 637.063,
-   "e": 637.513
+   "s": 634.463,
+   "e": 634.913
   },
   {
    "w": "dollar",
-   "s": 637.513,
-   "e": 637.913
+   "s": 634.913,
+   "e": 635.313
   },
   {
    "w": "dress",
-   "s": 637.913,
-   "e": 638.338
+   "s": 635.313,
+   "e": 635.738
   },
   {
    "w": "once",
-   "s": 638.338,
-   "e": 638.625
+   "s": 635.738,
+   "e": 636.025
   },
   {
    "w": "they",
-   "s": 638.625,
-   "e": 638.775
+   "s": 636.025,
+   "e": 636.175
   },
   {
    "w": "know",
-   "s": 638.775,
-   "e": 638.975
+   "s": 636.175,
+   "e": 636.375
   },
   {
    "w": "the",
-   "s": 638.975,
-   "e": 639.125
+   "s": 636.375,
+   "e": 636.525
   },
   {
    "w": "full",
-   "s": 639.125,
-   "e": 639.438
+   "s": 636.525,
+   "e": 636.838
   },
   {
    "w": "story",
-   "s": 639.438,
-   "e": 639.825
+   "s": 636.838,
+   "e": 637.225
   },
   {
    "w": "behind",
-   "s": 639.825,
-   "e": 640.275
+   "s": 637.225,
+   "e": 637.675
   },
   {
    "w": "it?",
-   "s": 640.275,
-   "e": 640.8
+   "s": 637.675,
+   "e": 638.2
   },
   {
    "w": "Let",
-   "s": 641.775,
-   "e": 641.913
+   "s": 639.175,
+   "e": 639.313
   },
   {
    "w": "me",
-   "s": 641.913,
-   "e": 642.05
+   "s": 639.313,
+   "e": 639.45
   },
   {
    "w": "know",
-   "s": 642.05,
-   "e": 642.25
+   "s": 639.45,
+   "e": 639.65
   },
   {
    "w": "what",
-   "s": 642.25,
-   "e": 642.4
+   "s": 639.65,
+   "e": 639.8
   },
   {
    "w": "you",
-   "s": 642.4,
-   "e": 642.575
+   "s": 639.8,
+   "e": 639.975
   },
   {
    "w": "think",
-   "s": 642.575,
-   "e": 642.875
+   "s": 639.975,
+   "e": 640.275
   },
   {
    "w": "in",
-   "s": 642.875,
-   "e": 642.988
+   "s": 640.275,
+   "e": 640.388
   },
   {
    "w": "the",
-   "s": 642.988,
-   "e": 643.075
+   "s": 640.388,
+   "e": 640.475
   },
   {
    "w": "comments.",
-   "s": 643.075,
-   "e": 643.85
+   "s": 640.475,
+   "e": 641.25
   },
   {
    "w": "And",
-   "s": 643.925,
-   "e": 644.063
+   "s": 641.325,
+   "e": 641.463
   },
   {
    "w": "if",
-   "s": 644.063,
-   "e": 644.175
+   "s": 641.463,
+   "e": 641.575
   },
   {
    "w": "you",
-   "s": 644.175,
-   "e": 644.313
+   "s": 641.575,
+   "e": 641.713
   },
   {
    "w": "want",
-   "s": 644.313,
-   "e": 644.638
+   "s": 641.713,
+   "e": 642.038
   },
   {
    "w": "more",
-   "s": 644.638,
-   "e": 644.925
+   "s": 642.038,
+   "e": 642.325
   },
   {
    "w": "stories",
-   "s": 644.925,
-   "e": 645.475
+   "s": 642.325,
+   "e": 642.875
   },
   {
    "w": "about",
-   "s": 645.475,
-   "e": 645.75
+   "s": 642.875,
+   "e": 643.15
   },
   {
    "w": "the",
-   "s": 645.75,
-   "e": 645.888
+   "s": 643.15,
+   "e": 643.288
   },
   {
    "w": "hidden",
-   "s": 645.888,
-   "e": 646.238
+   "s": 643.288,
+   "e": 643.638
   },
   {
    "w": "empires",
-   "s": 646.238,
-   "e": 646.9
+   "s": 643.638,
+   "e": 644.3
   },
   {
    "w": "of",
-   "s": 646.9,
-   "e": 647.038
+   "s": 644.3,
+   "e": 644.438
   },
   {
    "w": "Asian",
-   "s": 647.038,
-   "e": 647.45
+   "s": 644.438,
+   "e": 644.85
   },
   {
    "w": "business,",
-   "s": 647.45,
-   "e": 647.925
+   "s": 644.85,
+   "e": 645.325
   },
   {
    "w": "subscribe,",
-   "s": 648.0,
-   "e": 648.675
+   "s": 645.4,
+   "e": 646.075
   },
   {
    "w": "because",
-   "s": 648.725,
-   "e": 649.125
+   "s": 646.125,
+   "e": 646.525
   },
   {
    "w": "the",
-   "s": 649.125,
-   "e": 649.263
+   "s": 646.525,
+   "e": 646.663
   },
   {
    "w": "next",
-   "s": 649.263,
-   "e": 649.563
+   "s": 646.663,
+   "e": 646.963
   },
   {
    "w": "one",
-   "s": 649.563,
-   "e": 649.7
+   "s": 646.963,
+   "e": 647.1
   },
   {
    "w": "is",
-   "s": 649.7,
-   "e": 649.85
+   "s": 647.1,
+   "e": 647.25
   },
   {
    "w": "even",
-   "s": 649.85,
-   "e": 650.163
+   "s": 647.25,
+   "e": 647.563
   },
   {
    "w": "crazier.",
-   "s": 650.163,
-   "e": 651.175
+   "s": 647.563,
+   "e": 648.575
   }
  ]
 }
