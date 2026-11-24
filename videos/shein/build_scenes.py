@@ -265,7 +265,7 @@ P[57] = [img("58.0:7", move="in"),
          img("1.1:7", at="five dollar", big="$5", sub="once you know the full story", cues={"big": "five dollar"},
              move="push")]
 P[58] = [img("50.0:7", label="Comment below"),
-         title("Subscribe", kicker="Asian Business Empires", at="subscribe,")]
+         title("Subscribe", kicker="Hidden Empires", at="subscribe,")]
 
 # ---- plans en plus pour couper plus souvent (pas de photo fixe de plus de ~5 s)
 P[7] = [title("The invisible founder", kicker="Chapter 1"),
@@ -354,8 +354,8 @@ P[50] = [words(["*SEPTEMBER 1, 2026*", "Shein goes public"], cues=["September", 
              cues={"big": "ten percent"}),
          words(["Then recovered", "*some of the losses*"], at="before recovering", size=130)]
 P[58] = [words(["What do you think?"], size=150),
-         img("50.0:7", at="And if you", label="Asian Business Empires"),
-         title("Subscribe", kicker="Asian Business Empires", at="subscribe,")]
+         img("50.0:7", at="And if you", label="Hidden Empires"),
+         title("Subscribe", kicker="Hidden Empires", at="subscribe,")]
 
 # ---- version 3 : accroche "Paris" + vraies videos (Wikimedia Commons)
 def clip(ref, start=0, at=None, **kw):
@@ -404,8 +404,8 @@ P[46] = [title("The fall", kicker="Chapter 6")]
 P[53] = P[53][:2] + [clip("shopping:4", 200, at="Rivals across")]
 P[56] = [clip("hongkong:0", 10)]
 P[58] = [words(["What do you think?"], size=150),
-         clip("hongkong:4", 5, at="And if you", label="Asian Business Empires"),
-         title("Subscribe", kicker="Asian Business Empires", at="subscribe,")]
+         clip("hongkong:4", 5, at="And if you", label="Hidden Empires"),
+         title("Subscribe", kicker="Hidden Empires", at="subscribe,")]
 
 # ================================================================ version 4
 # Videos Pixabay ("clips:"), coupures de journal, courbe qui s'ecroule, couleurs par chapitre.
@@ -592,7 +592,7 @@ def check(scenes, script):
 if __name__ == "__main__":
     scenes = [{"p": k, "shots": P[k]} for k in sorted(P)]
     data = {"engine": "motion", "ready": True, "crf": 22, "music": MUSIC, "palette": PALETTE, "intro": INTRO, "shorts": SHORTS,
-            "outro": 16, "channel": "Asian Business Empires",
+            "outro": 16, "channel": "Hidden Empires",
             "title": "How Shein Beat Zara and H&M (And Why the World Turned Against It)",
             "titles": ["How Shein Beat Zara and H&M (And Why the World Turned Against It)",
                        "Shein: From $100 Billion to a Quarter of That",
