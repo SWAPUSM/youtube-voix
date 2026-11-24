@@ -203,9 +203,35 @@ def tint(frame, col, amount=0.16):
     return frame
 
 
+@functools.lru_cache(maxsize=1)
+def watermark():
+    """Logo de la chaine (lettres seules, fond transparent), pret a poser en bas a droite."""
+    path = Path(__file__).parent / "assets" / "logo.png"
+    if not path.exists():
+        return None
+    lg = cv2.imread(str(path), cv2.IMREAD_UNCHANGED)
+    if lg is None or lg.shape[2] != 4:
+        return None
+    h = 118
+    lg = cv2.resize(lg, (int(lg.shape[1] * h / lg.shape[0]), h), interpolation=cv2.INTER_AREA)
+    rgb = lg[..., 2::-1].astype(np.float32) / 255
+    a = lg[..., 3:4].astype(np.float32) / 255 * 0.82
+    shadow = cv2.GaussianBlur(a, (0, 0), 4)[..., None] * 0.55
+    return rgb, a, shadow
+
+
 def finish(frame, i):
     # (pas de grain : il rend les fichiers video enormes)
     frame *= vignette()
+    wm = watermark()
+    if wm is not None:
+        rgb, a, shadow = wm
+        h, w = a.shape[:2]
+        x, y = W - w - 40, H - h - 44   # assez a droite pour etre hors du cadre des Shorts
+        zone = frame[y + 3:y + 3 + h, x + 3:x + 3 + w]
+        zone *= 1 - shadow
+        zone = frame[y:y + h, x:x + w]
+        zone[:] = zone * (1 - a) + rgb * a
     return np.clip(frame, 0, 1)
 
 

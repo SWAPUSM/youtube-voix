@@ -91,9 +91,11 @@ def main(name):
               f"[a]scale=-2:1920,crop=1080:1920,boxblur=24:2,eq=brightness=-0.18[bg];"
               f"[b]scale=1300:-2,crop=1080:ih,setsar=1[fg];"
               f"[bg][fg]overlay=0:{fg_y}[v];"
-              f"[v]ass={ass}:fontsdir={FONT_DIR}[out]")
+              f"[v]ass={ass}:fontsdir={FONT_DIR}[subs];"
+              f"[1:v]scale=-1:96,format=rgba,colorchannelmixer=aa=0.85[logo];"
+              f"[subs][logo]overlay=W-w-44:{fg_y + 731 - 96 - 30}[out]")
         vf += f";[0:a]atrim=0:{body:.2f},asetpts=PTS-STARTPTS,apad=pad_dur=2.2[aud]"
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a:.2f}", "-t", f"{dur:.2f}", "-i", str(src),
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a:.2f}", "-t", f"{dur:.2f}", "-i", str(src), "-i", "assets/logo.png",
                "-filter_complex", vf, "-map", "[out]", "-map", "[aud]", "-c:v", "libx264", "-preset", "medium",
                "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out)]
         subprocess.run(cmd, check=True)
