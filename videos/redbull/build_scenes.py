@@ -89,7 +89,7 @@ P = {}
 # ---------------------------------------------------------------- accroche
 P[1] = [clip("bangkok:0", 3, label="Somewhere in the world"),
         clip("party:2", 5, at="opens a can"),
-        clip("thai_market:0", 2, at="a family in Thailand", big="Thailand", cues={"big": "Thailand"})]
+        clip("bangkok:5", 2, at="a family in Thailand", big="Thailand", cues={"big": "Thailand"})]
 P[2] = [real("fuschl:0", label="Fuschl am See · Austria", big="Not Austria", cues={"big": "Not in Austria"}),
         {"map": {"from": [-20, 20, 140, 65], "to": [92, 4, 110, 22], "highlight": THAI, "move_time": 1.2},
          "at": "In Thailand.", "label": "Thailand"}]
@@ -101,7 +101,7 @@ P[4] = [count(14, cue="fourteen billion", suffix=" billion", kicker="Cans sold i
              cues={"big": "every person"})]
 P[5] = [clip("truck_night:4", 3, label="A cheap tonic for truck drivers"),
         clip("racecar:3", 2, at="one of the most powerful", big="A global empire", cues={"big": "most powerful"}),
-        words(["Why does almost *no one*", "know where it comes from?"], at="And why", size=120,
+        words(["Why does almost no one", "*know where it comes from?*"], at="And why", size=120,
               cues=["almost none", "where it really"])]
 # ---------------------------------------------------------------- chapitre 1
 P[6] = [title("The red bull of Bangkok", kicker="Chapter 1"),
@@ -137,13 +137,13 @@ P[14] = [title("The toothpaste salesman", kicker="Chapter 2"),
               date="Early 1980s", at="In the early", cue="Blendax,"),
          clip("plane:1", 15, at="He travelled", label="Always travelling")]
 P[15] = [clip("night_road:5", 2, big="Close to 40", cues={"big": "close to forty."}),
-         words(["The next *ten years*", "like the last ten?"], at="Did he want", size=130,
+         words(["The next ten years", "*like the last ten?*"], at="Did he want", size=130,
                cues=["next ten years", "last ten?"])]
 P[16] = [tl(YEARS, 1976, 1982, "A business trip to Thailand", cues={"move": "In"}),
          clip("bangkok_night:0", 3, at="Mateschitz tried"),
-         words(["“One glass,", "and the jet lag *was gone*.”"], at="He would later", size=130,
+         words(["“One glass,", "*and the jet lag was gone.”*"], at="He would later", size=130,
                cues=["one glass,", "was gone."], source="Dietrich Mateschitz")]
-P[17] = [clip("thai_market:0", 8, label="Asia"),
+P[17] = [clip("bangkok:5", 8, label="Asia"),
          {"cols": [{"big": "Asia", "sub": "a huge business"}, {"big": "Europe", "sub": "didn't exist", "highlight": True}],
           "at": "In Asia,", "cues": {"c0": "In Asia,", "c1": "In Europe,"}}]
 P[18] = [clip("bangkok:4", 2, big="The man who made it", cues={"big": "the man"})]
@@ -158,7 +158,7 @@ P[22] = [clip("bangkok_night:2", 3, label="Chaleo · in the background", at=None
          clip("austria:0", 2, at="Mateschitz would run", label="Mateschitz · runs the business")]
 P[23] = [{"cols": [{"big": "1984"}, {"big": "1987", "highlight": True}], "title": "Almost three years",
           "cues": {"c0": "almost three", "c1": "No launch."}},
-         words(["No launch.", "*No sales.*"], at="No launch.", cues=["No launch.", "No sales."], size=150)]
+         words(["No launch.", "*Zero sales.*"], at="No launch.", cues=["No launch.", "sales."], size=150)]
 P[24] = [clip("austria:4", 3, label="Fuschl am See"),
          clip("pills:2", 3, at="The formula", big="Made fizzy", cues={"big": "made fizzy."}),
          card("redbull_car:0", at="The brown bottle", label="The slim silver and blue can"),
@@ -323,7 +323,7 @@ P[73] = [clip("truck_night:4", 10, label="A tonic for truck drivers"),
 P[74] = [count(14, cue="fourteen billion", suffix=" billion", kicker="Times a year", time=1.4),
          clip("party:4", 3, at="someone pays")]
 P[75] = [owners(cues={"b1": "biggest share", "b2": "a family"}, title_txt="Who gets the biggest share"),
-         clip("thai_market:0", 12, at="belongs to", big="Thailand", cues={"big": "Thailand."})]
+         clip("bangkok:5", 12, at="belongs to", big="Thailand", cues={"big": "Thailand."})]
 P[76] = [words(["What hidden empire", "*should we cover next?*"], size=120, cues=["hidden empires", "brands"]),
          title("Subscribe", kicker="Hidden Empires", at="subscribe.")]
 
@@ -353,13 +353,17 @@ P[59] = [P[59][0], clip("austria:0", 12, at="Mateschitz died", big="October 2022
 P[60] = [clip("racecar:1", 1, big="Not the power", cues={"big": "power."})] + P[60][1:]
 P[61] = P[61][:3] + [real("verstappen:3", at="According to", label="Red Bull Racing, 2025", move="push")]
 P[67] = [P[67][0], clip("bangkok:2", 20, at="Boss himself", big="Still not back", cues={"big": "still not"})]
-P[71] = [clip("thai_market:0", 20, big="A drink", cues={"big": "stayed a drink."}),
+P[71] = [clip("bangkok:5", 20, big="A drink", cues={"big": "stayed a drink."}),
          clip("austria:4", 12, at="The Austrian", big="An empire", cues={"big": "empire."})]
 P[72] = [clip("party:0", 20, big="Not the taste", cues={"big": "taste."})] + P[72][1:]
 P[76] = [clip("bangkok_night:2", 20, big="Hidden empires", cues={"big": "hidden empires"}), P[76][1]]
 
 P[19] = [P[19][0], clip("ducks:4", 10, at="the toothpaste", big="The deal", cues={"big": "made a deal."})]
 P[61] = P[61] + [clip("racecar:3", 2, at="Mark Mateschitz,", label="Red Bull's owners")]
+
+# ---- v3 : corrections apres revue
+P[12][-1] = clip("truck_night:4", 6, at="And for them,")
+P[52][-1] = card("leipzig:1", at="Each one", label="Two bulls on every badge")
 
 PALETTE = [[1, [220, 40, 60]], [6, [40, 170, 120]], [14, [60, 110, 220]], [28, [235, 175, 40]],
            [33, [220, 40, 60]], [39, [60, 110, 220]], [55, [235, 175, 40]], [64, [150, 160, 185]],
@@ -371,10 +375,10 @@ MUSIC = [{"p": 1, "mood": "tense"}, {"p": 6, "mood": "calm"}, {"p": 14, "mood": 
          {"p": 69, "mood": "calm"}, {"p": 74, "mood": "build"}]
 
 SHORTS = [
-    {"key": "thai", "title": "Red Bull is secretly\\NThai", "from": 1, "to": 5},
+    {"key": "thai", "title": "Red Bull is secretly\\NThai", "from": 55, "to": 63},
     {"key": "origin", "title": "How a $500,000 deal\\Ncreated Red Bull", "from": 13, "to": 21},
-    {"key": "banned", "title": "When France\\Nbanned Red Bull", "from": 33, "to": 38},
-    {"key": "stratos", "title": "The most watched\\Nad in history", "from": 43, "to": 48},
+    {"key": "banned", "title": "When France\\Nbanned Red Bull", "from": 33, "to": 40},
+    {"key": "stratos", "title": "The most watched\\Nad in history", "from": 42, "to": 48},
 ]
 
 
@@ -421,11 +425,7 @@ if __name__ == "__main__":
                 {"style": "photo", "pick": "real:redbull_car:0", "dark": 0.45, "lines": [
                     {"text": "RED BULL", "x": 60, "y": 40, "size": 170, "color": [232, 36, 66]},
                     {"text": "IS SECRETLY", "x": 60, "y": 240, "size": 120},
-                    {"text": "*THAI*", "x": 60, "y": 380, "size": 240}]},
-                {"style": "crash", "lines": [
-                    {"text": "51%", "x": 60, "y": 40, "size": 260, "color": [232, 36, 66]},
-                    {"text": "OWNED IN", "x": 60, "y": 330, "size": 120},
-                    {"text": "*THAILAND*", "x": 60, "y": 460, "size": 170}]}],
+                    {"text": "*THAI*", "x": 60, "y": 380, "size": 240}]}],
             "scenes": scenes}
     script = (HERE.parent.parent / "scripts" / "redbull.txt").read_text(encoding="utf-8")
     script = "\n".join(l for l in script.splitlines() if not l.startswith("#"))
