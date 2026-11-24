@@ -33,28 +33,10 @@
   "Salzburg",
   "Alps lake village"
  ],
- "cans_factory": [
-  "can factory",
-  "beverage production line",
-  "bottling plant"
- ],
- "energy_can": [
-  "energy drink",
-  "energy drink can",
-  "soda can"
- ],
  "party": [
   "nightclub party",
   "party dancing",
   "dj crowd"
- ],
- "students": [
-  "university campus students",
-  "students studying"
- ],
- "skydive": [
-  "skydiving",
-  "skydiver freefall"
  ],
  "cliff": [
   "cliff diving",
@@ -64,11 +46,6 @@
   "aerobatic plane",
   "air show"
  ],
- "racing": [
-  "formula 1",
-  "race car track",
-  "motorsport"
- ],
  "stadium": [
   "football stadium",
   "soccer fans stadium"
@@ -77,16 +54,66 @@
   "money counting",
   "dollar bills"
  ],
- "police_night": [
-  "police lights night",
-  "police car night"
- ],
  "earth_space": [
   "earth from space",
   "stratosphere balloon"
  ],
- "supermarket": [
-  "supermarket drinks fridge",
-  "supermarket shelves"
+ "racecar": [
+  "racing car",
+  "race track",
+  "car racing"
+ ],
+ "cans": [
+  "aluminum cans",
+  "cans conveyor",
+  "beer cans production"
+ ],
+ "pour": [
+  "carbonated drink pouring",
+  "fizzy drink",
+  "soda bubbles"
+ ],
+ "parachute": [
+  "skydivers",
+  "parachute jump",
+  "skydive plane"
+ ],
+ "police": [
+  "police car",
+  "police siren"
+ ],
+ "sportscar": [
+  "sports car night",
+  "red sports car",
+  "ferrari"
+ ],
+ "extreme": [
+  "bmx",
+  "motocross jump",
+  "snowboard jump",
+  "surfing big wave"
+ ],
+ "pills": [
+  "pills tablets",
+  "pharmacy medicine",
+  "medicine bottles"
+ ],
+ "thai_market": [
+  "Thai market",
+  "tuk tuk Bangkok",
+  "Thailand street food"
+ ],
+ "campus": [
+  "students walking campus",
+  "college students",
+  "students exam"
+ ],
+ "stock": [
+  "stock market chart",
+  "financial chart"
+ ],
+ "night_road": [
+  "night driving road",
+  "highway night lights"
  ]
 }
