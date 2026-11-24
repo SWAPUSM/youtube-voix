@@ -143,6 +143,7 @@ def real_photos(name):
         table[key] = res[:8]
         print(f"{key}: {len(table[key])} photos")
     cdir = vdir / "candidates"
+    cdir.mkdir(parents=True, exist_ok=True)
     (cdir / "real.json").write_text(json.dumps(table, ensure_ascii=False, indent=1))
     TW, TH = 300, 169
     keys = list(table)
