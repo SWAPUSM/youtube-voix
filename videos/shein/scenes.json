@@ -106,59 +106,6 @@
    ]
   ]
  ],
- "intro": [
-  {
-   "img": true,
-   "pick": "real:shein_store:0",
-   "big": "SUSPENDED",
-   "style": "stamp",
-   "cues": {
-    "big": 0.05
-   },
-   "dur": 0.8
-  },
-  {
-   "screen": "pbs_france",
-   "tight": true,
-   "cues": {
-    "mark": 0.1
-   },
-   "dur": 0.6
-  },
-  {
-   "img": true,
-   "card": true,
-   "pick": "real:shein_store:1",
-   "dur": 0.55
-  },
-  {
-   "line": [
-    {
-     "label": "2022",
-     "value": 100,
-     "text": "~$100B"
-    },
-    {
-     "label": "2023",
-     "value": 66,
-     "text": "~$66B"
-    },
-    {
-     "label": "2026",
-     "value": 26,
-     "text": "~$26B"
-    }
-   ],
-   "crash": 1,
-   "title": "$100B → $26B",
-   "cues": {
-    "p0": 0.0,
-    "p1": 0.12,
-    "p2": 0.3
-   },
-   "dur": 0.65
-  }
- ],
  "shorts": [
   {
    "key": "france",
@@ -279,17 +226,17 @@
    "p": 1,
    "shots": [
     {
-     "clip": "clips_old:paris:2",
-     "start": 20,
-     "label": "Paris · November 2025",
-     "speed": 1.6
-    },
-    {
      "img": true,
      "card": true,
      "pick": "pool1:45.0:0",
-     "label": "BHV · Paris",
-     "at": "its first permanent"
+     "label": "BHV · Paris"
+    },
+    {
+     "clip": "clips_old:paris:2",
+     "start": 20,
+     "label": "Paris · November 2025",
+     "speed": 1.0,
+     "at": "in the heart"
     },
     {
      "img": true,

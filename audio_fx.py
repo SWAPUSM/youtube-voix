@@ -244,6 +244,8 @@ def sfx_events(shots):
         if s.get("drop"):
             ev.append((t0, "impact", 1.1))
         prev_kind = kind
+    # debut calme : pendant les 25 premieres secondes, seulement les gros impacts, et moins forts
+    ev = [e if e[0] >= 25 else (e[0], e[1], e[2] * 0.5) for e in ev if e[0] >= 25 or e[1] == "impact"]
     return ev
 
 

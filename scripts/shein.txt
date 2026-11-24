@@ -1,6 +1,6 @@
 #voice: am_fenrir
 #speed: 1.05
-{before=2.6} The day Shein opened its first permanent store, in the heart of Paris, the French government moved to suspend its website.
+The day Shein opened its first permanent store, in the heart of Paris, the French government moved to suspend its website.
 
 Just a few years earlier, investors had valued Shein at one hundred billion dollars. More than Zara and H&M combined.
 

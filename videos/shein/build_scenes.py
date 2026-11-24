@@ -562,6 +562,11 @@ SHORTS = [
     {"key": "crash", "title": "Shein lost $74 billion\\Nin value", "from": 46, "to": 53},
 ]
 
+# v7 : la voix demarre des la 1re seconde (plus d'ouverture muette)
+P[1] = [card("pool1:45.0:0", label="BHV · Paris"),
+        dict(P[1][0], at="in the heart", speed=1.0),
+        P[1][2], P[1][3]]
+
 PALETTE = [[1, [60, 110, 220]], [14, [40, 170, 120]], [28, [235, 175, 40]], [32, [220, 40, 60]],
            [38, [240, 120, 40]], [43, [220, 40, 60]], [46, [150, 160, 185]], [51, [60, 110, 220]]]
 
@@ -591,7 +596,7 @@ def check(scenes, script):
 
 if __name__ == "__main__":
     scenes = [{"p": k, "shots": P[k]} for k in sorted(P)]
-    data = {"engine": "motion", "ready": True, "crf": 22, "music": MUSIC, "palette": PALETTE, "intro": INTRO, "shorts": SHORTS,
+    data = {"engine": "motion", "ready": True, "crf": 22, "music": MUSIC, "palette": PALETTE, "shorts": SHORTS,
             "outro": 16, "channel": "Hidden Empires",
             "title": "How Shein Beat Zara and H&M (And Why the World Turned Against It)",
             "titles": ["How Shein Beat Zara and H&M (And Why the World Turned Against It)",
