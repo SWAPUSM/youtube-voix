@@ -1,0 +1,297 @@
+{
+ "rb_company": {
+  "file": "rb_company.png",
+  "url": "https://www.redbull.com/int-en/energydrink/company-profile",
+  "domain": "redbull.com",
+  "h1": [
+   212.828125,
+   260,
+   1331,
+   292
+  ],
+  "mark": [
+   [
+    236.828125,
+    1737.140625,
+    381.921875,
+    1763.140625
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "bloomberg_cans": {
+  "file": "bloomberg_cans.png",
+  "url": "https://www.bloomberg.com/news/articles/2026-01-21/red-bull-lifts-can-sales-at-fastest-past-since-pandemic-sn-says",
+  "domain": "bloomberg.com",
+  "h1": [
+   20,
+   0,
+   160,
+   60
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "forbes_thai": {
+  "file": "forbes_thai.png",
+  "url": "https://www.nationthailand.com/business/economy/40068430",
+  "domain": "nationthailand.com",
+  "h1": [
+   24,
+   260.59375,
+   1416,
+   383.78125
+  ],
+  "mark": [
+   [
+    144.953125,
+    1538.828125,
+    244.203125,
+    1561.828125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "nation_dynasty": {
+  "file": "nation_dynasty.png",
+  "url": "https://www.nationthailand.com/business/corporate/40052372",
+  "domain": "nationthailand.com",
+  "h1": [
+   24,
+   260.59375,
+   1416,
+   383.78125
+  ],
+  "mark": [
+   [
+    144.953125,
+    2283.453125,
+    216.890625,
+    2306.453125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "wiki_krating": {
+  "file": "wiki_krating.png",
+  "url": "https://en.wikipedia.org/wiki/Krating_Daeng",
+  "domain": "wikipedia.org",
+  "h1": [
+   264,
+   90.046875,
+   1031.296875,
+   129.640625
+  ],
+  "mark": [
+   [
+    376.921875,
+    571.46875,
+    515.375,
+    588.46875
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "bevnet_chaleo": {
+  "file": "bevnet_chaleo.png",
+  "url": "https://www.bevnet.com/news/2012/red-bull-co-founder-chaleo-yoovidhya-is-dead",
+  "domain": "bevnet.com",
+  "h1": [
+   272,
+   128,
+   660.125,
+   178
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "france_ban": {
+  "file": "france_ban.png",
+  "url": "https://www.ausfoodnews.com.au/?p=703",
+  "domain": "ausfoodnews.com.au",
+  "h1": [
+   247.5,
+   21,
+   767.5,
+   104.40625
+  ],
+  "mark": [
+   [
+    368.734375,
+    716.28125,
+    459.8125,
+    731.28125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "guinness_stratos": {
+  "file": "guinness_stratos.png",
+  "url": "https://www.guinnessworldrecords.com/world-records/107056-largest-audience-for-a-livestream-ad",
+  "domain": "guinnessworldrecords.com",
+  "h1": [
+   128,
+   111,
+   1312,
+   159
+  ],
+  "mark": [
+   [
+    545.203125,
+    371.921875,
+    626.59375,
+    390.921875
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "yt_stratos": {
+  "file": "yt_stratos.png",
+  "url": "https://youtube.googleblog.com/2012/10/mission-complete-red-bull-stratos-lands.html",
+  "domain": "youtube.googleblog.com",
+  "h1": [
+   413,
+   246,
+   1027,
+   432
+  ],
+  "mark": [
+   [
+    931.90625,
+    862,
+    1025.5625,
+    886
+   ],
+   [
+    413,
+    892,
+    492.703125,
+    916
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "horner_fired": {
+  "file": "horner_fired.png",
+  "url": "https://www.grandprix.com/news/red-bull-fires-horner-after-20-years-in-charge.html",
+  "domain": "grandprix.com",
+  "h1": [
+   31.671875,
+   231.6875,
+   951.671875,
+   275.765625
+  ],
+  "mark": [
+   [
+    287.9375,
+    297.765625,
+    332.765625,
+    322.765625
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "autosport_2pct": {
+  "file": "autosport_2pct.png",
+  "url": "https://www.autosport.com/f1/news/the-2-club-has-there-been-a-hidden-power-shift-at-red-bull/10741283/",
+  "domain": "autosport.com",
+  "h1": [
+   120,
+   260,
+   988,
+   343.1875
+  ],
+  "mark": [
+   [
+    386.65625,
+    1748.0625,
+    424.71875,
+    1770.0625
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "prosecutors": {
+  "file": "prosecutors.png",
+  "url": "https://www.nationthailand.com/news/general/40049090",
+  "domain": "nationthailand.com",
+  "h1": [
+   24,
+   260.59375,
+   1416,
+   383.78125
+  ],
+  "mark": [
+   [
+    572.8125,
+    254.59375,
+    721.03125,
+    327.59375
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "khaosod_boss": {
+  "file": "khaosod_boss.png",
+  "url": "https://www.khaosodenglish.com/news/2025/04/22/thai-ex-prosecutors-jailed-for-red-bull-heir-crash-cover-up/",
+  "domain": "khaosodenglish.com",
+  "h1": [
+   186,
+   260,
+   882,
+   360
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "rb_site": {
+  "file": "rb_site.png",
+  "url": "https://www.redbull.com/int-en/",
+  "domain": "redbull.com",
+  "h1": null,
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ }
+}
