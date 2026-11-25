@@ -82,7 +82,7 @@ def post(video):
             meta = cfg.get("metadata", {}).get(svc)
             if meta:
                 meta = json.loads(json.dumps(meta).replace("{title}", p["title"]))
-                inp["metadata"] = meta
+                inp["metadata"] = {svc: meta}
             r = gql(mut, {"i": inp}).get("createPost") or {}
             print(svc, p["key"], "->", r)
             ok += 1 if "post" in r else 0
