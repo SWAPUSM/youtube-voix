@@ -77,7 +77,7 @@ def post(video):
             if not c:
                 print("pas de compte", svc); continue
             inp = {"text": p["text"], "channelId": c["id"], "schedulingType": "automatic",
-                   "mode": "customScheduled", "dueAt": p["due"],
+                   "mode": "customScheduled", "dueAt": p["due"], "needsApproval": False,
                    "assets": [{"video": {"url": p["url"], "metadata": {"thumbnailOffset": p.get("thumb_ms", 1500)}}}]}
             meta = cfg.get("metadata", {}).get(svc)
             if meta:
@@ -92,7 +92,10 @@ def post(video):
 
 
 if __name__ == "__main__":
-    if sys.argv[1] == "discover":
+    if sys.argv[1] == "types":
+        for n in sys.argv[2].split(","):
+            show_type(n)
+    elif sys.argv[1] == "discover":
         discover()
     else:
         post(sys.argv[2])
