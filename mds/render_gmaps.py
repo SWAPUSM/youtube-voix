@@ -87,11 +87,6 @@ def make_bg():
         g = np.exp(-((x - cx) ** 2 + (y - cy) ** 2) / (2 * (r / 2) ** 2))[..., None]
         img += g * (np.array(col) - NAVY) * k
     im = Image.fromarray(img.clip(0, 255).astype(np.uint8)).convert("RGBA")
-    d = ImageDraw.Draw(im, "RGBA")
-    for gx in range(0, W, 90):
-        d.line([(gx, 0), (gx, H)], fill=(255, 255, 255, 7))
-    for gy in range(0, H, 90):
-        d.line([(0, gy), (W, gy)], fill=(255, 255, 255, 7))
     return im
 BG = make_bg()
 
