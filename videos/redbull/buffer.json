@@ -1,0 +1,69 @@
+{
+ "posts": [
+  {
+   "key": "thai",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/redbull/short_thai.mp4",
+   "due": "2026-11-29T14:00:00.000Z",
+   "title": "Red Bull Is Secretly Thai 🇹🇭",
+   "text": "Red Bull isn't really Austrian. 51% belongs to a Thai family, now the richest in Thailand. 🇹🇭 Full story on our YouTube channel: Hidden Empires.\n\n#redbull #thailand #business #billionaire #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ]
+  },
+  {
+   "key": "origin",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/redbull/short_origin.mp4",
+   "due": "2026-11-30T14:00:00.000Z",
+   "title": "How a $500,000 Deal Created Red Bull",
+   "text": "A jet-lagged toothpaste salesman, a Thai duck farmer's son and a $500,000 deal. That's how Red Bull was born. Full story on YouTube: Hidden Empires.\n\n#redbull #startup #business #entrepreneur #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ]
+  },
+  {
+   "key": "banned",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/redbull/short_banned.mp4",
+   "due": "2026-12-01T14:00:00.000Z",
+   "title": "When France Banned Red Bull",
+   "text": "France banned Red Bull for 12 years. It only made it cooler. Full story on YouTube: Hidden Empires.\n\n#redbull #marketing #france #business #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ]
+  },
+  {
+   "key": "stratos",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/redbull/short_stratos.mp4",
+   "due": "2026-12-02T14:00:00.000Z",
+   "title": "The Most Watched Ad in History",
+   "text": "8 million people watched one man jump from the edge of space. It was the biggest ad of its time. Full story on YouTube: Hidden Empires.\n\n#redbull #stratos #marketing #felixbaumgartner #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ]
+  }
+ ],
+ "metadata": {
+  "youtube": {
+   "title": "{title}",
+   "type": "short",
+   "privacy": "public",
+   "categoryId": "27",
+   "madeForKids": false,
+   "notifySubscribers": true
+  },
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ }
+}
