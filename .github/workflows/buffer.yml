@@ -1,0 +1,19 @@
+name: Programmer les Shorts (Buffer)
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: discover ou post
+        default: discover
+      video:
+        description: nom de la video
+        default: ""
+jobs:
+  buffer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buffer
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python buffer_post.py "${{ inputs.action }}" "${{ inputs.video }}"
