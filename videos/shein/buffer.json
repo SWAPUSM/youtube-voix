@@ -1,0 +1,65 @@
+{
+ "posts": [
+  {
+   "key": "france",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/shein/short_france.mp4",
+   "due": "2026-11-25T14:00:00.000Z",
+   "title": "France Declared War on Shein",
+   "text": "France wanted to ban Shein. Here's why the world's biggest fashion brand scares governments. Full story on YouTube: Hidden Empires.\n\n#shein #fastfashion #france #business #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube"
+   ]
+  },
+  {
+   "key": "cheap",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/shein/short_cheap.mp4",
+   "due": "2026-11-26T14:00:00.000Z",
+   "title": "How Is Shein So Cheap?",
+   "text": "A $5 top. A $10 dress. How does Shein make clothes this cheap? Full story on YouTube: Hidden Empires.\n\n#shein #fastfashion #business #china #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube"
+   ]
+  },
+  {
+   "key": "75hours",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/shein/short_75hours.mp4",
+   "due": "2026-11-27T14:00:00.000Z",
+   "title": "The 75-Hour Weeks Behind Shein",
+   "text": "Workers reported 75-hour weeks to keep Shein's prices this low. Full story on YouTube: Hidden Empires.\n\n#shein #fastfashion #workers #business #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube"
+   ]
+  },
+  {
+   "key": "crash",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/shein/short_crash.mp4",
+   "due": "2026-11-28T14:00:00.000Z",
+   "title": "Shein's Value Crashed. Here's Why",
+   "text": "Shein was worth $100 billion. Then it crashed. Full story on YouTube: Hidden Empires.\n\n#shein #business #ipo #fastfashion #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube"
+   ]
+  }
+ ],
+ "metadata": {
+  "youtube": {
+   "title": "{title}",
+   "type": "short",
+   "privacy": "public",
+   "categoryId": "27",
+   "madeForKids": false,
+   "notifySubscribers": true
+  },
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ }
+}
