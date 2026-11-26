@@ -50,6 +50,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "25 BMX 4 Gosha Yakubenko Karelian Jam 2021.webm" by Andrew Krizhanovsky, incorporates audio:
 
 DeE J LuX - Lost Emotions - The Folklorist ft YDS Psycho Rmx - cc-by 3.0 (music with an open license from jamendo.com) (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:25_BMX_4_Gosha_Yakubenko_Karelian_Jam_2021.webm
+- "biplanes, double deckers, airshow, formation, stunt flight, aerobatics, synchron" by Vimeo-Free-Videos (Pixabay License), Pixabay: https://pixabay.com/videos/id-957/
 - "earth, universe, space, planet, world, globe, science, astronomy, cosmos, planet" by Vimeo-Free-Videos (Pixabay License), Pixabay: https://pixabay.com/videos/id-732/
 - "RedBullStratosNASM.jpg" by Smithsonian Institution (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:RedBullStratosNASM.jpg
 - "parachutist, skydiving, sport, sunset, plane, sky, paragliding, freedom, mountai" by Natures_Embrace (Pixabay License), Pixabay: https://pixabay.com/videos/id-260232/
