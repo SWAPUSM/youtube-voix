@@ -92,7 +92,12 @@ def post(video):
 
 
 if __name__ == "__main__":
-    if sys.argv[1] == "types":
+    if sys.argv[1] == "delete":
+        for pid in sys.argv[2].split(","):
+            r = gql("""mutation($i: DeletePostInput!) { deletePost(input:$i) {
+              __typename ... on MutationError { message } } }""", {"i": {"id": pid.strip()}})
+            print("delete", pid, r)
+    elif sys.argv[1] == "types":
         for n in sys.argv[2].split(","):
             show_type(n)
     elif sys.argv[1] == "discover":
