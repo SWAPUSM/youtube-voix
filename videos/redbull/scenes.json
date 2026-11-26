@@ -270,34 +270,30 @@
     {
      "bars": [
       {
-       "label": "Mateschitz",
+       "label": "Mateschitz · Austria",
        "value": 49,
        "text": "49%"
       },
       {
-       "label": "Yoovidhya family",
-       "value": 49,
-       "text": "49%",
-       "highlight": true
-      },
-      {
-       "label": "Chalerm Yoovidhya",
-       "value": 2,
-       "text": "2%",
+       "label": "Yoovidhya family · Thailand",
+       "value": 51,
+       "text": "51%",
        "highlight": true
       }
      ],
      "title": "Red Bull GmbH",
+     "note": "Thai side: 49% family + 2% Chalerm Yoovidhya",
      "cues": {
       "b0": "That family",
-      "b1": "fifty one",
-      "b2": "percent"
+      "b1": "fifty one"
      }
     },
     {
-     "screen": "forbes_thai",
+     "clip": "clips:rural_thai:3",
+     "start": 4,
+     "big": "Thailand's richest family",
      "cues": {
-      "mark": "richest family"
+      "big": "richest family"
      },
      "at": "And today,"
     }
@@ -443,8 +439,8 @@
      "at": "selling antibiotics"
     },
     {
-     "clip": "clips:bangkok:5",
-     "start": 2,
+     "clip": "clips:rural_thai:5",
+     "start": 6,
      "at": "He learned"
     }
    ]
@@ -475,8 +471,10 @@
      "at": "Cough syrups,"
     },
     {
-     "clip": "clips:thai_market:3",
-     "start": 3,
+     "img": true,
+     "card": true,
+     "pick": "real:bangkok_thonglor:3",
+     "label": "Bangkok",
      "at": "Nothing that"
     }
    ]
@@ -537,11 +535,12 @@
     },
     {
      "words": [
-      "กระทิงแดง",
-      "*= Red Bull*"
+      "In Thai:",
+      "*Red Bull*"
      ],
-     "size": 150,
+     "size": 170,
      "cues": {
+      "w0": "Thai,",
       "w1": "red bull."
      },
      "at": "In Thai,"
@@ -633,14 +632,14 @@
      "at": "In the early"
     },
     {
-     "clip": "clips:pills:0",
-     "start": 5,
-     "label": "Toothpaste & cosmetics",
+     "clip": "clips:stock:2",
+     "start": 10,
+     "label": "Blendax · marketing director",
      "at": "a German company"
     },
     {
-     "clip": "clips:bangkok_night:2",
-     "start": 2,
+     "clip": "clips:plane:1",
+     "start": 15,
      "label": "Always travelling",
      "at": "He travelled"
     }
@@ -650,8 +649,8 @@
    "p": 15,
    "shots": [
     {
-     "clip": "clips:night_road:5",
-     "start": 2,
+     "clip": "clips:plane:1",
+     "start": 28,
      "big": "Close to 40",
      "cues": {
       "big": "close to forty."
@@ -716,8 +715,8 @@
    "p": 17,
    "shots": [
     {
-     "clip": "clips:bangkok:5",
-     "start": 8,
+     "clip": "clips:bangkok_night:0",
+     "start": 4,
      "label": "Asia"
     },
     {
@@ -775,8 +774,8 @@
      }
     },
     {
-     "clip": "clips:ducks:4",
-     "start": 10,
+     "clip": "clips:money:5",
+     "start": 2,
      "big": "The deal",
      "cues": {
       "big": "made a deal."
@@ -835,11 +834,14 @@
      "at": "based in"
     },
     {
-     "clip": "clips:austria:4",
-     "start": 14,
-     "big": "2% · Chalerm",
+     "words": [
+      "49% + 2%",
+      "*= 51% Thai*"
+     ],
+     "size": 160,
      "cues": {
-      "big": "Chalerm."
+      "w0": "last two",
+      "w1": "Chalerm."
      },
      "at": "The last two"
     }
@@ -866,8 +868,8 @@
    "p": 22,
    "shots": [
     {
-     "clip": "clips:bangkok_night:2",
-     "start": 3,
+     "clip": "clips:bangkok:0",
+     "start": 6,
      "label": "Chaleo · in the background"
     },
     {
@@ -942,8 +944,8 @@
      "at": "tall,"
     },
     {
-     "clip": "clips:bangkok:2",
-     "start": 12,
+     "clip": "clips:party:4",
+     "start": 10,
      "big": "Two bulls · one sun",
      "cues": {
       "big": "yellow sun,"
@@ -1018,8 +1020,8 @@
    "p": 27,
    "shots": [
     {
-     "clip": "clips:night_road:5",
-     "start": 8,
+     "clip": "clips:campus:0",
+     "start": 6,
      "big": "“There is no market for Red Bull.”",
      "cues": {
       "big": "no market"
@@ -1064,8 +1066,8 @@
      "at": "On April"
     },
     {
-     "clip": "clips:austria:4",
-     "start": 8,
+     "clip": "clips:money:1",
+     "start": 6,
      "big": "Not cheap",
      "cues": {
       "big": "the opposite."
@@ -1237,7 +1239,12 @@
      }
     },
     {
-     "screen": "france_ban",
+     "news": {
+      "source": "France",
+      "headline": "France finally allows the original Red Bull",
+      "mark": "original Red Bull",
+      "date": "1996 - 2008"
+     },
      "cues": {
       "mark": "twelve years."
      },
@@ -1471,7 +1478,9 @@
      "at": "a full production"
     },
     {
-     "screen": "rb_site",
+     "clip": "clips:cliff:2",
+     "start": 8,
+     "label": "Films · magazines · TV · YouTube",
      "at": "and later,"
     }
    ]
@@ -1533,6 +1542,11 @@
    "p": 45,
    "shots": [
     {
+     "clip": "clips:parachute:3",
+     "start": 0,
+     "label": "Red Bull Stratos"
+    },
+    {
      "cols": [
       {
        "big": "5",
@@ -1543,6 +1557,7 @@
        "sub": "budget"
       }
      ],
+     "at": "five years",
      "cues": {
       "c0": "five years",
       "c1": "twenty million"
@@ -1843,11 +1858,21 @@
      "label": "2025"
     },
     {
-     "screen": "rb_company",
+     "cols": [
+      {
+       "big": "14B",
+       "sub": "cans"
+      },
+      {
+       "big": "178",
+       "sub": "countries"
+      }
+     ],
+     "at": "In twenty twenty five,",
      "cues": {
-      "mark": "fourteen billion"
-     },
-     "at": "In twenty twenty five,"
+      "c0": "fourteen billion",
+      "c1": "seventy eight"
+     }
     },
     {
      "count": {
@@ -1885,14 +1910,11 @@
      "label": "Fuschl am See"
     },
     {
-     "words": [
-      "The Austrian billionaire.",
-      "*The genius marketer.*"
-     ],
-     "size": 120,
+     "clip": "clips:money:5",
+     "start": 8,
+     "big": "The Austrian billionaire",
      "cues": {
-      "w0": "Austrian billionaire.",
-      "w1": "genius marketer."
+      "big": "billionaire."
      },
      "at": "The Austrian"
     }
@@ -1924,17 +1946,9 @@
      "title": "Remember the deal",
      "cues": {
       "b0": "Mateschitz owned",
-      "b1": "Yoovidhya family"
+      "b1": "Yoovidhya family",
+      "b2": "last two"
      }
-    },
-    {
-     "clip": "clips:bangkok_night:2",
-     "start": 12,
-     "big": "2% · Chalerm",
-     "cues": {
-      "big": "Chalerm."
-     },
-     "at": "And that last"
     }
    ]
   },
@@ -1942,21 +1956,15 @@
    "p": 58,
    "shots": [
     {
-     "cols": [
-      {
-       "big": "49%",
-       "sub": "Austria"
-      },
-      {
-       "big": "51%",
-       "sub": "Thailand",
-       "highlight": true
-      }
+     "words": [
+      "49% + 2%",
+      "*= 51% Thai*"
      ],
+     "size": 160,
      "cues": {
-      "c1": "the majority."
-     },
-     "title": "Together"
+      "w0": "Together,",
+      "w1": "majority."
+     }
     }
    ]
   },
@@ -2008,8 +2016,8 @@
    "p": 60,
    "shots": [
     {
-     "clip": "clips:racecar:1",
-     "start": 1,
+     "clip": "clips:money:1",
+     "start": 3,
      "big": "Not the power",
      "cues": {
       "big": "power."
@@ -2041,9 +2049,10 @@
    "p": 61,
    "shots": [
     {
-     "clip": "clips:racecar:1",
-     "start": 4,
-     "label": "A struggle for control"
+     "img": true,
+     "pick": "real:rbr_car:2",
+     "label": "A struggle for control",
+     "move": "push"
     },
     {
      "screen": "horner_fired",
@@ -2067,9 +2076,10 @@
      "at": "According to"
     },
     {
-     "clip": "clips:racecar:3",
-     "start": 2,
-     "label": "Red Bull's owners",
+     "img": true,
+     "card": true,
+     "pick": "real:verstappen:0",
+     "label": "Red Bull Racing",
      "at": "Mark Mateschitz,"
     }
    ]
@@ -2109,7 +2119,12 @@
      }
     },
     {
-     "screen": "forbes_thai",
+     "news": {
+      "source": "Forbes",
+      "headline": "Thailand's 50 Richest: the Yoovidhya family is No. 1",
+      "mark": "No. 1",
+      "date": "2026"
+     },
      "cues": {
       "mark": "richest family"
      },
@@ -2304,16 +2319,16 @@
    "p": 71,
    "shots": [
     {
-     "clip": "clips:bangkok:5",
-     "start": 20,
+     "clip": "clips:truck_night:0",
+     "start": 6,
      "big": "A drink",
      "cues": {
       "big": "stayed a drink."
      }
     },
     {
-     "clip": "clips:austria:4",
-     "start": 12,
+     "clip": "clips:stadium:1",
+     "start": 2,
      "big": "An empire",
      "cues": {
       "big": "empire."
@@ -2413,27 +2428,22 @@
     {
      "bars": [
       {
-       "label": "Mateschitz",
+       "label": "Mateschitz · Austria",
        "value": 49,
        "text": "49%"
       },
       {
-       "label": "Yoovidhya family",
-       "value": 49,
-       "text": "49%",
-       "highlight": true
-      },
-      {
-       "label": "Chalerm Yoovidhya",
-       "value": 2,
-       "text": "2%",
+       "label": "Yoovidhya family · Thailand",
+       "value": 51,
+       "text": "51%",
        "highlight": true
       }
      ],
      "title": "Who gets the biggest share",
+     "note": "Thai side: 49% family + 2% Chalerm Yoovidhya",
      "cues": {
-      "b1": "biggest share",
-      "b2": "a family"
+      "b0": "biggest share",
+      "b1": "a family"
      }
     },
     {
@@ -2451,8 +2461,8 @@
    "p": 76,
    "shots": [
     {
-     "clip": "clips:bangkok_night:2",
-     "start": 20,
+     "clip": "clips:earth_space:0",
+     "start": 10,
      "big": "Hidden empires",
      "cues": {
       "big": "hidden empires"

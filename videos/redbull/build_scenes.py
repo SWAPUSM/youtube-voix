@@ -71,6 +71,16 @@ def tl(years, frm, focus, caption=None, at=None, **kw):
     return at_({"timeline": t, **kw}, at)
 
 
+def owners2(at=None, cues=None, title_txt="Who owns Red Bull", **kw):
+    """Vue simple : Autriche 49 % contre Thailande 51 % (49 % famille + 2 % Chalerm)."""
+    s = {"bars": [{"label": "Mateschitz · Austria", "value": 49, "text": "49%"},
+                  {"label": "Yoovidhya family · Thailand", "value": 51, "text": "51%", "highlight": True}],
+         "title": title_txt, "note": "Thai side: 49% family + 2% Chalerm Yoovidhya", **kw}
+    if cues:
+        s["cues"] = cues
+    return at_(s, at)
+
+
 def owners(at=None, cues=None, title_txt="Who owns Red Bull", **kw):
     s = {"bars": [{"label": "Mateschitz", "value": 49, "text": "49%"},
                   {"label": "Yoovidhya family", "value": 49, "text": "49%", "highlight": True},
@@ -364,6 +374,55 @@ P[61] = P[61] + [clip("racecar:3", 2, at="Mark Mateschitz,", label="Red Bull's o
 # ---- v3 : corrections apres revue
 P[12][-1] = clip("truck_night:4", 6, at="And for them,")
 P[52][-1] = card("leipzig:1", at="Each one", label="Two bulls on every badge")
+
+# ---- v4 : corrections apres revue complete (coherence 51 %, images, pages vides, repetitions)
+P[3] = [owners2(cues={"b0": "That family", "b1": "fifty one"}, title_txt="Red Bull GmbH"),
+        clip("rural_thai:3", 4, at="And today,", big="Thailand's richest family", cues={"big": "richest family"})]
+P[8] = [P[8][0], P[8][1], clip("rural_thai:5", 6, at="He learned")]
+P[9] = [P[9][0], P[9][1], card("bangkok_thonglor:3", at="Nothing that", label="Bangkok")]
+P[11] = [title("KRATING DAENG", kicker="1976", size=230, glow=True, drop=True),
+         words(["In Thai:", "*Red Bull*"], at="In Thai,", cues=["Thai,", "red bull."], size=170)]
+P[14] = [P[14][0], P[14][1], clip("stock:2", 10, at="a German company", label="Blendax · marketing director"),
+         clip("plane:1", 15, at="He travelled", label="Always travelling")]
+P[15] = [clip("plane:1", 28, big="Close to 40", cues={"big": "close to forty."}), P[15][1]]
+P[17] = [clip("bangkok_night:0", 4, label="Asia"), P[17][1]]
+P[19] = [P[19][0], clip("money:5", 2, at="the toothpaste", big="The deal", cues={"big": "made a deal."})]
+P[20] = [P[20][0], P[20][1], P[20][2],
+         words(["49% + 2%", "*= 51% Thai*"], at="The last two", cues=["last two", "Chalerm."], size=160)]
+P[21] = [words(["Remember", "*that 2%.*"], cues=["Remember", "two percent."], size=170, style="stamp")]
+P[22] = [clip("bangkok:0", 6, label="Chaleo · in the background"), P[22][1]]
+P[24][-1] = clip("party:4", 10, at="The logo,", big="Two bulls · one sun", cues={"big": "yellow sun,"})
+P[27] = [clip("campus:0", 6, big="“There is no market for Red Bull.”", cues={"big": "no market"}), P[27][1]]
+P[28] = [P[28][0], P[28][1], clip("money:1", 6, at="And instead", big="Not cheap", cues={"big": "the opposite."})]
+P[34] = [P[34][0], news("France", "France finally allows the original Red Bull", "original Red Bull",
+                        date="1996 - 2008", at="And France", cue="twelve years.")]
+P[42] = [P[42][0], P[42][1], clip("cliff:2", 8, at="and later,", label="Films · magazines · TV · YouTube")]
+P[45] = [clip("parachute:3", 0, label="Red Bull Stratos"),
+         {"cols": [{"big": "5", "sub": "years"}, {"big": "$20M", "sub": "budget"}],
+          "at": "five years", "cues": {"c0": "five years", "c1": "twenty million"}},
+         P[45][1], P[45][2]]
+P[54] = [clip("party:2", 15, label="2025"),
+         {"cols": [{"big": "14B", "sub": "cans"}, {"big": "178", "sub": "countries"}],
+          "at": "In twenty twenty five,", "cues": {"c0": "fourteen billion", "c1": "seventy eight"}},
+         P[54][2]]
+P[56] = [P[56][0], clip("money:5", 8, at="The Austrian", big="The Austrian billionaire", cues={"big": "billionaire."})]
+P[57] = [owners(cues={"b0": "Mateschitz owned", "b1": "Yoovidhya family", "b2": "last two"},
+                title_txt="Remember the deal")]
+P[58] = [words(["49% + 2%", "*= 51% Thai*"], cues=["Together,", "majority."], size=160)]
+P[60] = [clip("money:1", 3, big="Not the power", cues={"big": "power."})] + P[60][1:]
+P[61] = [real("rbr_car:2", label="A struggle for control", move="push"), P[61][1], P[61][2],
+         real("verstappen:3", at="According to", label="Red Bull Racing, 2025", move="push"),
+         card("verstappen:0", at="Mark Mateschitz,", label="Red Bull Racing")]
+P[63] = [count(47, cue="forty seven", prefix="$", suffix="B", kicker="Chalerm Yoovidhya & family", source="Forbes",
+               color=RED, time=1.4),
+         news("Forbes", "Thailand's 50 Richest: the Yoovidhya family is No. 1", "No. 1", date="2026",
+              at="The richest family", cue="richest family")]
+P[71] = [clip("truck_night:0", 6, big="A drink", cues={"big": "stayed a drink."}),
+         clip("stadium:1", 2, at="The Austrian", big="An empire", cues={"big": "empire."})]
+P[75] = [owners2(cues={"b0": "biggest share", "b1": "a family"}, title_txt="Who gets the biggest share"),
+         clip("bangkok:5", 12, at="belongs to", big="Thailand", cues={"big": "Thailand."})]
+P[76] = [clip("earth_space:0", 10, big="Hidden empires", cues={"big": "hidden empires"}), P[76][1]]
+
 
 PALETTE = [[1, [220, 40, 60]], [6, [40, 170, 120]], [14, [60, 110, 220]], [28, [235, 175, 40]],
            [33, [220, 40, 60]], [39, [60, 110, 220]], [55, [235, 175, 40]], [64, [150, 160, 185]],
