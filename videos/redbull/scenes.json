@@ -1478,8 +1478,8 @@
      "at": "a full production"
     },
     {
-     "clip": "clips:cliff:2",
-     "start": 8,
+     "clip": "clips:airshow:2",
+     "start": 2,
      "label": "Films · magazines · TV · YouTube",
      "at": "and later,"
     }
@@ -1868,7 +1868,7 @@
        "sub": "countries"
       }
      ],
-     "at": "In twenty twenty five,",
+     "at": "fourteen billion",
      "cues": {
       "c0": "fourteen billion",
       "c1": "seventy eight"
@@ -1945,7 +1945,7 @@
      ],
      "title": "Remember the deal",
      "cues": {
-      "b0": "Mateschitz owned",
+      "b0": "remember the deal.",
       "b1": "Yoovidhya family",
       "b2": "last two"
      }
@@ -2442,7 +2442,7 @@
      "title": "Who gets the biggest share",
      "note": "Thai side: 49% family + 2% Chalerm Yoovidhya",
      "cues": {
-      "b0": "biggest share",
+      "b0": "no idea",
       "b1": "a family"
      }
     },

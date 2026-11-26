@@ -280,7 +280,7 @@ P[55] = [title("The hidden owners", kicker="Chapter 6", drop=True)]
 P[56] = [clip("austria:0", 6, label="Fuschl am See"),
          words(["The Austrian billionaire.", "*The genius marketer.*"], at="The Austrian", size=120,
                cues=["Austrian billionaire.", "genius marketer."])]
-P[57] = [owners(cues={"b0": "Mateschitz owned", "b1": "Yoovidhya family", "b2": "last two"},
+P[57] = [owners(cues={"b0": "remember the deal.", "b1": "Yoovidhya family", "b2": "last two"},
                 title_txt="Remember the deal")]
 P[58] = [{"cols": [{"big": "49%", "sub": "Austria"}, {"big": "51%", "sub": "Thailand", "highlight": True}],
           "cues": {"c1": "the majority."}, "title": "Together"}]
@@ -396,17 +396,17 @@ P[27] = [clip("campus:0", 6, big="“There is no market for Red Bull.”", cues=
 P[28] = [P[28][0], P[28][1], clip("money:1", 6, at="And instead", big="Not cheap", cues={"big": "the opposite."})]
 P[34] = [P[34][0], news("France", "France finally allows the original Red Bull", "original Red Bull",
                         date="1996 - 2008", at="And France", cue="twelve years.")]
-P[42] = [P[42][0], P[42][1], clip("cliff:2", 8, at="and later,", label="Films · magazines · TV · YouTube")]
+P[42] = [P[42][0], P[42][1], clip("airshow:2", 2, at="and later,", label="Films · magazines · TV · YouTube")]
 P[45] = [clip("parachute:3", 0, label="Red Bull Stratos"),
          {"cols": [{"big": "5", "sub": "years"}, {"big": "$20M", "sub": "budget"}],
           "at": "five years", "cues": {"c0": "five years", "c1": "twenty million"}},
          P[45][1], P[45][2]]
 P[54] = [clip("party:2", 15, label="2025"),
          {"cols": [{"big": "14B", "sub": "cans"}, {"big": "178", "sub": "countries"}],
-          "at": "In twenty twenty five,", "cues": {"c0": "fourteen billion", "c1": "seventy eight"}},
+          "at": "fourteen billion", "cues": {"c0": "fourteen billion", "c1": "seventy eight"}},
          P[54][2]]
 P[56] = [P[56][0], clip("money:5", 8, at="The Austrian", big="The Austrian billionaire", cues={"big": "billionaire."})]
-P[57] = [owners(cues={"b0": "Mateschitz owned", "b1": "Yoovidhya family", "b2": "last two"},
+P[57] = [owners(cues={"b0": "remember the deal.", "b1": "Yoovidhya family", "b2": "last two"},
                 title_txt="Remember the deal")]
 P[58] = [words(["49% + 2%", "*= 51% Thai*"], cues=["Together,", "majority."], size=160)]
 P[60] = [clip("money:1", 3, big="Not the power", cues={"big": "power."})] + P[60][1:]
@@ -419,7 +419,7 @@ P[63] = [count(47, cue="forty seven", prefix="$", suffix="B", kicker="Chalerm Yo
               at="The richest family", cue="richest family")]
 P[71] = [clip("truck_night:0", 6, big="A drink", cues={"big": "stayed a drink."}),
          clip("stadium:1", 2, at="The Austrian", big="An empire", cues={"big": "empire."})]
-P[75] = [owners2(cues={"b0": "biggest share", "b1": "a family"}, title_txt="Who gets the biggest share"),
+P[75] = [owners2(cues={"b0": "no idea", "b1": "a family"}, title_txt="Who gets the biggest share"),
          clip("bangkok:5", 12, at="belongs to", big="Thailand", cues={"big": "Thailand."})]
 P[76] = [clip("earth_space:0", 10, big="Hidden empires", cues={"big": "hidden empires"}), P[76][1]]
 
