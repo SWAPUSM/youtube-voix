@@ -17,8 +17,17 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_FILE: buffer_long.json
         run: |
-          url=$(curl -sS -F reqtype=fileupload -F time=72h -F "fileToUpload=@/tmp/${{ inputs.video }}.mp4" https://litterbox.catbox.moe/resources/internals/api.php)
+          f=/tmp/${{ inputs.video }}.mp4
+          url=""
+          for try in 1 2 3; do
+            [ -z "$url" ] && url=$(curl -sS -m 600 -F "file=@$f" https://0x0.st -A "hidden-empires/1.0" || true)
+            case "$url" in https://*) break;; *) url="";; esac
+            [ -z "$url" ] && url=$(curl -sS -m 600 -F "file=@$f" https://temp.sh/upload || true)
+            case "$url" in https://*) break;; *) url="";; esac
+            [ -z "$url" ] && url=$(curl -sS -m 600 -F "files[]=@$f" https://uguu.se/upload?output=text || true)
+            case "$url" in https://*) break;; *) url="";; esac
+          done
           echo "URL=$url"
-          case "$url" in https://*) ;; *) echo "upload rate"; exit 1;; esac
-          curl -sI "$url" | grep -iE "^HTTP|content-type|content-length"
+          [ -n "$url" ] || exit 1
+          curl -sIL "$url" | grep -iE "^HTTP|content-type|content-length"
           VIDEO_URL="$url" python buffer_post.py post "${{ inputs.video }}"
