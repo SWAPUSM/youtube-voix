@@ -1,0 +1,24 @@
+name: Publier la video longue (Buffer YouTube)
+on:
+  workflow_dispatch:
+    inputs:
+      video: {description: nom, default: ""}
+      tag: {description: release, default: ""}
+jobs:
+  long:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Telecharger
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh release download "${{ inputs.tag }}" -p "${{ inputs.video }}.mp4" -D /tmp && ls -la /tmp/*.mp4
+      - name: Heberger (72 h) et programmer
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_FILE: buffer_long.json
+        run: |
+          url=$(curl -sS -F reqtype=fileupload -F time=72h -F "fileToUpload=@/tmp/${{ inputs.video }}.mp4" https://litterbox.catbox.moe/resources/internals/api.php)
+          echo "URL=$url"
+          case "$url" in https://*) ;; *) echo "upload rate"; exit 1;; esac
+          curl -sI "$url" | grep -iE "^HTTP|content-type|content-length"
+          VIDEO_URL="$url" python buffer_post.py post "${{ inputs.video }}"

@@ -64,7 +64,11 @@ def discover():
 
 
 def post(video):
-    cfg = json.load(open(f"videos/{video}/buffer.json"))
+    fname = os.environ.get("BUFFER_FILE", "buffer.json")
+    cfg = json.load(open(f"videos/{video}/{fname}"))
+    for p in cfg["posts"]:
+        if p["url"] == "__VIDEO_URL__":
+            p["url"] = os.environ["VIDEO_URL"]
     org, ch = org_and_channels()
     by = {c["service"].lower(): c for c in ch}
     print("comptes:", {k: v["displayName"] or v["name"] for k, v in by.items()})
@@ -79,6 +83,8 @@ def post(video):
             inp = {"text": p["text"], "channelId": c["id"], "schedulingType": "automatic",
                    "mode": "customScheduled", "dueAt": p["due"], "needsApproval": False,
                    "assets": [{"video": {"url": p["url"], "metadata": {"thumbnailOffset": p.get("thumb_ms", 1500)}}}]}
+            if p.get("thumbnail"):
+                inp["assets"][0]["video"]["thumbnailUrl"] = p["thumbnail"]
             meta = cfg.get("metadata", {}).get(svc)
             if meta:
                 meta = json.loads(json.dumps(meta).replace("{title}", p["title"]))
