@@ -4,16 +4,16 @@
   "url": "https://www.jpost.com/history/article-863948",
   "domain": "jpost.com",
   "h1": [
-   82.5,
+   90,
    260.390625,
-   982.5,
+   990,
    364.390625
   ],
   "mark": [
    [
-    82.5,
+    90,
     420.390625,
-    310.015625,
+    317.515625,
     444.390625
    ]
   ],
@@ -287,6 +287,29 @@
     3244.03125,
     719.84375,
     3268.03125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "tt_scarcity": {
+  "file": "tt_scarcity.png",
+  "url": "https://timeandtidewatches.com/?p=48824",
+  "domain": "timeandtidewatches.com",
+  "h1": [
+   50,
+   260,
+   921,
+   348
+  ],
+  "mark": [
+   [
+    68.203125,
+    264,
+    783.8125,
+    299
    ]
   ],
   "size": [
