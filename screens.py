@@ -153,21 +153,21 @@ def real_photos(name):
         for row, key in enumerate(keys[s0:s0 + 4]):
             for col, c in enumerate(table[key]):
                 x, y = 6 + col * (TW + 6), 6 + row * (TH + 30)
-                url = c.get("thumb") or c["url"]
-                urls = [url.replace("/2560px-", "/330px-"), url.replace("/2560px-", "/500px-"), url]
+                # meme image que celle du rendu final (pleine taille, meme User-Agent) : si l'apercu marche,
+                # la photo marchera aussi dans la video
                 im = None
-                for attempt in range(4):   # Wikimedia limite : on attend et on reessaie
-                    u = urls[min(attempt, len(urls) - 1)]
-                    try:
-                        req = urllib.request.Request(u, headers={"User-Agent": render.UA})
-                        data = urllib.request.urlopen(req, timeout=30).read()
-                        from io import BytesIO
-                        im = Image.open(BytesIO(data)).convert("RGB")
-                        break
-                    except Exception as err:
-                        print(f"   apercu {key}:{col} rate ({err}), nouvel essai")
-                        time.sleep(3 + attempt * 4)
-                time.sleep(0.6)
+                for u in (c["url"], c.get("thumb")):
+                    if not u:
+                        continue
+                    f = Path("work") / name / "thumbs" / (str(abs(hash(u))) + ".src")
+                    f.parent.mkdir(parents=True, exist_ok=True)
+                    if f.exists() or render.download(u, f, tries=2):
+                        try:
+                            im = Image.open(f).convert("RGB")
+                            break
+                        except Exception:
+                            pass
+                time.sleep(0.4)
                 if im is not None:
                     im.thumbnail((TW, TH))
                     sheet.paste(im, (x, y))

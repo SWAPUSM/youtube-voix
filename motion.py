@@ -925,7 +925,7 @@ class TimelineShot(Shot):
             x = W / 2 + (k - cur_i) * span
             focus = abs(k - cur_i) < 0.5
             r = 18 if focus else 10
-            cv2.circle(f, (int(x), int(y0)), r, (0.91, 0.14, 0.26) if focus else (0.6, 0.65, 0.75), -1, cv2.LINE_AA)
+            cv2.circle(f, (int(x), int(y0)), r, tuple(c / 255 for c in RED) if focus else (0.6, 0.65, 0.75), -1, cv2.LINE_AA)
             spr = text_sprite(str(yr), R.FONT_ANTON, 120 if focus else 70, YELLOW if focus else GREY)
             blit(f, spr, x, y0 - 110, alpha=1 if focus else 0.6)
         if tl.get("caption"):
@@ -1305,12 +1305,12 @@ class EndShot(Shot):
         f = dark_bg(t, 2)
         p = ease_out(prog(t, 0.1, 0.6))
         x0, y0, w, h = 170, 300, 960, 540
-        rect(f, x0 - 6, y0 - 6 + 40 * (1 - p), x0 + w + 6, y0 + h + 6 + 40 * (1 - p), (232, 36, 66), 0.9 * p)
+        rect(f, x0 - 6, y0 - 6 + 40 * (1 - p), x0 + w + 6, y0 + h + 6 + 40 * (1 - p), RED, 0.9 * p)
         rect(f, x0, y0 + 40 * (1 - p), x0 + w, y0 + h + 40 * (1 - p), (10, 14, 24), 1 * p)
         t1 = text_sprite("WATCH NEXT", R.FONT_ANTON, 96, WHITE)
         blit(f, t1, x0 + t1.shape[1] / 2 - 20, 210, alpha=p)
         cx, cy = 1520, y0 + h / 2
-        cv2.circle(f, (cx, int(cy)), int(170 * back_out(prog(t, 0.4, 0.5))), (0.91, 0.14, 0.26), -1, cv2.LINE_AA)
+        cv2.circle(f, (cx, int(cy)), int(170 * back_out(prog(t, 0.4, 0.5))), tuple(c / 255 for c in RED), -1, cv2.LINE_AA)
         sub = text_sprite("SUBSCRIBE", R.FONT_ANTON, 64, WHITE)
         blit(f, sub, cx, cy + 250, alpha=ease_out(prog(t, 0.6, 0.4)))
         if self.s.get("channel"):
