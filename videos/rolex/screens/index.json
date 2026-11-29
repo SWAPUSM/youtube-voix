@@ -1,0 +1,297 @@
+{
+ "jpost_mi5": {
+  "file": "jpost_mi5.png",
+  "url": "https://www.jpost.com/history/article-863948",
+  "domain": "jpost.com",
+  "h1": [
+   82.5,
+   260.390625,
+   982.5,
+   364.390625
+  ],
+  "mark": [
+   [
+    82.5,
+    420.390625,
+    310.015625,
+    444.390625
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "yahoo_mi5": {
+  "file": "yahoo_mi5.png",
+  "url": "https://www.yahoo.com/news/articles/rolex-founder-suspected-nazi-spy-080000418.html",
+  "domain": "telegraph.co.uk via yahoo.com",
+  "h1": [
+   150,
+   155,
+   900,
+   195
+  ],
+  "mark": [
+   [
+    453.96875,
+    528,
+    647.046875,
+    549
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "wiki_foundation": {
+  "file": "wiki_foundation.png",
+  "url": "https://en.wikipedia.org/wiki/Hans_Wilsdorf",
+  "domain": "wikipedia.org",
+  "h1": [
+   264,
+   90.046875,
+   1031.296875,
+   129.640625
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "phillips_newman": {
+  "file": "phillips_newman.png",
+  "url": "https://www.phillips.com/article/18461746/paul-newman-s-paul-newman-rolex-daytona-sets-world-record-fetches-17-8-million",
+  "domain": "phillips.com",
+  "h1": [
+   360,
+   44,
+   360,
+   44
+  ],
+  "mark": [
+   [
+    680,
+    194.765625,
+    757.03125,
+    212.765625
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "bloomberg_newman": {
+  "file": "bloomberg_newman.png",
+  "url": "https://www.bloomberg.com/news/articles/2017-10-26/paul-newman-s-daytona-rolex-sells-for-record-17-8-million",
+  "domain": "bloomberg.com",
+  "h1": [
+   20,
+   0,
+   160,
+   60
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "rolex_bucherer": {
+  "file": "rolex_bucherer.png",
+  "url": "https://newsroom.rolex.com/about-rolex/rolex-acquires-bucherer",
+  "domain": "newsroom.rolex.com",
+  "h1": [
+   72,
+   224,
+   1368,
+   280
+  ],
+  "mark": [
+   [
+    472.890625,
+    970.25,
+    783.859375,
+    994.25
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "fhs_bucherer": {
+  "file": "fhs_bucherer.png",
+  "url": "https://www.fhs.swiss/eng/2023_09_14_02_Rolex.html",
+  "domain": "fhs.swiss",
+  "h1": [
+   34,
+   260.96875,
+   1406,
+   329.359375
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "rolex_bulle": {
+  "file": "rolex_bulle.png",
+  "url": "https://www.rolex.com/watchmaking/a-unique-approach/bulle",
+  "domain": "rolex.com",
+  "h1": [
+   318.125,
+   24.3125,
+   1121.875,
+   112.15625
+  ],
+  "mark": [
+   [
+    856.5,
+    1232.34375,
+    1110.3125,
+    1260.34375
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "watchpro_ms": {
+  "file": "watchpro_ms.png",
+  "url": "https://www.watchpro.com/is-rolex-monopoly-dangerous-to-the-watch-industry/",
+  "domain": "watchpro.com",
+  "h1": null,
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "hypebeast_price": {
+  "file": "hypebeast_price.png",
+  "url": "https://hypebeast.com/2026/1/rolex-raises-watch-prices-for-2026",
+  "domain": "hypebeast.com",
+  "h1": [
+   185.625,
+   30,
+   1239.375,
+   125
+  ],
+  "mark": [
+   [
+    635.078125,
+    770.984375,
+    661.109375,
+    790.984375
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "rolex_trieste": {
+  "file": "rolex_trieste.png",
+  "url": "https://www.rolex.com/about-rolex/history/1953-1967",
+  "domain": "rolex.com",
+  "h1": [
+   318.125,
+   24.3125,
+   1121.875,
+   112.15625
+  ],
+  "mark": [
+   [
+    782.421875,
+    11721.703125,
+    909.25,
+    11749.703125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "rolex_gleitze": {
+  "file": "rolex_gleitze.png",
+  "url": "https://www.rolex.com/about-rolex/history/1926-1945",
+  "domain": "rolex.com",
+  "h1": [
+   318.125,
+   24.3125,
+   1121.875,
+   112.15625
+  ],
+  "mark": [
+   [
+    825.46875,
+    1604.328125,
+    1223.421875,
+    1689.328125
+   ],
+   [
+    825.46875,
+    1661.578125,
+    1085.5,
+    1746.578125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "itv_gleitze": {
+  "file": "itv_gleitze.png",
+  "url": "https://www.itv.com/news/meridian/2025-10-03/waterproof-rolex-worn-by-first-british-woman-to-swim-the-channel-up-for-auction",
+  "domain": "itv.com",
+  "h1": [
+   134,
+   174,
+   956,
+   276.40625
+  ],
+  "mark": [
+   [
+    253.078125,
+    491.90625,
+    481.640625,
+    511.90625
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "swissinfo_donze": {
+  "file": "swissinfo_donze.png",
+  "url": "https://swissinfo.ch/eng/workplace-switzerland/wie-rolex-dank-diskretion-zur-branchenk\u00f6nigin-wurde/76025852",
+  "domain": "swissinfo.ch",
+  "h1": [
+   530,
+   52,
+   1110,
+   214
+  ],
+  "mark": [
+   [
+    586.859375,
+    3244.03125,
+    719.84375,
+    3268.03125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ }
+}
