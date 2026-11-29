@@ -4,13 +4,14 @@
   "Wilsdorf Rolex founder"
  ],
  "kulmbach": [
-  "Kulmbach Altstadt",
-  "Kulmbach Plassenburg"
+  "Kulmbach",
+  "Kulmbach Marktplatz",
+  "Kulmbach Altstadt"
  ],
  "london1900": [
-  "London 1900 street",
-  "Cheapside London 1900",
-  "London Edwardian street photograph"
+  "Cheapside London",
+  "Edwardian London street",
+  "Strand London 1900"
  ],
  "omnibus": [
   "horse-drawn omnibus London",
@@ -37,11 +38,6 @@
   "Geneva 1920s",
   "Genève rade"
  ],
- "oyster_vintage": [
-  "Rolex Oyster 1920s",
-  "vintage Rolex Oyster",
-  "Rolex Oyster Perpetual vintage"
- ],
  "gleitze": [
   "Mercedes Gleitze",
   "Mercedes Gleitze swimmer"
@@ -49,10 +45,6 @@
  "channel": [
   "White cliffs of Dover",
   "English Channel Dover"
- ],
- "dailymail": [
-  "Daily Mail 1927 front page",
-  "Daily Mail newspaper 1920s"
  ],
  "rotor": [
   "Rolex movement rotor",
@@ -85,15 +77,18 @@
   "Rolex Acacias Geneva"
  ],
  "hillary": [
-  "Edmund Hillary Tenzing Norgay 1953",
-  "Tenzing Norgay Everest 1953"
+  "Hillary and Tenzing",
+  "Tenzing Norgay 1953",
+  "Edmund Hillary"
  ],
  "everest": [
   "Mount Everest summit",
   "Mount Everest from Kala Patthar"
  ],
  "explorer": [
-  "Rolex Explorer"
+  "Rolex Explorer 1016",
+  "Rolex Explorer 214270",
+  "Rolex Explorer II"
  ],
  "trieste": [
   "Bathyscaphe Trieste",
@@ -101,66 +96,72 @@
   "Trieste Piccard Walsh"
  ],
  "piccard": [
-  "Jacques Piccard",
-  "Jacques Piccard Don Walsh"
+  "Jacques Piccard 1960",
+  "Don Walsh Jacques Piccard Trieste",
+  "Jacques Piccard"
  ],
  "submariner": [
   "Rolex Submariner",
   "Rolex Submariner wrist"
  ],
  "daytona": [
-  "Rolex Daytona",
-  "Rolex Cosmograph Daytona"
+  "Rolex Daytona 116500",
+  "Rolex Cosmograph Daytona watch",
+  "Rolex Daytona 116520"
  ],
  "newman": [
-  "Paul Newman 1960s",
-  "Paul Newman actor",
-  "Paul Newman racing"
+  "Paul Newman",
+  "Paul Newman 1958",
+  "Paul Newman racing driver"
  ],
  "woodward": [
   "Joanne Woodward Paul Newman",
   "Joanne Woodward"
  ],
  "quartz": [
-  "Seiko Astron quartz",
-  "quartz watch 1970s",
-  "Seiko quartz watch"
- ],
- "oysterquartz": [
-  "Rolex Oysterquartz"
+  "Seiko Astron 35SQ",
+  "Seiko quartz 1970s",
+  "Seiko 35SQ"
  ],
  "wimbledon": [
   "Wimbledon Rolex clock",
   "Wimbledon Centre Court"
  ],
  "rolex_store": [
-  "Rolex boutique",
-  "Rolex store front",
-  "Rolex shop window"
+  "Rolex boutique Geneva",
+  "Rolex shop",
+  "Rolex retailer"
  ],
  "bucherer": [
-  "Bucherer Luzern",
-  "Bucherer store",
-  "Bucherer Schwanenplatz"
+  "Bucherer Lucerne",
+  "Bucherer Zürich Bahnhofstrasse",
+  "Bucherer Schwanenplatz Luzern"
  ],
  "rolex_sign": [
   "Rolex sign building",
   "Rolex clock street"
  ],
  "bulle": [
-  "Bulle Fribourg",
-  "Bulle Gruyère"
+  "Bulle Gruyère château",
+  "Bulle FR",
+  "Bulle Fribourg ville"
  ],
  "gold": [
   "gold bars",
   "gold ingots"
  ],
  "auction": [
-  "Phillips auction New York",
-  "auction house sale watches"
+  "Christie's auction room",
+  "auction hammer",
+  "Sotheby's auction"
  ],
- "gmt": [
-  "Rolex GMT-Master II",
-  "Rolex GMT Master"
+ "tudor": [
+  "Tudor watch",
+  "Tudor Black Bay"
+ ],
+ "watchmaker": [
+  "watchmaker workshop",
+  "watchmaker Switzerland",
+  "horloger"
  ]
 }

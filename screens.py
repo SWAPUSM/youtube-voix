@@ -154,17 +154,27 @@ def real_photos(name):
             for col, c in enumerate(table[key]):
                 x, y = 6 + col * (TW + 6), 6 + row * (TH + 30)
                 url = c.get("thumb") or c["url"]
-                url = url.replace("/2560px-", "/500px-")
-                try:
-                    req = urllib.request.Request(url, headers={"User-Agent": "youtube-voix/1.0"})
-                    data = urllib.request.urlopen(req, timeout=25).read()
-                    from io import BytesIO
-                    im = Image.open(BytesIO(data)).convert("RGB")
+                urls = [url.replace("/2560px-", "/330px-"), url.replace("/2560px-", "/500px-"), url]
+                im = None
+                for attempt in range(4):   # Wikimedia limite : on attend et on reessaie
+                    u = urls[min(attempt, len(urls) - 1)]
+                    try:
+                        req = urllib.request.Request(u, headers={"User-Agent": render.UA})
+                        data = urllib.request.urlopen(req, timeout=30).read()
+                        from io import BytesIO
+                        im = Image.open(BytesIO(data)).convert("RGB")
+                        break
+                    except Exception as err:
+                        print(f"   apercu {key}:{col} rate ({err}), nouvel essai")
+                        time.sleep(3 + attempt * 4)
+                time.sleep(0.6)
+                if im is not None:
                     im.thumbnail((TW, TH))
                     sheet.paste(im, (x, y))
-                except Exception:
+                else:
                     d.rectangle((x, y, x + TW, y + TH), outline=(90, 90, 90))
-                d.text((x + 2, y + TH + 2), f"{key}:{col}", fill=(255, 220, 80))
+                    d.text((x + 8, y + 70), c.get("title", "")[:40], fill=(160, 160, 170))
+                d.text((x + 2, y + TH + 2), f"{key}:{col}  {c.get('title', '')[:30]}", fill=(255, 220, 80))
         sheet.save(cdir / f"real_{s0 // 4:02d}.jpg", quality=85)
 
 
