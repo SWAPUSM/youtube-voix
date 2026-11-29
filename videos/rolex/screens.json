@@ -1,0 +1,92 @@
+[
+ {
+  "key": "jpost_mi5",
+  "url": "https://www.jpost.com/history/article-863948",
+  "mark": "strong Nazi sympathies",
+  "domain": "jpost.com"
+ },
+ {
+  "key": "yahoo_mi5",
+  "url": "https://www.yahoo.com/news/articles/rolex-founder-suspected-nazi-spy-080000418.html",
+  "mark": "suspected of espionage",
+  "domain": "telegraph.co.uk via yahoo.com"
+ },
+ {
+  "key": "wiki_foundation",
+  "url": "https://en.wikipedia.org/wiki/Hans_Wilsdorf",
+  "mark": "In 1960 he gave his 100% ownership stake in Rolex to the foundation",
+  "domain": "wikipedia.org"
+ },
+ {
+  "key": "phillips_newman",
+  "url": "https://www.phillips.com/article/18461746/paul-newman-s-paul-newman-rolex-daytona-sets-world-record-fetches-17-8-million",
+  "mark": "$17,752,500",
+  "domain": "phillips.com"
+ },
+ {
+  "key": "bloomberg_newman",
+  "url": "https://www.bloomberg.com/news/articles/2017-10-26/paul-newman-s-daytona-rolex-sells-for-record-17-8-million",
+  "mark": "most expensive wristwatch ever sold",
+  "domain": "bloomberg.com"
+ },
+ {
+  "key": "tt_scarcity",
+  "url": "https://timeandtidewatches.com/?p=48824",
+  "mark": "The scarcity of our products is not a strategy",
+  "domain": "timeandtidewatches.com"
+ },
+ {
+  "key": "rolex_bucherer",
+  "url": "https://newsroom.rolex.com/about-rolex/rolex-acquires-bucherer",
+  "mark": "Rolex has decided to acquire Bucherer",
+  "domain": "newsroom.rolex.com"
+ },
+ {
+  "key": "fhs_bucherer",
+  "url": "https://www.fhs.swiss/eng/2023_09_14_02_Rolex.html",
+  "mark": "more than 100 sales outlets",
+  "domain": "fhs.swiss"
+ },
+ {
+  "key": "rolex_bulle",
+  "url": "https://www.rolex.com/watchmaking/a-unique-approach/bulle",
+  "mark": "more than 2,000 employees",
+  "domain": "rolex.com"
+ },
+ {
+  "key": "watchpro_ms",
+  "url": "https://www.watchpro.com/is-rolex-monopoly-dangerous-to-the-watch-industry/",
+  "mark": "Rolex sales topped CHF 11bn in 2025",
+  "domain": "watchpro.com"
+ },
+ {
+  "key": "hypebeast_price",
+  "url": "https://hypebeast.com/2026/1/rolex-raises-watch-prices-for-2026",
+  "mark": "7%",
+  "domain": "hypebeast.com"
+ },
+ {
+  "key": "rolex_trieste",
+  "url": "https://www.rolex.com/about-rolex/history/1953-1967",
+  "mark": "10,916 metres",
+  "domain": "rolex.com"
+ },
+ {
+  "key": "rolex_gleitze",
+  "url": "https://www.rolex.com/about-rolex/history/1926-1945",
+  "mark": "Cross-Channel challenge",
+  "domain": "rolex.com"
+ },
+ {
+  "key": "itv_gleitze",
+  "url": "https://www.itv.com/news/meridian/2025-10-03/waterproof-rolex-worn-by-first-british-woman-to-swim-the-channel-up-for-auction",
+  "mark": "more than 10 hours submerged",
+  "domain": "itv.com"
+ },
+ {
+  "key": "swissinfo_donze",
+  "url": "https://swissinfo.ch/eng/workplace-switzerland/wie-rolex-dank-diskretion-zur-branchenkönigin-wurde/76025852",
+  "mark": "André Heiniger",
+  "domain": "swissinfo.ch"
+ }
+]
