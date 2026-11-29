@@ -1,0 +1,2094 @@
+{
+ "engine": "motion",
+ "ready": true,
+ "crf": 22,
+ "music": [
+  {
+   "p": 1,
+   "mood": "tense"
+  },
+  {
+   "p": 6,
+   "mood": "calm"
+  },
+  {
+   "p": 17,
+   "mood": "build"
+  },
+  {
+   "p": 25,
+   "mood": "peak"
+  },
+  {
+   "p": 30,
+   "mood": "dark"
+  },
+  {
+   "p": 38,
+   "mood": "calm"
+  },
+  {
+   "p": 42,
+   "mood": "build"
+  },
+  {
+   "p": 44,
+   "mood": "peak"
+  },
+  {
+   "p": 49,
+   "mood": "tense"
+  },
+  {
+   "p": 51,
+   "mood": "peak"
+  },
+  {
+   "p": 57,
+   "mood": "build"
+  },
+  {
+   "p": 62,
+   "mood": "calm"
+  }
+ ],
+ "palette": [
+  [
+   1,
+   [
+    14,
+    146,
+    98
+   ]
+  ],
+  [
+   6,
+   [
+    70,
+    90,
+    120
+   ]
+  ],
+  [
+   20,
+   [
+    40,
+    110,
+    150
+   ]
+  ],
+  [
+   30,
+   [
+    150,
+    40,
+    50
+   ]
+  ],
+  [
+   38,
+   [
+    14,
+    146,
+    98
+   ]
+  ],
+  [
+   42,
+   [
+    214,
+    178,
+    104
+   ]
+  ],
+  [
+   51,
+   [
+    214,
+    178,
+    104
+   ]
+  ],
+  [
+   57,
+   [
+    14,
+    146,
+    98
+   ]
+  ]
+ ],
+ "shorts": [
+  {
+   "key": "owner",
+   "title": "Rolex has\\Nno owner",
+   "from": 38,
+   "to": 41
+  },
+  {
+   "key": "swim",
+   "title": "The swim that\\Nmade Rolex",
+   "from": 21,
+   "to": 28
+  },
+  {
+   "key": "file",
+   "title": "Rolex founder's\\Nsecret MI5 file",
+   "from": 30,
+   "to": 37
+  },
+  {
+   "key": "newman",
+   "title": "The $17.8M\\NRolex",
+   "from": 51,
+   "to": 56
+  }
+ ],
+ "outro": 16,
+ "channel": "Hidden Empires",
+ "theme": {
+  "accent": [
+   14,
+   146,
+   98
+  ],
+  "gold": [
+   214,
+   178,
+   104
+  ],
+  "bg": [
+   7,
+   13,
+   11
+  ],
+  "glows": [
+   [
+    12,
+    70,
+    48
+   ],
+   [
+    70,
+    54,
+    18
+   ],
+   [
+    10,
+    44,
+    40
+   ]
+  ]
+ },
+ "title": "Rolex Has No Owner: The Hidden Empire Behind the Crown",
+ "titles": [
+  "Rolex Has No Owner: The Hidden Empire Behind the Crown",
+  "The Orphan Who Built Rolex (and Gave It All Away)",
+  "Rolex's Secret: No Owner, No Shareholders, One Hidden File"
+ ],
+ "description": "Rolex sells more than a million watches a year, an estimated 11 billion Swiss francs. And yet the company has no owner: no shareholders, no billionaire family, no stock you can buy.\n\nHow a German orphan in London built the most famous watch brand on Earth: a name whispered by a 'genie' on a horse-drawn bus, a swimmer in the freezing English Channel, watches sent to prisoners of war, a secret MI5 file revealed in 2025, a foundation that owns everything, the bottom of the Mariana Trench, the quartz crisis, Paul Newman's $17.8 million Daytona, waiting lists, Bucherer and the new factory in Bulle.\n\nAll Rolex figures are analyst estimates (Morgan Stanley / LuxeConsult): Rolex does not publish its results. The MI5 documents describe suspicions, not proof; Rolex has commissioned a historian to investigate.",
+ "tags": [
+  "Rolex",
+  "Hans Wilsdorf",
+  "Hans Wilsdorf Foundation",
+  "Mercedes Gleitze",
+  "Rolex Oyster",
+  "Rolex history",
+  "Paul Newman Daytona",
+  "Submariner",
+  "Swiss watches",
+  "luxury watches",
+  "business documentary",
+  "MI5"
+ ],
+ "thumbnails": [
+  {
+   "style": "photo",
+   "pick": "real:foundation:2",
+   "dark": 0.5,
+   "lines": [
+    {
+     "text": "ROLEX",
+     "x": 60,
+     "y": 40,
+     "size": 190,
+     "color": [
+      214,
+      178,
+      104
+     ]
+    },
+    {
+     "text": "HAS NO",
+     "x": 60,
+     "y": 260,
+     "size": 140
+    },
+    {
+     "text": "*OWNER*",
+     "x": 60,
+     "y": 420,
+     "size": 220
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "p": 1,
+   "shots": [
+    {
+     "clip": "clips:watch_macro:1",
+     "start": 1,
+     "big": "1,000,000+ watches a year",
+     "cues": {
+      "big": "million watches"
+     },
+     "style": "lower"
+    },
+    {
+     "stat": {
+      "to": 11,
+      "prefix": "CHF ",
+      "suffix": "B+",
+      "kicker": "Sales · 2025 (estimate)",
+      "sub": "About 1/3 of the Swiss watch industry",
+      "side": "right"
+     },
+     "source": "Morgan Stanley / LuxeConsult estimates",
+     "pick": "real:foundation:1",
+     "cues": {
+      "count": "eleven billion"
+     },
+     "at": "Over eleven"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "shots": [
+    {
+     "words": [
+      "And yet, Rolex has",
+      "*no owner.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "yet",
+      "w1": "no owner"
+     }
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "shots": [
+    {
+     "words": [
+      "No shareholders.",
+      "No billionaire family.",
+      "*No stock.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "No shareholders.",
+      "w1": "No billionaire",
+      "w2": "No stock"
+     }
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:foundation:0",
+     "label": "Geneva",
+     "move": "push"
+    },
+    {
+     "clip": "clips:clock:5",
+     "start": 2,
+     "big": "Answers to almost no one",
+     "cues": {
+      "big": "almost no one"
+     },
+     "at": "And since then,"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:london1900:1",
+     "label": "London"
+    },
+    {
+     "clip": "clips:letters:2",
+     "start": 2,
+     "big": "Why give it away?",
+     "cues": {
+      "big": "give it all away"
+     },
+     "at": "Why did he"
+    },
+    {
+     "file": {
+      "header": "SECURITY SERVICE · 1941",
+      "lines": [
+       "Subject: the founder of Rolex",
+       "*???*"
+      ]
+     },
+     "at": "And what were",
+     "cues": {
+      "l0": "British spies",
+      "l1": "Second World War"
+     }
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "shots": [
+    {
+     "title": "The orphan",
+     "kicker": "Chapter 1"
+    },
+    {
+     "img": true,
+     "pick": "real:kulmbach:6",
+     "label": "Kulmbach · Bavaria",
+     "at": "a small town"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "shots": [
+    {
+     "profile": {
+      "name": "Hans Wilsdorf",
+      "facts": [
+       "Born 1881 · Kulmbach, Germany",
+       "Mother dies",
+       "Then his father",
+       "*An orphan at 12*"
+      ],
+      "kicker": "The founder of Rolex"
+     },
+     "img": true,
+     "pick": "real:london1900:6",
+     "cues": {
+      "f0": "eighteen eighty one",
+      "f1": "His mother",
+      "f2": "Then his father",
+      "f3": "age of twelve"
+     }
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "shots": [
+    {
+     "clip": "clips:orphan:1",
+     "start": 1,
+     "label": "Boarding school"
+    },
+    {
+     "clip": "clips:orphan:1",
+     "start": 4,
+     "big": "Nobody would build his life for him",
+     "cues": {
+      "big": "nobody"
+     },
+     "style": "side",
+     "at": "And he learned"
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "shots": [
+    {
+     "clip": "clips:watch_macro:2",
+     "start": 2,
+     "label": "Learning the trade"
+    },
+    {
+     "clip": "clips:clock:3",
+     "start": 3,
+     "big": "From the inside",
+     "cues": {
+      "big": "from the inside"
+     },
+     "at": "and learned"
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1881,
+       1905,
+       1908,
+       1919,
+       1926,
+       1931,
+       1945,
+       1960,
+       1970,
+       2026
+      ],
+      "from": 1881,
+      "focus": 1905,
+      "caption": "London"
+     },
+     "cues": {
+      "move": "nineteen oh three"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:hatton:3",
+     "label": "Hatton Garden · London",
+     "at": "Two years later,"
+    },
+    {
+     "clip": "clips:watch_macro:2",
+     "start": 3,
+     "big": "Wilsdorf & Davis",
+     "sub": "London · 1905",
+     "cues": {
+      "big": "Wilsdorf and Davis."
+     },
+     "at": "They called it"
+    }
+   ]
+  },
+  {
+   "p": 11,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:pocketwatch:1",
+     "label": "1905",
+     "big": "A serious man: a pocket watch",
+     "cues": {
+      "big": "pocket watch"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:pocketwatch:3",
+     "big": "Fragile? Inaccurate? For women?",
+     "cues": {
+      "big": "fragile"
+     },
+     "style": "side",
+     "at": "Wristwatches"
+    },
+    {
+     "clip": "clips:watch_gold:0",
+     "start": 2,
+     "big": "The future: on the wrist",
+     "cues": {
+      "big": "on the wrist"
+     },
+     "at": "Wilsdorf believed"
+    }
+   ]
+  },
+  {
+   "p": 12,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:biel:0",
+     "label": "Bienne · Switzerland",
+     "move": "left"
+    },
+    {
+     "clip": "clips:watch_macro:1",
+     "start": 4,
+     "at": "put them in cases,"
+    },
+    {
+     "map": {
+      "from": [
+       -30,
+       -45,
+       160,
+       65
+      ],
+      "to": [
+       -15,
+       -40,
+       155,
+       62
+      ],
+      "highlight": [
+       "United Kingdom",
+       "India",
+       "Australia",
+       "Canada",
+       "South Africa",
+       "New Zealand"
+      ],
+      "move_time": 1.2
+     },
+     "at": "and sold them",
+     "label": "The British Empire"
+    }
+   ]
+  },
+  {
+   "p": 13,
+   "shots": [
+    {
+     "words": [
+      "Wilsdorf & Davis",
+      "*Forgettable.*"
+     ],
+     "size": 150,
+     "style": "stamp",
+     "cues": {
+      "w0": "Wilsdorf and Davis",
+      "w1": "remember"
+     }
+    }
+   ]
+  },
+  {
+   "p": 14,
+   "shots": [
+    {
+     "clip": "clips:watch_wrist:2",
+     "start": 1,
+     "big": "One short word",
+     "cues": {
+      "big": "one short word"
+     }
+    },
+    {
+     "clip": "clips:watch_macro:1",
+     "start": 6,
+     "big": "Any language. A tiny dial.",
+     "cues": {
+      "big": "any language"
+     },
+     "style": "lower",
+     "at": "Easy to say"
+    }
+   ]
+  },
+  {
+   "p": 15,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:omnibus:0",
+     "label": "Horse-drawn bus · London",
+     "move": "right"
+    },
+    {
+     "img": true,
+     "pick": "real:london1900:1",
+     "label": "Cheapside · London",
+     "move": "push",
+     "at": "riding through Cheapside"
+    },
+    {
+     "quote": "A good genie whispered in my ear: Rolex.",
+     "by": "Hans Wilsdorf",
+     "cues": {
+      "w0": "good genie"
+     },
+     "at": "And in his words,"
+    }
+   ]
+  },
+  {
+   "p": 16,
+   "shots": [
+    {
+     "title": "ROLEX",
+     "size": 260,
+     "glow": true,
+     "kicker": "1908"
+    },
+    {
+     "clip": "clips:watch_macro:2",
+     "start": 6,
+     "big": "He understood legends",
+     "cues": {
+      "big": "understood legends"
+     },
+     "at": "And Wilsdorf understood"
+    }
+   ]
+  },
+  {
+   "p": 17,
+   "shots": [
+    {
+     "words": [
+      "A name",
+      "is not enough.",
+      "*Proof.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "name",
+      "w1": "not enough",
+      "w2": "proof"
+     }
+    }
+   ]
+  },
+  {
+   "p": 18,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:datejust:2",
+     "big": "1910",
+     "sub": "First certified wristwatch in the world",
+     "cues": {
+      "big": "nineteen ten"
+     },
+     "style": "side"
+    },
+    {
+     "img": true,
+     "pick": "real:kew:0",
+     "tag": {
+      "name": "Kew Observatory",
+      "role": "England · 1914 · Class A"
+     },
+     "at": "Four years later,"
+    },
+    {
+     "img": true,
+     "pick": "real:kew:3",
+     "big": "Only marine chronometers",
+     "cues": {
+      "big": "marine chronometers"
+     },
+     "at": "Until then,"
+    },
+    {
+     "clip": "clips:sea_waves:1",
+     "start": 3,
+     "label": "Guiding ships",
+     "at": "the clocks"
+    }
+   ]
+  },
+  {
+   "p": 19,
+   "shots": [
+    {
+     "clip": "clips:steam_train:2",
+     "start": 1,
+     "label": "War · 1915"
+    },
+    {
+     "cols": [
+      {
+       "big": "33%",
+       "sub": "British tax on luxury imports",
+       "highlight": true
+      }
+     ],
+     "at": "Britain put",
+     "cues": {
+      "c0": "one third"
+     }
+    },
+    {
+     "map": {
+      "from": [
+       -12,
+       40,
+       20,
+       58
+      ],
+      "to": [
+       2,
+       44,
+       12,
+       50
+      ],
+      "highlight": [
+       "Switzerland"
+      ],
+      "move_time": 1.2
+     },
+     "at": "So Wilsdorf moved",
+     "label": "Switzerland"
+    },
+    {
+     "clip": "clips:geneva:0",
+     "start": 2,
+     "label": "Geneva · 1919",
+     "at": "In nineteen nineteen,"
+    },
+    {
+     "img": true,
+     "pick": "real:foundation:2",
+     "label": "Rolex · Geneva",
+     "move": "push",
+     "at": "And that is where"
+    }
+   ]
+  },
+  {
+   "p": 20,
+   "shots": [
+    {
+     "title": "The sea test",
+     "kicker": "Chapter 2"
+    },
+    {
+     "clip": "clips:sea_waves:2",
+     "start": 4,
+     "big": "Enemy no. 1: water",
+     "cues": {
+      "big": "Water."
+     },
+     "at": "But wristwatches"
+    }
+   ]
+  },
+  {
+   "p": 21,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1881,
+       1905,
+       1908,
+       1919,
+       1926,
+       1931,
+       1945,
+       1960,
+       1970,
+       2026
+      ],
+      "from": 1919,
+      "focus": 1926,
+      "caption": "The Oyster"
+     },
+     "cues": {
+      "move": "nineteen twenty six"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:datejust:6",
+     "label": "Screwed crown · sealed case",
+     "move": "push",
+     "at": "A sealed case,"
+    },
+    {
+     "words": [
+      "The first",
+      "*waterproof wristwatch*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "first",
+      "w1": "waterproof"
+     },
+     "at": "The first"
+    }
+   ]
+  },
+  {
+   "p": 22,
+   "shots": [
+    {
+     "clip": "clips:sea_waves:2",
+     "start": 2,
+     "big": "Survive the sea?",
+     "cues": {
+      "big": "survive the sea"
+     }
+    },
+    {
+     "clip": "clips:letters:4",
+     "start": 1,
+     "label": "A London typist",
+     "at": "Wilsdorf found"
+    }
+   ]
+  },
+  {
+   "p": 23,
+   "shots": [
+    {
+     "profile": {
+      "name": "Mercedes Gleitze",
+      "facts": [
+       "London typist",
+       "Channel swim · Oct 1927",
+       "*8th attempt*",
+       "First British woman to do it"
+      ],
+      "kicker": "Swimmer"
+     },
+     "img": true,
+     "pick": "real:gleitze:1",
+     "cues": {
+      "f0": "Mercedes Gleitze",
+      "f1": "October",
+      "f2": "eighth attempt",
+      "f3": "first British"
+     }
+    },
+    {
+     "clip": "clips:swimmer:3",
+     "start": 2,
+     "big": "People doubted her",
+     "cues": {
+      "big": "doubted her"
+     },
+     "at": "But another swimmer"
+    }
+   ]
+  },
+  {
+   "p": 24,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:gleitze:2",
+     "label": "The vindication swim",
+     "move": "push"
+    },
+    {
+     "clip": "clips:sea_waves:1",
+     "start": 20,
+     "big": "A gold Rolex Oyster",
+     "sub": "tied on a ribbon around her neck",
+     "cues": {
+      "big": "gold Rolex Oyster"
+     },
+     "at": "And this time,"
+    }
+   ]
+  },
+  {
+   "p": 25,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:channel:0",
+     "label": "21 October 1927",
+     "move": "left"
+    },
+    {
+     "clip": "clips:sea_waves:1",
+     "start": 10,
+     "at": "Reporters followed"
+    },
+    {
+     "clip": "clips:swimmer:0",
+     "start": 2,
+     "big": "10+ hours in freezing water",
+     "cues": {
+      "big": "ten hours"
+     },
+     "at": "After more than ten hours,"
+    },
+    {
+     "img": true,
+     "pick": "real:channel:1",
+     "big": "She had to give up",
+     "cues": {
+      "big": "give up"
+     },
+     "style": "lower",
+     "at": "she had to"
+    }
+   ]
+  },
+  {
+   "p": 26,
+   "shots": [
+    {
+     "words": [
+      "She failed.",
+      "*The watch didn't.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "She failed.",
+      "w1": "watch didn't"
+     }
+    },
+    {
+     "clip": "clips:clock:1",
+     "start": 2,
+     "big": "Still running perfectly",
+     "cues": {
+      "big": "running perfectly"
+     },
+     "at": "It was still"
+    }
+   ]
+  },
+  {
+   "p": 27,
+   "shots": [
+    {
+     "clip": "clips:newspaper:1",
+     "start": 2,
+     "label": "Daily Mail · 24 Nov 1927"
+    },
+    {
+     "words": [
+      "The whole front page.",
+      "*Daily Mail · 1927*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "photo of Mercedes",
+      "w1": "kept time"
+     },
+     "at": "A photo of Mercedes."
+    }
+   ]
+  },
+  {
+   "p": 28,
+   "shots": [
+    {
+     "screen": "rolex_gleitze",
+     "cues": {
+      "mark": "first ambassador"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:gleitze:4",
+     "big": "The first Rolex ambassador",
+     "cues": {
+      "big": "marketing machine"
+     },
+     "at": "A swimmer who"
+    }
+   ]
+  },
+  {
+   "p": 29,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1881,
+       1905,
+       1908,
+       1919,
+       1926,
+       1931,
+       1945,
+       1960,
+       1970,
+       2026
+      ],
+      "from": 1926,
+      "focus": 1931,
+      "caption": "Perpetual rotor"
+     },
+     "cues": {
+      "move": "nineteen thirty one"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:rotor:1",
+     "big": "It winds itself",
+     "cues": {
+      "big": "your wrist moves"
+     },
+     "style": "side",
+     "at": "a small weight"
+    },
+    {
+     "clip": "clips:clock:0",
+     "start": 2,
+     "label": "Still used today",
+     "at": "Most automatic"
+    }
+   ]
+  },
+  {
+   "p": 30,
+   "shots": [
+    {
+     "title": "The secret file",
+     "kicker": "Chapter 3"
+    },
+    {
+     "clip": "clips:barbed:2",
+     "start": 1,
+     "big": "It gets complicated",
+     "cues": {
+      "big": "complicated"
+     },
+     "at": "And this is where"
+    }
+   ]
+  },
+  {
+   "p": 31,
+   "shots": [
+    {
+     "clip": "clips:barbed:4",
+     "start": 2,
+     "label": "1939 - 1945"
+    },
+    {
+     "img": true,
+     "pick": "real:pow:7",
+     "label": "Allied prisoners of war",
+     "move": "push",
+     "at": "captured by"
+    }
+   ]
+  },
+  {
+   "p": 32,
+   "shots": [
+    {
+     "clip": "clips:letters:2",
+     "start": 4,
+     "label": "Write to Rolex"
+    },
+    {
+     "clip": "clips:letters:5",
+     "start": 1,
+     "big": "Pay after the war",
+     "cues": {
+      "big": "after the war"
+     },
+     "at": "You can pay"
+    },
+    {
+     "quote": "You must not even think of settlement during the war.",
+     "by": "Hans Wilsdorf, letter to a prisoner",
+     "cues": {
+      "w0": "not to even think"
+     },
+     "at": "In his letters,"
+    }
+   ]
+  },
+  {
+   "p": 33,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "3,000+",
+       "sub": "watches sent into the camps"
+      }
+     ],
+     "cues": {
+      "c0": "three thousand"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:pow:0",
+     "tag": {
+      "name": "Stalag Luft III",
+      "role": "the camp of the Great Escape"
+     },
+     "at": "One of them"
+    },
+    {
+     "cols": [
+      {
+       "big": "£15",
+       "sub": "his bill after the war"
+      },
+      {
+       "big": "£66,000",
+       "sub": "sold in 2007",
+       "highlight": true
+      }
+     ],
+     "at": "After the war,",
+     "cues": {
+      "c0": "fifteen pounds",
+      "c1": "sixty six thousand"
+     }
+    }
+   ]
+  },
+  {
+   "p": 34,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:pow:2",
+     "big": "The hero story",
+     "cues": {
+      "big": "hero story"
+     },
+     "style": "side"
+    }
+   ]
+  },
+  {
+   "p": 35,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:mi5:3",
+     "label": "August 2025",
+     "big": "A secret file",
+     "cues": {
+      "big": "secret file"
+     },
+     "style": "lower"
+    }
+   ]
+  },
+  {
+   "p": 36,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:national_archives:1",
+     "label": "The National Archives · London"
+    },
+    {
+     "file": {
+      "header": "MI5 · SECURITY SERVICE · 1941-1943",
+      "lines": [
+       "Subject: Hans WILSDORF, Geneva",
+       "*\"Most objectionable\"*",
+       "*\"Suspected of espionage\"*",
+       "\"Strong Nazi sympathies\" - British consul"
+      ],
+      "stamp": "Suspected"
+     },
+     "at": "In them,",
+     "cues": {
+      "l0": "MI5",
+      "l1": "most objectionable",
+      "l2": "espionage",
+      "l3": "strong Nazi",
+      "stamp": "historian"
+     }
+    },
+    {
+     "screen": "jpost_mi5",
+     "cues": {
+      "mark": "win favour"
+     },
+     "at": "And one watch historian"
+    }
+   ]
+  },
+  {
+   "p": 37,
+   "shots": [
+    {
+     "words": [
+      "Suspicions.",
+      "*Not proof.*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "suspicions,",
+      "w1": "not proof"
+     }
+    },
+    {
+     "words": [
+      "Never charged."
+     ],
+     "size": 150,
+     "style": "stamp",
+     "cues": {
+      "w0": "never charged"
+     },
+     "at": "Wilsdorf was never"
+    },
+    {
+     "screen": "yahoo_mi5",
+     "cues": {
+      "mark": "Swiss historian"
+     },
+     "at": "Rolex said"
+    },
+    {
+     "clip": "clips:archive:0",
+     "start": 2,
+     "big": "Results to be published",
+     "cues": {
+      "big": "publish"
+     },
+     "at": "It promised"
+    }
+   ]
+  },
+  {
+   "p": 38,
+   "shots": [
+    {
+     "title": "No owner",
+     "kicker": "Chapter 4"
+    },
+    {
+     "img": true,
+     "pick": "real:foundation:3",
+     "label": "Geneva",
+     "move": "push",
+     "at": "And it explains"
+    }
+   ]
+  },
+  {
+   "p": 39,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1881,
+       1905,
+       1908,
+       1919,
+       1926,
+       1931,
+       1945,
+       1960,
+       1970,
+       2026
+      ],
+      "from": 1926,
+      "focus": 1945,
+      "caption": "The foundation"
+     },
+     "cues": {
+      "move": "nineteen forty four"
+     }
+    },
+    {
+     "org": {
+      "title": "1945 · Geneva",
+      "top": "Hans Wilsdorf Foundation",
+      "top_sub": "CHARITABLE FOUNDATION",
+      "kids": [
+       {
+        "label": "Rolex",
+        "sub": "100% of the shares",
+        "highlight": true
+       }
+      ]
+     },
+     "at": "The next year,",
+     "cues": {
+      "top": "Hans Wilsdorf Foundation",
+      "k0": "All of them"
+     }
+    },
+    {
+     "screen": "wiki_foundation",
+     "cues": {
+      "mark": "All of them."
+     },
+     "at": "And when he died,"
+    }
+   ]
+  },
+  {
+   "p": 40,
+   "shots": [
+    {
+     "org": {
+      "title": "Who owns Rolex today",
+      "top": "Hans Wilsdorf Foundation",
+      "top_sub": "GENEVA · CHARITABLE FOUNDATION",
+      "kids": [
+       {
+        "label": "Rolex SA",
+        "highlight": true
+       },
+       {
+        "label": "Tudor"
+       }
+      ],
+      "none": [
+       "Shareholders",
+       "Quarterly results",
+       "Public accounts"
+      ]
+     },
+     "cues": {
+      "n0": "no shareholders",
+      "n1": "three months",
+      "n2": "publishes nothing"
+     }
+    },
+    {
+     "words": [
+      "Every number",
+      "*= an estimate*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Every number",
+      "w1": "estimate"
+     },
+     "at": "Every number"
+    }
+   ]
+  },
+  {
+   "p": 41,
+   "shots": [
+    {
+     "clip": "clips:geneva:3",
+     "start": 1,
+     "label": "Geneva",
+     "big": "A charity",
+     "cues": {
+      "big": "charity"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:foundation:1",
+     "big": "Huge tax advantages",
+     "cues": {
+      "big": "tax advantages"
+     },
+     "at": "And because"
+    },
+    {
+     "words": [
+      "No corporate tax?",
+      "*Never explained.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "corporate tax",
+      "w1": "never explained"
+     },
+     "at": "Many reports"
+    }
+   ]
+  },
+  {
+   "p": 42,
+   "shots": [
+    {
+     "title": "The legend machine",
+     "kicker": "Chapter 5"
+    },
+    {
+     "clip": "clips:everest:5",
+     "start": 2,
+     "big": "It needed big stories",
+     "cues": {
+      "big": "Big ones."
+     },
+     "at": "That job"
+    }
+   ]
+  },
+  {
+   "p": 43,
+   "shots": [
+    {
+     "clip": "clips:everest:1",
+     "start": 1,
+     "label": "1953 · Mount Everest"
+    },
+    {
+     "img": true,
+     "pick": "real:everest:7",
+     "tag": {
+      "name": "Mount Everest",
+      "role": "Hillary & Tenzing · first on the summit, 1953"
+     },
+     "at": "Edmund Hillary"
+    },
+    {
+     "clip": "clips:everest:5",
+     "start": 4,
+     "big": "Rolex Explorer · 1953",
+     "cues": {
+      "big": "Explorer."
+     },
+     "at": "That same year,"
+    }
+   ]
+  },
+  {
+   "p": 44,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:trieste:0",
+     "label": "Trieste · January 1960",
+     "move": "push"
+    },
+    {
+     "depth": {
+      "to": 10916,
+      "kicker": "Mariana Trench · 1960",
+      "mark": {
+       "at": 8849,
+       "label": "Height of Everest: 8,849 m"
+      },
+      "sub": "The deepest point on Earth"
+     },
+     "at": "The deepest",
+     "cues": {
+      "count": "experimental Rolex"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:trieste:1",
+     "tag": {
+      "name": "Trieste & USS Lewis",
+      "role": "over the Mariana Trench, 1960"
+     },
+     "at": "When the Trieste"
+    },
+    {
+     "quote": "Happy announce to you your watch as precise at 11,000 metres as on surface.",
+     "by": "Jacques Piccard · telegram, 1960",
+     "cues": {
+      "w0": "as precise"
+     },
+     "at": "The watch, he said,"
+    }
+   ]
+  },
+  {
+   "p": 45,
+   "shots": [
+    {
+     "screen": "swissinfo_donze",
+     "cues": {
+      "mark": "André Heiniger"
+     }
+    },
+    {
+     "clip": "clips:success:0",
+     "start": 2,
+     "big": "Not the watch",
+     "cues": {
+      "big": "about the watch"
+     },
+     "at": "It stopped"
+    },
+    {
+     "img": true,
+     "pick": "real:wimbledon:4",
+     "big": "The people who wore it",
+     "cues": {
+      "big": "who wore it"
+     },
+     "style": "lower",
+     "at": "It started"
+    },
+    {
+     "words": [
+      "Explorers.",
+      "Champions.",
+      "*People who made it.*"
+     ],
+     "_alt": true,
+     "size": 130,
+     "cues": {
+      "w0": "Explorers.",
+      "w1": "Champions.",
+      "w2": "made it"
+     },
+     "at": "Explorers."
+    }
+   ]
+  },
+  {
+   "p": 46,
+   "shots": [
+    {
+     "clip": "clips:city_night:0",
+     "start": 2,
+     "big": "Not to know the time",
+     "cues": {
+      "big": "know the time"
+     }
+    },
+    {
+     "clip": "clips:watch_gold:0",
+     "start": 4,
+     "big": "To show who you've become",
+     "cues": {
+      "big": "who you have become"
+     },
+     "at": "You buy it"
+    }
+   ]
+  },
+  {
+   "p": 47,
+   "shots": [
+    {
+     "quote": "Rolex is not in the watch business.",
+     "by": "André Heiniger (as reported)",
+     "cues": {
+      "w0": "Rolex is not"
+     }
+    }
+   ]
+  },
+  {
+   "p": 48,
+   "shots": [
+    {
+     "words": [
+      "That idea",
+      "*saved the company.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "idea",
+      "w1": "saved"
+     }
+    }
+   ]
+  },
+  {
+   "p": 49,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1881,
+       1905,
+       1908,
+       1919,
+       1926,
+       1931,
+       1945,
+       1960,
+       1970,
+       2026
+      ],
+      "from": 1960,
+      "focus": 1970,
+      "caption": "The quartz crisis"
+     },
+     "cues": {
+      "move": "nineteen seventies"
+     }
+    },
+    {
+     "clip": "clips:quartz:2",
+     "start": 1,
+     "label": "Quartz watches · Japan",
+     "at": "cheap quartz"
+    },
+    {
+     "cols": [
+      {
+       "big": "-2/3",
+       "sub": "Swiss watchmaking jobs lost",
+       "highlight": true
+      }
+     ],
+     "at": "The Swiss watch",
+     "cues": {
+      "c0": "two thirds"
+     }
+    }
+   ]
+  },
+  {
+   "p": 50,
+   "shots": [
+    {
+     "clip": "clips:clock:3",
+     "start": 2,
+     "big": "Not selling time",
+     "sub": "Quartz can't hurt you",
+     "cues": {
+      "big": "not really"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:datejust:4",
+     "label": "The same watches, year after year",
+     "move": "push",
+     "at": "Rolex kept"
+    },
+    {
+     "img": true,
+     "pick": "real:foundation:0",
+     "big": "Stronger",
+     "cues": {
+      "big": "stronger"
+     },
+     "at": "And it came out"
+    }
+   ]
+  },
+  {
+   "p": 51,
+   "shots": [
+    {
+     "title": "The madness",
+     "kicker": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "p": 52,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:newman:2",
+     "label": "Paul Newman & Joanne Woodward",
+     "move": "push"
+    },
+    {
+     "img": true,
+     "pick": "real:newman:1",
+     "label": "Paul Newman · racing driver",
+     "move": "push",
+     "at": "a steel Rolex Daytona"
+    },
+    {
+     "words": [
+      "\"Drive carefully",
+      "*me\"*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Drive carefully",
+      "w1": "me."
+     },
+     "at": "On the back,"
+    },
+    {
+     "clip": "clips:race:4",
+     "start": 1,
+     "big": "Given away",
+     "sub": "to James Cox",
+     "cues": {
+      "big": "gave it away"
+     },
+     "at": "Years later,"
+    }
+   ]
+  },
+  {
+   "p": 53,
+   "shots": [
+    {
+     "screen": "phillips_newman",
+     "cues": {
+      "mark": "ten million dollars"
+     }
+    },
+    {
+     "stat": {
+      "to": 17.8,
+      "prefix": "$",
+      "suffix": "M",
+      "dec": 1,
+      "kicker": "Paul Newman's Daytona · 2017",
+      "sub": "Most expensive wristwatch at auction",
+      "side": "left"
+     },
+     "cues": {
+      "count": "seventeen point eight"
+     },
+     "at": "Twelve minutes later,"
+    },
+    {
+     "screen": "bloomberg_newman",
+     "cues": {
+      "mark": "most expensive wristwatch ever sold"
+     },
+     "at": "At the time,"
+    }
+   ]
+  },
+  {
+   "p": 54,
+   "shots": [
+    {
+     "words": [
+      "Not a watch.",
+      "*An investment.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "not just a watch",
+      "w1": "investment"
+     }
+    }
+   ]
+  },
+  {
+   "p": 55,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:rolex_store:3",
+     "label": "2020 - 2022",
+     "big": "The craze",
+     "cues": {
+      "big": "craze exploded"
+     }
+    },
+    {
+     "words": [
+      "\"There is a",
+      "*waiting list.\"*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "there is",
+      "w1": "waiting list"
+     },
+     "at": "there is a"
+    },
+    {
+     "clip": "clips:phone_online:4",
+     "start": 1,
+     "big": "Sold for far more",
+     "cues": {
+      "big": "far more"
+     },
+     "at": "Online,"
+    }
+   ]
+  },
+  {
+   "p": 56,
+   "shots": [
+    {
+     "clip": "clips:money:4",
+     "start": 2,
+     "big": "On purpose?",
+     "cues": {
+      "big": "on purpose"
+     }
+    },
+    {
+     "quote": "The scarcity of our products is not a strategy on our part.",
+     "by": "Rolex",
+     "cues": {
+      "w0": "scarcity"
+     },
+     "at": "In a rare"
+    },
+    {
+     "img": true,
+     "pick": "real:rolex_sign:5",
+     "big": "Prices came down",
+     "cues": {
+      "big": "come down"
+     },
+     "style": "lower",
+     "at": "Since then,"
+    },
+    {
+     "clip": "clips:clock:5",
+     "start": 3,
+     "big": "The lists never went away",
+     "cues": {
+      "big": "never fully"
+     },
+     "at": "But for the most"
+    }
+   ]
+  },
+  {
+   "p": 57,
+   "shots": [
+    {
+     "title": "Today",
+     "kicker": "2026"
+    }
+   ]
+  },
+  {
+   "p": 58,
+   "shots": [
+    {
+     "screen": "rolex_bucherer",
+     "cues": {
+      "mark": "its own sellers"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:rolex_store:2",
+     "big": "Bucherer: 100+ shops",
+     "sub": "selling Rolex since 1924",
+     "cues": {
+      "big": "hundred shops"
+     },
+     "style": "side",
+     "at": "Bucherer,"
+    }
+   ]
+  },
+  {
+   "p": 59,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:gold:2",
+     "label": "Its own gold foundry",
+     "move": "push"
+    },
+    {
+     "screen": "rolex_bulle",
+     "cues": {
+      "mark": "huge new factory"
+     },
+     "at": "And it is building"
+    },
+    {
+     "cols": [
+      {
+       "big": "CHF 1B",
+       "sub": "investment"
+      },
+      {
+       "big": "2,000+",
+       "sub": "jobs"
+      },
+      {
+       "big": "2029",
+       "sub": "first opening",
+       "highlight": true
+      }
+     ],
+     "at": "Around one billion",
+     "cues": {
+      "c0": "one billion",
+      "c1": "two thousand jobs",
+      "c2": "twenty twenty nine"
+     }
+    }
+   ]
+  },
+  {
+   "p": 60,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "1.1M",
+       "sub": "watches"
+      },
+      {
+       "big": "CHF 11B+",
+       "sub": "sales",
+       "highlight": true
+      }
+     ],
+     "title": "Rolex in 2025 · estimates",
+     "cues": {
+      "c0": "one point one million",
+      "c1": "eleven billion"
+     },
+     "note": "Source: Morgan Stanley / LuxeConsult"
+    },
+    {
+     "screen": "watchpro_ms",
+     "cues": {
+      "mark": "Swiss francs"
+     },
+     "at": "for more than"
+    }
+   ]
+  },
+  {
+   "p": 61,
+   "shots": [
+    {
+     "screen": "hypebeast_price",
+     "cues": {
+      "mark": "prices keep rising"
+     }
+    },
+    {
+     "stat": {
+      "to": 10000,
+      "prefix": "$",
+      "suffix": "+",
+      "kicker": "Submariner · steel · USA",
+      "sub": "For the first time · January 2026",
+      "side": "right"
+     },
+     "pick": "real:submariner:1",
+     "cues": {
+      "count": "ten thousand dollars"
+     },
+     "at": "the basic steel"
+    }
+   ]
+  },
+  {
+   "p": 62,
+   "shots": [
+    {
+     "clip": "clips:watch_macro:2",
+     "start": 8,
+     "big": "What is a Rolex, really?",
+     "cues": {
+      "big": "really"
+     }
+    }
+   ]
+  },
+  {
+   "p": 63,
+   "shots": [
+    {
+     "clip": "clips:clock:0",
+     "start": 4,
+     "big": "A machine.",
+     "cues": {
+      "big": "machine"
+     }
+    },
+    {
+     "words": [
+      "The real product:",
+      "*the story.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "real product",
+      "w1": "story."
+     },
+     "at": "But the real"
+    },
+    {
+     "img": true,
+     "pick": "real:omnibus:0",
+     "label": "A genie on a bus",
+     "at": "A genie"
+    },
+    {
+     "img": true,
+     "pick": "real:gleitze:2",
+     "label": "A swimmer in a freezing sea",
+     "at": "A swimmer"
+    },
+    {
+     "img": true,
+     "pick": "real:trieste:0",
+     "label": "A watch at the bottom of the ocean",
+     "at": "A watch at"
+    },
+    {
+     "img": true,
+     "pick": "real:newman:7",
+     "label": "$17.8 million",
+     "at": "A movie star's"
+    }
+   ]
+  },
+  {
+   "p": 64,
+   "shots": [
+    {
+     "words": [
+      "An orphan built it.",
+      "A foundation owns it.",
+      "*A secret file.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "orphan",
+      "w1": "foundation owns",
+      "w2": "secret file"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:foundation:2",
+     "label": "Hans Wilsdorf Foundation",
+     "move": "push",
+     "at": "whose name"
+    }
+   ]
+  },
+  {
+   "p": 65,
+   "shots": [
+    {
+     "clip": "clips:watch_gold:0",
+     "start": 6,
+     "big": "1,000,000+ buyers a year",
+     "cues": {
+      "big": "million people"
+     }
+    },
+    {
+     "words": [
+      "Owners of",
+      "*Rolex: 0*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "not one",
+      "w1": "company."
+     },
+     "at": "And not one"
+    }
+   ]
+  },
+  {
+   "p": 66,
+   "shots": [
+    {
+     "clip": "clips:watch_macro:1",
+     "start": 6,
+     "big": "Which empire next?",
+     "cues": {
+      "big": "comments"
+     }
+    },
+    {
+     "clip": "clips:clock:3",
+     "start": 0,
+     "big": "Subscribe",
+     "cues": {
+      "big": "subscribe"
+     },
+     "at": "And if you want"
+    }
+   ]
+  }
+ ]
+}
