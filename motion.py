@@ -30,6 +30,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 import audio_fx
+import modern
 import render as R
 
 ROOT = Path(__file__).parent
@@ -39,6 +40,7 @@ RED = (232, 36, 66)
 YELLOW = (255, 204, 41)
 WHITE = (255, 255, 255)
 GREY = (196, 204, 220)
+GLOWS = [(0.27, 0.07, 0.16), (0.08, 0.12, 0.27), (0.20, 0.06, 0.10)]
 MAP_URL = ("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/"
            "geojson/ne_50m_admin_0_countries.geojson")
 
@@ -154,7 +156,7 @@ def _bg_base(seed):
     glow = np.zeros_like(big)
     for _ in range(3):
         cx, cy = rnd.uniform(0.1, 0.9) * big.shape[1], rnd.uniform(0.1, 0.9) * big.shape[0]
-        col = rnd.choice([(0.27, 0.07, 0.16), (0.08, 0.12, 0.27), (0.20, 0.06, 0.10)])
+        col = rnd.choice(GLOWS)
         cv2.circle(glow, (int(cx), int(cy)), rnd.randint(380, 620), col, -1)
     small = cv2.resize(glow, (glow.shape[1] // 8, glow.shape[0] // 8), interpolation=cv2.INTER_AREA)
     glow = cv2.resize(cv2.GaussianBlur(small, (0, 0), 21), (glow.shape[1], glow.shape[0]))
@@ -418,6 +420,8 @@ class ImgShot(Shot):
             f *= 1 - self.s["dim"]
         if self.s.get("label"):
             draw_label(f, self.s["label"], t, self.cue("label", 0.15))
+        if self.s.get("tag"):
+            draw_tag(f, self.s["tag"], t, self.cue("tag", 0.35))
         if self.s.get("big"):
             draw_big(f, self.s["big"], self.s.get("sub"), t, self.cue("big", 0.25), style=big_style(self.s))
         if self.s.get("x"):
@@ -1321,6 +1325,25 @@ KINDS = [("endscreen", EndShot), ("clip", ClipShot), ("boxes", BoxesShot), ("bar
          ("count", CountShot), ("title", TitleShot), ("img", ImgShot)]
 
 
+KINDS[:0] = modern.install(sys.modules[__name__])
+
+
+def apply_theme(theme):
+    """Couleurs propres a une video (ex. Rolex : vert et or). Sans theme : rouge et jaune."""
+    global RED, YELLOW, NAVY, GLOWS
+    if not theme:
+        return
+    if theme.get("accent"):
+        RED = tuple(theme["accent"])
+    if theme.get("gold"):
+        YELLOW = tuple(theme["gold"])
+    if theme.get("bg"):
+        NAVY = np.array(theme["bg"], np.float32) / 255
+    if theme.get("glows"):
+        GLOWS = [tuple(c / 255 for c in g) for g in theme["glows"]]
+    _bg_base.cache_clear()
+
+
 def kind_of(spec):
     for k, cls in KINDS:
         if k in spec:
@@ -1332,6 +1355,7 @@ def kind_of(spec):
 
 def render_shot(job):
     spec, dur, cues, assets, out, scale = job
+    apply_theme(spec.get("_theme"))
     kind, cls = kind_of(spec)
     shot = cls(spec, dur, cues, assets)
     n = max(1, round(dur * FPS))
@@ -1341,7 +1365,7 @@ def render_shot(job):
          "-s", f"{ow}x{oh}", "-r", str(FPS), "-i", "-", "-frames:v", str(n),
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", str(out)],
         stdin=subprocess.PIPE)
-    strength = spec.get("punch", 1.0 if kind in ("img", "split", "map") else 0.6)
+    strength = spec.get("punch", 1.0 if kind in ("img", "split", "map", "stat") else 0.6)
     for i in range(n):
         t = i / FPS
         frame = shot.frame(t)
@@ -1596,6 +1620,8 @@ def main():
         near = sorted(stills, key=lambda j: (abs(j - i), j > i))
         if near:
             assets["ctx"] = stills[near[0]]
+        if scenes.get("theme"):
+            spec["_theme"] = scenes["theme"]
         for start_p, col in palette:
             if sh["p"] >= start_p:
                 spec["_tint"] = col
