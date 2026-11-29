@@ -74,19 +74,41 @@ def panel(frame, x0, y0, x1, y1, alpha=1.0, tint=(8, 12, 20), dark=0.55, radius=
 def line(frame, x0, y0, x1, y1, col, width=3, alpha=1.0):
     if alpha <= 0:
         return
-    over = frame.copy()
     c = tuple(float(v) / 255 for v in col[:3])
-    cv2.line(over, (int(x0), int(y0)), (int(x1), int(y1)), c, int(width), cv2.LINE_AA)
-    frame[:] = frame * (1 - alpha) + over * alpha
+    if alpha >= 0.99:
+        cv2.line(frame, (int(x0), int(y0)), (int(x1), int(y1)), c, int(width), cv2.LINE_AA)
+        return
+    H, W = frame.shape[:2]
+    pad = int(width) + 2
+    xa, xb = max(0, int(min(x0, x1)) - pad), min(W, int(max(x0, x1)) + pad)
+    ya, yb = max(0, int(min(y0, y1)) - pad), min(H, int(max(y0, y1)) + pad)
+    if xb <= xa or yb <= ya:
+        return
+    roi = frame[ya:yb, xa:xb]
+    over = roi.copy()
+    cv2.line(over, (int(x0) - xa, int(y0) - ya), (int(x1) - xa, int(y1) - ya), c, int(width), cv2.LINE_AA)
+    roi[:] = roi * (1 - alpha) + over * alpha
+
+
+@functools.lru_cache(maxsize=32)
+def _halo(r):
+    n = int(r * 16) | 1
+    m = np.zeros((n, n), np.float32)
+    cv2.circle(m, (n // 2, n // 2), int(r * 3), 1.0, -1, cv2.LINE_AA)
+    return cv2.GaussianBlur(m, (0, 0), r * 1.5)
 
 
 def glow_dot(frame, x, y, r, col, alpha=1.0):
-    over = np.zeros_like(frame)
-    c = tuple(float(v) / 255 for v in col[:3])
-    cv2.circle(over, (int(x), int(y)), int(r * 3), c, -1, cv2.LINE_AA)
-    over = cv2.GaussianBlur(over, (0, 0), r * 1.5)
-    frame += over * 0.6 * alpha
-    cv2.circle(frame, (int(x), int(y)), int(r), c, -1, cv2.LINE_AA)
+    """Point lumineux : le halo est calcule une fois puis colle (rapide)."""
+    H, W = frame.shape[:2]
+    c = np.array(col[:3], np.float32) / 255
+    h = _halo(int(r))
+    n = h.shape[0]
+    x0, y0 = int(x) - n // 2, int(y) - n // 2
+    fx0, fy0, fx1, fy1 = max(0, x0), max(0, y0), min(W, x0 + n), min(H, y0 + n)
+    if fx1 > fx0 and fy1 > fy0:
+        frame[fy0:fy1, fx0:fx1] += h[fy0 - y0:fy1 - y0, fx0 - x0:fx1 - x0, None] * c * 0.6 * alpha
+    cv2.circle(frame, (int(x), int(y)), int(r), tuple(float(v) for v in c), -1, cv2.LINE_AA)
 
 
 def photo_card(photo, w, h, zoom, fx=0.5, fy=0.5):
@@ -134,13 +156,21 @@ def paste(frame, img, x0, y0, alpha=1.0, radius=0):
     roi[:] = roi * (1 - m) + sub * m
 
 
+@functools.lru_cache(maxsize=32)
+def _shadow_mask(w, h, radius, spread):
+    pad = spread * 2
+    m = np.zeros((h + pad * 2, w + pad * 2), np.float32)
+    m[pad:pad + h, pad:pad + w] = rr_mask(w, h, radius)
+    return cv2.GaussianBlur(m, (0, 0), spread / 2)
+
+
 def soft_shadow(frame, x0, y0, x1, y1, radius=26, strength=0.55, spread=30):
     H, W = frame.shape[:2]
+    if strength <= 0.002:
+        return
     pad = spread * 2
-    w, h = int(x1 - x0 + pad * 2), int(y1 - y0 + pad * 2)
-    m = np.zeros((h, w), np.float32)
-    m[pad:pad + int(y1 - y0), pad:pad + int(x1 - x0)] = rr_mask(int(x1 - x0), int(y1 - y0), radius)
-    m = cv2.GaussianBlur(m, (0, 0), spread / 2) * strength
+    m = _shadow_mask(int(x1 - x0), int(y1 - y0), radius, spread) * strength
+    h, w = m.shape
     X0, Y0 = int(x0 - pad), int(y0 - pad + spread * 0.4)
     fx0, fy0, fx1, fy1 = max(0, X0), max(0, Y0), min(W, X0 + w), min(H, Y0 + h)
     if fx1 <= fx0 or fy1 <= fy0:
@@ -216,10 +246,10 @@ def install(M):
             img = photo_card(self.photo, pw, ph, 1.08 + 0.08 * u, pr.get("fx", 0.5), pr.get("fy", 0.4))
             paste(f, img, x0, yy, alpha=p, radius=22)
             # bordure fine doree
-            ring = np.zeros_like(f)
-            cv2.rectangle(ring, (int(x0 - 14), int(yy - 14)), (int(x0 + pw + 14), int(yy + ph + 14)),
-                          tuple(c / 255 for c in gold()), 2, cv2.LINE_AA)
-            f += ring * 0.9 * ease_out(prog(t, 0.3, 0.5))
+            pr_ = ease_out(prog(t, 0.3, 0.5))
+            if pr_ > 0:
+                cv2.rectangle(f, (int(x0 - 14), int(yy - 14)), (int(x0 + pw + 14), int(yy + ph + 14)),
+                              tuple(c / 255 * pr_ for c in gold()), 2, cv2.LINE_AA)
             # textes a droite
             tx = x0 + pw + 110
             kicker_text(f, pr.get("kicker", ""), tx, 300, t, 0.25) if pr.get("kicker") else None
@@ -500,7 +530,8 @@ def install(M):
             Mt[1, 2] += cy - ph / 2
             big = cv2.warpAffine(card, Mt, (W, H), flags=cv2.INTER_LINEAR)
             mask = cv2.warpAffine(np.ones((ph, pw), np.float32), Mt, (W, H))
-            sh = cv2.GaussianBlur(mask, (0, 0), 25) * 0.6 * p
+            small = cv2.resize(mask, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+            sh = cv2.resize(cv2.GaussianBlur(small, (0, 0), 6), (W, H)) * 0.6 * p
             f *= 1 - np.roll(np.roll(sh, 18, 0), 10, 1)[..., None]
             m = (mask * p)[..., None]
             f[:] = f * (1 - m) + big * m
