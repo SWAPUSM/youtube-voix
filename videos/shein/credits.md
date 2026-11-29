@@ -48,6 +48,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Zara Clothing Store, Los Angeles California (18820839399).jpg" by Mike Mozart from Funny YouTube, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zara_Clothing_Store,_Los_Angeles_California_(18820839399).jpg
 - "Rolls of fabric of multiple colors (181099191).jpg" by Daniel Aufgang (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rolls_of_fabric_of_multiple_colors_(181099191).jpg
 - "Textile rolls" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/6038451/textile-rolls-free-public-domain-cc0-photo
+- "Nähmaschine Slow Motion.webm" by Ubahnverleih (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:N%C3%A4hmaschine_Slow_Motion.webm
 - "Garment trainees (5765881236).jpg" by USAID U.S. Agency for International Development (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Garment_trainees_(5765881236).jpg
 - "珠江夜景 - Pearl River at Night -2015.12 - panoramio.jpg" by rheins (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B1%9F%E5%A4%9C%E6%99%AF_-_Pearl_River_at_Night_-2015.12_-_panoramio.jpg
 - "Times Square, New York City, 20231006 1916 2338.jpg" by Jakub Hałun (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Times_Square,_New_York_City,_20231006_1916_2338.jpg
