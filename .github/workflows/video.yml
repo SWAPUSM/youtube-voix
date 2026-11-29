@@ -51,7 +51,7 @@ jobs:
             [ -f "scripts/$n.txt" ] || continue
             if grep -q '"ready": false' "$f"; then echo "$n : photos pas encore choisies"; continue; fi
             if [ -n "$INPUT" ] && [ "$INPUT" != "$n" ]; then continue; fi
-            h=$(cat "$f" "scripts/$n.txt" render.py motion.py audio_fx.py shorts.py | sha1sum | cut -c1-12)
+            h=$(cat "$f" "scripts/$n.txt" | sha1sum | cut -c1-12)   # moteur modifie : pas de re-rendu des anciennes videos (utiliser "force")
             if [ "$FORCE" = "true" ] || [ "$(cat "videos/$n/rendered.txt" 2>/dev/null)" != "$h" ]; then
               names="$names $n"
             fi
@@ -102,7 +102,7 @@ jobs:
             else
               python render.py "$n"
             fi
-            cat "videos/$n/scenes.json" "scripts/$n.txt" render.py motion.py audio_fx.py shorts.py | sha1sum | cut -c1-12 > "videos/$n/rendered.txt"
+            cat "videos/$n/scenes.json" "scripts/$n.txt" | sha1sum | cut -c1-12 > "videos/$n/rendered.txt"
           done
 
       - name: Enregistrer les fichiers
