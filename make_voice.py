@@ -33,6 +33,10 @@ PRONUNCIATIONS = {
     "Guangzhou": "ɡwˈɑŋʤˈO",
     "Nanjing": "nˈænʤˈɪŋ",
     "Yangtian": "jˈɑŋtjˈɛn",
+    "Gleitze": "ɡlˈItsə",
+    "Heiniger": "hˈInɪɡəɹ",
+    "Bienne": "bjˈɛn",
+    "Kulmbach": "kˈʊlmbɑk",
 }
 
 ROOT = Path(__file__).parent
