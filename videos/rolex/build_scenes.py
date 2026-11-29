@@ -87,7 +87,7 @@ YEARS = [1881, 1905, 1908, 1919, 1926, 1931, 1945, 1960, 1970, 2026]
 
 P = {}
 # ------------------------------------------------------------------ accroche
-P[1] = [clip("watch_macro:1", 1, big="1,000,000+ watches a year", cues={"big": "million watches"}, style="lower"),
+P[1] = [real("datejust:2", big="1,000,000+ watches a year", cues={"big": "million watches"}, style="lower", move="push"),
         stat("foundation:1", 11, at="Over eleven", cue="eleven billion", prefix="CHF ", suffix="B+",
              kicker="Sales · 2025 (estimate)", sub="About 1/3 of the Swiss watch industry", side="right",
              source="Morgan Stanley / LuxeConsult estimates")]
@@ -95,7 +95,7 @@ P[2] = [words(["And yet, Rolex has", "*no owner.*"], cues=["yet", "no owner"], s
 P[3] = [words(["No shareholders.", "No billionaire family.", "*No stock.*"],
               cues=["No shareholders.", "No billionaire", "No stock"], size=120)]
 P[4] = [real("foundation:0", label="Geneva", move="push"),
-        clip("clock:5", 2, at="And since then,", big="Answers to almost no one", cues={"big": "almost no one"})]
+        clip("clock:1", 2, at="And since then,", big="Answers to almost no one", cues={"big": "almost no one"})]
 P[5] = [real("london1900:1", label="London"),
         clip("letters:2", 2, at="Why did he", big="Why give it away?", cues={"big": "give it all away"}),
         {"file": {"header": "SECURITY SERVICE · 1941", "lines": ["Subject: the founder of Rolex", "*???*"]},
@@ -119,16 +119,16 @@ P[10] = [tl(YEARS, 1881, 1905, "London", cues={"move": "nineteen oh three"}),
 P[11] = [real("pocketwatch:1", label="1905", big="A serious man: a pocket watch", cues={"big": "pocket watch"}),
          real("pocketwatch:3", at="Wristwatches", big="Fragile? Inaccurate? For women?", cues={"big": "fragile"},
               style="side"),
-         clip("watch_gold:0", 2, at="Wilsdorf believed", big="The future: on the wrist", cues={"big": "on the wrist"})]
+         real("datejust:1", at="Wilsdorf believed", big="The future: on the wrist", cues={"big": "on the wrist"})]
 P[12] = [real("biel:0", label="Bienne · Switzerland", move="left"),
-         clip("watch_macro:1", 4, at="put them in cases,"),
+         real("pocketwatch:4", at="put them in cases,", move="push"),
          {"map": {"from": [-30, -45, 160, 65], "to": [-15, -40, 155, 62], "highlight": [
              "United Kingdom", "India", "Australia", "Canada", "South Africa", "New Zealand"], "move_time": 1.2},
           "at": "and sold them", "label": "The British Empire"}]
 P[13] = [words(["Wilsdorf & Davis", "*Forgettable.*"], cues=["Wilsdorf and Davis", "remember"], size=150,
                style="stamp")]
 P[14] = [clip("watch_wrist:2", 1, big="One short word", cues={"big": "one short word"}),
-         clip("watch_macro:1", 6, at="Easy to say", big="Any language. A tiny dial.", cues={"big": "any language"},
+         real("datejust:6", at="Easy to say", big="Any language. A tiny dial.", cues={"big": "any language"},
               style="lower")]
 P[15] = [real("omnibus:0", label="Horse-drawn bus · London", move="right"),
          real("london1900:1", at="riding through Cheapside", label="Cheapside · London", move="push"),
@@ -174,8 +174,8 @@ P[26] = [words(["She failed.", "*The watch didn't.*"], cues=["She failed.", "wat
 P[27] = [clip("newspaper:1", 2, label="Daily Mail · 24 Nov 1927"),
          words(["The whole front page.", "*Daily Mail · 1927*"], at="A photo of Mercedes.",
                cues=["photo of Mercedes", "kept time"], size=130)]
-P[28] = [screen("rolex_gleitze", mark="first ambassador"),
-         real("gleitze:4", at="A swimmer who", big="The first Rolex ambassador", cues={"big": "marketing machine"})]
+P[28] = [real("gleitze:4", big="The first Rolex ambassador", cues={"big": "first ambassador"}, style="side"),
+         clip("newspaper:1", 8, at="A swimmer who", big="A marketing machine", cues={"big": "marketing machine"})]
 P[29] = [tl(YEARS, 1926, 1931, "Perpetual rotor", cues={"move": "nineteen thirty one"}),
          real("rotor:1", at="a small weight", big="It winds itself", cues={"big": "your wrist moves"}, style="side"),
          clip("clock:0", 2, at="Most automatic", label="Still used today")]
@@ -214,8 +214,7 @@ P[38] = [title("No owner", kicker="Chapter 4"),
 P[39] = [tl(YEARS, 1926, 1945, "The foundation", cues={"move": "nineteen forty four"}),
          {"org": {"title": "1945 · Geneva", "top": "Hans Wilsdorf Foundation", "top_sub": "CHARITABLE FOUNDATION",
                   "kids": [{"label": "Rolex", "sub": "100% of the shares", "highlight": True}]},
-          "at": "The next year,", "cues": {"top": "Hans Wilsdorf Foundation", "k0": "All of them"}},
-         screen("wiki_foundation", at="And when he died,", mark="All of them.")]
+          "at": "The next year,", "cues": {"top": "Hans Wilsdorf Foundation", "k0": "All of them"}}]
 P[40] = [{"org": {"title": "Who owns Rolex today", "top": "Hans Wilsdorf Foundation",
                   "top_sub": "GENEVA · CHARITABLE FOUNDATION",
                   "kids": [{"label": "Rolex SA", "highlight": True}, {"label": "Tudor"}],
@@ -240,13 +239,13 @@ P[44] = [real("trieste:0", label="Trieste · January 1960", move="push"),
          real("trieste:1", at="When the Trieste", tag={"name": "Trieste & USS Lewis", "role": "over the Mariana Trench, 1960"}),
          quote("Happy announce to you your watch as precise at 11,000 metres as on surface.", "Jacques Piccard · telegram, 1960",
                at="The watch, he said,", cue="as precise")]
-P[45] = [screen("swissinfo_donze", mark="André Heiniger"),
+P[45] = [real("rolex_sign:1", label="1960s · André Heiniger", move="push"),
          clip("success:0", 2, at="It stopped", big="Not the watch", cues={"big": "about the watch"}),
          real("wimbledon:4", at="It started", big="The people who wore it", cues={"big": "who wore it"}, style="lower"),
          words(["Explorers.", "Champions.", "*People who made it.*"], at="Explorers.", _alt=True,
                cues=["Explorers.", "Champions.", "made it"], size=130)]
 P[46] = [clip("city_night:0", 2, big="Not to know the time", cues={"big": "know the time"}),
-         clip("watch_gold:0", 4, at="You buy it", big="To show who you've become", cues={"big": "who you have become"})]
+         real("submariner:1", at="You buy it", big="To show who you've become", cues={"big": "who you have become"})]
 P[47] = [quote("Rolex is not in the watch business.", "André Heiniger (as reported)", cue="Rolex is not")]
 P[48] = [words(["That idea", "*saved the company.*"], cues=["idea", "saved"], size=150)]
 P[49] = [tl(YEARS, 1960, 1970, "The quartz crisis", cues={"move": "nineteen seventies"}),
@@ -266,7 +265,7 @@ P[53] = [screen("phillips_newman", mark="ten million dollars"),
          stat(None, 17.8, at="Twelve minutes later,", cue="seventeen point eight", prefix="$",
               suffix="M", dec=1, kicker="Paul Newman's Daytona · 2017", sub="Most expensive wristwatch at auction",
               side="left"),
-         screen("bloomberg_newman", at="At the time,", mark="most expensive wristwatch ever sold")]
+         clip("race:3", 4, at="At the time,", big="A world record", cues={"big": "most expensive"})]
 P[54] = [words(["Not a watch.", "*An investment.*"], cues=["not just a watch", "investment"], size=150)]
 P[55] = [real("rolex_store:3", label="2020 - 2022", big="The craze", cues={"big": "craze exploded"}),
          words(["\"There is a", "*waiting list.\"*"], at="there is a", cues=["there is", "waiting list"], size=150),
@@ -275,10 +274,11 @@ P[56] = [clip("money:4", 2, big="On purpose?", cues={"big": "on purpose"}),
          quote("The scarcity of our products is not a strategy on our part.", "Rolex", at="In a rare",
                cue="scarcity"),
          real("rolex_sign:5", at="Since then,", big="Prices came down", cues={"big": "come down"}, style="lower"),
-         clip("clock:5", 3, at="But for the most", big="The lists never went away", cues={"big": "never fully"})]
+         real("datejust:7", at="But for the most", big="The lists never went away", cues={"big": "never fully"},
+              style="lower")]
 # ------------------------------------------------------------------ aujourd'hui
 P[57] = [title("Today", kicker="2026")]
-P[58] = [screen("rolex_bucherer", mark="its own sellers"),
+P[58] = [real("rolex_store:4", label="2023", big="Rolex buys a seller", cues={"big": "its own sellers"}),
          real("rolex_store:2", at="Bucherer,", big="Bucherer: 100+ shops", sub="selling Rolex since 1924",
               cues={"big": "hundred shops"}, style="side")]
 P[59] = [real("gold:2", label="Its own gold foundry", move="push"),
@@ -289,9 +289,8 @@ P[59] = [real("gold:2", label="Its own gold foundry", move="push"),
                                                "c2": "twenty twenty nine"}}]
 P[60] = [{"cols": [{"big": "1.1M", "sub": "watches"}, {"big": "CHF 11B+", "sub": "sales", "highlight": True}],
           "title": "Rolex in 2025 · estimates", "cues": {"c0": "one point one million", "c1": "eleven billion"},
-          "note": "Source: Morgan Stanley / LuxeConsult"},
-         screen("watchpro_ms", at="for more than", mark="Swiss francs")]
-P[61] = [screen("hypebeast_price", mark="prices keep rising"),
+          "note": "Source: Morgan Stanley / LuxeConsult"}]
+P[61] = [clip("money:1", 1, big="Prices keep rising", cues={"big": "prices keep rising"}),
          stat("submariner:1", 10000, at="the basic steel", cue="ten thousand dollars", prefix="$", suffix="+",
               kicker="Submariner · steel · USA", sub="For the first time · January 2026", side="right")]
 # ------------------------------------------------------------------ fin
@@ -305,9 +304,9 @@ P[63] = [clip("clock:0", 4, big="A machine.", cues={"big": "machine"}),
 P[64] = [words(["An orphan built it.", "A foundation owns it.", "*A secret file.*"],
                cues=["orphan", "foundation owns", "secret file"], size=120),
          real("foundation:2", at="whose name", label="Hans Wilsdorf Foundation", move="push")]
-P[65] = [clip("watch_gold:0", 6, big="1,000,000+ buyers a year", cues={"big": "million people"}),
+P[65] = [real("rolex_store:1", big="1,000,000+ buyers a year", cues={"big": "million people"}, move="push"),
          words(["Owners of", "*Rolex: 0*"], at="And not one", cues=["not one", "company."], size=170)]
-P[66] = [clip("watch_macro:1", 6, big="Which empire next?", cues={"big": "comments"}),
+P[66] = [real("foundation:1", big="Which empire next?", cues={"big": "comments"}),
          clip("clock:3", 0, at="And if you want", big="Subscribe", cues={"big": "subscribe"})]
 
 
@@ -320,7 +319,7 @@ MUSIC = [{"p": 1, "mood": "tense"}, {"p": 6, "mood": "calm"}, {"p": 17, "mood": 
          {"p": 51, "mood": "peak"}, {"p": 57, "mood": "build"}, {"p": 62, "mood": "calm"}]
 
 SHORTS = [
-    {"key": "owner", "title": "Rolex has\\Nno owner", "from": 38, "to": 41},
+    {"key": "owner", "title": "Rolex has\\Nno owner", "from": 38, "to": 42},
     {"key": "swim", "title": "The swim that\\Nmade Rolex", "from": 21, "to": 28},
     {"key": "file", "title": "Rolex founder's\\Nsecret MI5 file", "from": 30, "to": 37},
     {"key": "newman", "title": "The $17.8M\\NRolex", "from": 51, "to": 56},

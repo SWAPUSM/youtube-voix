@@ -123,7 +123,7 @@
    "key": "owner",
    "title": "Rolex has\\Nno owner",
    "from": 38,
-   "to": 41
+   "to": 42
   },
   {
    "key": "swim",
@@ -238,13 +238,14 @@
    "p": 1,
    "shots": [
     {
-     "clip": "clips:watch_macro:1",
-     "start": 1,
+     "img": true,
+     "pick": "real:datejust:2",
      "big": "1,000,000+ watches a year",
      "cues": {
       "big": "million watches"
      },
-     "style": "lower"
+     "style": "lower",
+     "move": "push"
     },
     {
      "stat": {
@@ -308,7 +309,7 @@
      "move": "push"
     },
     {
-     "clip": "clips:clock:5",
+     "clip": "clips:clock:1",
      "start": 2,
      "big": "Answers to almost no one",
      "cues": {
@@ -496,8 +497,8 @@
      "at": "Wristwatches"
     },
     {
-     "clip": "clips:watch_gold:0",
-     "start": 2,
+     "img": true,
+     "pick": "real:datejust:1",
      "big": "The future: on the wrist",
      "cues": {
       "big": "on the wrist"
@@ -516,8 +517,9 @@
      "move": "left"
     },
     {
-     "clip": "clips:watch_macro:1",
-     "start": 4,
+     "img": true,
+     "pick": "real:pocketwatch:4",
+     "move": "push",
      "at": "put them in cases,"
     },
     {
@@ -578,8 +580,8 @@
      }
     },
     {
-     "clip": "clips:watch_macro:1",
-     "start": 6,
+     "img": true,
+     "pick": "real:datejust:6",
      "big": "Any language. A tiny dial.",
      "cues": {
       "big": "any language"
@@ -974,15 +976,18 @@
    "p": 28,
    "shots": [
     {
-     "screen": "rolex_gleitze",
-     "cues": {
-      "mark": "first ambassador"
-     }
-    },
-    {
      "img": true,
      "pick": "real:gleitze:4",
      "big": "The first Rolex ambassador",
+     "cues": {
+      "big": "first ambassador"
+     },
+     "style": "side"
+    },
+    {
+     "clip": "clips:newspaper:1",
+     "start": 8,
+     "big": "A marketing machine",
      "cues": {
       "big": "marketing machine"
      },
@@ -1306,13 +1311,6 @@
       "top": "Hans Wilsdorf Foundation",
       "k0": "All of them"
      }
-    },
-    {
-     "screen": "wiki_foundation",
-     "cues": {
-      "mark": "All of them."
-     },
-     "at": "And when he died,"
     }
    ]
   },
@@ -1487,10 +1485,10 @@
    "p": 45,
    "shots": [
     {
-     "screen": "swissinfo_donze",
-     "cues": {
-      "mark": "André Heiniger"
-     }
+     "img": true,
+     "pick": "real:rolex_sign:1",
+     "label": "1960s · André Heiniger",
+     "move": "push"
     },
     {
      "clip": "clips:success:0",
@@ -1540,8 +1538,8 @@
      }
     },
     {
-     "clip": "clips:watch_gold:0",
-     "start": 4,
+     "img": true,
+     "pick": "real:submariner:1",
      "big": "To show who you've become",
      "cues": {
       "big": "who you have become"
@@ -1728,9 +1726,11 @@
      "at": "Twelve minutes later,"
     },
     {
-     "screen": "bloomberg_newman",
+     "clip": "clips:race:3",
+     "start": 4,
+     "big": "A world record",
      "cues": {
-      "mark": "most expensive wristwatch ever sold"
+      "big": "most expensive"
      },
      "at": "At the time,"
     }
@@ -1817,12 +1817,13 @@
      "at": "Since then,"
     },
     {
-     "clip": "clips:clock:5",
-     "start": 3,
+     "img": true,
+     "pick": "real:datejust:7",
      "big": "The lists never went away",
      "cues": {
       "big": "never fully"
      },
+     "style": "lower",
      "at": "But for the most"
     }
    ]
@@ -1840,9 +1841,12 @@
    "p": 58,
    "shots": [
     {
-     "screen": "rolex_bucherer",
+     "img": true,
+     "pick": "real:rolex_store:4",
+     "label": "2023",
+     "big": "Rolex buys a seller",
      "cues": {
-      "mark": "its own sellers"
+      "big": "its own sellers"
      }
     },
     {
@@ -1920,13 +1924,6 @@
       "c1": "eleven billion"
      },
      "note": "Source: Morgan Stanley / LuxeConsult"
-    },
-    {
-     "screen": "watchpro_ms",
-     "cues": {
-      "mark": "Swiss francs"
-     },
-     "at": "for more than"
     }
    ]
   },
@@ -1934,9 +1931,11 @@
    "p": 61,
    "shots": [
     {
-     "screen": "hypebeast_price",
+     "clip": "clips:money:1",
+     "start": 1,
+     "big": "Prices keep rising",
      "cues": {
-      "mark": "prices keep rising"
+      "big": "prices keep rising"
      }
     },
     {
@@ -2047,12 +2046,13 @@
    "p": 65,
    "shots": [
     {
-     "clip": "clips:watch_gold:0",
-     "start": 6,
+     "img": true,
+     "pick": "real:rolex_store:1",
      "big": "1,000,000+ buyers a year",
      "cues": {
       "big": "million people"
-     }
+     },
+     "move": "push"
     },
     {
      "words": [
@@ -2072,8 +2072,8 @@
    "p": 66,
    "shots": [
     {
-     "clip": "clips:watch_macro:1",
-     "start": 6,
+     "img": true,
+     "pick": "real:foundation:1",
      "big": "Which empire next?",
      "cues": {
       "big": "comments"
