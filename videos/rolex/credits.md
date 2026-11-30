@@ -42,6 +42,7 @@ Central News (Agence photographique). Agence photographique pour le document rep
 - "White Cliffs of Dover from Ferry.jpg" by GeorgeM2011 (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:White_Cliffs_of_Dover_from_Ferry.jpg
 - "swimmer, man, crawl, water, water sports, fitness, training, sports, slow motion" by NickyPe (Pixabay License), Pixabay: https://pixabay.com/videos/id-113675/
 - "White Cliffs of Dover, Kent.jpg" by Steven Penton (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:White_Cliffs_of_Dover,_Kent.jpg
+- "itv.com" by itv.com (screenshot (commentary)), Screenshot: https://www.itv.com/news/meridian/2025-10-03/waterproof-rolex-worn-by-first-british-woman-to-swim-the-channel-up-for-auction
 - "printing device, printer, printing, machine, ink, cmyk, oppression, print, print" by Erkut2 (Pixabay License), Pixabay: https://pixabay.com/videos/id-34594/
 - "Miss Jane Darwin serre la main de miss Gleitze (à g.) (CNews) - btv1b53167577p.jpg" by Agence Rol. Agence photographique (commanditaire) (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Miss_Jane_Darwin_serre_la_main_de_miss_Gleitze_(%C3%A0_g.)_(CNews)_-_btv1b53167577p.jpg
 - "Mechanics movement feinmechanik wrist watch clock automatic gmt master gmt-932709.jpg!d.jpg" by Unknown authorUnknown author (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Mechanics_movement_feinmechanik_wrist_watch_clock_automatic_gmt_master_gmt-932709.jpg!d.jpg
@@ -74,11 +75,11 @@ Photograph: Kevin Rofidal (nephew of Robert M. Polich, Sr. ) (Public domain), Wi
 - "Paul Newman, First Lady Betty Ford, Joanne Woodward, and Martha Graham at Reception Following the Martha Graham 50th Anniversary Gala Celebration at the Uris Theater in New York City - NARA - 30805897.jpg" by Unknown authorUnknown author or not provided (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paul_Newman,_First_Lady_Betty_Ford,_Joanne_Woodward,_and_Martha_Graham_at_Reception_Following_the_Martha_Graham_50th_Anniversary_Gala_Celebration_at_the_Uris_Theater_in_New_York_City_-_NARA_-_30805897.jpg
 - "Paul Newman Racing 1979 Spyder NF-11 Chevrolet V8 - CanAm single seater racer based on Lola T333CS.jpg" by jason goulding from Newcastle, Australia (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paul_Newman_Racing_1979_Spyder_NF-11_Chevrolet_V8_-_CanAm_single_seater_racer_based_on_Lola_T333CS.jpg
 - "car racing, motor race, auto race, speedway, daytona, racing cars, cars, speed, " by Vimeo-Free-Videos (Pixabay License), Pixabay: https://pixabay.com/videos/id-371/
-- "phillips.com" by phillips.com (screenshot (commentary)), Screenshot: https://www.phillips.com/article/18461746/paul-newman-s-paul-newman-rolex-daytona-sets-world-record-fetches-17-8-million
 - "car racing, motor race, auto race, speedway, daytona, racing cars, cars, speed, " by Vimeo-Free-Videos (Pixabay License), Pixabay: https://pixabay.com/videos/id-372/
 - "Rolex at the Ayala Center Cebu (2024-04-09).jpg" by Wide Awake! (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rolex_at_the_Ayala_Center_Cebu_(2024-04-09).jpg
 - "phone, smartphone, mobile, portable, screen, digital, communication, texting, bu" by Natures_Embrace (Pixabay License), Pixabay: https://pixabay.com/videos/id-202987/
 - "money, man, key, dollar, to buy, count, stack, rich, days wealthy, luxury, save " by RoyBuri (Pixabay License), Pixabay: https://pixabay.com/videos/id-109146/
+- "timeandtidewatches.com" by timeandtidewatches.com (screenshot (commentary)), Screenshot: https://timeandtidewatches.com/?p=48824
 - "Innsbruck 2014 11.jpg" by flightlog (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Innsbruck_2014_11.jpg
 - "Rolex Datejust 36 - Ready in the Box (50826141328).jpg" by ajay_suresh (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rolex_Datejust_36_-_Ready_in_the_Box_(50826141328).jpg
 - "RolexFestivalWalk.jpg" by Raysonho @ Open Grid Scheduler / Grid Engine (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:RolexFestivalWalk.jpg
