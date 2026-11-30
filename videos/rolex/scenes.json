@@ -1705,8 +1705,8 @@
     {
      "clip": "clips:race:4",
      "start": 8,
-     "label": "Phillips · New York · October 2017",
-     "big": "Bidding opens: $10 million",
+     "big": "Auction · October 2017",
+     "sub": "Bidding opens at $10 million",
      "cues": {
       "big": "ten million dollars"
      }

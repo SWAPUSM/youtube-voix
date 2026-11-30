@@ -261,7 +261,7 @@ P[52] = [real("newman:2", label="Paul Newman & Joanne Woodward", move="push"),
          real("newman:1", at="a steel Rolex Daytona", label="Paul Newman · racing driver", move="push"),
          words(["\"Drive carefully", "*me\"*"], at="On the back,", cues=["Drive carefully", "me."], size=150),
          clip("race:4", 1, at="Years later,", big="Given away", sub="to James Cox", cues={"big": "gave it away"})]
-P[53] = [clip("race:4", 8, label="Phillips · New York · October 2017", big="Bidding opens: $10 million",
+P[53] = [clip("race:4", 8, big="Auction · October 2017", sub="Bidding opens at $10 million",
               cues={"big": "ten million dollars"}),
          stat(None, 17.8, at="Twelve minutes later,", cue="seventeen point eight", prefix="$",
               suffix="M", dec=1, kicker="Paul Newman's Daytona · 2017", sub="Most expensive wristwatch at auction",
