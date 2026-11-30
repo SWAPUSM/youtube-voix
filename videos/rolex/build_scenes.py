@@ -122,7 +122,7 @@ P[11] = [real("pocketwatch:1", label="1905", big="A serious man: a pocket watch"
          real("datejust:1", at="Wilsdorf believed", big="The future: on the wrist", cues={"big": "on the wrist"})]
 P[12] = [real("biel:0", label="Bienne · Switzerland", move="left"),
          real("pocketwatch:4", at="put them in cases,", move="push"),
-         {"map": {"from": [-30, -45, 160, 65], "to": [-15, -40, 155, 62], "highlight": [
+         {"map": {"from": [-170, -58, 190, 78], "to": [-135, -48, 180, 72], "highlight": [
              "United Kingdom", "India", "Australia", "Canada", "South Africa", "New Zealand"], "move_time": 1.2},
           "at": "and sold them", "label": "The British Empire"}]
 P[13] = [words(["Wilsdorf & Davis", "*Forgettable.*"], cues=["Wilsdorf and Davis", "remember"], size=150,
@@ -170,7 +170,7 @@ P[25] = [real("channel:0", label="21 October 1927", move="left"),
               cues={"big": "ten hours"}),
          real("channel:1", at="she had to", big="She had to give up", cues={"big": "give up"}, style="lower")]
 P[26] = [words(["She failed.", "*The watch didn't.*"], cues=["She failed.", "watch didn't"], size=160),
-         clip("clock:1", 2, at="It was still", big="Still running perfectly", cues={"big": "running perfectly"})]
+         screen("itv_gleitze", at="It was still", mark="running perfectly")]
 P[27] = [clip("newspaper:1", 2, label="Daily Mail · 24 Nov 1927"),
          words(["The whole front page.", "*Daily Mail · 1927*"], at="A photo of Mercedes.",
                cues=["photo of Mercedes", "kept time"], size=130)]
@@ -261,7 +261,8 @@ P[52] = [real("newman:2", label="Paul Newman & Joanne Woodward", move="push"),
          real("newman:1", at="a steel Rolex Daytona", label="Paul Newman · racing driver", move="push"),
          words(["\"Drive carefully", "*me\"*"], at="On the back,", cues=["Drive carefully", "me."], size=150),
          clip("race:4", 1, at="Years later,", big="Given away", sub="to James Cox", cues={"big": "gave it away"})]
-P[53] = [screen("phillips_newman", mark="ten million dollars"),
+P[53] = [clip("race:4", 8, label="Phillips · New York · October 2017", big="Bidding opens: $10 million",
+              cues={"big": "ten million dollars"}),
          stat(None, 17.8, at="Twelve minutes later,", cue="seventeen point eight", prefix="$",
               suffix="M", dec=1, kicker="Paul Newman's Daytona · 2017", sub="Most expensive wristwatch at auction",
               side="left"),
@@ -271,8 +272,7 @@ P[55] = [real("rolex_store:3", label="2020 - 2022", big="The craze", cues={"big"
          words(["\"There is a", "*waiting list.\"*"], at="there is a", cues=["there is", "waiting list"], size=150),
          clip("phone_online:4", 1, at="Online,", big="Sold for far more", cues={"big": "far more"})]
 P[56] = [clip("money:4", 2, big="On purpose?", cues={"big": "on purpose"}),
-         quote("The scarcity of our products is not a strategy on our part.", "Rolex", at="In a rare",
-               cue="scarcity"),
+         screen("tt_scarcity", at="In a rare", mark="not a strategy"),
          real("rolex_sign:5", at="Since then,", big="Prices came down", cues={"big": "come down"}, style="lower"),
          real("datejust:7", at="But for the most", big="The lists never went away", cues={"big": "never fully"},
               style="lower")]

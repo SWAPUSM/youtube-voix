@@ -525,16 +525,16 @@
     {
      "map": {
       "from": [
-       -30,
-       -45,
-       160,
-       65
+       -170,
+       -58,
+       190,
+       78
       ],
       "to": [
-       -15,
-       -40,
-       155,
-       62
+       -135,
+       -48,
+       180,
+       72
       ],
       "highlight": [
        "United Kingdom",
@@ -940,11 +940,9 @@
      }
     },
     {
-     "clip": "clips:clock:1",
-     "start": 2,
-     "big": "Still running perfectly",
+     "screen": "itv_gleitze",
      "cues": {
-      "big": "running perfectly"
+      "mark": "running perfectly"
      },
      "at": "It was still"
     }
@@ -1705,9 +1703,12 @@
    "p": 53,
    "shots": [
     {
-     "screen": "phillips_newman",
+     "clip": "clips:race:4",
+     "start": 8,
+     "label": "Phillips · New York · October 2017",
+     "big": "Bidding opens: $10 million",
      "cues": {
-      "mark": "ten million dollars"
+      "big": "ten million dollars"
      }
     },
     {
@@ -1799,10 +1800,9 @@
      }
     },
     {
-     "quote": "The scarcity of our products is not a strategy on our part.",
-     "by": "Rolex",
+     "screen": "tt_scarcity",
      "cues": {
-      "w0": "scarcity"
+      "mark": "not a strategy"
      },
      "at": "In a rare"
     },

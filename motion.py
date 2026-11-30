@@ -746,9 +746,10 @@ class MapShot(Shot):
             cv2.polylines(f, fills, True, (0.3, 0.34, 0.43), 1, cv2.LINE_AA)
         if hfills:
             ph = ease_out(prog(t, self.cue("highlight", 0.2), 0.6))
-            col = tuple(np.array([0.17, 0.2, 0.27]) * (1 - ph) + np.array([0.55, 0.12, 0.2]) * ph)
+            acc = np.array(RED, np.float32) / 255
+            col = tuple(np.array([0.17, 0.2, 0.27]) * (1 - ph) + acc * 0.6 * ph)
             cv2.fillPoly(f, hfills, col, cv2.LINE_AA)
-            cv2.polylines(f, hfills, True, (0.95, 0.3, 0.4), 2, cv2.LINE_AA)
+            cv2.polylines(f, hfills, True, tuple(float(c) for c in np.minimum(1, acc * 1.3)), 2, cv2.LINE_AA)
 
         def to_px(lon, lat):
             return (lon - vx) * sx, H - (merc_y(lat) - vy) * sy
