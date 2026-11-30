@@ -1,0 +1,69 @@
+{
+ "posts": [
+  {
+   "key": "swim",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/rolex/short_swim.mp4",
+   "due": "2026-12-06T14:00:00.000Z",
+   "title": "The Swim That Made Rolex Famous",
+   "text": "In 1927 a London typist swam into the freezing English Channel with a gold Rolex around her neck. She gave up. The watch didn't. Full story on YouTube: Hidden Empires.\n\n#rolex #history #marketing #watches #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ]
+  },
+  {
+   "key": "file",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/rolex/short_file.mp4",
+   "due": "2026-12-07T14:00:00.000Z",
+   "title": "Rolex Founder's Secret MI5 File",
+   "text": "He sent 3,000 watches to prisoners of war. Then a secret British file said he was suspected of espionage. Suspicions, not proof. Full story on YouTube: Hidden Empires.\n\n#rolex #history #mi5 #ww2 #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ]
+  },
+  {
+   "key": "owner",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/rolex/short_owner.mp4",
+   "due": "2026-12-08T14:00:00.000Z",
+   "title": "Rolex Has No Owner",
+   "text": "No shareholders. No billionaire family. No stock you can buy. Rolex belongs to a foundation. Full story on YouTube: Hidden Empires.\n\n#rolex #business #luxury #watches #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ]
+  },
+  {
+   "key": "newman",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/rolex/short_newman.mp4",
+   "due": "2026-12-09T14:00:00.000Z",
+   "title": "The $17.8 Million Rolex",
+   "text": "A gift from his wife, engraved \"Drive carefully me\". Paul Newman gave it away. In 2017 it sold for $17.8 million. Full story on YouTube: Hidden Empires.\n\n#rolex #paulnewman #daytona #watches #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ]
+  }
+ ],
+ "metadata": {
+  "youtube": {
+   "title": "{title}",
+   "type": "short",
+   "privacy": "public",
+   "categoryId": "27",
+   "madeForKids": false,
+   "notifySubscribers": true
+  },
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ }
+}
