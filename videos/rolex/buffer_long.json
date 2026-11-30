@@ -3,23 +3,22 @@
   {
    "key": "long",
    "url": "__VIDEO_URL__",
-   "due": "2026-12-05T16:00:00.000Z",
+   "due": "2026-11-30T05:15:00.000Z",
    "title": "Rolex Has No Owner: The Hidden Empire Behind the Crown",
    "text": "Rolex sells more than a million watches a year, an estimated 11 billion Swiss francs. And yet the company has no owner: no shareholders, no billionaire family, no stock you can buy.\n\nHow a German orphan in London built the most famous watch brand on Earth: a name whispered by a 'genie' on a horse-drawn bus, a swimmer in the freezing English Channel, watches sent to prisoners of war, a secret MI5 file revealed in 2025, a foundation that owns everything, the bottom of the Mariana Trench, the quartz crisis, Paul Newman's $17.8 million Daytona, waiting lists, Bucherer and the new factory in Bulle.\n\nAll Rolex figures are analyst estimates (Morgan Stanley / LuxeConsult): Rolex does not publish its results. The MI5 documents describe suspicions, not proof; Rolex has commissioned a historian to investigate.\n\nChapters:\n00:00 Intro\n00:38 The orphan\n02:59 The sea test\n04:44 The secret file\n06:15 No owner\n07:10 The legend machine\n08:50 The madness\n\nPhotos and footage (CC BY, CC0, public domain) via Wikimedia Commons and Flickr, by: ajay_suresh, Guilhem Vellut, makowica65_esteer, Unknown authorUnknown author, MonitorFantasma, Benreis, Rijksmuseum, harambewashere2016, fotoblend, MegaSchwôb, museumofnewzealand, Thomas Quine, Tamorlan, Scientia90, liz west from Boxborough, MA, USA, dayanandgarg, Mikey from Wythenshawe, Manchester, UK, AndyScott, Mario_Krimer, Wolfgang-1958, Ordered_Chaos, YerySR, Engin_Akyurt, GeorgeM2011, NickyPe, Steven Penton, Erkut2, Agence Rol. Agence photographique (comma, Matthias_Groeneveld, Kaffeesüchtig, TRAPHITHO, Official photographer, OR-8 Florian Fergen, Charles from Port Chester, New York, GrindtXX, jpost.com (screenshot, telegraph.co.uk via yahoo.com (screensho, MuhammadAhmad10, McKotlett, u_e0htpeuv1s, u_6cnilicef2, Bijay Kumal, Matt Brown, blackmarketmusic, Rian (Ree) Saunders, mdherren, User:Eternalsleeper, Unknown authorUnknown author or not prov, jason goulding from Newcastle, Australia, Vimeo-Free-Videos, phillips.com (screenshot, Wide Awake!, Natures_Embrace, RoyBuri, flightlog, Raysonho @ Open Grid Scheduler / Grid En, Phillip Pessar, Ibex73, rolex.com (screenshot, Hassas_Arts, libraryofcongress. Map: Natural Earth.\n\nNarration: AI voice (Kokoro). Music and sound effects: original.\n\n#rolex #business #documentary",
    "services": [
     "youtube"
-   ],
-   "thumbnail": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/rolex/thumb_long.jpg"
+   ]
   }
  ],
  "metadata": {
   "youtube": {
    "title": "{title}",
    "type": "regularVideo",
-   "privacy": "public",
+   "privacy": "private",
    "categoryId": "27",
    "madeForKids": false,
-   "notifySubscribers": true
+   "notifySubscribers": false
   }
  }
 }
