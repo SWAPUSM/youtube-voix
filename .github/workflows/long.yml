@@ -18,7 +18,9 @@ jobs:
           BUFFER_FILE: buffer_long.json
         run: |
           f=/tmp/${{ inputs.video }}.mp4
-          url=""
+          # depot public : lien direct de la release GitHub (pas d'hebergeur temporaire)
+          url="https://github.com/${{ github.repository }}/releases/download/${{ inputs.tag }}/${{ inputs.video }}.mp4"
+          curl -sIL "$url" | grep -qi "200" || url=""
           for try in 1 2 3; do
             [ -z "$url" ] && url=$(curl -sS -m 600 -F "file=@$f" https://0x0.st -A "hidden-empires/1.0" || true)
             case "$url" in https://*) break;; *) url="";; esac
