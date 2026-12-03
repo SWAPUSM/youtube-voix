@@ -37,6 +37,13 @@ PRONUNCIATIONS = {
     "Heiniger": "hˈInɪɡəɹ",
     "Bienne": "bjˈɛn",
     "Kulmbach": "kˈʊlmbɑk",
+    "Temu's": "tˈimuz",
+    "Temu": "tˈimu",
+    "Pinduoduo": "pˈɪndwOdwˈO",
+    "Huang": "hwˈɑŋ",
+    "Hangzhou": "hˈɑŋʤˈO",
+    "Zhejiang": "ʤˈʌʤjˈɑŋ",
+    "Xinjiang": "ʃˈɪnʤjˈɑŋ",
 }
 
 ROOT = Path(__file__).parent
@@ -82,19 +89,61 @@ def script_hash(path: Path) -> str:
     return hashlib.sha1(path.read_bytes()).hexdigest()[:12]
 
 
+HUMAN = False   # '#human: on' en tete du script : phrase par phrase, rythme et pauses varies
+
+
 def read_script(script: Path):
-    """Lit le script. Lignes optionnelles en tete : '#voice: af_heart' et '#speed: 1.05'."""
+    """Lit le script. Lignes optionnelles en tete : '#voice: af_heart', '#speed: 1.05', '#human: on'."""
+    global HUMAN
+    HUMAN = False
     voice, speed, body = VOICE, SPEED, []
     for line in script.read_text(encoding="utf-8").splitlines():
-        m = re.match(r"^#\s*(voice|speed)\s*:\s*(\S+)", line.strip())
+        m = re.match(r"^#\s*(voice|speed|human)\s*:\s*(\S+)", line.strip())
         if m and not body:
             if m.group(1) == "voice":
                 voice = m.group(2)
+            elif m.group(1) == "human":
+                HUMAN = m.group(2).lower() in ("on", "1", "yes", "true")
             else:
                 speed = float(m.group(2))
             continue
         body.append(line)
     return "\n".join(body).strip(), voice, speed
+
+
+def split_sentences(text: str) -> list[str]:
+    """Coupe un paragraphe en phrases (sans couper 'U.S.' ou '3.5')."""
+    parts = re.split(r"(?<=[.!?…])[\"”’)]?\s+(?=[\"“A-Z0-9$])", text)
+    out = []
+    for p in parts:
+        if out and (re.search(r"\b(?:[A-Z]\.){1,3}$|\b(?:Mr|Mrs|Dr|St|vs)\.$", out[-1])):
+            out[-1] += " " + p
+        else:
+            out.append(p)
+    return [p.strip() for p in out if p.strip()]
+
+
+def human_rhythm(sentence: str, base: float, rng) -> tuple[float, float]:
+    """Vitesse et pause apres une phrase, comme un narrateur : les phrases courtes
+    (les chutes) plus lentes et suivies d'un silence, les longues un peu plus vives."""
+    n = len(re.findall(r"\w+", sentence))
+    end = sentence.rstrip("\"”’) ")[-1:]
+    if n <= 5:
+        speed = base * rng.uniform(0.92, 0.96)
+        pause = rng.uniform(0.38, 0.52)
+    elif n >= 22:
+        speed = base * rng.uniform(1.0, 1.04)
+        pause = rng.uniform(0.22, 0.3)
+    else:
+        speed = base * rng.uniform(0.97, 1.02)
+        pause = rng.uniform(0.2, 0.32)
+    if end == "?":
+        pause += 0.18
+    elif end in ("—", "…") or sentence.endswith("..."):
+        pause += 0.15
+    elif end == ":":
+        pause += 0.08
+    return round(speed, 3), round(pause, 3)
 
 
 _PIPELINES = {}
@@ -165,14 +214,32 @@ def make_audio(pipeline, script: Path) -> Path:
             t += opts["before"]
         start = t
         # Kokoro decoupe lui-meme les paragraphes trop longs.
-        try:
-            chunks, ws, t = run_pipeline(pipeline, apply_pronunciations(plain), t, voice, p_speed)
-        except Exception as err:  # prononciation refusee : on relit le texte tel quel
-            print(f"    prononciation ignoree ({err})")
-            chunks, ws, t = run_pipeline(pipeline, plain, start, voice, p_speed)
-        pieces.extend(chunks)
-        words.extend(ws)
-        gap = opts.get("pause", PAUSE_SECONDS)
+        if HUMAN:
+            import random
+            rng = random.Random(f"{script.stem}-{i}")
+            sents = split_sentences(plain)
+            for j, sent in enumerate(sents):
+                s_speed, s_pause = human_rhythm(sent, p_speed, rng)
+                s0 = t
+                try:
+                    chunks, ws, t = run_pipeline(pipeline, apply_pronunciations(sent), t, voice, s_speed)
+                except Exception as err:
+                    print(f"    prononciation ignoree ({err})")
+                    chunks, ws, t = run_pipeline(pipeline, sent, s0, voice, s_speed)
+                pieces.extend(chunks)
+                words.extend(ws)
+                if j < len(sents) - 1:
+                    pieces.append(np.zeros(int(SAMPLE_RATE * s_pause), dtype=np.float32))
+                    t += s_pause
+        else:
+            try:
+                chunks, ws, t = run_pipeline(pipeline, apply_pronunciations(plain), t, voice, p_speed)
+            except Exception as err:  # prononciation refusee : on relit le texte tel quel
+                print(f"    prononciation ignoree ({err})")
+                chunks, ws, t = run_pipeline(pipeline, plain, start, voice, p_speed)
+            pieces.extend(chunks)
+            words.extend(ws)
+        gap = opts.get("pause", PAUSE_SECONDS + (0.15 if HUMAN else 0))
         pieces.append(np.zeros(int(SAMPLE_RATE * gap), dtype=np.float32))
         t += gap
         timing.append({"index": i, "text": plain, "start": round(start, 3), "end": round(t, 3)})

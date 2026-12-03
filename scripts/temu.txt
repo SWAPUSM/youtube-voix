@@ -1,0 +1,144 @@
+#voice: am_fenrir
+#speed: 1.05
+#human: on
+In February twenty twenty three, more than a hundred million Americans sat down to watch the Super Bowl. And in the middle of the game, they saw an ad for an app most of them had never heard of.
+
+The app was five months old.
+
+{speed=0.95 before=0.3} Five months. And it had just paid around seven million dollars for thirty seconds of airtime. Then it paid again, for a second spot, in the same game.
+
+Its slogan was simple. Shop like a billionaire.
+
+Within a year, it was the most downloaded free app on the iPhone in America. People were buying phone cases for two dollars, dresses for six, drones for twenty.
+
+And here's the strange part. According to one estimate, on a typical order, the company was losing about thirty dollars.
+
+So who was paying for all of this? Who's the quiet man behind it, who became the richest person in China? And how did one small customs rule, almost nobody had ever heard of, cut its American users in half?
+
+This is the hidden story of Temu.
+
+{before=0.3} To understand Temu, you first have to meet a man who almost never gives interviews.
+
+His name is Colin Huang. He was born in Hangzhou, China, on the first of January, nineteen eighty. A gifted student. He studied computer science at Zhejiang University, then went to America, to the University of Wisconsin, for his master's degree.
+
+In two thousand four, he joined Google. A young engineer, in the right place, at the right time. A couple of years later, he helped launch Google's office in China.
+
+Then he left. He started his own companies. A few online shops, a gaming business. Some of them did well. He made money. And then, according to people close to him, he got sick, stepped back, and spent about a year at home. Thinking.
+
+{speed=0.95 before=0.3} What he came up with was a very old idea. Buying together.
+
+In twenty fifteen, he launched an app called Pinduoduo. Roughly, it means: together, more savings, more fun.
+
+Here's how it worked. You see a product. Say, a box of fruit. If you buy alone, you pay one price. But if you get your friends to buy with you, the price drops. So people shared the deals with their friends, on their phones, again and again.
+
+It started with fruit and farm products. Cheap stuff, for people in smaller Chinese cities that the big platforms mostly ignored.
+
+And it exploded.
+
+Just three years later, in twenty eighteen, Pinduoduo was listed on the Nasdaq, in New York. Valued at more than thirty two billion dollars. In twenty twenty one, Colin Huang stepped down as chairman, and pretty much disappeared from public view.
+
+{before=0.3} But the company he built wasn't done. It was looking at America.
+
+In September twenty twenty two, a new app quietly went live in the United States. Its headquarters were in Boston. Its name was Temu.
+
+And the name? It's said to come from a little phrase. Team up, price down.
+
+{speed=0.97} Now, from the outside, Temu looked like any other online store. But behind the screen, it worked in a very unusual way.
+
+Most marketplaces let sellers do everything themselves. Set their prices, ship their products, handle the customers. Temu flipped that. A factory in China agrees on a price with Temu, and sends its goods to a Temu warehouse. And from there, Temu does the rest. It decides the price you see. It handles the shipping, the ads, the customer service.
+
+And if another factory can make the same thing cheaper? Temu can simply go with the cheaper one.
+
+For the factories, that meant huge orders. But also huge pressure. In twenty twenty four, dozens of suppliers showed up at Temu's offices in Guangzhou to protest. They said they were being hit with fines they couldn't understand. One supplier said it had received two hundred and seventy nine fines. Around sixteen million dollars in total, according to reports.
+
+{before=0.3} There was one more piece. And it might have been the most important one of all.
+
+It's a rule called de minimis. It's Latin, more or less, for: too small to matter.
+
+Under this rule, a package worth less than eight hundred dollars could enter the United States without paying import taxes. Temu's parcels were small. Very small. They often went straight from China to your door, one by one.
+
+So millions of little packages. And almost no taxes on any of them.
+
+{speed=0.95 before=0.35 pause=0.7} Remember that rule. Because it's going to come back.
+
+Back to that Super Bowl in twenty twenty three. Temu wasn't just buying an ad. It was buying attention, at almost any price. It ran the ad twice, and promised ten million dollars in gifts and coupons.
+
+And the next year? It came back bigger. Five ads in the twenty twenty four Super Bowl. Three during the game, two right after. Each thirty second spot cost around seven million dollars. Some critics called them some of the worst ads of the night.
+
+But did that matter?
+
+Not really. Because the app kept climbing. In twenty twenty three, it was the most downloaded free app in America's App Store. Hundreds of millions of downloads around the world.
+
+{before=0.3} So here's the big question. How do you make money selling a dress for six dollars?
+
+The short answer is, at first, you don't.
+
+In twenty twenty three, the magazine Wired looked at the numbers. Its estimate? Temu was losing around thirty dollars on the average order. That's free shipping on a small parcel from Guangzhou, plus the discounts, plus the ads. Add it all up, and that could mean hundreds of millions of dollars a year.
+
+Other analysts doubted that exact number. Temu doesn't publish its own results. But almost everyone agreed on one thing. Temu was spending money like crazy. Not by accident. On purpose.
+
+{speed=0.95 before=0.3} The plan was simple. Get you to open the app. Then get you to come back. Again. And again. Until shopping on Temu became a habit.
+
+And to keep you coming back, the app played games with you. Literally.
+
+Spin a wheel, to win a coupon. Grow a virtual puppy. Invite your friends, to get free stuff. Little timers counting down. Messages telling you an item is almost sold out.
+
+Fun? Maybe. But in Europe, consumer groups saw it differently. In twenty twenty four, they filed a complaint. Later that year, European authorities pointed to what they called forced gamification, and fake discounts. Temu agreed to remove the mandatory wheel in the European Union.
+
+{before=0.3} Still, for a while, the strategy looked like genius.
+
+On the thirtieth of November, twenty twenty three, something happened that nobody in China expected. The company behind Temu, now called PDD Holdings, briefly became worth more than Alibaba. The giant created by Jack Ma.
+
+Alibaba had ruled Chinese online shopping for twenty years. And now, this younger company had passed it, in New York. Inside Alibaba, Jack Ma reportedly told his teams that they had to change course.
+
+The following summer, in August twenty twenty four, Bloomberg named Colin Huang the richest person in China. About forty eight billion dollars.
+
+The quiet man who had disappeared from public life was now at the top. And PDD had moved its headquarters to Dublin, in Ireland.
+
+{speed=0.95 before=0.35} But the faster Temu grew, the more people started asking questions.
+
+In June twenty twenty three, a committee of the U.S. House of Representatives published a report. It said there was an extremely high risk that Temu's supply chain was tainted by forced labor. The report said Temu didn't expressly ban products from Xinjiang, a region at the heart of these concerns, and didn't run audits to check.
+
+Then came the app itself. In twenty twenty three, Google pulled the Chinese Pinduoduo app from its Play Store, saying some versions contained malware. That was the Chinese app, not Temu. But it belonged to the same parent company.
+
+And in June twenty twenty four, the attorney general of Arkansas sued Temu. The lawsuit claimed that Temu was, in its words, functionally malware and spyware.
+
+Temu denied all of it. It said it takes privacy seriously, and that it doesn't allow forced labor. Those claims were allegations, and Temu fought them.
+
+{before=0.3} But in the end, what hit Temu hardest wasn't a lawsuit. It was that little rule. Remember? De minimis.
+
+In twenty twenty five, the United States ended it for packages coming from China. From the second of May, those small parcels were suddenly taxed. And the taxes were brutal. Up to ninety percent.
+
+The effect was almost immediate.
+
+{speed=0.94 before=0.3} According to the data firm Sensor Tower, in May twenty twenty five, Temu's daily active users in America fell by fifty two percent, compared with March.
+
+More than half. In a few weeks.
+
+Temu cut its ads. Prices on the app went up. It started recruiting American sellers who already had goods in American warehouses. And it turned its attention somewhere else. Europe.
+
+But Europe was waiting for it, too.
+
+{before=0.3} On the twenty eighth of May, twenty twenty six, the European Commission fined Temu two hundred million euros. Investigators said Temu hadn't properly assessed the risk of illegal products on its platform. Mystery shoppers had found things like dangerous baby toys and faulty chargers.
+
+It was only the second fine ever handed out under Europe's new digital rules. The first one went to Elon Musk's X. Temu said it disagreed with the decision.
+
+So where does that leave the empire today?
+
+{speed=0.97} Still huge. In twenty twenty five, PDD Holdings made more than four hundred and thirty billion yuan in revenue. That's around sixty two billion dollars. But its profit fell.
+
+And in its latest results, published in November twenty twenty six, revenue stopped growing. The part of the business most linked to Temu went down by twelve percent. And the company is now spending less on marketing than it did a year ago.
+
+In America, some of Temu's users have come back. But the old Temu, the one with free gifts, Super Bowl ads, and almost no taxes on its packages, is gone.
+
+{speed=0.95 before=0.5 pause=0.8} So, what was Temu, really?
+
+A shop? Yes. But also a giant experiment. What happens if you sell almost everything at almost no price, and pay for it with the profits of another giant business back home, for as long as it takes to become a habit?
+
+For a while, it worked. A five month old app on the biggest stage in America. A quiet engineer who became the richest man in China. A young company that passed Alibaba.
+
+And then, one small customs rule changed. And half of the American users were gone.
+
+{speed=0.95 before=0.4} Shop like a billionaire, the ad said. And for a few years, the billionaires were the ones paying.
+
+Which hidden empire should we open next? Tell me in the comments. And if you want more stories like this, subscribe. The next one might surprise you even more.
