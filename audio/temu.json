@@ -1,0 +1,9545 @@
+{
+ "duration": 771.908,
+ "script_hash": "e8fd135154c6",
+ "voice": "am_fenrir",
+ "paragraphs": [
+  {
+   "index": 1,
+   "text": "In February twenty twenty three, more than a hundred million Americans sat down to watch the Super Bowl. And in the middle of the game, they saw an ad for an app most of them had never heard of.",
+   "start": 0.0,
+   "end": 12.444
+  },
+  {
+   "index": 2,
+   "text": "The app was five months old.",
+   "start": 12.444,
+   "end": 14.969
+  },
+  {
+   "index": 3,
+   "text": "Five months. And it had just paid around seven million dollars for thirty seconds of airtime. Then it paid again, for a second spot, in the same game.",
+   "start": 15.269,
+   "end": 26.714
+  },
+  {
+   "index": 4,
+   "text": "Its slogan was simple. Shop like a billionaire.",
+   "start": 26.714,
+   "end": 31.41
+  },
+  {
+   "index": 5,
+   "text": "Within a year, it was the most downloaded free app on the iPhone in America. People were buying phone cases for two dollars, dresses for six, drones for twenty.",
+   "start": 31.41,
+   "end": 42.343
+  },
+  {
+   "index": 6,
+   "text": "And here's the strange part. According to one estimate, on a typical order, the company was losing about thirty dollars.",
+   "start": 42.343,
+   "end": 50.922
+  },
+  {
+   "index": 7,
+   "text": "So who was paying for all of this? Who's the quiet man behind it, who became the richest person in China? And how did one small customs rule, almost nobody had ever heard of, cut its American users in half?",
+   "start": 50.922,
+   "end": 65.69
+  },
+  {
+   "index": 8,
+   "text": "This is the hidden story of Temu.",
+   "start": 65.69,
+   "end": 68.49
+  },
+  {
+   "index": 9,
+   "text": "To understand Temu, you first have to meet a man who almost never gives interviews.",
+   "start": 68.79,
+   "end": 74.715
+  },
+  {
+   "index": 10,
+   "text": "His name is Colin Huang. He was born in Hangzhou, China, on the first of January, nineteen eighty. A gifted student. He studied computer science at Zhejiang University, then went to America, to the University of Wisconsin, for his master's degree.",
+   "start": 74.715,
+   "end": 93.569
+  },
+  {
+   "index": 11,
+   "text": "In two thousand four, he joined Google. A young engineer, in the right place, at the right time. A couple of years later, he helped launch Google's office in China.",
+   "start": 93.569,
+   "end": 104.343
+  },
+  {
+   "index": 12,
+   "text": "Then he left. He started his own companies. A few online shops, a gaming business. Some of them did well. He made money. And then, according to people close to him, he got sick, stepped back, and spent about a year at home. Thinking.",
+   "start": 104.343,
+   "end": 123.969
+  },
+  {
+   "index": 13,
+   "text": "What he came up with was a very old idea. Buying together.",
+   "start": 124.269,
+   "end": 129.814
+  },
+  {
+   "index": 14,
+   "text": "In twenty fifteen, he launched an app called Pinduoduo. Roughly, it means: together, more savings, more fun.",
+   "start": 129.814,
+   "end": 137.589
+  },
+  {
+   "index": 15,
+   "text": "Here's how it worked. You see a product. Say, a box of fruit. If you buy alone, you pay one price. But if you get your friends to buy with you, the price drops. So people shared the deals with their friends, on their phones, again and again.",
+   "start": 137.589,
+   "end": 155.051
+  },
+  {
+   "index": 16,
+   "text": "It started with fruit and farm products. Cheap stuff, for people in smaller Chinese cities that the big platforms mostly ignored.",
+   "start": 155.051,
+   "end": 164.114
+  },
+  {
+   "index": 17,
+   "text": "And it exploded.",
+   "start": 164.114,
+   "end": 166.289
+  },
+  {
+   "index": 18,
+   "text": "Just three years later, in twenty eighteen, Pinduoduo was listed on the Nasdaq, in New York. Valued at more than thirty two billion dollars. In twenty twenty one, Colin Huang stepped down as chairman, and pretty much disappeared from public view.",
+   "start": 166.289,
+   "end": 183.025
+  },
+  {
+   "index": 19,
+   "text": "But the company he built wasn't done. It was looking at America.",
+   "start": 183.325,
+   "end": 188.511
+  },
+  {
+   "index": 20,
+   "text": "In September twenty twenty two, a new app quietly went live in the United States. Its headquarters were in Boston. Its name was Temu.",
+   "start": 188.511,
+   "end": 198.822
+  },
+  {
+   "index": 21,
+   "text": "And the name? It's said to come from a little phrase. Team up, price down.",
+   "start": 198.822,
+   "end": 205.574
+  },
+  {
+   "index": 22,
+   "text": "Now, from the outside, Temu looked like any other online store. But behind the screen, it worked in a very unusual way.",
+   "start": 205.574,
+   "end": 214.545
+  },
+  {
+   "index": 23,
+   "text": "Most marketplaces let sellers do everything themselves. Set their prices, ship their products, handle the customers. Temu flipped that. A factory in China agrees on a price with Temu, and sends its goods to a Temu warehouse. And from there, Temu does the rest. It decides the price you see. It handles the shipping, the ads, the customer service.",
+   "start": 214.545,
+   "end": 239.299
+  },
+  {
+   "index": 24,
+   "text": "And if another factory can make the same thing cheaper? Temu can simply go with the cheaper one.",
+   "start": 239.299,
+   "end": 246.105
+  },
+  {
+   "index": 25,
+   "text": "For the factories, that meant huge orders. But also huge pressure. In twenty twenty four, dozens of suppliers showed up at Temu's offices in Guangzhou to protest. They said they were being hit with fines they couldn't understand. One supplier said it had received two hundred and seventy nine fines. Around sixteen million dollars in total, according to reports.",
+   "start": 246.105,
+   "end": 271.072
+  },
+  {
+   "index": 26,
+   "text": "There was one more piece. And it might have been the most important one of all.",
+   "start": 271.372,
+   "end": 276.955
+  },
+  {
+   "index": 27,
+   "text": "It's a rule called de minimis. It's Latin, more or less, for: too small to matter.",
+   "start": 276.955,
+   "end": 283.055
+  },
+  {
+   "index": 28,
+   "text": "Under this rule, a package worth less than eight hundred dollars could enter the United States without paying import taxes. Temu's parcels were small. Very small. They often went straight from China to your door, one by one.",
+   "start": 283.055,
+   "end": 299.422
+  },
+  {
+   "index": 29,
+   "text": "So millions of little packages. And almost no taxes on any of them.",
+   "start": 299.422,
+   "end": 305.306
+  },
+  {
+   "index": 30,
+   "text": "Remember that rule. Because it's going to come back.",
+   "start": 305.656,
+   "end": 310.603
+  },
+  {
+   "index": 31,
+   "text": "Back to that Super Bowl in twenty twenty three. Temu wasn't just buying an ad. It was buying attention, at almost any price. It ran the ad twice, and promised ten million dollars in gifts and coupons.",
+   "start": 310.603,
+   "end": 324.945
+  },
+  {
+   "index": 32,
+   "text": "And the next year? It came back bigger. Five ads in the twenty twenty four Super Bowl. Three during the game, two right after. Each thirty second spot cost around seven million dollars. Some critics called them some of the worst ads of the night.",
+   "start": 324.945,
+   "end": 343.371
+  },
+  {
+   "index": 33,
+   "text": "But did that matter?",
+   "start": 343.371,
+   "end": 345.571
+  },
+  {
+   "index": 34,
+   "text": "Not really. Because the app kept climbing. In twenty twenty three, it was the most downloaded free app in America's App Store. Hundreds of millions of downloads around the world.",
+   "start": 345.571,
+   "end": 359.387
+  },
+  {
+   "index": 35,
+   "text": "So here's the big question. How do you make money selling a dress for six dollars?",
+   "start": 359.687,
+   "end": 365.623
+  },
+  {
+   "index": 36,
+   "text": "The short answer is, at first, you don't.",
+   "start": 365.623,
+   "end": 368.698
+  },
+  {
+   "index": 37,
+   "text": "In twenty twenty three, the magazine Wired looked at the numbers. Its estimate? Temu was losing around thirty dollars on the average order. That's free shipping on a small parcel from Guangzhou, plus the discounts, plus the ads. Add it all up, and that could mean hundreds of millions of dollars a year.",
+   "start": 368.698,
+   "end": 389.925
+  },
+  {
+   "index": 38,
+   "text": "Other analysts doubted that exact number. Temu doesn't publish its own results. But almost everyone agreed on one thing. Temu was spending money like crazy. Not by accident. On purpose.",
+   "start": 389.925,
+   "end": 405.248
+  },
+  {
+   "index": 39,
+   "text": "The plan was simple. Get you to open the app. Then get you to come back. Again. And again. Until shopping on Temu became a habit.",
+   "start": 405.548,
+   "end": 418.971
+  },
+  {
+   "index": 40,
+   "text": "And to keep you coming back, the app played games with you. Literally.",
+   "start": 418.971,
+   "end": 424.318
+  },
+  {
+   "index": 41,
+   "text": "Spin a wheel, to win a coupon. Grow a virtual puppy. Invite your friends, to get free stuff. Little timers counting down. Messages telling you an item is almost sold out.",
+   "start": 424.318,
+   "end": 437.864
+  },
+  {
+   "index": 42,
+   "text": "Fun? Maybe. But in Europe, consumer groups saw it differently. In twenty twenty four, they filed a complaint. Later that year, European authorities pointed to what they called forced gamification, and fake discounts. Temu agreed to remove the mandatory wheel in the European Union.",
+   "start": 437.864,
+   "end": 459.472
+  },
+  {
+   "index": 43,
+   "text": "Still, for a while, the strategy looked like genius.",
+   "start": 459.772,
+   "end": 463.422
+  },
+  {
+   "index": 44,
+   "text": "On the thirtieth of November, twenty twenty three, something happened that nobody in China expected. The company behind Temu, now called PDD Holdings, briefly became worth more than Alibaba. The giant created by Jack Ma.",
+   "start": 463.422,
+   "end": 479.291
+  },
+  {
+   "index": 45,
+   "text": "Alibaba had ruled Chinese online shopping for twenty years. And now, this younger company had passed it, in New York. Inside Alibaba, Jack Ma reportedly told his teams that they had to change course.",
+   "start": 479.291,
+   "end": 493.14
+  },
+  {
+   "index": 46,
+   "text": "The following summer, in August twenty twenty four, Bloomberg named Colin Huang the richest person in China. About forty eight billion dollars.",
+   "start": 493.14,
+   "end": 503.153
+  },
+  {
+   "index": 47,
+   "text": "The quiet man who had disappeared from public life was now at the top. And PDD had moved its headquarters to Dublin, in Ireland.",
+   "start": 503.153,
+   "end": 512.736
+  },
+  {
+   "index": 48,
+   "text": "But the faster Temu grew, the more people started asking questions.",
+   "start": 513.086,
+   "end": 518.336
+  },
+  {
+   "index": 49,
+   "text": "In June twenty twenty three, a committee of the U.S. House of Representatives published a report. It said there was an extremely high risk that Temu's supply chain was tainted by forced labor. The report said Temu didn't expressly ban products from Xinjiang, a region at the heart of these concerns, and didn't run audits to check.",
+   "start": 518.336,
+   "end": 540.0
+  },
+  {
+   "index": 50,
+   "text": "Then came the app itself. In twenty twenty three, Google pulled the Chinese Pinduoduo app from its Play Store, saying some versions contained malware. That was the Chinese app, not Temu. But it belonged to the same parent company.",
+   "start": 540.0,
+   "end": 556.283
+  },
+  {
+   "index": 51,
+   "text": "And in June twenty twenty four, the attorney general of Arkansas sued Temu. The lawsuit claimed that Temu was, in its words, functionally malware and spyware.",
+   "start": 556.283,
+   "end": 567.546
+  },
+  {
+   "index": 52,
+   "text": "Temu denied all of it. It said it takes privacy seriously, and that it doesn't allow forced labor. Those claims were allegations, and Temu fought them.",
+   "start": 567.546,
+   "end": 578.339
+  },
+  {
+   "index": 53,
+   "text": "But in the end, what hit Temu hardest wasn't a lawsuit. It was that little rule. Remember? De minimis.",
+   "start": 578.639,
+   "end": 588.538
+  },
+  {
+   "index": 54,
+   "text": "In twenty twenty five, the United States ended it for packages coming from China. From the second of May, those small parcels were suddenly taxed. And the taxes were brutal. Up to ninety percent.",
+   "start": 588.538,
+   "end": 603.076
+  },
+  {
+   "index": 55,
+   "text": "The effect was almost immediate.",
+   "start": 603.076,
+   "end": 605.851
+  },
+  {
+   "index": 56,
+   "text": "According to the data firm Sensor Tower, in May twenty twenty five, Temu's daily active users in America fell by fifty two percent, compared with March.",
+   "start": 606.151,
+   "end": 617.176
+  },
+  {
+   "index": 57,
+   "text": "More than half. In a few weeks.",
+   "start": 617.176,
+   "end": 621.181
+  },
+  {
+   "index": 58,
+   "text": "Temu cut its ads. Prices on the app went up. It started recruiting American sellers who already had goods in American warehouses. And it turned its attention somewhere else. Europe.",
+   "start": 621.181,
+   "end": 635.75
+  },
+  {
+   "index": 59,
+   "text": "But Europe was waiting for it, too.",
+   "start": 635.75,
+   "end": 638.475
+  },
+  {
+   "index": 60,
+   "text": "On the twenty eighth of May, twenty twenty six, the European Commission fined Temu two hundred million euros. Investigators said Temu hadn't properly assessed the risk of illegal products on its platform. Mystery shoppers had found things like dangerous baby toys and faulty chargers.",
+   "start": 638.775,
+   "end": 657.915
+  },
+  {
+   "index": 61,
+   "text": "It was only the second fine ever handed out under Europe's new digital rules. The first one went to Elon Musk's X. Temu said it disagreed with the decision.",
+   "start": 657.915,
+   "end": 668.902
+  },
+  {
+   "index": 62,
+   "text": "So where does that leave the empire today?",
+   "start": 668.902,
+   "end": 672.002
+  },
+  {
+   "index": 63,
+   "text": "Still huge. In twenty twenty five, PDD Holdings made more than four hundred and thirty billion yuan in revenue. That's around sixty two billion dollars. But its profit fell.",
+   "start": 672.002,
+   "end": 686.879
+  },
+  {
+   "index": 64,
+   "text": "And in its latest results, published in November twenty twenty six, revenue stopped growing. The part of the business most linked to Temu went down by twelve percent. And the company is now spending less on marketing than it did a year ago.",
+   "start": 686.879,
+   "end": 702.883
+  },
+  {
+   "index": 65,
+   "text": "In America, some of Temu's users have come back. But the old Temu, the one with free gifts, Super Bowl ads, and almost no taxes on its packages, is gone.",
+   "start": 702.883,
+   "end": 714.042
+  },
+  {
+   "index": 66,
+   "text": "So, what was Temu, really?",
+   "start": 714.542,
+   "end": 717.417
+  },
+  {
+   "index": 67,
+   "text": "A shop? Yes. But also a giant experiment. What happens if you sell almost everything at almost no price, and pay for it with the profits of another giant business back home, for as long as it takes to become a habit?",
+   "start": 717.417,
+   "end": 734.408
+  },
+  {
+   "index": 68,
+   "text": "For a while, it worked. A five month old app on the biggest stage in America. A quiet engineer who became the richest man in China. A young company that passed Alibaba.",
+   "start": 734.408,
+   "end": 746.676
+  },
+  {
+   "index": 69,
+   "text": "And then, one small customs rule changed. And half of the American users were gone.",
+   "start": 746.676,
+   "end": 752.954
+  },
+  {
+   "index": 70,
+   "text": "Shop like a billionaire, the ad said. And for a few years, the billionaires were the ones paying.",
+   "start": 753.354,
+   "end": 760.245
+  },
+  {
+   "index": 71,
+   "text": "Which hidden empire should we open next? Tell me in the comments. And if you want more stories like this, subscribe. The next one might surprise you even more.",
+   "start": 760.245,
+   "end": 771.908
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "s": 0.2,
+   "e": 0.338
+  },
+  {
+   "w": "February",
+   "s": 0.338,
+   "e": 0.887
+  },
+  {
+   "w": "twenty",
+   "s": 0.887,
+   "e": 1.2
+  },
+  {
+   "w": "twenty",
+   "s": 1.2,
+   "e": 1.512
+  },
+  {
+   "w": "three,",
+   "s": 1.512,
+   "e": 1.95
+  },
+  {
+   "w": "more",
+   "s": 2.062,
+   "e": 2.3
+  },
+  {
+   "w": "than",
+   "s": 2.3,
+   "e": 2.425
+  },
+  {
+   "w": "a",
+   "s": 2.425,
+   "e": 2.538
+  },
+  {
+   "w": "hundred",
+   "s": 2.538,
+   "e": 2.987
+  },
+  {
+   "w": "million",
+   "s": 2.987,
+   "e": 3.375
+  },
+  {
+   "w": "Americans",
+   "s": 3.375,
+   "e": 4.037
+  },
+  {
+   "w": "sat",
+   "s": 4.037,
+   "e": 4.325
+  },
+  {
+   "w": "down",
+   "s": 4.325,
+   "e": 4.675
+  },
+  {
+   "w": "to",
+   "s": 4.675,
+   "e": 4.812
+  },
+  {
+   "w": "watch",
+   "s": 4.812,
+   "e": 5.15
+  },
+  {
+   "w": "the",
+   "s": 5.15,
+   "e": 5.287
+  },
+  {
+   "w": "Super",
+   "s": 5.287,
+   "e": 5.675
+  },
+  {
+   "w": "Bowl.",
+   "s": 5.675,
+   "e": 6.35
+  },
+  {
+   "w": "And",
+   "s": 7.094,
+   "e": 7.231
+  },
+  {
+   "w": "in",
+   "s": 7.231,
+   "e": 7.306
+  },
+  {
+   "w": "the",
+   "s": 7.306,
+   "e": 7.394
+  },
+  {
+   "w": "middle",
+   "s": 7.394,
+   "e": 7.631
+  },
+  {
+   "w": "of",
+   "s": 7.631,
+   "e": 7.706
+  },
+  {
+   "w": "the",
+   "s": 7.706,
+   "e": 7.794
+  },
+  {
+   "w": "game,",
+   "s": 7.794,
+   "e": 8.169
+  },
+  {
+   "w": "they",
+   "s": 8.244,
+   "e": 8.406
+  },
+  {
+   "w": "saw",
+   "s": 8.406,
+   "e": 8.644
+  },
+  {
+   "w": "an",
+   "s": 8.644,
+   "e": 8.794
+  },
+  {
+   "w": "ad",
+   "s": 8.794,
+   "e": 9.119
+  },
+  {
+   "w": "for",
+   "s": 9.119,
+   "e": 9.232
+  },
+  {
+   "w": "an",
+   "s": 9.232,
+   "e": 9.357
+  },
+  {
+   "w": "app",
+   "s": 9.357,
+   "e": 9.656
+  },
+  {
+   "w": "most",
+   "s": 9.656,
+   "e": 9.982
+  },
+  {
+   "w": "of",
+   "s": 9.982,
+   "e": 10.056
+  },
+  {
+   "w": "them",
+   "s": 10.056,
+   "e": 10.294
+  },
+  {
+   "w": "had",
+   "s": 10.294,
+   "e": 10.494
+  },
+  {
+   "w": "never",
+   "s": 10.494,
+   "e": 10.819
+  },
+  {
+   "w": "heard",
+   "s": 10.819,
+   "e": 11.081
+  },
+  {
+   "w": "of.",
+   "s": 11.081,
+   "e": 11.594
+  },
+  {
+   "w": "The",
+   "s": 12.594,
+   "e": 12.719
+  },
+  {
+   "w": "app",
+   "s": 12.719,
+   "e": 12.906
+  },
+  {
+   "w": "was",
+   "s": 12.906,
+   "e": 13.044
+  },
+  {
+   "w": "five",
+   "s": 13.044,
+   "e": 13.281
+  },
+  {
+   "w": "months",
+   "s": 13.281,
+   "e": 13.544
+  },
+  {
+   "w": "old.",
+   "s": 13.544,
+   "e": 14.094
+  },
+  {
+   "w": "Five",
+   "s": 15.494,
+   "e": 15.794
+  },
+  {
+   "w": "months.",
+   "s": 15.794,
+   "e": 16.469
+  },
+  {
+   "w": "And",
+   "s": 17.489,
+   "e": 17.627
+  },
+  {
+   "w": "it",
+   "s": 17.627,
+   "e": 17.702
+  },
+  {
+   "w": "had",
+   "s": 17.702,
+   "e": 17.814
+  },
+  {
+   "w": "just",
+   "s": 17.814,
+   "e": 18.077
+  },
+  {
+   "w": "paid",
+   "s": 18.077,
+   "e": 18.414
+  },
+  {
+   "w": "around",
+   "s": 18.414,
+   "e": 18.852
+  },
+  {
+   "w": "seven",
+   "s": 18.852,
+   "e": 19.239
+  },
+  {
+   "w": "million",
+   "s": 19.239,
+   "e": 19.639
+  },
+  {
+   "w": "dollars",
+   "s": 19.639,
+   "e": 20.177
+  },
+  {
+   "w": "for",
+   "s": 20.177,
+   "e": 20.402
+  },
+  {
+   "w": "thirty",
+   "s": 20.402,
+   "e": 20.802
+  },
+  {
+   "w": "seconds",
+   "s": 20.802,
+   "e": 21.177
+  },
+  {
+   "w": "of",
+   "s": 21.177,
+   "e": 21.264
+  },
+  {
+   "w": "airtime.",
+   "s": 21.264,
+   "e": 22.264
+  },
+  {
+   "w": "Then",
+   "s": 22.964,
+   "e": 23.077
+  },
+  {
+   "w": "it",
+   "s": 23.077,
+   "e": 23.164
+  },
+  {
+   "w": "paid",
+   "s": 23.164,
+   "e": 23.402
+  },
+  {
+   "w": "again,",
+   "s": 23.402,
+   "e": 23.739
+  },
+  {
+   "w": "for",
+   "s": 23.814,
+   "e": 23.927
+  },
+  {
+   "w": "a",
+   "s": 23.927,
+   "e": 23.989
+  },
+  {
+   "w": "second",
+   "s": 23.989,
+   "e": 24.314
+  },
+  {
+   "w": "spot,",
+   "s": 24.314,
+   "e": 24.664
+  },
+  {
+   "w": "in",
+   "s": 24.702,
+   "e": 24.777
+  },
+  {
+   "w": "the",
+   "s": 24.777,
+   "e": 24.864
+  },
+  {
+   "w": "same",
+   "s": 24.864,
+   "e": 25.139
+  },
+  {
+   "w": "game.",
+   "s": 25.139,
+   "e": 25.839
+  },
+  {
+   "w": "Its",
+   "s": 26.889,
+   "e": 27.039
+  },
+  {
+   "w": "slogan",
+   "s": 27.039,
+   "e": 27.402
+  },
+  {
+   "w": "was",
+   "s": 27.402,
+   "e": 27.527
+  },
+  {
+   "w": "simple.",
+   "s": 27.527,
+   "e": 28.289
+  },
+  {
+   "w": "Shop",
+   "s": 29.26,
+   "e": 29.473
+  },
+  {
+   "w": "like",
+   "s": 29.473,
+   "e": 29.598
+  },
+  {
+   "w": "a",
+   "s": 29.598,
+   "e": 29.66
+  },
+  {
+   "w": "billionaire.",
+   "s": 29.66,
+   "e": 30.51
+  },
+  {
+   "w": "Within",
+   "s": 31.585,
+   "e": 31.885
+  },
+  {
+   "w": "a",
+   "s": 31.885,
+   "e": 31.985
+  },
+  {
+   "w": "year,",
+   "s": 31.985,
+   "e": 32.36
+  },
+  {
+   "w": "it",
+   "s": 32.435,
+   "e": 32.523
+  },
+  {
+   "w": "was",
+   "s": 32.523,
+   "e": 32.673
+  },
+  {
+   "w": "the",
+   "s": 32.673,
+   "e": 32.76
+  },
+  {
+   "w": "most",
+   "s": 32.76,
+   "e": 33.048
+  },
+  {
+   "w": "downloaded",
+   "s": 33.048,
+   "e": 33.673
+  },
+  {
+   "w": "free",
+   "s": 33.673,
+   "e": 33.973
+  },
+  {
+   "w": "app",
+   "s": 33.973,
+   "e": 34.223
+  },
+  {
+   "w": "on",
+   "s": 34.223,
+   "e": 34.323
+  },
+  {
+   "w": "the",
+   "s": 34.323,
+   "e": 34.448
+  },
+  {
+   "w": "iPhone",
+   "s": 34.448,
+   "e": 34.96
+  },
+  {
+   "w": "in",
+   "s": 34.96,
+   "e": 35.06
+  },
+  {
+   "w": "America.",
+   "s": 35.06,
+   "e": 35.91
+  },
+  {
+   "w": "People",
+   "s": 36.568,
+   "e": 36.856
+  },
+  {
+   "w": "were",
+   "s": 36.856,
+   "e": 36.968
+  },
+  {
+   "w": "buying",
+   "s": 36.968,
+   "e": 37.343
+  },
+  {
+   "w": "phone",
+   "s": 37.343,
+   "e": 37.693
+  },
+  {
+   "w": "cases",
+   "s": 37.693,
+   "e": 38.143
+  },
+  {
+   "w": "for",
+   "s": 38.143,
+   "e": 38.306
+  },
+  {
+   "w": "two",
+   "s": 38.306,
+   "e": 38.518
+  },
+  {
+   "w": "dollars,",
+   "s": 38.518,
+   "e": 39.018
+  },
+  {
+   "w": "dresses",
+   "s": 39.093,
+   "e": 39.518
+  },
+  {
+   "w": "for",
+   "s": 39.518,
+   "e": 39.681
+  },
+  {
+   "w": "six,",
+   "s": 39.681,
+   "e": 40.043
+  },
+  {
+   "w": "drones",
+   "s": 40.131,
+   "e": 40.593
+  },
+  {
+   "w": "for",
+   "s": 40.593,
+   "e": 40.718
+  },
+  {
+   "w": "twenty.",
+   "s": 40.718,
+   "e": 41.493
+  },
+  {
+   "w": "And",
+   "s": 42.493,
+   "e": 42.606
+  },
+  {
+   "w": "here's",
+   "s": 42.606,
+   "e": 42.856
+  },
+  {
+   "w": "the",
+   "s": 42.856,
+   "e": 42.943
+  },
+  {
+   "w": "strange",
+   "s": 42.943,
+   "e": 43.368
+  },
+  {
+   "w": "part.",
+   "s": 43.368,
+   "e": 43.918
+  },
+  {
+   "w": "According",
+   "s": 44.622,
+   "e": 45.072
+  },
+  {
+   "w": "to",
+   "s": 45.072,
+   "e": 45.21
+  },
+  {
+   "w": "one",
+   "s": 45.21,
+   "e": 45.472
+  },
+  {
+   "w": "estimate,",
+   "s": 45.472,
+   "e": 45.972
+  },
+  {
+   "w": "on",
+   "s": 46.022,
+   "e": 46.16
+  },
+  {
+   "w": "a",
+   "s": 46.16,
+   "e": 46.26
+  },
+  {
+   "w": "typical",
+   "s": 46.26,
+   "e": 46.722
+  },
+  {
+   "w": "order,",
+   "s": 46.722,
+   "e": 47.197
+  },
+  {
+   "w": "the",
+   "s": 47.272,
+   "e": 47.41
+  },
+  {
+   "w": "company",
+   "s": 47.41,
+   "e": 47.872
+  },
+  {
+   "w": "was",
+   "s": 47.872,
+   "e": 48.085
+  },
+  {
+   "w": "losing",
+   "s": 48.085,
+   "e": 48.522
+  },
+  {
+   "w": "about",
+   "s": 48.522,
+   "e": 48.86
+  },
+  {
+   "w": "thirty",
+   "s": 48.86,
+   "e": 49.197
+  },
+  {
+   "w": "dollars.",
+   "s": 49.197,
+   "e": 50.072
+  },
+  {
+   "w": "So",
+   "s": 51.097,
+   "e": 51.235
+  },
+  {
+   "w": "who",
+   "s": 51.235,
+   "e": 51.335
+  },
+  {
+   "w": "was",
+   "s": 51.335,
+   "e": 51.472
+  },
+  {
+   "w": "paying",
+   "s": 51.472,
+   "e": 51.822
+  },
+  {
+   "w": "for",
+   "s": 51.822,
+   "e": 51.96
+  },
+  {
+   "w": "all",
+   "s": 51.96,
+   "e": 52.16
+  },
+  {
+   "w": "of",
+   "s": 52.16,
+   "e": 52.235
+  },
+  {
+   "w": "this?",
+   "s": 52.235,
+   "e": 52.747
+  },
+  {
+   "w": "Who's",
+   "s": 53.579,
+   "e": 53.804
+  },
+  {
+   "w": "the",
+   "s": 53.804,
+   "e": 53.942
+  },
+  {
+   "w": "quiet",
+   "s": 53.942,
+   "e": 54.379
+  },
+  {
+   "w": "man",
+   "s": 54.379,
+   "e": 54.629
+  },
+  {
+   "w": "behind",
+   "s": 54.629,
+   "e": 55.054
+  },
+  {
+   "w": "it,",
+   "s": 55.054,
+   "e": 55.229
+  },
+  {
+   "w": "who",
+   "s": 55.304,
+   "e": 55.429
+  },
+  {
+   "w": "became",
+   "s": 55.429,
+   "e": 55.792
+  },
+  {
+   "w": "the",
+   "s": 55.792,
+   "e": 55.917
+  },
+  {
+   "w": "richest",
+   "s": 55.917,
+   "e": 56.329
+  },
+  {
+   "w": "person",
+   "s": 56.329,
+   "e": 56.754
+  },
+  {
+   "w": "in",
+   "s": 56.754,
+   "e": 56.917
+  },
+  {
+   "w": "China?",
+   "s": 56.917,
+   "e": 57.604
+  },
+  {
+   "w": "And",
+   "s": 58.49,
+   "e": 58.64
+  },
+  {
+   "w": "how",
+   "s": 58.64,
+   "e": 58.84
+  },
+  {
+   "w": "did",
+   "s": 58.84,
+   "e": 59.065
+  },
+  {
+   "w": "one",
+   "s": 59.065,
+   "e": 59.34
+  },
+  {
+   "w": "small",
+   "s": 59.34,
+   "e": 59.753
+  },
+  {
+   "w": "customs",
+   "s": 59.753,
+   "e": 60.303
+  },
+  {
+   "w": "rule,",
+   "s": 60.303,
+   "e": 60.69
+  },
+  {
+   "w": "almost",
+   "s": 60.765,
+   "e": 61.228
+  },
+  {
+   "w": "nobody",
+   "s": 61.228,
+   "e": 61.603
+  },
+  {
+   "w": "had",
+   "s": 61.603,
+   "e": 61.74
+  },
+  {
+   "w": "ever",
+   "s": 61.74,
+   "e": 62.04
+  },
+  {
+   "w": "heard",
+   "s": 62.04,
+   "e": 62.303
+  },
+  {
+   "w": "of,",
+   "s": 62.303,
+   "e": 62.515
+  },
+  {
+   "w": "cut",
+   "s": 62.603,
+   "e": 62.84
+  },
+  {
+   "w": "its",
+   "s": 62.84,
+   "e": 63.04
+  },
+  {
+   "w": "American",
+   "s": 63.04,
+   "e": 63.565
+  },
+  {
+   "w": "users",
+   "s": 63.565,
+   "e": 63.99
+  },
+  {
+   "w": "in",
+   "s": 63.99,
+   "e": 64.14
+  },
+  {
+   "w": "half?",
+   "s": 64.14,
+   "e": 64.84
+  },
+  {
+   "w": "This",
+   "s": 65.865,
+   "e": 66.04
+  },
+  {
+   "w": "is",
+   "s": 66.04,
+   "e": 66.153
+  },
+  {
+   "w": "the",
+   "s": 66.153,
+   "e": 66.24
+  },
+  {
+   "w": "hidden",
+   "s": 66.24,
+   "e": 66.515
+  },
+  {
+   "w": "story",
+   "s": 66.515,
+   "e": 66.828
+  },
+  {
+   "w": "of",
+   "s": 66.828,
+   "e": 66.94
+  },
+  {
+   "w": "Temu.",
+   "s": 66.94,
+   "e": 67.59
+  },
+  {
+   "w": "To",
+   "s": 68.965,
+   "e": 69.09
+  },
+  {
+   "w": "understand",
+   "s": 69.09,
+   "e": 69.703
+  },
+  {
+   "w": "Temu,",
+   "s": 69.703,
+   "e": 70.19
+  },
+  {
+   "w": "you",
+   "s": 70.29,
+   "e": 70.453
+  },
+  {
+   "w": "first",
+   "s": 70.453,
+   "e": 70.765
+  },
+  {
+   "w": "have",
+   "s": 70.765,
+   "e": 70.99
+  },
+  {
+   "w": "to",
+   "s": 70.99,
+   "e": 71.09
+  },
+  {
+   "w": "meet",
+   "s": 71.09,
+   "e": 71.278
+  },
+  {
+   "w": "a",
+   "s": 71.278,
+   "e": 71.365
+  },
+  {
+   "w": "man",
+   "s": 71.365,
+   "e": 71.74
+  },
+  {
+   "w": "who",
+   "s": 71.74,
+   "e": 71.903
+  },
+  {
+   "w": "almost",
+   "s": 71.903,
+   "e": 72.378
+  },
+  {
+   "w": "never",
+   "s": 72.378,
+   "e": 72.665
+  },
+  {
+   "w": "gives",
+   "s": 72.665,
+   "e": 72.94
+  },
+  {
+   "w": "interviews.",
+   "s": 72.94,
+   "e": 73.865
+  },
+  {
+   "w": "His",
+   "s": 74.89,
+   "e": 75.028
+  },
+  {
+   "w": "name",
+   "s": 75.028,
+   "e": 75.203
+  },
+  {
+   "w": "is",
+   "s": 75.203,
+   "e": 75.34
+  },
+  {
+   "w": "Colin",
+   "s": 75.34,
+   "e": 75.69
+  },
+  {
+   "w": "Huang.",
+   "s": 75.69,
+   "e": 76.34
+  },
+  {
+   "w": "He",
+   "s": 77.241,
+   "e": 77.366
+  },
+  {
+   "w": "was",
+   "s": 77.366,
+   "e": 77.541
+  },
+  {
+   "w": "born",
+   "s": 77.541,
+   "e": 77.841
+  },
+  {
+   "w": "in",
+   "s": 77.841,
+   "e": 77.991
+  },
+  {
+   "w": "Hangzhou,",
+   "s": 77.991,
+   "e": 78.641
+  },
+  {
+   "w": "China,",
+   "s": 78.729,
+   "e": 79.141
+  },
+  {
+   "w": "on",
+   "s": 79.216,
+   "e": 79.354
+  },
+  {
+   "w": "the",
+   "s": 79.354,
+   "e": 79.454
+  },
+  {
+   "w": "first",
+   "s": 79.454,
+   "e": 79.754
+  },
+  {
+   "w": "of",
+   "s": 79.754,
+   "e": 79.841
+  },
+  {
+   "w": "January,",
+   "s": 79.841,
+   "e": 80.491
+  },
+  {
+   "w": "nineteen",
+   "s": 80.541,
+   "e": 80.966
+  },
+  {
+   "w": "eighty.",
+   "s": 80.966,
+   "e": 81.641
+  },
+  {
+   "w": "A",
+   "s": 82.312,
+   "e": 82.387
+  },
+  {
+   "w": "gifted",
+   "s": 82.387,
+   "e": 82.762
+  },
+  {
+   "w": "student.",
+   "s": 82.762,
+   "e": 83.512
+  },
+  {
+   "w": "He",
+   "s": 84.419,
+   "e": 84.544
+  },
+  {
+   "w": "studied",
+   "s": 84.544,
+   "e": 84.944
+  },
+  {
+   "w": "computer",
+   "s": 84.944,
+   "e": 85.494
+  },
+  {
+   "w": "science",
+   "s": 85.494,
+   "e": 86.007
+  },
+  {
+   "w": "at",
+   "s": 86.007,
+   "e": 86.182
+  },
+  {
+   "w": "Zhejiang",
+   "s": 86.182,
+   "e": 86.769
+  },
+  {
+   "w": "University,",
+   "s": 86.769,
+   "e": 87.669
+  },
+  {
+   "w": "then",
+   "s": 87.769,
+   "e": 87.994
+  },
+  {
+   "w": "went",
+   "s": 87.994,
+   "e": 88.194
+  },
+  {
+   "w": "to",
+   "s": 88.194,
+   "e": 88.344
+  },
+  {
+   "w": "America,",
+   "s": 88.344,
+   "e": 88.994
+  },
+  {
+   "w": "to",
+   "s": 89.069,
+   "e": 89.194
+  },
+  {
+   "w": "the",
+   "s": 89.194,
+   "e": 89.319
+  },
+  {
+   "w": "University",
+   "s": 89.319,
+   "e": 90.094
+  },
+  {
+   "w": "of",
+   "s": 90.094,
+   "e": 90.194
+  },
+  {
+   "w": "Wisconsin,",
+   "s": 90.194,
+   "e": 90.894
+  },
+  {
+   "w": "for",
+   "s": 90.944,
+   "e": 91.069
+  },
+  {
+   "w": "his",
+   "s": 91.069,
+   "e": 91.282
+  },
+  {
+   "w": "master's",
+   "s": 91.282,
+   "e": 91.869
+  },
+  {
+   "w": "degree.",
+   "s": 91.869,
+   "e": 92.719
+  },
+  {
+   "w": "In",
+   "s": 93.744,
+   "e": 93.844
+  },
+  {
+   "w": "two",
+   "s": 93.844,
+   "e": 94.019
+  },
+  {
+   "w": "thousand",
+   "s": 94.019,
+   "e": 94.369
+  },
+  {
+   "w": "four,",
+   "s": 94.369,
+   "e": 94.644
+  },
+  {
+   "w": "he",
+   "s": 94.694,
+   "e": 94.844
+  },
+  {
+   "w": "joined",
+   "s": 94.844,
+   "e": 95.119
+  },
+  {
+   "w": "Google.",
+   "s": 95.119,
+   "e": 95.794
+  },
+  {
+   "w": "A",
+   "s": 96.452,
+   "e": 96.527
+  },
+  {
+   "w": "young",
+   "s": 96.527,
+   "e": 96.777
+  },
+  {
+   "w": "engineer,",
+   "s": 96.777,
+   "e": 97.277
+  },
+  {
+   "w": "in",
+   "s": 97.315,
+   "e": 97.39
+  },
+  {
+   "w": "the",
+   "s": 97.39,
+   "e": 97.477
+  },
+  {
+   "w": "right",
+   "s": 97.477,
+   "e": 97.702
+  },
+  {
+   "w": "place,",
+   "s": 97.702,
+   "e": 98.027
+  },
+  {
+   "w": "at",
+   "s": 98.077,
+   "e": 98.165
+  },
+  {
+   "w": "the",
+   "s": 98.165,
+   "e": 98.252
+  },
+  {
+   "w": "right",
+   "s": 98.252,
+   "e": 98.502
+  },
+  {
+   "w": "time.",
+   "s": 98.502,
+   "e": 99.152
+  },
+  {
+   "w": "A",
+   "s": 99.843,
+   "e": 99.918
+  },
+  {
+   "w": "couple",
+   "s": 99.918,
+   "e": 100.206
+  },
+  {
+   "w": "of",
+   "s": 100.206,
+   "e": 100.293
+  },
+  {
+   "w": "years",
+   "s": 100.293,
+   "e": 100.593
+  },
+  {
+   "w": "later,",
+   "s": 100.593,
+   "e": 100.993
+  },
+  {
+   "w": "he",
+   "s": 101.068,
+   "e": 101.218
+  },
+  {
+   "w": "helped",
+   "s": 101.218,
+   "e": 101.506
+  },
+  {
+   "w": "launch",
+   "s": 101.506,
+   "e": 101.868
+  },
+  {
+   "w": "Google's",
+   "s": 101.868,
+   "e": 102.256
+  },
+  {
+   "w": "office",
+   "s": 102.256,
+   "e": 102.643
+  },
+  {
+   "w": "in",
+   "s": 102.643,
+   "e": 102.806
+  },
+  {
+   "w": "China.",
+   "s": 102.806,
+   "e": 103.468
+  },
+  {
+   "w": "Then",
+   "s": 104.518,
+   "e": 104.718
+  },
+  {
+   "w": "he",
+   "s": 104.718,
+   "e": 104.868
+  },
+  {
+   "w": "left.",
+   "s": 104.868,
+   "e": 105.468
+  },
+  {
+   "w": "He",
+   "s": 106.358,
+   "e": 106.458
+  },
+  {
+   "w": "started",
+   "s": 106.458,
+   "e": 106.821
+  },
+  {
+   "w": "his",
+   "s": 106.821,
+   "e": 106.983
+  },
+  {
+   "w": "own",
+   "s": 106.983,
+   "e": 107.208
+  },
+  {
+   "w": "companies.",
+   "s": 107.208,
+   "e": 108.083
+  },
+  {
+   "w": "A",
+   "s": 108.946,
+   "e": 109.034
+  },
+  {
+   "w": "few",
+   "s": 109.034,
+   "e": 109.271
+  },
+  {
+   "w": "online",
+   "s": 109.271,
+   "e": 109.684
+  },
+  {
+   "w": "shops,",
+   "s": 109.684,
+   "e": 110.021
+  },
+  {
+   "w": "a",
+   "s": 110.059,
+   "e": 110.121
+  },
+  {
+   "w": "gaming",
+   "s": 110.121,
+   "e": 110.446
+  },
+  {
+   "w": "business.",
+   "s": 110.446,
+   "e": 111.221
+  },
+  {
+   "w": "Some",
+   "s": 111.97,
+   "e": 112.108
+  },
+  {
+   "w": "of",
+   "s": 112.108,
+   "e": 112.183
+  },
+  {
+   "w": "them",
+   "s": 112.183,
+   "e": 112.37
+  },
+  {
+   "w": "did",
+   "s": 112.37,
+   "e": 112.57
+  },
+  {
+   "w": "well.",
+   "s": 112.57,
+   "e": 113.12
+  },
+  {
+   "w": "He",
+   "s": 114.009,
+   "e": 114.109
+  },
+  {
+   "w": "made",
+   "s": 114.109,
+   "e": 114.334
+  },
+  {
+   "w": "money.",
+   "s": 114.334,
+   "e": 114.984
+  },
+  {
+   "w": "And",
+   "s": 115.953,
+   "e": 116.091
+  },
+  {
+   "w": "then,",
+   "s": 116.091,
+   "e": 116.303
+  },
+  {
+   "w": "according",
+   "s": 116.353,
+   "e": 116.778
+  },
+  {
+   "w": "to",
+   "s": 116.778,
+   "e": 116.878
+  },
+  {
+   "w": "people",
+   "s": 116.878,
+   "e": 117.241
+  },
+  {
+   "w": "close",
+   "s": 117.241,
+   "e": 117.578
+  },
+  {
+   "w": "to",
+   "s": 117.578,
+   "e": 117.703
+  },
+  {
+   "w": "him,",
+   "s": 117.703,
+   "e": 118.053
+  },
+  {
+   "w": "he",
+   "s": 118.128,
+   "e": 118.253
+  },
+  {
+   "w": "got",
+   "s": 118.253,
+   "e": 118.528
+  },
+  {
+   "w": "sick,",
+   "s": 118.528,
+   "e": 118.928
+  },
+  {
+   "w": "stepped",
+   "s": 119.016,
+   "e": 119.378
+  },
+  {
+   "w": "back,",
+   "s": 119.378,
+   "e": 119.703
+  },
+  {
+   "w": "and",
+   "s": 119.741,
+   "e": 119.853
+  },
+  {
+   "w": "spent",
+   "s": 119.853,
+   "e": 120.141
+  },
+  {
+   "w": "about",
+   "s": 120.141,
+   "e": 120.416
+  },
+  {
+   "w": "a",
+   "s": 120.416,
+   "e": 120.516
+  },
+  {
+   "w": "year",
+   "s": 120.516,
+   "e": 120.753
+  },
+  {
+   "w": "at",
+   "s": 120.753,
+   "e": 120.853
+  },
+  {
+   "w": "home.",
+   "s": 120.853,
+   "e": 121.628
+  },
+  {
+   "w": "Thinking.",
+   "s": 122.319,
+   "e": 123.069
+  },
+  {
+   "w": "What",
+   "s": 124.444,
+   "e": 124.556
+  },
+  {
+   "w": "he",
+   "s": 124.556,
+   "e": 124.644
+  },
+  {
+   "w": "came",
+   "s": 124.644,
+   "e": 124.856
+  },
+  {
+   "w": "up",
+   "s": 124.856,
+   "e": 125.044
+  },
+  {
+   "w": "with",
+   "s": 125.044,
+   "e": 125.244
+  },
+  {
+   "w": "was",
+   "s": 125.244,
+   "e": 125.381
+  },
+  {
+   "w": "a",
+   "s": 125.381,
+   "e": 125.494
+  },
+  {
+   "w": "very",
+   "s": 125.494,
+   "e": 125.881
+  },
+  {
+   "w": "old",
+   "s": 125.881,
+   "e": 126.206
+  },
+  {
+   "w": "idea.",
+   "s": 126.206,
+   "e": 127.019
+  },
+  {
+   "w": "Buying",
+   "s": 127.789,
+   "e": 128.114
+  },
+  {
+   "w": "together.",
+   "s": 128.114,
+   "e": 128.889
+  },
+  {
+   "w": "In",
+   "s": 129.989,
+   "e": 130.089
+  },
+  {
+   "w": "twenty",
+   "s": 130.089,
+   "e": 130.389
+  },
+  {
+   "w": "fifteen,",
+   "s": 130.389,
+   "e": 130.864
+  },
+  {
+   "w": "he",
+   "s": 130.914,
+   "e": 131.064
+  },
+  {
+   "w": "launched",
+   "s": 131.064,
+   "e": 131.401
+  },
+  {
+   "w": "an",
+   "s": 131.401,
+   "e": 131.489
+  },
+  {
+   "w": "app",
+   "s": 131.489,
+   "e": 131.714
+  },
+  {
+   "w": "called",
+   "s": 131.714,
+   "e": 132.014
+  },
+  {
+   "w": "Pinduoduo.",
+   "s": 132.014,
+   "e": 133.089
+  },
+  {
+   "w": "Roughly,",
+   "s": 133.789,
+   "e": 134.139
+  },
+  {
+   "w": "it",
+   "s": 134.189,
+   "e": 134.289
+  },
+  {
+   "w": "means:",
+   "s": 134.289,
+   "e": 134.714
+  },
+  {
+   "w": "together,",
+   "s": 134.789,
+   "e": 135.189
+  },
+  {
+   "w": "more",
+   "s": 135.239,
+   "e": 135.464
+  },
+  {
+   "w": "savings,",
+   "s": 135.464,
+   "e": 135.864
+  },
+  {
+   "w": "more",
+   "s": 135.901,
+   "e": 136.126
+  },
+  {
+   "w": "fun.",
+   "s": 136.126,
+   "e": 136.739
+  },
+  {
+   "w": "Here's",
+   "s": 137.764,
+   "e": 138.014
+  },
+  {
+   "w": "how",
+   "s": 138.014,
+   "e": 138.151
+  },
+  {
+   "w": "it",
+   "s": 138.151,
+   "e": 138.239
+  },
+  {
+   "w": "worked.",
+   "s": 138.239,
+   "e": 138.864
+  },
+  {
+   "w": "You",
+   "s": 139.827,
+   "e": 139.952
+  },
+  {
+   "w": "see",
+   "s": 139.952,
+   "e": 140.14
+  },
+  {
+   "w": "a",
+   "s": 140.14,
+   "e": 140.202
+  },
+  {
+   "w": "product.",
+   "s": 140.202,
+   "e": 140.977
+  },
+  {
+   "w": "Say,",
+   "s": 141.866,
+   "e": 142.016
+  },
+  {
+   "w": "a",
+   "s": 142.053,
+   "e": 142.116
+  },
+  {
+   "w": "box",
+   "s": 142.116,
+   "e": 142.404
+  },
+  {
+   "w": "of",
+   "s": 142.404,
+   "e": 142.529
+  },
+  {
+   "w": "fruit.",
+   "s": 142.529,
+   "e": 143.166
+  },
+  {
+   "w": "If",
+   "s": 144.074,
+   "e": 144.186
+  },
+  {
+   "w": "you",
+   "s": 144.186,
+   "e": 144.274
+  },
+  {
+   "w": "buy",
+   "s": 144.274,
+   "e": 144.474
+  },
+  {
+   "w": "alone,",
+   "s": 144.474,
+   "e": 144.749
+  },
+  {
+   "w": "you",
+   "s": 144.787,
+   "e": 144.874
+  },
+  {
+   "w": "pay",
+   "s": 144.874,
+   "e": 145.099
+  },
+  {
+   "w": "one",
+   "s": 145.099,
+   "e": 145.249
+  },
+  {
+   "w": "price.",
+   "s": 145.249,
+   "e": 145.899
+  },
+  {
+   "w": "But",
+   "s": 146.526,
+   "e": 146.651
+  },
+  {
+   "w": "if",
+   "s": 146.651,
+   "e": 146.776
+  },
+  {
+   "w": "you",
+   "s": 146.776,
+   "e": 146.876
+  },
+  {
+   "w": "get",
+   "s": 146.876,
+   "e": 147.051
+  },
+  {
+   "w": "your",
+   "s": 147.051,
+   "e": 147.201
+  },
+  {
+   "w": "friends",
+   "s": 147.201,
+   "e": 147.526
+  },
+  {
+   "w": "to",
+   "s": 147.526,
+   "e": 147.626
+  },
+  {
+   "w": "buy",
+   "s": 147.626,
+   "e": 147.851
+  },
+  {
+   "w": "with",
+   "s": 147.851,
+   "e": 148.026
+  },
+  {
+   "w": "you,",
+   "s": 148.026,
+   "e": 148.251
+  },
+  {
+   "w": "the",
+   "s": 148.326,
+   "e": 148.426
+  },
+  {
+   "w": "price",
+   "s": 148.426,
+   "e": 148.751
+  },
+  {
+   "w": "drops.",
+   "s": 148.751,
+   "e": 149.476
+  },
+  {
+   "w": "So",
+   "s": 150.176,
+   "e": 150.326
+  },
+  {
+   "w": "people",
+   "s": 150.326,
+   "e": 150.689
+  },
+  {
+   "w": "shared",
+   "s": 150.689,
+   "e": 150.964
+  },
+  {
+   "w": "the",
+   "s": 150.964,
+   "e": 151.051
+  },
+  {
+   "w": "deals",
+   "s": 151.051,
+   "e": 151.388
+  },
+  {
+   "w": "with",
+   "s": 151.388,
+   "e": 151.513
+  },
+  {
+   "w": "their",
+   "s": 151.513,
+   "e": 151.689
+  },
+  {
+   "w": "friends,",
+   "s": 151.689,
+   "e": 152.101
+  },
+  {
+   "w": "on",
+   "s": 152.151,
+   "e": 152.288
+  },
+  {
+   "w": "their",
+   "s": 152.288,
+   "e": 152.489
+  },
+  {
+   "w": "phones,",
+   "s": 152.489,
+   "e": 152.976
+  },
+  {
+   "w": "again",
+   "s": 153.051,
+   "e": 153.401
+  },
+  {
+   "w": "and",
+   "s": 153.401,
+   "e": 153.513
+  },
+  {
+   "w": "again.",
+   "s": 153.513,
+   "e": 154.201
+  },
+  {
+   "w": "It",
+   "s": 155.201,
+   "e": 155.326
+  },
+  {
+   "w": "started",
+   "s": 155.326,
+   "e": 155.638
+  },
+  {
+   "w": "with",
+   "s": 155.638,
+   "e": 155.813
+  },
+  {
+   "w": "fruit",
+   "s": 155.813,
+   "e": 156.101
+  },
+  {
+   "w": "and",
+   "s": 156.101,
+   "e": 156.226
+  },
+  {
+   "w": "farm",
+   "s": 156.226,
+   "e": 156.551
+  },
+  {
+   "w": "products.",
+   "s": 156.551,
+   "e": 157.351
+  },
+  {
+   "w": "Cheap",
+   "s": 158.114,
+   "e": 158.364
+  },
+  {
+   "w": "stuff,",
+   "s": 158.364,
+   "e": 158.714
+  },
+  {
+   "w": "for",
+   "s": 158.764,
+   "e": 158.889
+  },
+  {
+   "w": "people",
+   "s": 158.889,
+   "e": 159.264
+  },
+  {
+   "w": "in",
+   "s": 159.264,
+   "e": 159.439
+  },
+  {
+   "w": "smaller",
+   "s": 159.439,
+   "e": 159.926
+  },
+  {
+   "w": "Chinese",
+   "s": 159.926,
+   "e": 160.451
+  },
+  {
+   "w": "cities",
+   "s": 160.451,
+   "e": 160.889
+  },
+  {
+   "w": "that",
+   "s": 160.889,
+   "e": 161.026
+  },
+  {
+   "w": "the",
+   "s": 161.026,
+   "e": 161.114
+  },
+  {
+   "w": "big",
+   "s": 161.114,
+   "e": 161.339
+  },
+  {
+   "w": "platforms",
+   "s": 161.339,
+   "e": 162.001
+  },
+  {
+   "w": "mostly",
+   "s": 162.001,
+   "e": 162.414
+  },
+  {
+   "w": "ignored.",
+   "s": 162.414,
+   "e": 163.264
+  },
+  {
+   "w": "And",
+   "s": 164.289,
+   "e": 164.426
+  },
+  {
+   "w": "it",
+   "s": 164.426,
+   "e": 164.501
+  },
+  {
+   "w": "exploded.",
+   "s": 164.501,
+   "e": 165.389
+  },
+  {
+   "w": "Just",
+   "s": 166.489,
+   "e": 166.776
+  },
+  {
+   "w": "three",
+   "s": 166.776,
+   "e": 167.014
+  },
+  {
+   "w": "years",
+   "s": 167.014,
+   "e": 167.289
+  },
+  {
+   "w": "later,",
+   "s": 167.289,
+   "e": 167.614
+  },
+  {
+   "w": "in",
+   "s": 167.664,
+   "e": 167.814
+  },
+  {
+   "w": "twenty",
+   "s": 167.814,
+   "e": 168.126
+  },
+  {
+   "w": "eighteen,",
+   "s": 168.126,
+   "e": 168.764
+  },
+  {
+   "w": "Pinduoduo",
+   "s": 168.876,
+   "e": 169.664
+  },
+  {
+   "w": "was",
+   "s": 169.664,
+   "e": 169.839
+  },
+  {
+   "w": "listed",
+   "s": 169.839,
+   "e": 170.164
+  },
+  {
+   "w": "on",
+   "s": 170.164,
+   "e": 170.301
+  },
+  {
+   "w": "the",
+   "s": 170.301,
+   "e": 170.389
+  },
+  {
+   "w": "Nasdaq,",
+   "s": 170.389,
+   "e": 171.014
+  },
+  {
+   "w": "in",
+   "s": 171.064,
+   "e": 171.189
+  },
+  {
+   "w": "New",
+   "s": 171.189,
+   "e": 171.339
+  },
+  {
+   "w": "York.",
+   "s": 171.339,
+   "e": 172.039
+  },
+  {
+   "w": "Valued",
+   "s": 172.766,
+   "e": 173.153
+  },
+  {
+   "w": "at",
+   "s": 173.153,
+   "e": 173.241
+  },
+  {
+   "w": "more",
+   "s": 173.241,
+   "e": 173.428
+  },
+  {
+   "w": "than",
+   "s": 173.428,
+   "e": 173.603
+  },
+  {
+   "w": "thirty",
+   "s": 173.603,
+   "e": 173.928
+  },
+  {
+   "w": "two",
+   "s": 173.928,
+   "e": 174.141
+  },
+  {
+   "w": "billion",
+   "s": 174.141,
+   "e": 174.516
+  },
+  {
+   "w": "dollars.",
+   "s": 174.516,
+   "e": 175.291
+  },
+  {
+   "w": "In",
+   "s": 176.05,
+   "e": 176.175
+  },
+  {
+   "w": "twenty",
+   "s": 176.175,
+   "e": 176.475
+  },
+  {
+   "w": "twenty",
+   "s": 176.475,
+   "e": 176.787
+  },
+  {
+   "w": "one,",
+   "s": 176.787,
+   "e": 177.175
+  },
+  {
+   "w": "Colin",
+   "s": 177.262,
+   "e": 177.675
+  },
+  {
+   "w": "Huang",
+   "s": 177.675,
+   "e": 178.087
+  },
+  {
+   "w": "stepped",
+   "s": 178.087,
+   "e": 178.425
+  },
+  {
+   "w": "down",
+   "s": 178.425,
+   "e": 178.762
+  },
+  {
+   "w": "as",
+   "s": 178.762,
+   "e": 178.937
+  },
+  {
+   "w": "chairman,",
+   "s": 178.937,
+   "e": 179.5
+  },
+  {
+   "w": "and",
+   "s": 179.575,
+   "e": 179.7
+  },
+  {
+   "w": "pretty",
+   "s": 179.7,
+   "e": 179.975
+  },
+  {
+   "w": "much",
+   "s": 179.975,
+   "e": 180.287
+  },
+  {
+   "w": "disappeared",
+   "s": 180.287,
+   "e": 180.925
+  },
+  {
+   "w": "from",
+   "s": 180.925,
+   "e": 181.1
+  },
+  {
+   "w": "public",
+   "s": 181.1,
+   "e": 181.5
+  },
+  {
+   "w": "view.",
+   "s": 181.5,
+   "e": 182.15
+  },
+  {
+   "w": "But",
+   "s": 183.475,
+   "e": 183.587
+  },
+  {
+   "w": "the",
+   "s": 183.587,
+   "e": 183.675
+  },
+  {
+   "w": "company",
+   "s": 183.675,
+   "e": 184.075
+  },
+  {
+   "w": "he",
+   "s": 184.075,
+   "e": 184.225
+  },
+  {
+   "w": "built",
+   "s": 184.225,
+   "e": 184.525
+  },
+  {
+   "w": "wasn't",
+   "s": 184.525,
+   "e": 184.875
+  },
+  {
+   "w": "done.",
+   "s": 184.875,
+   "e": 185.475
+  },
+  {
+   "w": "It",
+   "s": 186.211,
+   "e": 186.298
+  },
+  {
+   "w": "was",
+   "s": 186.298,
+   "e": 186.411
+  },
+  {
+   "w": "looking",
+   "s": 186.411,
+   "e": 186.686
+  },
+  {
+   "w": "at",
+   "s": 186.686,
+   "e": 186.773
+  },
+  {
+   "w": "America.",
+   "s": 186.773,
+   "e": 187.611
+  },
+  {
+   "w": "In",
+   "s": 188.686,
+   "e": 188.811
+  },
+  {
+   "w": "September",
+   "s": 188.811,
+   "e": 189.311
+  },
+  {
+   "w": "twenty",
+   "s": 189.311,
+   "e": 189.611
+  },
+  {
+   "w": "twenty",
+   "s": 189.611,
+   "e": 189.923
+  },
+  {
+   "w": "two,",
+   "s": 189.923,
+   "e": 190.336
+  },
+  {
+   "w": "a",
+   "s": 190.448,
+   "e": 190.573
+  },
+  {
+   "w": "new",
+   "s": 190.573,
+   "e": 190.848
+  },
+  {
+   "w": "app",
+   "s": 190.848,
+   "e": 191.123
+  },
+  {
+   "w": "quietly",
+   "s": 191.123,
+   "e": 191.586
+  },
+  {
+   "w": "went",
+   "s": 191.586,
+   "e": 191.786
+  },
+  {
+   "w": "live",
+   "s": 191.786,
+   "e": 192.148
+  },
+  {
+   "w": "in",
+   "s": 192.148,
+   "e": 192.223
+  },
+  {
+   "w": "the",
+   "s": 192.223,
+   "e": 192.311
+  },
+  {
+   "w": "United",
+   "s": 192.311,
+   "e": 192.736
+  },
+  {
+   "w": "States.",
+   "s": 192.736,
+   "e": 193.461
+  },
+  {
+   "w": "Its",
+   "s": 194.085,
+   "e": 194.235
+  },
+  {
+   "w": "headquarters",
+   "s": 194.235,
+   "e": 194.822
+  },
+  {
+   "w": "were",
+   "s": 194.822,
+   "e": 194.922
+  },
+  {
+   "w": "in",
+   "s": 194.922,
+   "e": 195.035
+  },
+  {
+   "w": "Boston.",
+   "s": 195.035,
+   "e": 195.835
+  },
+  {
+   "w": "Its",
+   "s": 196.722,
+   "e": 196.909
+  },
+  {
+   "w": "name",
+   "s": 196.909,
+   "e": 197.109
+  },
+  {
+   "w": "was",
+   "s": 197.109,
+   "e": 197.272
+  },
+  {
+   "w": "Temu.",
+   "s": 197.272,
+   "e": 197.922
+  },
+  {
+   "w": "And",
+   "s": 198.997,
+   "e": 199.134
+  },
+  {
+   "w": "the",
+   "s": 199.134,
+   "e": 199.222
+  },
+  {
+   "w": "name?",
+   "s": 199.222,
+   "e": 199.822
+  },
+  {
+   "w": "It's",
+   "s": 200.859,
+   "e": 201.009
+  },
+  {
+   "w": "said",
+   "s": 201.009,
+   "e": 201.221
+  },
+  {
+   "w": "to",
+   "s": 201.221,
+   "e": 201.334
+  },
+  {
+   "w": "come",
+   "s": 201.334,
+   "e": 201.584
+  },
+  {
+   "w": "from",
+   "s": 201.584,
+   "e": 201.721
+  },
+  {
+   "w": "a",
+   "s": 201.721,
+   "e": 201.771
+  },
+  {
+   "w": "little",
+   "s": 201.771,
+   "e": 201.996
+  },
+  {
+   "w": "phrase.",
+   "s": 201.996,
+   "e": 202.734
+  },
+  {
+   "w": "Team",
+   "s": 203.399,
+   "e": 203.586
+  },
+  {
+   "w": "up,",
+   "s": 203.586,
+   "e": 203.699
+  },
+  {
+   "w": "price",
+   "s": 203.749,
+   "e": 204.024
+  },
+  {
+   "w": "down.",
+   "s": 204.024,
+   "e": 204.674
+  },
+  {
+   "w": "Now,",
+   "s": 205.774,
+   "e": 205.974
+  },
+  {
+   "w": "from",
+   "s": 206.024,
+   "e": 206.161
+  },
+  {
+   "w": "the",
+   "s": 206.161,
+   "e": 206.274
+  },
+  {
+   "w": "outside,",
+   "s": 206.274,
+   "e": 206.849
+  },
+  {
+   "w": "Temu",
+   "s": 206.936,
+   "e": 207.299
+  },
+  {
+   "w": "looked",
+   "s": 207.299,
+   "e": 207.511
+  },
+  {
+   "w": "like",
+   "s": 207.511,
+   "e": 207.736
+  },
+  {
+   "w": "any",
+   "s": 207.736,
+   "e": 207.974
+  },
+  {
+   "w": "other",
+   "s": 207.974,
+   "e": 208.274
+  },
+  {
+   "w": "online",
+   "s": 208.274,
+   "e": 208.749
+  },
+  {
+   "w": "store.",
+   "s": 208.749,
+   "e": 209.474
+  },
+  {
+   "w": "But",
+   "s": 210.145,
+   "e": 210.257
+  },
+  {
+   "w": "behind",
+   "s": 210.257,
+   "e": 210.632
+  },
+  {
+   "w": "the",
+   "s": 210.632,
+   "e": 210.72
+  },
+  {
+   "w": "screen,",
+   "s": 210.72,
+   "e": 211.245
+  },
+  {
+   "w": "it",
+   "s": 211.32,
+   "e": 211.445
+  },
+  {
+   "w": "worked",
+   "s": 211.445,
+   "e": 211.77
+  },
+  {
+   "w": "in",
+   "s": 211.77,
+   "e": 211.857
+  },
+  {
+   "w": "a",
+   "s": 211.857,
+   "e": 211.957
+  },
+  {
+   "w": "very",
+   "s": 211.957,
+   "e": 212.332
+  },
+  {
+   "w": "unusual",
+   "s": 212.332,
+   "e": 212.995
+  },
+  {
+   "w": "way.",
+   "s": 212.995,
+   "e": 213.67
+  },
+  {
+   "w": "Most",
+   "s": 214.745,
+   "e": 215.07
+  },
+  {
+   "w": "marketplaces",
+   "s": 215.07,
+   "e": 215.87
+  },
+  {
+   "w": "let",
+   "s": 215.87,
+   "e": 216.107
+  },
+  {
+   "w": "sellers",
+   "s": 216.107,
+   "e": 216.545
+  },
+  {
+   "w": "do",
+   "s": 216.545,
+   "e": 216.732
+  },
+  {
+   "w": "everything",
+   "s": 216.732,
+   "e": 217.22
+  },
+  {
+   "w": "themselves.",
+   "s": 217.22,
+   "e": 218.12
+  },
+  {
+   "w": "Set",
+   "s": 218.782,
+   "e": 218.944
+  },
+  {
+   "w": "their",
+   "s": 218.944,
+   "e": 219.107
+  },
+  {
+   "w": "prices,",
+   "s": 219.107,
+   "e": 219.632
+  },
+  {
+   "w": "ship",
+   "s": 219.719,
+   "e": 219.969
+  },
+  {
+   "w": "their",
+   "s": 219.969,
+   "e": 220.132
+  },
+  {
+   "w": "products,",
+   "s": 220.132,
+   "e": 220.607
+  },
+  {
+   "w": "handle",
+   "s": 220.657,
+   "e": 221.044
+  },
+  {
+   "w": "the",
+   "s": 221.044,
+   "e": 221.132
+  },
+  {
+   "w": "customers.",
+   "s": 221.132,
+   "e": 222.032
+  },
+  {
+   "w": "Temu",
+   "s": 222.685,
+   "e": 222.96
+  },
+  {
+   "w": "flipped",
+   "s": 222.96,
+   "e": 223.235
+  },
+  {
+   "w": "that.",
+   "s": 223.235,
+   "e": 223.785
+  },
+  {
+   "w": "A",
+   "s": 224.666,
+   "e": 224.753
+  },
+  {
+   "w": "factory",
+   "s": 224.753,
+   "e": 225.266
+  },
+  {
+   "w": "in",
+   "s": 225.266,
+   "e": 225.428
+  },
+  {
+   "w": "China",
+   "s": 225.428,
+   "e": 225.853
+  },
+  {
+   "w": "agrees",
+   "s": 225.853,
+   "e": 226.303
+  },
+  {
+   "w": "on",
+   "s": 226.303,
+   "e": 226.428
+  },
+  {
+   "w": "a",
+   "s": 226.428,
+   "e": 226.491
+  },
+  {
+   "w": "price",
+   "s": 226.491,
+   "e": 226.816
+  },
+  {
+   "w": "with",
+   "s": 226.816,
+   "e": 227.003
+  },
+  {
+   "w": "Temu,",
+   "s": 227.003,
+   "e": 227.566
+  },
+  {
+   "w": "and",
+   "s": 227.666,
+   "e": 227.803
+  },
+  {
+   "w": "sends",
+   "s": 227.803,
+   "e": 228.103
+  },
+  {
+   "w": "its",
+   "s": 228.103,
+   "e": 228.303
+  },
+  {
+   "w": "goods",
+   "s": 228.303,
+   "e": 228.666
+  },
+  {
+   "w": "to",
+   "s": 228.666,
+   "e": 228.816
+  },
+  {
+   "w": "a",
+   "s": 228.816,
+   "e": 228.928
+  },
+  {
+   "w": "Temu",
+   "s": 228.928,
+   "e": 229.316
+  },
+  {
+   "w": "warehouse.",
+   "s": 229.316,
+   "e": 230.166
+  },
+  {
+   "w": "And",
+   "s": 230.859,
+   "e": 230.984
+  },
+  {
+   "w": "from",
+   "s": 230.984,
+   "e": 231.134
+  },
+  {
+   "w": "there,",
+   "s": 231.134,
+   "e": 231.359
+  },
+  {
+   "w": "Temu",
+   "s": 231.409,
+   "e": 231.709
+  },
+  {
+   "w": "does",
+   "s": 231.709,
+   "e": 231.922
+  },
+  {
+   "w": "the",
+   "s": 231.922,
+   "e": 232.009
+  },
+  {
+   "w": "rest.",
+   "s": 232.009,
+   "e": 232.609
+  },
+  {
+   "w": "It",
+   "s": 233.238,
+   "e": 233.326
+  },
+  {
+   "w": "decides",
+   "s": 233.326,
+   "e": 233.701
+  },
+  {
+   "w": "the",
+   "s": 233.701,
+   "e": 233.788
+  },
+  {
+   "w": "price",
+   "s": 233.788,
+   "e": 234.063
+  },
+  {
+   "w": "you",
+   "s": 234.063,
+   "e": 234.226
+  },
+  {
+   "w": "see.",
+   "s": 234.226,
+   "e": 234.763
+  },
+  {
+   "w": "It",
+   "s": 235.449,
+   "e": 235.574
+  },
+  {
+   "w": "handles",
+   "s": 235.574,
+   "e": 235.987
+  },
+  {
+   "w": "the",
+   "s": 235.987,
+   "e": 236.112
+  },
+  {
+   "w": "shipping,",
+   "s": 236.112,
+   "e": 236.524
+  },
+  {
+   "w": "the",
+   "s": 236.561,
+   "e": 236.712
+  },
+  {
+   "w": "ads,",
+   "s": 236.712,
+   "e": 237.074
+  },
+  {
+   "w": "the",
+   "s": 237.112,
+   "e": 237.199
+  },
+  {
+   "w": "customer",
+   "s": 237.199,
+   "e": 237.699
+  },
+  {
+   "w": "service.",
+   "s": 237.699,
+   "e": 238.449
+  },
+  {
+   "w": "And",
+   "s": 239.449,
+   "e": 239.561
+  },
+  {
+   "w": "if",
+   "s": 239.561,
+   "e": 239.662
+  },
+  {
+   "w": "another",
+   "s": 239.662,
+   "e": 240.024
+  },
+  {
+   "w": "factory",
+   "s": 240.024,
+   "e": 240.549
+  },
+  {
+   "w": "can",
+   "s": 240.549,
+   "e": 240.662
+  },
+  {
+   "w": "make",
+   "s": 240.662,
+   "e": 240.862
+  },
+  {
+   "w": "the",
+   "s": 240.862,
+   "e": 240.987
+  },
+  {
+   "w": "same",
+   "s": 240.987,
+   "e": 241.274
+  },
+  {
+   "w": "thing",
+   "s": 241.274,
+   "e": 241.512
+  },
+  {
+   "w": "cheaper?",
+   "s": 241.512,
+   "e": 242.224
+  },
+  {
+   "w": "Temu",
+   "s": 243.105,
+   "e": 243.43
+  },
+  {
+   "w": "can",
+   "s": 243.43,
+   "e": 243.605
+  },
+  {
+   "w": "simply",
+   "s": 243.605,
+   "e": 243.93
+  },
+  {
+   "w": "go",
+   "s": 243.93,
+   "e": 244.093
+  },
+  {
+   "w": "with",
+   "s": 244.093,
+   "e": 244.192
+  },
+  {
+   "w": "the",
+   "s": 244.192,
+   "e": 244.293
+  },
+  {
+   "w": "cheaper",
+   "s": 244.293,
+   "e": 244.68
+  },
+  {
+   "w": "one.",
+   "s": 244.68,
+   "e": 245.255
+  },
+  {
+   "w": "For",
+   "s": 246.255,
+   "e": 246.367
+  },
+  {
+   "w": "the",
+   "s": 246.367,
+   "e": 246.455
+  },
+  {
+   "w": "factories,",
+   "s": 246.455,
+   "e": 247.03
+  },
+  {
+   "w": "that",
+   "s": 247.08,
+   "e": 247.242
+  },
+  {
+   "w": "meant",
+   "s": 247.242,
+   "e": 247.405
+  },
+  {
+   "w": "huge",
+   "s": 247.405,
+   "e": 247.705
+  },
+  {
+   "w": "orders.",
+   "s": 247.705,
+   "e": 248.455
+  },
+  {
+   "w": "But",
+   "s": 249.148,
+   "e": 249.26
+  },
+  {
+   "w": "also",
+   "s": 249.26,
+   "e": 249.598
+  },
+  {
+   "w": "huge",
+   "s": 249.598,
+   "e": 249.898
+  },
+  {
+   "w": "pressure.",
+   "s": 249.898,
+   "e": 250.623
+  },
+  {
+   "w": "In",
+   "s": 251.548,
+   "e": 251.673
+  },
+  {
+   "w": "twenty",
+   "s": 251.673,
+   "e": 251.973
+  },
+  {
+   "w": "twenty",
+   "s": 251.973,
+   "e": 252.298
+  },
+  {
+   "w": "four,",
+   "s": 252.298,
+   "e": 252.723
+  },
+  {
+   "w": "dozens",
+   "s": 252.798,
+   "e": 253.235
+  },
+  {
+   "w": "of",
+   "s": 253.235,
+   "e": 253.323
+  },
+  {
+   "w": "suppliers",
+   "s": 253.323,
+   "e": 253.985
+  },
+  {
+   "w": "showed",
+   "s": 253.985,
+   "e": 254.235
+  },
+  {
+   "w": "up",
+   "s": 254.235,
+   "e": 254.423
+  },
+  {
+   "w": "at",
+   "s": 254.423,
+   "e": 254.585
+  },
+  {
+   "w": "Temu's",
+   "s": 254.585,
+   "e": 255.06
+  },
+  {
+   "w": "offices",
+   "s": 255.06,
+   "e": 255.623
+  },
+  {
+   "w": "in",
+   "s": 255.623,
+   "e": 255.773
+  },
+  {
+   "w": "Guangzhou",
+   "s": 255.773,
+   "e": 256.398
+  },
+  {
+   "w": "to",
+   "s": 256.398,
+   "e": 256.523
+  },
+  {
+   "w": "protest.",
+   "s": 256.523,
+   "e": 257.448
+  },
+  {
+   "w": "They",
+   "s": 258.126,
+   "e": 258.288
+  },
+  {
+   "w": "said",
+   "s": 258.288,
+   "e": 258.513
+  },
+  {
+   "w": "they",
+   "s": 258.513,
+   "e": 258.638
+  },
+  {
+   "w": "were",
+   "s": 258.638,
+   "e": 258.751
+  },
+  {
+   "w": "being",
+   "s": 258.751,
+   "e": 259.063
+  },
+  {
+   "w": "hit",
+   "s": 259.063,
+   "e": 259.351
+  },
+  {
+   "w": "with",
+   "s": 259.351,
+   "e": 259.538
+  },
+  {
+   "w": "fines",
+   "s": 259.538,
+   "e": 260.001
+  },
+  {
+   "w": "they",
+   "s": 260.001,
+   "e": 260.151
+  },
+  {
+   "w": "couldn't",
+   "s": 260.151,
+   "e": 260.388
+  },
+  {
+   "w": "understand.",
+   "s": 260.388,
+   "e": 261.301
+  },
+  {
+   "w": "One",
+   "s": 262.0,
+   "e": 262.225
+  },
+  {
+   "w": "supplier",
+   "s": 262.225,
+   "e": 262.775
+  },
+  {
+   "w": "said",
+   "s": 262.775,
+   "e": 262.962
+  },
+  {
+   "w": "it",
+   "s": 262.962,
+   "e": 263.037
+  },
+  {
+   "w": "had",
+   "s": 263.037,
+   "e": 263.137
+  },
+  {
+   "w": "received",
+   "s": 263.137,
+   "e": 263.587
+  },
+  {
+   "w": "two",
+   "s": 263.587,
+   "e": 263.85
+  },
+  {
+   "w": "hundred",
+   "s": 263.85,
+   "e": 264.275
+  },
+  {
+   "w": "and",
+   "s": 264.275,
+   "e": 264.412
+  },
+  {
+   "w": "seventy",
+   "s": 264.412,
+   "e": 264.775
+  },
+  {
+   "w": "nine",
+   "s": 264.775,
+   "e": 265.062
+  },
+  {
+   "w": "fines.",
+   "s": 265.062,
+   "e": 265.825
+  },
+  {
+   "w": "Around",
+   "s": 266.547,
+   "e": 266.86
+  },
+  {
+   "w": "sixteen",
+   "s": 266.86,
+   "e": 267.372
+  },
+  {
+   "w": "million",
+   "s": 267.372,
+   "e": 267.747
+  },
+  {
+   "w": "dollars",
+   "s": 267.747,
+   "e": 268.172
+  },
+  {
+   "w": "in",
+   "s": 268.172,
+   "e": 268.322
+  },
+  {
+   "w": "total,",
+   "s": 268.322,
+   "e": 268.797
+  },
+  {
+   "w": "according",
+   "s": 268.897,
+   "e": 269.297
+  },
+  {
+   "w": "to",
+   "s": 269.297,
+   "e": 269.397
+  },
+  {
+   "w": "reports.",
+   "s": 269.397,
+   "e": 270.222
+  },
+  {
+   "w": "There",
+   "s": 271.522,
+   "e": 271.635
+  },
+  {
+   "w": "was",
+   "s": 271.635,
+   "e": 271.772
+  },
+  {
+   "w": "one",
+   "s": 271.772,
+   "e": 272.01
+  },
+  {
+   "w": "more",
+   "s": 272.01,
+   "e": 272.222
+  },
+  {
+   "w": "piece.",
+   "s": 272.222,
+   "e": 272.847
+  },
+  {
+   "w": "And",
+   "s": 273.705,
+   "e": 273.843
+  },
+  {
+   "w": "it",
+   "s": 273.843,
+   "e": 273.93
+  },
+  {
+   "w": "might",
+   "s": 273.93,
+   "e": 274.118
+  },
+  {
+   "w": "have",
+   "s": 274.118,
+   "e": 274.23
+  },
+  {
+   "w": "been",
+   "s": 274.23,
+   "e": 274.393
+  },
+  {
+   "w": "the",
+   "s": 274.393,
+   "e": 274.48
+  },
+  {
+   "w": "most",
+   "s": 274.48,
+   "e": 274.755
+  },
+  {
+   "w": "important",
+   "s": 274.755,
+   "e": 275.305
+  },
+  {
+   "w": "one",
+   "s": 275.305,
+   "e": 275.443
+  },
+  {
+   "w": "of",
+   "s": 275.443,
+   "e": 275.53
+  },
+  {
+   "w": "all.",
+   "s": 275.53,
+   "e": 276.105
+  },
+  {
+   "w": "It's",
+   "s": 277.105,
+   "e": 277.268
+  },
+  {
+   "w": "a",
+   "s": 277.268,
+   "e": 277.355
+  },
+  {
+   "w": "rule",
+   "s": 277.355,
+   "e": 277.63
+  },
+  {
+   "w": "called",
+   "s": 277.63,
+   "e": 277.868
+  },
+  {
+   "w": "de",
+   "s": 277.868,
+   "e": 278.005
+  },
+  {
+   "w": "minimis.",
+   "s": 278.005,
+   "e": 278.705
+  },
+  {
+   "w": "It's",
+   "s": 279.43,
+   "e": 279.605
+  },
+  {
+   "w": "Latin,",
+   "s": 279.605,
+   "e": 279.955
+  },
+  {
+   "w": "more",
+   "s": 280.005,
+   "e": 280.193
+  },
+  {
+   "w": "or",
+   "s": 280.193,
+   "e": 280.28
+  },
+  {
+   "w": "less,",
+   "s": 280.28,
+   "e": 280.48
+  },
+  {
+   "w": "for:",
+   "s": 280.53,
+   "e": 280.755
+  },
+  {
+   "w": "too",
+   "s": 280.843,
+   "e": 281.068
+  },
+  {
+   "w": "small",
+   "s": 281.068,
+   "e": 281.38
+  },
+  {
+   "w": "to",
+   "s": 281.38,
+   "e": 281.505
+  },
+  {
+   "w": "matter.",
+   "s": 281.505,
+   "e": 282.18
+  },
+  {
+   "w": "Under",
+   "s": 283.23,
+   "e": 283.505
+  },
+  {
+   "w": "this",
+   "s": 283.505,
+   "e": 283.743
+  },
+  {
+   "w": "rule,",
+   "s": 283.743,
+   "e": 284.105
+  },
+  {
+   "w": "a",
+   "s": 284.18,
+   "e": 284.293
+  },
+  {
+   "w": "package",
+   "s": 284.293,
+   "e": 284.83
+  },
+  {
+   "w": "worth",
+   "s": 284.83,
+   "e": 285.168
+  },
+  {
+   "w": "less",
+   "s": 285.168,
+   "e": 285.455
+  },
+  {
+   "w": "than",
+   "s": 285.455,
+   "e": 285.668
+  },
+  {
+   "w": "eight",
+   "s": 285.668,
+   "e": 285.905
+  },
+  {
+   "w": "hundred",
+   "s": 285.905,
+   "e": 286.255
+  },
+  {
+   "w": "dollars",
+   "s": 286.255,
+   "e": 286.73
+  },
+  {
+   "w": "could",
+   "s": 286.73,
+   "e": 286.93
+  },
+  {
+   "w": "enter",
+   "s": 286.93,
+   "e": 287.18
+  },
+  {
+   "w": "the",
+   "s": 287.18,
+   "e": 287.28
+  },
+  {
+   "w": "United",
+   "s": 287.28,
+   "e": 287.755
+  },
+  {
+   "w": "States",
+   "s": 287.755,
+   "e": 288.155
+  },
+  {
+   "w": "without",
+   "s": 288.155,
+   "e": 288.518
+  },
+  {
+   "w": "paying",
+   "s": 288.518,
+   "e": 288.918
+  },
+  {
+   "w": "import",
+   "s": 288.918,
+   "e": 289.38
+  },
+  {
+   "w": "taxes.",
+   "s": 289.38,
+   "e": 290.305
+  },
+  {
+   "w": "Temu's",
+   "s": 291.044,
+   "e": 291.369
+  },
+  {
+   "w": "parcels",
+   "s": 291.369,
+   "e": 291.782
+  },
+  {
+   "w": "were",
+   "s": 291.782,
+   "e": 291.894
+  },
+  {
+   "w": "small.",
+   "s": 291.894,
+   "e": 292.594
+  },
+  {
+   "w": "Very",
+   "s": 293.485,
+   "e": 293.76
+  },
+  {
+   "w": "small.",
+   "s": 293.76,
+   "e": 294.41
+  },
+  {
+   "w": "They",
+   "s": 295.297,
+   "e": 295.46
+  },
+  {
+   "w": "often",
+   "s": 295.46,
+   "e": 295.822
+  },
+  {
+   "w": "went",
+   "s": 295.822,
+   "e": 295.997
+  },
+  {
+   "w": "straight",
+   "s": 295.997,
+   "e": 296.297
+  },
+  {
+   "w": "from",
+   "s": 296.297,
+   "e": 296.51
+  },
+  {
+   "w": "China",
+   "s": 296.51,
+   "e": 296.847
+  },
+  {
+   "w": "to",
+   "s": 296.847,
+   "e": 296.935
+  },
+  {
+   "w": "your",
+   "s": 296.935,
+   "e": 297.072
+  },
+  {
+   "w": "door,",
+   "s": 297.072,
+   "e": 297.447
+  },
+  {
+   "w": "one",
+   "s": 297.547,
+   "e": 297.772
+  },
+  {
+   "w": "by",
+   "s": 297.772,
+   "e": 297.972
+  },
+  {
+   "w": "one.",
+   "s": 297.972,
+   "e": 298.572
+  },
+  {
+   "w": "So",
+   "s": 299.622,
+   "e": 299.797
+  },
+  {
+   "w": "millions",
+   "s": 299.797,
+   "e": 300.222
+  },
+  {
+   "w": "of",
+   "s": 300.222,
+   "e": 300.31
+  },
+  {
+   "w": "little",
+   "s": 300.31,
+   "e": 300.497
+  },
+  {
+   "w": "packages.",
+   "s": 300.497,
+   "e": 301.472
+  },
+  {
+   "w": "And",
+   "s": 302.356,
+   "e": 302.481
+  },
+  {
+   "w": "almost",
+   "s": 302.481,
+   "e": 302.806
+  },
+  {
+   "w": "no",
+   "s": 302.806,
+   "e": 302.981
+  },
+  {
+   "w": "taxes",
+   "s": 302.981,
+   "e": 303.469
+  },
+  {
+   "w": "on",
+   "s": 303.469,
+   "e": 303.631
+  },
+  {
+   "w": "any",
+   "s": 303.631,
+   "e": 303.869
+  },
+  {
+   "w": "of",
+   "s": 303.869,
+   "e": 303.944
+  },
+  {
+   "w": "them.",
+   "s": 303.944,
+   "e": 304.456
+  },
+  {
+   "w": "Remember",
+   "s": 305.856,
+   "e": 306.231
+  },
+  {
+   "w": "that",
+   "s": 306.231,
+   "e": 306.481
+  },
+  {
+   "w": "rule.",
+   "s": 306.481,
+   "e": 307.156
+  },
+  {
+   "w": "Because",
+   "s": 308.078,
+   "e": 308.366
+  },
+  {
+   "w": "it's",
+   "s": 308.366,
+   "e": 308.466
+  },
+  {
+   "w": "going",
+   "s": 308.466,
+   "e": 308.666
+  },
+  {
+   "w": "to",
+   "s": 308.666,
+   "e": 308.753
+  },
+  {
+   "w": "come",
+   "s": 308.753,
+   "e": 309.003
+  },
+  {
+   "w": "back.",
+   "s": 309.003,
+   "e": 309.603
+  },
+  {
+   "w": "Back",
+   "s": 310.778,
+   "e": 311.028
+  },
+  {
+   "w": "to",
+   "s": 311.028,
+   "e": 311.116
+  },
+  {
+   "w": "that",
+   "s": 311.116,
+   "e": 311.341
+  },
+  {
+   "w": "Super",
+   "s": 311.341,
+   "e": 311.703
+  },
+  {
+   "w": "Bowl",
+   "s": 311.703,
+   "e": 312.003
+  },
+  {
+   "w": "in",
+   "s": 312.003,
+   "e": 312.153
+  },
+  {
+   "w": "twenty",
+   "s": 312.153,
+   "e": 312.453
+  },
+  {
+   "w": "twenty",
+   "s": 312.453,
+   "e": 312.766
+  },
+  {
+   "w": "three.",
+   "s": 312.766,
+   "e": 313.378
+  },
+  {
+   "w": "Temu",
+   "s": 314.059,
+   "e": 314.334
+  },
+  {
+   "w": "wasn't",
+   "s": 314.334,
+   "e": 314.597
+  },
+  {
+   "w": "just",
+   "s": 314.597,
+   "e": 314.759
+  },
+  {
+   "w": "buying",
+   "s": 314.759,
+   "e": 315.072
+  },
+  {
+   "w": "an",
+   "s": 315.072,
+   "e": 315.172
+  },
+  {
+   "w": "ad.",
+   "s": 315.172,
+   "e": 315.709
+  },
+  {
+   "w": "It",
+   "s": 316.437,
+   "e": 316.525
+  },
+  {
+   "w": "was",
+   "s": 316.525,
+   "e": 316.662
+  },
+  {
+   "w": "buying",
+   "s": 316.662,
+   "e": 316.987
+  },
+  {
+   "w": "attention,",
+   "s": 316.987,
+   "e": 317.562
+  },
+  {
+   "w": "at",
+   "s": 317.637,
+   "e": 317.737
+  },
+  {
+   "w": "almost",
+   "s": 317.737,
+   "e": 318.1
+  },
+  {
+   "w": "any",
+   "s": 318.1,
+   "e": 318.287
+  },
+  {
+   "w": "price.",
+   "s": 318.287,
+   "e": 318.962
+  },
+  {
+   "w": "It",
+   "s": 319.595,
+   "e": 319.72
+  },
+  {
+   "w": "ran",
+   "s": 319.72,
+   "e": 319.958
+  },
+  {
+   "w": "the",
+   "s": 319.958,
+   "e": 320.108
+  },
+  {
+   "w": "ad",
+   "s": 320.108,
+   "e": 320.383
+  },
+  {
+   "w": "twice,",
+   "s": 320.383,
+   "e": 320.87
+  },
+  {
+   "w": "and",
+   "s": 320.908,
+   "e": 321.02
+  },
+  {
+   "w": "promised",
+   "s": 321.02,
+   "e": 321.458
+  },
+  {
+   "w": "ten",
+   "s": 321.458,
+   "e": 321.72
+  },
+  {
+   "w": "million",
+   "s": 321.72,
+   "e": 322.07
+  },
+  {
+   "w": "dollars",
+   "s": 322.07,
+   "e": 322.52
+  },
+  {
+   "w": "in",
+   "s": 322.52,
+   "e": 322.683
+  },
+  {
+   "w": "gifts",
+   "s": 322.683,
+   "e": 323.07
+  },
+  {
+   "w": "and",
+   "s": 323.07,
+   "e": 323.195
+  },
+  {
+   "w": "coupons.",
+   "s": 323.195,
+   "e": 324.095
+  },
+  {
+   "w": "And",
+   "s": 325.12,
+   "e": 325.258
+  },
+  {
+   "w": "the",
+   "s": 325.258,
+   "e": 325.333
+  },
+  {
+   "w": "next",
+   "s": 325.333,
+   "e": 325.645
+  },
+  {
+   "w": "year?",
+   "s": 325.645,
+   "e": 326.22
+  },
+  {
+   "w": "It",
+   "s": 327.295,
+   "e": 327.395
+  },
+  {
+   "w": "came",
+   "s": 327.395,
+   "e": 327.62
+  },
+  {
+   "w": "back",
+   "s": 327.62,
+   "e": 327.895
+  },
+  {
+   "w": "bigger.",
+   "s": 327.895,
+   "e": 328.52
+  },
+  {
+   "w": "Five",
+   "s": 329.479,
+   "e": 329.792
+  },
+  {
+   "w": "ads",
+   "s": 329.792,
+   "e": 330.067
+  },
+  {
+   "w": "in",
+   "s": 330.067,
+   "e": 330.142
+  },
+  {
+   "w": "the",
+   "s": 330.142,
+   "e": 330.229
+  },
+  {
+   "w": "twenty",
+   "s": 330.229,
+   "e": 330.554
+  },
+  {
+   "w": "twenty",
+   "s": 330.554,
+   "e": 330.867
+  },
+  {
+   "w": "four",
+   "s": 330.867,
+   "e": 331.167
+  },
+  {
+   "w": "Super",
+   "s": 331.167,
+   "e": 331.504
+  },
+  {
+   "w": "Bowl.",
+   "s": 331.504,
+   "e": 332.104
+  },
+  {
+   "w": "Three",
+   "s": 332.816,
+   "e": 333.004
+  },
+  {
+   "w": "during",
+   "s": 333.004,
+   "e": 333.204
+  },
+  {
+   "w": "the",
+   "s": 333.204,
+   "e": 333.291
+  },
+  {
+   "w": "game,",
+   "s": 333.291,
+   "e": 333.591
+  },
+  {
+   "w": "two",
+   "s": 333.641,
+   "e": 333.841
+  },
+  {
+   "w": "right",
+   "s": 333.841,
+   "e": 334.066
+  },
+  {
+   "w": "after.",
+   "s": 334.066,
+   "e": 334.716
+  },
+  {
+   "w": "Each",
+   "s": 335.401,
+   "e": 335.639
+  },
+  {
+   "w": "thirty",
+   "s": 335.639,
+   "e": 335.951
+  },
+  {
+   "w": "second",
+   "s": 335.951,
+   "e": 336.301
+  },
+  {
+   "w": "spot",
+   "s": 336.301,
+   "e": 336.676
+  },
+  {
+   "w": "cost",
+   "s": 336.676,
+   "e": 336.964
+  },
+  {
+   "w": "around",
+   "s": 336.964,
+   "e": 337.314
+  },
+  {
+   "w": "seven",
+   "s": 337.314,
+   "e": 337.651
+  },
+  {
+   "w": "million",
+   "s": 337.651,
+   "e": 338.001
+  },
+  {
+   "w": "dollars.",
+   "s": 338.001,
+   "e": 338.776
+  },
+  {
+   "w": "Some",
+   "s": 339.521,
+   "e": 339.746
+  },
+  {
+   "w": "critics",
+   "s": 339.746,
+   "e": 340.171
+  },
+  {
+   "w": "called",
+   "s": 340.171,
+   "e": 340.434
+  },
+  {
+   "w": "them",
+   "s": 340.434,
+   "e": 340.684
+  },
+  {
+   "w": "some",
+   "s": 340.684,
+   "e": 340.834
+  },
+  {
+   "w": "of",
+   "s": 340.834,
+   "e": 340.909
+  },
+  {
+   "w": "the",
+   "s": 340.909,
+   "e": 341.034
+  },
+  {
+   "w": "worst",
+   "s": 341.034,
+   "e": 341.409
+  },
+  {
+   "w": "ads",
+   "s": 341.409,
+   "e": 341.734
+  },
+  {
+   "w": "of",
+   "s": 341.734,
+   "e": 341.809
+  },
+  {
+   "w": "the",
+   "s": 341.809,
+   "e": 341.896
+  },
+  {
+   "w": "night.",
+   "s": 341.896,
+   "e": 342.521
+  },
+  {
+   "w": "But",
+   "s": 343.546,
+   "e": 343.659
+  },
+  {
+   "w": "did",
+   "s": 343.659,
+   "e": 343.784
+  },
+  {
+   "w": "that",
+   "s": 343.784,
+   "e": 344.021
+  },
+  {
+   "w": "matter?",
+   "s": 344.021,
+   "e": 344.671
+  },
+  {
+   "w": "Not",
+   "s": 345.771,
+   "e": 345.996
+  },
+  {
+   "w": "really.",
+   "s": 345.996,
+   "e": 346.671
+  },
+  {
+   "w": "Because",
+   "s": 347.614,
+   "e": 347.902
+  },
+  {
+   "w": "the",
+   "s": 347.902,
+   "e": 348.039
+  },
+  {
+   "w": "app",
+   "s": 348.039,
+   "e": 348.264
+  },
+  {
+   "w": "kept",
+   "s": 348.264,
+   "e": 348.514
+  },
+  {
+   "w": "climbing.",
+   "s": 348.514,
+   "e": 349.264
+  },
+  {
+   "w": "In",
+   "s": 350.171,
+   "e": 350.296
+  },
+  {
+   "w": "twenty",
+   "s": 350.296,
+   "e": 350.621
+  },
+  {
+   "w": "twenty",
+   "s": 350.621,
+   "e": 350.934
+  },
+  {
+   "w": "three,",
+   "s": 350.934,
+   "e": 351.346
+  },
+  {
+   "w": "it",
+   "s": 351.446,
+   "e": 351.534
+  },
+  {
+   "w": "was",
+   "s": 351.534,
+   "e": 351.684
+  },
+  {
+   "w": "the",
+   "s": 351.684,
+   "e": 351.771
+  },
+  {
+   "w": "most",
+   "s": 351.771,
+   "e": 352.059
+  },
+  {
+   "w": "downloaded",
+   "s": 352.059,
+   "e": 352.746
+  },
+  {
+   "w": "free",
+   "s": 352.746,
+   "e": 353.059
+  },
+  {
+   "w": "app",
+   "s": 353.059,
+   "e": 353.321
+  },
+  {
+   "w": "in",
+   "s": 353.321,
+   "e": 353.421
+  },
+  {
+   "w": "America's",
+   "s": 353.421,
+   "e": 353.984
+  },
+  {
+   "w": "App",
+   "s": 353.984,
+   "e": 354.221
+  },
+  {
+   "w": "Store.",
+   "s": 354.221,
+   "e": 354.946
+  },
+  {
+   "w": "Hundreds",
+   "s": 355.687,
+   "e": 356.112
+  },
+  {
+   "w": "of",
+   "s": 356.112,
+   "e": 356.275
+  },
+  {
+   "w": "millions",
+   "s": 356.275,
+   "e": 356.762
+  },
+  {
+   "w": "of",
+   "s": 356.762,
+   "e": 356.9
+  },
+  {
+   "w": "downloads",
+   "s": 356.9,
+   "e": 357.462
+  },
+  {
+   "w": "around",
+   "s": 357.462,
+   "e": 357.775
+  },
+  {
+   "w": "the",
+   "s": 357.775,
+   "e": 357.862
+  },
+  {
+   "w": "world.",
+   "s": 357.862,
+   "e": 358.512
+  },
+  {
+   "w": "So",
+   "s": 359.862,
+   "e": 359.962
+  },
+  {
+   "w": "here's",
+   "s": 359.962,
+   "e": 360.225
+  },
+  {
+   "w": "the",
+   "s": 360.225,
+   "e": 360.312
+  },
+  {
+   "w": "big",
+   "s": 360.312,
+   "e": 360.537
+  },
+  {
+   "w": "question.",
+   "s": 360.537,
+   "e": 361.312
+  },
+  {
+   "w": "How",
+   "s": 362.073,
+   "e": 362.211
+  },
+  {
+   "w": "do",
+   "s": 362.211,
+   "e": 362.311
+  },
+  {
+   "w": "you",
+   "s": 362.311,
+   "e": 362.386
+  },
+  {
+   "w": "make",
+   "s": 362.386,
+   "e": 362.598
+  },
+  {
+   "w": "money",
+   "s": 362.598,
+   "e": 362.861
+  },
+  {
+   "w": "selling",
+   "s": 362.861,
+   "e": 363.186
+  },
+  {
+   "w": "a",
+   "s": 363.186,
+   "e": 363.248
+  },
+  {
+   "w": "dress",
+   "s": 363.248,
+   "e": 363.573
+  },
+  {
+   "w": "for",
+   "s": 363.573,
+   "e": 363.736
+  },
+  {
+   "w": "six",
+   "s": 363.736,
+   "e": 364.048
+  },
+  {
+   "w": "dollars?",
+   "s": 364.048,
+   "e": 364.773
+  },
+  {
+   "w": "The",
+   "s": 365.773,
+   "e": 365.886
+  },
+  {
+   "w": "short",
+   "s": 365.886,
+   "e": 366.148
+  },
+  {
+   "w": "answer",
+   "s": 366.148,
+   "e": 366.511
+  },
+  {
+   "w": "is,",
+   "s": 366.511,
+   "e": 366.698
+  },
+  {
+   "w": "at",
+   "s": 366.748,
+   "e": 366.848
+  },
+  {
+   "w": "first,",
+   "s": 366.848,
+   "e": 367.098
+  },
+  {
+   "w": "you",
+   "s": 367.136,
+   "e": 367.223
+  },
+  {
+   "w": "don't.",
+   "s": 367.223,
+   "e": 367.823
+  },
+  {
+   "w": "In",
+   "s": 368.873,
+   "e": 368.998
+  },
+  {
+   "w": "twenty",
+   "s": 368.998,
+   "e": 369.323
+  },
+  {
+   "w": "twenty",
+   "s": 369.323,
+   "e": 369.636
+  },
+  {
+   "w": "three,",
+   "s": 369.636,
+   "e": 370.023
+  },
+  {
+   "w": "the",
+   "s": 370.123,
+   "e": 370.248
+  },
+  {
+   "w": "magazine",
+   "s": 370.248,
+   "e": 370.786
+  },
+  {
+   "w": "Wired",
+   "s": 370.786,
+   "e": 371.223
+  },
+  {
+   "w": "looked",
+   "s": 371.223,
+   "e": 371.436
+  },
+  {
+   "w": "at",
+   "s": 371.436,
+   "e": 371.511
+  },
+  {
+   "w": "the",
+   "s": 371.511,
+   "e": 371.598
+  },
+  {
+   "w": "numbers.",
+   "s": 371.598,
+   "e": 372.398
+  },
+  {
+   "w": "Its",
+   "s": 373.057,
+   "e": 373.282
+  },
+  {
+   "w": "estimate?",
+   "s": 373.282,
+   "e": 374.082
+  },
+  {
+   "w": "Temu",
+   "s": 375.247,
+   "e": 375.622
+  },
+  {
+   "w": "was",
+   "s": 375.622,
+   "e": 375.81
+  },
+  {
+   "w": "losing",
+   "s": 375.81,
+   "e": 376.197
+  },
+  {
+   "w": "around",
+   "s": 376.197,
+   "e": 376.56
+  },
+  {
+   "w": "thirty",
+   "s": 376.56,
+   "e": 376.897
+  },
+  {
+   "w": "dollars",
+   "s": 376.897,
+   "e": 377.347
+  },
+  {
+   "w": "on",
+   "s": 377.347,
+   "e": 377.46
+  },
+  {
+   "w": "the",
+   "s": 377.46,
+   "e": 377.61
+  },
+  {
+   "w": "average",
+   "s": 377.61,
+   "e": 378.022
+  },
+  {
+   "w": "order.",
+   "s": 378.022,
+   "e": 378.672
+  },
+  {
+   "w": "That's",
+   "s": 379.399,
+   "e": 379.674
+  },
+  {
+   "w": "free",
+   "s": 379.674,
+   "e": 379.924
+  },
+  {
+   "w": "shipping",
+   "s": 379.924,
+   "e": 380.324
+  },
+  {
+   "w": "on",
+   "s": 380.324,
+   "e": 380.462
+  },
+  {
+   "w": "a",
+   "s": 380.462,
+   "e": 380.562
+  },
+  {
+   "w": "small",
+   "s": 380.562,
+   "e": 380.962
+  },
+  {
+   "w": "parcel",
+   "s": 380.962,
+   "e": 381.424
+  },
+  {
+   "w": "from",
+   "s": 381.424,
+   "e": 381.624
+  },
+  {
+   "w": "Guangzhou,",
+   "s": 381.624,
+   "e": 382.274
+  },
+  {
+   "w": "plus",
+   "s": 382.349,
+   "e": 382.624
+  },
+  {
+   "w": "the",
+   "s": 382.624,
+   "e": 382.724
+  },
+  {
+   "w": "discounts,",
+   "s": 382.724,
+   "e": 383.249
+  },
+  {
+   "w": "plus",
+   "s": 383.299,
+   "e": 383.574
+  },
+  {
+   "w": "the",
+   "s": 383.574,
+   "e": 383.737
+  },
+  {
+   "w": "ads.",
+   "s": 383.737,
+   "e": 384.499
+  },
+  {
+   "w": "Add",
+   "s": 385.2,
+   "e": 385.363
+  },
+  {
+   "w": "it",
+   "s": 385.363,
+   "e": 385.45
+  },
+  {
+   "w": "all",
+   "s": 385.45,
+   "e": 385.7
+  },
+  {
+   "w": "up,",
+   "s": 385.7,
+   "e": 385.975
+  },
+  {
+   "w": "and",
+   "s": 386.05,
+   "e": 386.163
+  },
+  {
+   "w": "that",
+   "s": 386.163,
+   "e": 386.375
+  },
+  {
+   "w": "could",
+   "s": 386.375,
+   "e": 386.488
+  },
+  {
+   "w": "mean",
+   "s": 386.488,
+   "e": 386.713
+  },
+  {
+   "w": "hundreds",
+   "s": 386.713,
+   "e": 387.188
+  },
+  {
+   "w": "of",
+   "s": 387.188,
+   "e": 387.313
+  },
+  {
+   "w": "millions",
+   "s": 387.313,
+   "e": 387.788
+  },
+  {
+   "w": "of",
+   "s": 387.788,
+   "e": 387.875
+  },
+  {
+   "w": "dollars",
+   "s": 387.875,
+   "e": 388.3
+  },
+  {
+   "w": "a",
+   "s": 388.3,
+   "e": 388.413
+  },
+  {
+   "w": "year.",
+   "s": 388.413,
+   "e": 389.075
+  },
+  {
+   "w": "Other",
+   "s": 390.1,
+   "e": 390.325
+  },
+  {
+   "w": "analysts",
+   "s": 390.325,
+   "e": 390.825
+  },
+  {
+   "w": "doubted",
+   "s": 390.825,
+   "e": 391.138
+  },
+  {
+   "w": "that",
+   "s": 391.138,
+   "e": 391.288
+  },
+  {
+   "w": "exact",
+   "s": 391.288,
+   "e": 391.725
+  },
+  {
+   "w": "number.",
+   "s": 391.725,
+   "e": 392.4
+  },
+  {
+   "w": "Temu",
+   "s": 393.15,
+   "e": 393.425
+  },
+  {
+   "w": "doesn't",
+   "s": 393.425,
+   "e": 393.7
+  },
+  {
+   "w": "publish",
+   "s": 393.7,
+   "e": 394.088
+  },
+  {
+   "w": "its",
+   "s": 394.088,
+   "e": 394.2
+  },
+  {
+   "w": "own",
+   "s": 394.2,
+   "e": 394.388
+  },
+  {
+   "w": "results.",
+   "s": 394.388,
+   "e": 395.125
+  },
+  {
+   "w": "But",
+   "s": 395.79,
+   "e": 395.903
+  },
+  {
+   "w": "almost",
+   "s": 395.903,
+   "e": 396.328
+  },
+  {
+   "w": "everyone",
+   "s": 396.328,
+   "e": 396.74
+  },
+  {
+   "w": "agreed",
+   "s": 396.74,
+   "e": 397.078
+  },
+  {
+   "w": "on",
+   "s": 397.078,
+   "e": 397.24
+  },
+  {
+   "w": "one",
+   "s": 397.24,
+   "e": 397.49
+  },
+  {
+   "w": "thing.",
+   "s": 397.49,
+   "e": 398.04
+  },
+  {
+   "w": "Temu",
+   "s": 398.699,
+   "e": 398.962
+  },
+  {
+   "w": "was",
+   "s": 398.962,
+   "e": 399.074
+  },
+  {
+   "w": "spending",
+   "s": 399.074,
+   "e": 399.362
+  },
+  {
+   "w": "money",
+   "s": 399.362,
+   "e": 399.562
+  },
+  {
+   "w": "like",
+   "s": 399.562,
+   "e": 399.774
+  },
+  {
+   "w": "crazy.",
+   "s": 399.774,
+   "e": 400.524
+  },
+  {
+   "w": "Not",
+   "s": 401.203,
+   "e": 401.403
+  },
+  {
+   "w": "by",
+   "s": 401.403,
+   "e": 401.553
+  },
+  {
+   "w": "accident.",
+   "s": 401.553,
+   "e": 402.378
+  },
+  {
+   "w": "On",
+   "s": 403.323,
+   "e": 403.523
+  },
+  {
+   "w": "purpose.",
+   "s": 403.523,
+   "e": 404.348
+  },
+  {
+   "w": "The",
+   "s": 405.748,
+   "e": 405.823
+  },
+  {
+   "w": "plan",
+   "s": 405.823,
+   "e": 406.111
+  },
+  {
+   "w": "was",
+   "s": 406.111,
+   "e": 406.236
+  },
+  {
+   "w": "simple.",
+   "s": 406.236,
+   "e": 407.023
+  },
+  {
+   "w": "Get",
+   "s": 407.999,
+   "e": 408.174
+  },
+  {
+   "w": "you",
+   "s": 408.174,
+   "e": 408.262
+  },
+  {
+   "w": "to",
+   "s": 408.262,
+   "e": 408.349
+  },
+  {
+   "w": "open",
+   "s": 408.349,
+   "e": 408.587
+  },
+  {
+   "w": "the",
+   "s": 408.587,
+   "e": 408.737
+  },
+  {
+   "w": "app.",
+   "s": 408.737,
+   "e": 409.299
+  },
+  {
+   "w": "Then",
+   "s": 410.115,
+   "e": 410.34
+  },
+  {
+   "w": "get",
+   "s": 410.34,
+   "e": 410.515
+  },
+  {
+   "w": "you",
+   "s": 410.515,
+   "e": 410.628
+  },
+  {
+   "w": "to",
+   "s": 410.628,
+   "e": 410.715
+  },
+  {
+   "w": "come",
+   "s": 410.715,
+   "e": 410.965
+  },
+  {
+   "w": "back.",
+   "s": 410.965,
+   "e": 411.565
+  },
+  {
+   "w": "Again.",
+   "s": 412.301,
+   "e": 413.026
+  },
+  {
+   "w": "And",
+   "s": 413.98,
+   "e": 414.13
+  },
+  {
+   "w": "again.",
+   "s": 414.13,
+   "e": 414.83
+  },
+  {
+   "w": "Until",
+   "s": 415.771,
+   "e": 416.059
+  },
+  {
+   "w": "shopping",
+   "s": 416.059,
+   "e": 416.409
+  },
+  {
+   "w": "on",
+   "s": 416.409,
+   "e": 416.609
+  },
+  {
+   "w": "Temu",
+   "s": 416.609,
+   "e": 416.971
+  },
+  {
+   "w": "became",
+   "s": 416.971,
+   "e": 417.309
+  },
+  {
+   "w": "a",
+   "s": 417.309,
+   "e": 417.371
+  },
+  {
+   "w": "habit.",
+   "s": 417.371,
+   "e": 418.096
+  },
+  {
+   "w": "And",
+   "s": 419.121,
+   "e": 419.234
+  },
+  {
+   "w": "to",
+   "s": 419.234,
+   "e": 419.321
+  },
+  {
+   "w": "keep",
+   "s": 419.321,
+   "e": 419.534
+  },
+  {
+   "w": "you",
+   "s": 419.534,
+   "e": 419.621
+  },
+  {
+   "w": "coming",
+   "s": 419.621,
+   "e": 419.896
+  },
+  {
+   "w": "back,",
+   "s": 419.896,
+   "e": 420.221
+  },
+  {
+   "w": "the",
+   "s": 420.259,
+   "e": 420.409
+  },
+  {
+   "w": "app",
+   "s": 420.409,
+   "e": 420.646
+  },
+  {
+   "w": "played",
+   "s": 420.646,
+   "e": 420.946
+  },
+  {
+   "w": "games",
+   "s": 420.946,
+   "e": 421.284
+  },
+  {
+   "w": "with",
+   "s": 421.284,
+   "e": 421.446
+  },
+  {
+   "w": "you.",
+   "s": 421.446,
+   "e": 421.896
+  },
+  {
+   "w": "Literally.",
+   "s": 422.643,
+   "e": 423.418
+  },
+  {
+   "w": "Spin",
+   "s": 424.493,
+   "e": 424.681
+  },
+  {
+   "w": "a",
+   "s": 424.681,
+   "e": 424.743
+  },
+  {
+   "w": "wheel,",
+   "s": 424.743,
+   "e": 424.993
+  },
+  {
+   "w": "to",
+   "s": 425.031,
+   "e": 425.106
+  },
+  {
+   "w": "win",
+   "s": 425.106,
+   "e": 425.231
+  },
+  {
+   "w": "a",
+   "s": 425.231,
+   "e": 425.293
+  },
+  {
+   "w": "coupon.",
+   "s": 425.293,
+   "e": 426.093
+  },
+  {
+   "w": "Grow",
+   "s": 426.821,
+   "e": 427.059
+  },
+  {
+   "w": "a",
+   "s": 427.059,
+   "e": 427.121
+  },
+  {
+   "w": "virtual",
+   "s": 427.121,
+   "e": 427.446
+  },
+  {
+   "w": "puppy.",
+   "s": 427.446,
+   "e": 428.121
+  },
+  {
+   "w": "Invite",
+   "s": 428.977,
+   "e": 429.29
+  },
+  {
+   "w": "your",
+   "s": 429.29,
+   "e": 429.402
+  },
+  {
+   "w": "friends,",
+   "s": 429.402,
+   "e": 429.802
+  },
+  {
+   "w": "to",
+   "s": 429.84,
+   "e": 429.915
+  },
+  {
+   "w": "get",
+   "s": 429.915,
+   "e": 430.077
+  },
+  {
+   "w": "free",
+   "s": 430.077,
+   "e": 430.302
+  },
+  {
+   "w": "stuff.",
+   "s": 430.302,
+   "e": 430.952
+  },
+  {
+   "w": "Little",
+   "s": 431.694,
+   "e": 431.869
+  },
+  {
+   "w": "timers",
+   "s": 431.869,
+   "e": 432.294
+  },
+  {
+   "w": "counting",
+   "s": 432.294,
+   "e": 432.694
+  },
+  {
+   "w": "down.",
+   "s": 432.694,
+   "e": 433.369
+  },
+  {
+   "w": "Messages",
+   "s": 434.314,
+   "e": 434.789
+  },
+  {
+   "w": "telling",
+   "s": 434.789,
+   "e": 435.114
+  },
+  {
+   "w": "you",
+   "s": 435.114,
+   "e": 435.227
+  },
+  {
+   "w": "an",
+   "s": 435.227,
+   "e": 435.352
+  },
+  {
+   "w": "item",
+   "s": 435.352,
+   "e": 435.689
+  },
+  {
+   "w": "is",
+   "s": 435.689,
+   "e": 435.839
+  },
+  {
+   "w": "almost",
+   "s": 435.839,
+   "e": 436.214
+  },
+  {
+   "w": "sold",
+   "s": 436.214,
+   "e": 436.489
+  },
+  {
+   "w": "out.",
+   "s": 436.489,
+   "e": 437.014
+  },
+  {
+   "w": "Fun?",
+   "s": 438.064,
+   "e": 438.639
+  },
+  {
+   "w": "Maybe.",
+   "s": 439.766,
+   "e": 440.416
+  },
+  {
+   "w": "But",
+   "s": 441.397,
+   "e": 441.522
+  },
+  {
+   "w": "in",
+   "s": 441.522,
+   "e": 441.647
+  },
+  {
+   "w": "Europe,",
+   "s": 441.647,
+   "e": 441.997
+  },
+  {
+   "w": "consumer",
+   "s": 442.047,
+   "e": 442.547
+  },
+  {
+   "w": "groups",
+   "s": 442.547,
+   "e": 442.847
+  },
+  {
+   "w": "saw",
+   "s": 442.847,
+   "e": 443.06
+  },
+  {
+   "w": "it",
+   "s": 443.06,
+   "e": 443.147
+  },
+  {
+   "w": "differently.",
+   "s": 443.147,
+   "e": 443.947
+  },
+  {
+   "w": "In",
+   "s": 444.674,
+   "e": 444.774
+  },
+  {
+   "w": "twenty",
+   "s": 444.774,
+   "e": 445.074
+  },
+  {
+   "w": "twenty",
+   "s": 445.074,
+   "e": 445.387
+  },
+  {
+   "w": "four,",
+   "s": 445.387,
+   "e": 445.724
+  },
+  {
+   "w": "they",
+   "s": 445.774,
+   "e": 445.937
+  },
+  {
+   "w": "filed",
+   "s": 445.937,
+   "e": 446.237
+  },
+  {
+   "w": "a",
+   "s": 446.237,
+   "e": 446.299
+  },
+  {
+   "w": "complaint.",
+   "s": 446.299,
+   "e": 447.099
+  },
+  {
+   "w": "Later",
+   "s": 447.798,
+   "e": 448.048
+  },
+  {
+   "w": "that",
+   "s": 448.048,
+   "e": 448.323
+  },
+  {
+   "w": "year,",
+   "s": 448.323,
+   "e": 448.623
+  },
+  {
+   "w": "European",
+   "s": 448.711,
+   "e": 449.298
+  },
+  {
+   "w": "authorities",
+   "s": 449.298,
+   "e": 449.936
+  },
+  {
+   "w": "pointed",
+   "s": 449.936,
+   "e": 450.373
+  },
+  {
+   "w": "to",
+   "s": 450.373,
+   "e": 450.498
+  },
+  {
+   "w": "what",
+   "s": 450.498,
+   "e": 450.648
+  },
+  {
+   "w": "they",
+   "s": 450.648,
+   "e": 450.811
+  },
+  {
+   "w": "called",
+   "s": 450.811,
+   "e": 451.198
+  },
+  {
+   "w": "forced",
+   "s": 451.198,
+   "e": 451.598
+  },
+  {
+   "w": "gamification,",
+   "s": 451.598,
+   "e": 452.473
+  },
+  {
+   "w": "and",
+   "s": 452.548,
+   "e": 452.711
+  },
+  {
+   "w": "fake",
+   "s": 452.711,
+   "e": 453.036
+  },
+  {
+   "w": "discounts.",
+   "s": 453.036,
+   "e": 453.948
+  },
+  {
+   "w": "Temu",
+   "s": 454.622,
+   "e": 455.035
+  },
+  {
+   "w": "agreed",
+   "s": 455.035,
+   "e": 455.422
+  },
+  {
+   "w": "to",
+   "s": 455.422,
+   "e": 455.547
+  },
+  {
+   "w": "remove",
+   "s": 455.547,
+   "e": 455.997
+  },
+  {
+   "w": "the",
+   "s": 455.997,
+   "e": 456.122
+  },
+  {
+   "w": "mandatory",
+   "s": 456.122,
+   "e": 456.81
+  },
+  {
+   "w": "wheel",
+   "s": 456.81,
+   "e": 457.222
+  },
+  {
+   "w": "in",
+   "s": 457.222,
+   "e": 457.31
+  },
+  {
+   "w": "the",
+   "s": 457.31,
+   "e": 457.397
+  },
+  {
+   "w": "European",
+   "s": 457.397,
+   "e": 457.897
+  },
+  {
+   "w": "Union.",
+   "s": 457.897,
+   "e": 458.622
+  },
+  {
+   "w": "Still,",
+   "s": 459.947,
+   "e": 460.172
+  },
+  {
+   "w": "for",
+   "s": 460.222,
+   "e": 460.335
+  },
+  {
+   "w": "a",
+   "s": 460.335,
+   "e": 460.397
+  },
+  {
+   "w": "while,",
+   "s": 460.397,
+   "e": 460.697
+  },
+  {
+   "w": "the",
+   "s": 460.735,
+   "e": 460.822
+  },
+  {
+   "w": "strategy",
+   "s": 460.822,
+   "e": 461.372
+  },
+  {
+   "w": "looked",
+   "s": 461.372,
+   "e": 461.56
+  },
+  {
+   "w": "like",
+   "s": 461.56,
+   "e": 461.785
+  },
+  {
+   "w": "genius.",
+   "s": 461.785,
+   "e": 462.572
+  },
+  {
+   "w": "On",
+   "s": 463.597,
+   "e": 463.71
+  },
+  {
+   "w": "the",
+   "s": 463.71,
+   "e": 463.835
+  },
+  {
+   "w": "thirtieth",
+   "s": 463.835,
+   "e": 464.26
+  },
+  {
+   "w": "of",
+   "s": 464.26,
+   "e": 464.347
+  },
+  {
+   "w": "November,",
+   "s": 464.347,
+   "e": 464.922
+  },
+  {
+   "w": "twenty",
+   "s": 465.01,
+   "e": 465.322
+  },
+  {
+   "w": "twenty",
+   "s": 465.322,
+   "e": 465.635
+  },
+  {
+   "w": "three,",
+   "s": 465.635,
+   "e": 466.047
+  },
+  {
+   "w": "something",
+   "s": 466.16,
+   "e": 466.622
+  },
+  {
+   "w": "happened",
+   "s": 466.622,
+   "e": 467.047
+  },
+  {
+   "w": "that",
+   "s": 467.047,
+   "e": 467.272
+  },
+  {
+   "w": "nobody",
+   "s": 467.272,
+   "e": 467.847
+  },
+  {
+   "w": "in",
+   "s": 467.847,
+   "e": 468.01
+  },
+  {
+   "w": "China",
+   "s": 468.01,
+   "e": 468.397
+  },
+  {
+   "w": "expected.",
+   "s": 468.397,
+   "e": 469.347
+  },
+  {
+   "w": "The",
+   "s": 470.042,
+   "e": 470.142
+  },
+  {
+   "w": "company",
+   "s": 470.142,
+   "e": 470.567
+  },
+  {
+   "w": "behind",
+   "s": 470.567,
+   "e": 471.08
+  },
+  {
+   "w": "Temu,",
+   "s": 471.08,
+   "e": 471.542
+  },
+  {
+   "w": "now",
+   "s": 471.617,
+   "e": 471.842
+  },
+  {
+   "w": "called",
+   "s": 471.842,
+   "e": 472.155
+  },
+  {
+   "w": "PDD",
+   "s": 472.155,
+   "e": 472.717
+  },
+  {
+   "w": "Holdings,",
+   "s": 472.717,
+   "e": 473.317
+  },
+  {
+   "w": "briefly",
+   "s": 473.43,
+   "e": 473.867
+  },
+  {
+   "w": "became",
+   "s": 473.867,
+   "e": 474.292
+  },
+  {
+   "w": "worth",
+   "s": 474.292,
+   "e": 474.63
+  },
+  {
+   "w": "more",
+   "s": 474.63,
+   "e": 474.892
+  },
+  {
+   "w": "than",
+   "s": 474.892,
+   "e": 475.042
+  },
+  {
+   "w": "Alibaba.",
+   "s": 475.042,
+   "e": 475.967
+  },
+  {
+   "w": "The",
+   "s": 476.666,
+   "e": 476.741
+  },
+  {
+   "w": "giant",
+   "s": 476.741,
+   "e": 477.041
+  },
+  {
+   "w": "created",
+   "s": 477.041,
+   "e": 477.416
+  },
+  {
+   "w": "by",
+   "s": 477.416,
+   "e": 477.566
+  },
+  {
+   "w": "Jack",
+   "s": 477.566,
+   "e": 477.841
+  },
+  {
+   "w": "Ma.",
+   "s": 477.841,
+   "e": 478.391
+  },
+  {
+   "w": "Alibaba",
+   "s": 479.441,
+   "e": 479.941
+  },
+  {
+   "w": "had",
+   "s": 479.941,
+   "e": 480.141
+  },
+  {
+   "w": "ruled",
+   "s": 480.141,
+   "e": 480.454
+  },
+  {
+   "w": "Chinese",
+   "s": 480.454,
+   "e": 480.979
+  },
+  {
+   "w": "online",
+   "s": 480.979,
+   "e": 481.479
+  },
+  {
+   "w": "shopping",
+   "s": 481.479,
+   "e": 481.891
+  },
+  {
+   "w": "for",
+   "s": 481.891,
+   "e": 482.016
+  },
+  {
+   "w": "twenty",
+   "s": 482.016,
+   "e": 482.316
+  },
+  {
+   "w": "years.",
+   "s": 482.316,
+   "e": 482.966
+  },
+  {
+   "w": "And",
+   "s": 483.635,
+   "e": 483.76
+  },
+  {
+   "w": "now,",
+   "s": 483.76,
+   "e": 484.11
+  },
+  {
+   "w": "this",
+   "s": 484.185,
+   "e": 484.423
+  },
+  {
+   "w": "younger",
+   "s": 484.423,
+   "e": 484.81
+  },
+  {
+   "w": "company",
+   "s": 484.81,
+   "e": 485.198
+  },
+  {
+   "w": "had",
+   "s": 485.198,
+   "e": 485.348
+  },
+  {
+   "w": "passed",
+   "s": 485.348,
+   "e": 485.735
+  },
+  {
+   "w": "it,",
+   "s": 485.735,
+   "e": 485.835
+  },
+  {
+   "w": "in",
+   "s": 485.885,
+   "e": 485.973
+  },
+  {
+   "w": "New",
+   "s": 485.973,
+   "e": 486.085
+  },
+  {
+   "w": "York.",
+   "s": 486.085,
+   "e": 486.71
+  },
+  {
+   "w": "Inside",
+   "s": 487.39,
+   "e": 487.865
+  },
+  {
+   "w": "Alibaba,",
+   "s": 487.865,
+   "e": 488.565
+  },
+  {
+   "w": "Jack",
+   "s": 488.678,
+   "e": 488.965
+  },
+  {
+   "w": "Ma",
+   "s": 488.965,
+   "e": 489.14
+  },
+  {
+   "w": "reportedly",
+   "s": 489.14,
+   "e": 489.765
+  },
+  {
+   "w": "told",
+   "s": 489.765,
+   "e": 490.028
+  },
+  {
+   "w": "his",
+   "s": 490.028,
+   "e": 490.203
+  },
+  {
+   "w": "teams",
+   "s": 490.203,
+   "e": 490.628
+  },
+  {
+   "w": "that",
+   "s": 490.628,
+   "e": 490.765
+  },
+  {
+   "w": "they",
+   "s": 490.765,
+   "e": 490.915
+  },
+  {
+   "w": "had",
+   "s": 490.915,
+   "e": 491.103
+  },
+  {
+   "w": "to",
+   "s": 491.103,
+   "e": 491.215
+  },
+  {
+   "w": "change",
+   "s": 491.215,
+   "e": 491.565
+  },
+  {
+   "w": "course.",
+   "s": 491.565,
+   "e": 492.29
+  },
+  {
+   "w": "The",
+   "s": 493.315,
+   "e": 493.428
+  },
+  {
+   "w": "following",
+   "s": 493.428,
+   "e": 493.94
+  },
+  {
+   "w": "summer,",
+   "s": 493.94,
+   "e": 494.34
+  },
+  {
+   "w": "in",
+   "s": 494.415,
+   "e": 494.578
+  },
+  {
+   "w": "August",
+   "s": 494.578,
+   "e": 494.965
+  },
+  {
+   "w": "twenty",
+   "s": 494.965,
+   "e": 495.265
+  },
+  {
+   "w": "twenty",
+   "s": 495.265,
+   "e": 495.59
+  },
+  {
+   "w": "four,",
+   "s": 495.59,
+   "e": 496.04
+  },
+  {
+   "w": "Bloomberg",
+   "s": 496.153,
+   "e": 496.615
+  },
+  {
+   "w": "named",
+   "s": 496.615,
+   "e": 496.928
+  },
+  {
+   "w": "Colin",
+   "s": 496.928,
+   "e": 497.378
+  },
+  {
+   "w": "Huang",
+   "s": 497.378,
+   "e": 497.765
+  },
+  {
+   "w": "the",
+   "s": 497.765,
+   "e": 497.903
+  },
+  {
+   "w": "richest",
+   "s": 497.903,
+   "e": 498.34
+  },
+  {
+   "w": "person",
+   "s": 498.34,
+   "e": 498.79
+  },
+  {
+   "w": "in",
+   "s": 498.79,
+   "e": 498.953
+  },
+  {
+   "w": "China.",
+   "s": 498.953,
+   "e": 499.69
+  },
+  {
+   "w": "About",
+   "s": 500.353,
+   "e": 500.628
+  },
+  {
+   "w": "forty",
+   "s": 500.628,
+   "e": 500.928
+  },
+  {
+   "w": "eight",
+   "s": 500.928,
+   "e": 501.103
+  },
+  {
+   "w": "billion",
+   "s": 501.103,
+   "e": 501.453
+  },
+  {
+   "w": "dollars.",
+   "s": 501.453,
+   "e": 502.278
+  },
+  {
+   "w": "The",
+   "s": 503.303,
+   "e": 503.416
+  },
+  {
+   "w": "quiet",
+   "s": 503.416,
+   "e": 503.853
+  },
+  {
+   "w": "man",
+   "s": 503.853,
+   "e": 504.203
+  },
+  {
+   "w": "who",
+   "s": 504.203,
+   "e": 504.316
+  },
+  {
+   "w": "had",
+   "s": 504.316,
+   "e": 504.428
+  },
+  {
+   "w": "disappeared",
+   "s": 504.428,
+   "e": 505.028
+  },
+  {
+   "w": "from",
+   "s": 505.028,
+   "e": 505.178
+  },
+  {
+   "w": "public",
+   "s": 505.178,
+   "e": 505.578
+  },
+  {
+   "w": "life",
+   "s": 505.578,
+   "e": 506.016
+  },
+  {
+   "w": "was",
+   "s": 506.016,
+   "e": 506.241
+  },
+  {
+   "w": "now",
+   "s": 506.241,
+   "e": 506.603
+  },
+  {
+   "w": "at",
+   "s": 506.603,
+   "e": 506.716
+  },
+  {
+   "w": "the",
+   "s": 506.716,
+   "e": 506.816
+  },
+  {
+   "w": "top.",
+   "s": 506.816,
+   "e": 507.503
+  },
+  {
+   "w": "And",
+   "s": 508.111,
+   "e": 508.274
+  },
+  {
+   "w": "PDD",
+   "s": 508.274,
+   "e": 508.936
+  },
+  {
+   "w": "had",
+   "s": 508.936,
+   "e": 509.149
+  },
+  {
+   "w": "moved",
+   "s": 509.149,
+   "e": 509.474
+  },
+  {
+   "w": "its",
+   "s": 509.474,
+   "e": 509.586
+  },
+  {
+   "w": "headquarters",
+   "s": 509.586,
+   "e": 510.211
+  },
+  {
+   "w": "to",
+   "s": 510.211,
+   "e": 510.336
+  },
+  {
+   "w": "Dublin,",
+   "s": 510.336,
+   "e": 510.811
+  },
+  {
+   "w": "in",
+   "s": 510.886,
+   "e": 511.036
+  },
+  {
+   "w": "Ireland.",
+   "s": 511.036,
+   "e": 511.886
+  },
+  {
+   "w": "But",
+   "s": 513.261,
+   "e": 513.374
+  },
+  {
+   "w": "the",
+   "s": 513.374,
+   "e": 513.499
+  },
+  {
+   "w": "faster",
+   "s": 513.499,
+   "e": 513.974
+  },
+  {
+   "w": "Temu",
+   "s": 513.974,
+   "e": 514.399
+  },
+  {
+   "w": "grew,",
+   "s": 514.399,
+   "e": 514.836
+  },
+  {
+   "w": "the",
+   "s": 514.936,
+   "e": 515.061
+  },
+  {
+   "w": "more",
+   "s": 515.061,
+   "e": 515.286
+  },
+  {
+   "w": "people",
+   "s": 515.286,
+   "e": 515.661
+  },
+  {
+   "w": "started",
+   "s": 515.661,
+   "e": 516.049
+  },
+  {
+   "w": "asking",
+   "s": 516.049,
+   "e": 516.486
+  },
+  {
+   "w": "questions.",
+   "s": 516.486,
+   "e": 517.461
+  },
+  {
+   "w": "In",
+   "s": 518.536,
+   "e": 518.699
+  },
+  {
+   "w": "June",
+   "s": 518.699,
+   "e": 519.049
+  },
+  {
+   "w": "twenty",
+   "s": 519.049,
+   "e": 519.386
+  },
+  {
+   "w": "twenty",
+   "s": 519.386,
+   "e": 519.699
+  },
+  {
+   "w": "three,",
+   "s": 519.699,
+   "e": 520.136
+  },
+  {
+   "w": "a",
+   "s": 520.236,
+   "e": 520.336
+  },
+  {
+   "w": "committee",
+   "s": 520.336,
+   "e": 520.786
+  },
+  {
+   "w": "of",
+   "s": 520.786,
+   "e": 520.874
+  },
+  {
+   "w": "the",
+   "s": 520.874,
+   "e": 520.999
+  },
+  {
+   "w": "U.S.",
+   "s": 520.999,
+   "e": 521.511
+  },
+  {
+   "w": "House",
+   "s": 521.511,
+   "e": 521.861
+  },
+  {
+   "w": "of",
+   "s": 521.861,
+   "e": 521.986
+  },
+  {
+   "w": "Representatives",
+   "s": 521.986,
+   "e": 522.824
+  },
+  {
+   "w": "published",
+   "s": 522.824,
+   "e": 523.286
+  },
+  {
+   "w": "a",
+   "s": 523.286,
+   "e": 523.386
+  },
+  {
+   "w": "report.",
+   "s": 523.386,
+   "e": 524.211
+  },
+  {
+   "w": "It",
+   "s": 524.817,
+   "e": 524.992
+  },
+  {
+   "w": "said",
+   "s": 524.992,
+   "e": 525.242
+  },
+  {
+   "w": "there",
+   "s": 525.242,
+   "e": 525.417
+  },
+  {
+   "w": "was",
+   "s": 525.417,
+   "e": 525.555
+  },
+  {
+   "w": "an",
+   "s": 525.555,
+   "e": 525.642
+  },
+  {
+   "w": "extremely",
+   "s": 525.642,
+   "e": 526.33
+  },
+  {
+   "w": "high",
+   "s": 526.33,
+   "e": 526.63
+  },
+  {
+   "w": "risk",
+   "s": 526.63,
+   "e": 527.067
+  },
+  {
+   "w": "that",
+   "s": 527.067,
+   "e": 527.28
+  },
+  {
+   "w": "Temu's",
+   "s": 527.28,
+   "e": 527.717
+  },
+  {
+   "w": "supply",
+   "s": 527.717,
+   "e": 528.13
+  },
+  {
+   "w": "chain",
+   "s": 528.13,
+   "e": 528.492
+  },
+  {
+   "w": "was",
+   "s": 528.492,
+   "e": 528.68
+  },
+  {
+   "w": "tainted",
+   "s": 528.68,
+   "e": 529.117
+  },
+  {
+   "w": "by",
+   "s": 529.117,
+   "e": 529.33
+  },
+  {
+   "w": "forced",
+   "s": 529.33,
+   "e": 529.667
+  },
+  {
+   "w": "labor.",
+   "s": 529.667,
+   "e": 530.417
+  },
+  {
+   "w": "The",
+   "s": 531.125,
+   "e": 531.225
+  },
+  {
+   "w": "report",
+   "s": 531.225,
+   "e": 531.65
+  },
+  {
+   "w": "said",
+   "s": 531.65,
+   "e": 531.888
+  },
+  {
+   "w": "Temu",
+   "s": 531.888,
+   "e": 532.338
+  },
+  {
+   "w": "didn't",
+   "s": 532.338,
+   "e": 532.575
+  },
+  {
+   "w": "expressly",
+   "s": 532.575,
+   "e": 533.213
+  },
+  {
+   "w": "ban",
+   "s": 533.213,
+   "e": 533.563
+  },
+  {
+   "w": "products",
+   "s": 533.563,
+   "e": 534.05
+  },
+  {
+   "w": "from",
+   "s": 534.05,
+   "e": 534.275
+  },
+  {
+   "w": "Xinjiang,",
+   "s": 534.275,
+   "e": 535.05
+  },
+  {
+   "w": "a",
+   "s": 535.125,
+   "e": 535.238
+  },
+  {
+   "w": "region",
+   "s": 535.238,
+   "e": 535.7
+  },
+  {
+   "w": "at",
+   "s": 535.7,
+   "e": 535.788
+  },
+  {
+   "w": "the",
+   "s": 535.788,
+   "e": 535.888
+  },
+  {
+   "w": "heart",
+   "s": 535.888,
+   "e": 536.163
+  },
+  {
+   "w": "of",
+   "s": 536.163,
+   "e": 536.25
+  },
+  {
+   "w": "these",
+   "s": 536.25,
+   "e": 536.475
+  },
+  {
+   "w": "concerns,",
+   "s": 536.475,
+   "e": 537.175
+  },
+  {
+   "w": "and",
+   "s": 537.225,
+   "e": 537.35
+  },
+  {
+   "w": "didn't",
+   "s": 537.35,
+   "e": 537.613
+  },
+  {
+   "w": "run",
+   "s": 537.613,
+   "e": 537.938
+  },
+  {
+   "w": "audits",
+   "s": 537.938,
+   "e": 538.325
+  },
+  {
+   "w": "to",
+   "s": 538.325,
+   "e": 538.463
+  },
+  {
+   "w": "check.",
+   "s": 538.463,
+   "e": 539.15
+  },
+  {
+   "w": "Then",
+   "s": 540.175,
+   "e": 540.4
+  },
+  {
+   "w": "came",
+   "s": 540.4,
+   "e": 540.613
+  },
+  {
+   "w": "the",
+   "s": 540.613,
+   "e": 540.75
+  },
+  {
+   "w": "app",
+   "s": 540.75,
+   "e": 540.913
+  },
+  {
+   "w": "itself.",
+   "s": 540.913,
+   "e": 541.675
+  },
+  {
+   "w": "In",
+   "s": 542.629,
+   "e": 542.729
+  },
+  {
+   "w": "twenty",
+   "s": 542.729,
+   "e": 543.029
+  },
+  {
+   "w": "twenty",
+   "s": 543.029,
+   "e": 543.342
+  },
+  {
+   "w": "three,",
+   "s": 543.342,
+   "e": 543.704
+  },
+  {
+   "w": "Google",
+   "s": 543.817,
+   "e": 544.192
+  },
+  {
+   "w": "pulled",
+   "s": 544.192,
+   "e": 544.467
+  },
+  {
+   "w": "the",
+   "s": 544.467,
+   "e": 544.592
+  },
+  {
+   "w": "Chinese",
+   "s": 544.592,
+   "e": 545.117
+  },
+  {
+   "w": "Pinduoduo",
+   "s": 545.117,
+   "e": 545.892
+  },
+  {
+   "w": "app",
+   "s": 545.892,
+   "e": 546.154
+  },
+  {
+   "w": "from",
+   "s": 546.154,
+   "e": 546.292
+  },
+  {
+   "w": "its",
+   "s": 546.292,
+   "e": 546.467
+  },
+  {
+   "w": "Play",
+   "s": 546.467,
+   "e": 546.792
+  },
+  {
+   "w": "Store,",
+   "s": 546.792,
+   "e": 547.329
+  },
+  {
+   "w": "saying",
+   "s": 547.442,
+   "e": 547.817
+  },
+  {
+   "w": "some",
+   "s": 547.817,
+   "e": 548.092
+  },
+  {
+   "w": "versions",
+   "s": 548.092,
+   "e": 548.629
+  },
+  {
+   "w": "contained",
+   "s": 548.629,
+   "e": 549.129
+  },
+  {
+   "w": "malware.",
+   "s": 549.129,
+   "e": 550.029
+  },
+  {
+   "w": "That",
+   "s": 550.67,
+   "e": 550.833
+  },
+  {
+   "w": "was",
+   "s": 550.833,
+   "e": 550.933
+  },
+  {
+   "w": "the",
+   "s": 550.933,
+   "e": 551.02
+  },
+  {
+   "w": "Chinese",
+   "s": 551.02,
+   "e": 551.395
+  },
+  {
+   "w": "app,",
+   "s": 551.395,
+   "e": 551.57
+  },
+  {
+   "w": "not",
+   "s": 551.608,
+   "e": 551.795
+  },
+  {
+   "w": "Temu.",
+   "s": 551.795,
+   "e": 552.445
+  },
+  {
+   "w": "But",
+   "s": 553.208,
+   "e": 553.321
+  },
+  {
+   "w": "it",
+   "s": 553.321,
+   "e": 553.396
+  },
+  {
+   "w": "belonged",
+   "s": 553.396,
+   "e": 553.858
+  },
+  {
+   "w": "to",
+   "s": 553.858,
+   "e": 553.946
+  },
+  {
+   "w": "the",
+   "s": 553.946,
+   "e": 554.071
+  },
+  {
+   "w": "same",
+   "s": 554.071,
+   "e": 554.358
+  },
+  {
+   "w": "parent",
+   "s": 554.358,
+   "e": 554.683
+  },
+  {
+   "w": "company.",
+   "s": 554.683,
+   "e": 555.433
+  },
+  {
+   "w": "And",
+   "s": 556.458,
+   "e": 556.608
+  },
+  {
+   "w": "in",
+   "s": 556.608,
+   "e": 556.771
+  },
+  {
+   "w": "June",
+   "s": 556.771,
+   "e": 557.121
+  },
+  {
+   "w": "twenty",
+   "s": 557.121,
+   "e": 557.433
+  },
+  {
+   "w": "twenty",
+   "s": 557.433,
+   "e": 557.758
+  },
+  {
+   "w": "four,",
+   "s": 557.758,
+   "e": 558.208
+  },
+  {
+   "w": "the",
+   "s": 558.283,
+   "e": 558.433
+  },
+  {
+   "w": "attorney",
+   "s": 558.433,
+   "e": 558.921
+  },
+  {
+   "w": "general",
+   "s": 558.921,
+   "e": 559.383
+  },
+  {
+   "w": "of",
+   "s": 559.383,
+   "e": 559.521
+  },
+  {
+   "w": "Arkansas",
+   "s": 559.521,
+   "e": 560.196
+  },
+  {
+   "w": "sued",
+   "s": 560.196,
+   "e": 560.471
+  },
+  {
+   "w": "Temu.",
+   "s": 560.471,
+   "e": 561.183
+  },
+  {
+   "w": "The",
+   "s": 561.871,
+   "e": 561.971
+  },
+  {
+   "w": "lawsuit",
+   "s": 561.971,
+   "e": 562.421
+  },
+  {
+   "w": "claimed",
+   "s": 562.421,
+   "e": 562.709
+  },
+  {
+   "w": "that",
+   "s": 562.709,
+   "e": 562.909
+  },
+  {
+   "w": "Temu",
+   "s": 562.909,
+   "e": 563.334
+  },
+  {
+   "w": "was,",
+   "s": 563.334,
+   "e": 563.746
+  },
+  {
+   "w": "in",
+   "s": 563.796,
+   "e": 563.909
+  },
+  {
+   "w": "its",
+   "s": 563.909,
+   "e": 564.096
+  },
+  {
+   "w": "words,",
+   "s": 564.096,
+   "e": 564.521
+  },
+  {
+   "w": "functionally",
+   "s": 564.609,
+   "e": 565.159
+  },
+  {
+   "w": "malware",
+   "s": 565.159,
+   "e": 565.671
+  },
+  {
+   "w": "and",
+   "s": 565.671,
+   "e": 565.809
+  },
+  {
+   "w": "spyware.",
+   "s": 565.809,
+   "e": 566.696
+  },
+  {
+   "w": "Temu",
+   "s": 567.721,
+   "e": 567.996
+  },
+  {
+   "w": "denied",
+   "s": 567.996,
+   "e": 568.346
+  },
+  {
+   "w": "all",
+   "s": 568.346,
+   "e": 568.509
+  },
+  {
+   "w": "of",
+   "s": 568.509,
+   "e": 568.659
+  },
+  {
+   "w": "it.",
+   "s": 568.659,
+   "e": 569.096
+  },
+  {
+   "w": "It",
+   "s": 569.973,
+   "e": 570.148
+  },
+  {
+   "w": "said",
+   "s": 570.148,
+   "e": 570.336
+  },
+  {
+   "w": "it",
+   "s": 570.336,
+   "e": 570.423
+  },
+  {
+   "w": "takes",
+   "s": 570.423,
+   "e": 570.711
+  },
+  {
+   "w": "privacy",
+   "s": 570.711,
+   "e": 571.273
+  },
+  {
+   "w": "seriously,",
+   "s": 571.273,
+   "e": 572.023
+  },
+  {
+   "w": "and",
+   "s": 572.098,
+   "e": 572.211
+  },
+  {
+   "w": "that",
+   "s": 572.211,
+   "e": 572.336
+  },
+  {
+   "w": "it",
+   "s": 572.336,
+   "e": 572.423
+  },
+  {
+   "w": "doesn't",
+   "s": 572.423,
+   "e": 572.723
+  },
+  {
+   "w": "allow",
+   "s": 572.723,
+   "e": 573.098
+  },
+  {
+   "w": "forced",
+   "s": 573.098,
+   "e": 573.498
+  },
+  {
+   "w": "labor.",
+   "s": 573.498,
+   "e": 574.223
+  },
+  {
+   "w": "Those",
+   "s": 574.914,
+   "e": 575.139
+  },
+  {
+   "w": "claims",
+   "s": 575.139,
+   "e": 575.452
+  },
+  {
+   "w": "were",
+   "s": 575.452,
+   "e": 575.564
+  },
+  {
+   "w": "allegations,",
+   "s": 575.564,
+   "e": 576.264
+  },
+  {
+   "w": "and",
+   "s": 576.314,
+   "e": 576.439
+  },
+  {
+   "w": "Temu",
+   "s": 576.439,
+   "e": 576.752
+  },
+  {
+   "w": "fought",
+   "s": 576.752,
+   "e": 577.002
+  },
+  {
+   "w": "them.",
+   "s": 577.002,
+   "e": 577.489
+  },
+  {
+   "w": "But",
+   "s": 578.789,
+   "e": 578.902
+  },
+  {
+   "w": "in",
+   "s": 578.902,
+   "e": 578.977
+  },
+  {
+   "w": "the",
+   "s": 578.977,
+   "e": 579.114
+  },
+  {
+   "w": "end,",
+   "s": 579.114,
+   "e": 579.364
+  },
+  {
+   "w": "what",
+   "s": 579.439,
+   "e": 579.614
+  },
+  {
+   "w": "hit",
+   "s": 579.614,
+   "e": 579.852
+  },
+  {
+   "w": "Temu",
+   "s": 579.852,
+   "e": 580.189
+  },
+  {
+   "w": "hardest",
+   "s": 580.189,
+   "e": 580.639
+  },
+  {
+   "w": "wasn't",
+   "s": 580.639,
+   "e": 580.927
+  },
+  {
+   "w": "a",
+   "s": 580.927,
+   "e": 581.014
+  },
+  {
+   "w": "lawsuit.",
+   "s": 581.014,
+   "e": 581.839
+  },
+  {
+   "w": "It",
+   "s": 582.569,
+   "e": 582.682
+  },
+  {
+   "w": "was",
+   "s": 582.682,
+   "e": 582.869
+  },
+  {
+   "w": "that",
+   "s": 582.869,
+   "e": 583.082
+  },
+  {
+   "w": "little",
+   "s": 583.082,
+   "e": 583.319
+  },
+  {
+   "w": "rule.",
+   "s": 583.319,
+   "e": 583.919
+  },
+  {
+   "w": "Remember?",
+   "s": 584.871,
+   "e": 585.646
+  },
+  {
+   "w": "De",
+   "s": 586.788,
+   "e": 586.913
+  },
+  {
+   "w": "minimis.",
+   "s": 586.913,
+   "e": 587.638
+  },
+  {
+   "w": "In",
+   "s": 588.738,
+   "e": 588.876
+  },
+  {
+   "w": "twenty",
+   "s": 588.876,
+   "e": 589.213
+  },
+  {
+   "w": "twenty",
+   "s": 589.213,
+   "e": 589.526
+  },
+  {
+   "w": "five,",
+   "s": 589.526,
+   "e": 589.963
+  },
+  {
+   "w": "the",
+   "s": 590.038,
+   "e": 590.138
+  },
+  {
+   "w": "United",
+   "s": 590.138,
+   "e": 590.588
+  },
+  {
+   "w": "States",
+   "s": 590.588,
+   "e": 591.026
+  },
+  {
+   "w": "ended",
+   "s": 591.026,
+   "e": 591.363
+  },
+  {
+   "w": "it",
+   "s": 591.363,
+   "e": 591.513
+  },
+  {
+   "w": "for",
+   "s": 591.513,
+   "e": 591.651
+  },
+  {
+   "w": "packages",
+   "s": 591.651,
+   "e": 592.263
+  },
+  {
+   "w": "coming",
+   "s": 592.263,
+   "e": 592.588
+  },
+  {
+   "w": "from",
+   "s": 592.588,
+   "e": 592.801
+  },
+  {
+   "w": "China.",
+   "s": 592.801,
+   "e": 593.563
+  },
+  {
+   "w": "From",
+   "s": 594.237,
+   "e": 594.375
+  },
+  {
+   "w": "the",
+   "s": 594.375,
+   "e": 594.475
+  },
+  {
+   "w": "second",
+   "s": 594.475,
+   "e": 594.8
+  },
+  {
+   "w": "of",
+   "s": 594.8,
+   "e": 594.887
+  },
+  {
+   "w": "May,",
+   "s": 594.887,
+   "e": 595.237
+  },
+  {
+   "w": "those",
+   "s": 595.312,
+   "e": 595.575
+  },
+  {
+   "w": "small",
+   "s": 595.575,
+   "e": 595.937
+  },
+  {
+   "w": "parcels",
+   "s": 595.937,
+   "e": 596.45
+  },
+  {
+   "w": "were",
+   "s": 596.45,
+   "e": 596.6
+  },
+  {
+   "w": "suddenly",
+   "s": 596.6,
+   "e": 596.987
+  },
+  {
+   "w": "taxed.",
+   "s": 596.987,
+   "e": 597.762
+  },
+  {
+   "w": "And",
+   "s": 598.443,
+   "e": 598.556
+  },
+  {
+   "w": "the",
+   "s": 598.556,
+   "e": 598.643
+  },
+  {
+   "w": "taxes",
+   "s": 598.643,
+   "e": 599.131
+  },
+  {
+   "w": "were",
+   "s": 599.131,
+   "e": 599.243
+  },
+  {
+   "w": "brutal.",
+   "s": 599.243,
+   "e": 599.943
+  },
+  {
+   "w": "Up",
+   "s": 600.826,
+   "e": 601.001
+  },
+  {
+   "w": "to",
+   "s": 601.001,
+   "e": 601.101
+  },
+  {
+   "w": "ninety",
+   "s": 601.101,
+   "e": 601.451
+  },
+  {
+   "w": "percent.",
+   "s": 601.451,
+   "e": 602.201
+  },
+  {
+   "w": "The",
+   "s": 603.251,
+   "e": 603.351
+  },
+  {
+   "w": "effect",
+   "s": 603.351,
+   "e": 603.664
+  },
+  {
+   "w": "was",
+   "s": 603.664,
+   "e": 603.776
+  },
+  {
+   "w": "almost",
+   "s": 603.776,
+   "e": 604.151
+  },
+  {
+   "w": "immediate.",
+   "s": 604.151,
+   "e": 604.976
+  },
+  {
+   "w": "According",
+   "s": 606.401,
+   "e": 606.826
+  },
+  {
+   "w": "to",
+   "s": 606.826,
+   "e": 606.951
+  },
+  {
+   "w": "the",
+   "s": 606.951,
+   "e": 607.089
+  },
+  {
+   "w": "data",
+   "s": 607.089,
+   "e": 607.464
+  },
+  {
+   "w": "firm",
+   "s": 607.464,
+   "e": 607.814
+  },
+  {
+   "w": "Sensor",
+   "s": 607.814,
+   "e": 608.251
+  },
+  {
+   "w": "Tower,",
+   "s": 608.251,
+   "e": 608.701
+  },
+  {
+   "w": "in",
+   "s": 608.776,
+   "e": 608.926
+  },
+  {
+   "w": "May",
+   "s": 608.926,
+   "e": 609.164
+  },
+  {
+   "w": "twenty",
+   "s": 609.164,
+   "e": 609.501
+  },
+  {
+   "w": "twenty",
+   "s": 609.501,
+   "e": 609.814
+  },
+  {
+   "w": "five,",
+   "s": 609.814,
+   "e": 610.351
+  },
+  {
+   "w": "Temu's",
+   "s": 610.464,
+   "e": 611.001
+  },
+  {
+   "w": "daily",
+   "s": 611.001,
+   "e": 611.464
+  },
+  {
+   "w": "active",
+   "s": 611.464,
+   "e": 611.914
+  },
+  {
+   "w": "users",
+   "s": 611.914,
+   "e": 612.351
+  },
+  {
+   "w": "in",
+   "s": 612.351,
+   "e": 612.451
+  },
+  {
+   "w": "America",
+   "s": 612.451,
+   "e": 613.026
+  },
+  {
+   "w": "fell",
+   "s": 613.026,
+   "e": 613.326
+  },
+  {
+   "w": "by",
+   "s": 613.326,
+   "e": 613.551
+  },
+  {
+   "w": "fifty",
+   "s": 613.551,
+   "e": 613.939
+  },
+  {
+   "w": "two",
+   "s": 613.939,
+   "e": 614.151
+  },
+  {
+   "w": "percent,",
+   "s": 614.151,
+   "e": 614.726
+  },
+  {
+   "w": "compared",
+   "s": 614.826,
+   "e": 615.276
+  },
+  {
+   "w": "with",
+   "s": 615.276,
+   "e": 615.451
+  },
+  {
+   "w": "March.",
+   "s": 615.451,
+   "e": 616.301
+  },
+  {
+   "w": "More",
+   "s": 617.376,
+   "e": 617.564
+  },
+  {
+   "w": "than",
+   "s": 617.564,
+   "e": 617.701
+  },
+  {
+   "w": "half.",
+   "s": 617.701,
+   "e": 618.276
+  },
+  {
+   "w": "In",
+   "s": 619.256,
+   "e": 619.344
+  },
+  {
+   "w": "a",
+   "s": 619.344,
+   "e": 619.431
+  },
+  {
+   "w": "few",
+   "s": 619.431,
+   "e": 619.681
+  },
+  {
+   "w": "weeks.",
+   "s": 619.681,
+   "e": 620.306
+  },
+  {
+   "w": "Temu",
+   "s": 621.356,
+   "e": 621.631
+  },
+  {
+   "w": "cut",
+   "s": 621.631,
+   "e": 621.819
+  },
+  {
+   "w": "its",
+   "s": 621.819,
+   "e": 621.969
+  },
+  {
+   "w": "ads.",
+   "s": 621.969,
+   "e": 622.606
+  },
+  {
+   "w": "Prices",
+   "s": 623.466,
+   "e": 623.829
+  },
+  {
+   "w": "on",
+   "s": 623.829,
+   "e": 623.929
+  },
+  {
+   "w": "the",
+   "s": 623.929,
+   "e": 624.041
+  },
+  {
+   "w": "app",
+   "s": 624.041,
+   "e": 624.254
+  },
+  {
+   "w": "went",
+   "s": 624.254,
+   "e": 624.416
+  },
+  {
+   "w": "up.",
+   "s": 624.416,
+   "e": 624.891
+  },
+  {
+   "w": "It",
+   "s": 625.599,
+   "e": 625.774
+  },
+  {
+   "w": "started",
+   "s": 625.774,
+   "e": 626.224
+  },
+  {
+   "w": "recruiting",
+   "s": 626.224,
+   "e": 626.774
+  },
+  {
+   "w": "American",
+   "s": 626.774,
+   "e": 627.312
+  },
+  {
+   "w": "sellers",
+   "s": 627.312,
+   "e": 627.824
+  },
+  {
+   "w": "who",
+   "s": 627.824,
+   "e": 628.012
+  },
+  {
+   "w": "already",
+   "s": 628.012,
+   "e": 628.424
+  },
+  {
+   "w": "had",
+   "s": 628.424,
+   "e": 628.637
+  },
+  {
+   "w": "goods",
+   "s": 628.637,
+   "e": 629.024
+  },
+  {
+   "w": "in",
+   "s": 629.024,
+   "e": 629.124
+  },
+  {
+   "w": "American",
+   "s": 629.124,
+   "e": 629.649
+  },
+  {
+   "w": "warehouses.",
+   "s": 629.649,
+   "e": 630.724
+  },
+  {
+   "w": "And",
+   "s": 631.361,
+   "e": 631.474
+  },
+  {
+   "w": "it",
+   "s": 631.474,
+   "e": 631.561
+  },
+  {
+   "w": "turned",
+   "s": 631.561,
+   "e": 631.824
+  },
+  {
+   "w": "its",
+   "s": 631.824,
+   "e": 631.924
+  },
+  {
+   "w": "attention",
+   "s": 631.924,
+   "e": 632.461
+  },
+  {
+   "w": "somewhere",
+   "s": 632.461,
+   "e": 632.886
+  },
+  {
+   "w": "else.",
+   "s": 632.886,
+   "e": 633.461
+  },
+  {
+   "w": "Europe.",
+   "s": 634.225,
+   "e": 634.825
+  },
+  {
+   "w": "But",
+   "s": 635.9,
+   "e": 636.025
+  },
+  {
+   "w": "Europe",
+   "s": 636.025,
+   "e": 636.288
+  },
+  {
+   "w": "was",
+   "s": 636.288,
+   "e": 636.425
+  },
+  {
+   "w": "waiting",
+   "s": 636.425,
+   "e": 636.775
+  },
+  {
+   "w": "for",
+   "s": 636.775,
+   "e": 636.938
+  },
+  {
+   "w": "it,",
+   "s": 636.938,
+   "e": 637.0
+  },
+  {
+   "w": "too.",
+   "s": 637.05,
+   "e": 637.6
+  },
+  {
+   "w": "On",
+   "s": 638.95,
+   "e": 639.063
+  },
+  {
+   "w": "the",
+   "s": 639.063,
+   "e": 639.163
+  },
+  {
+   "w": "twenty",
+   "s": 639.163,
+   "e": 639.5
+  },
+  {
+   "w": "eighth",
+   "s": 639.5,
+   "e": 639.738
+  },
+  {
+   "w": "of",
+   "s": 639.738,
+   "e": 639.875
+  },
+  {
+   "w": "May,",
+   "s": 639.875,
+   "e": 640.175
+  },
+  {
+   "w": "twenty",
+   "s": 640.263,
+   "e": 640.575
+  },
+  {
+   "w": "twenty",
+   "s": 640.575,
+   "e": 640.9
+  },
+  {
+   "w": "six,",
+   "s": 640.9,
+   "e": 641.3
+  },
+  {
+   "w": "the",
+   "s": 641.35,
+   "e": 641.45
+  },
+  {
+   "w": "European",
+   "s": 641.45,
+   "e": 641.975
+  },
+  {
+   "w": "Commission",
+   "s": 641.975,
+   "e": 642.488
+  },
+  {
+   "w": "fined",
+   "s": 642.488,
+   "e": 642.913
+  },
+  {
+   "w": "Temu",
+   "s": 642.913,
+   "e": 643.375
+  },
+  {
+   "w": "two",
+   "s": 643.375,
+   "e": 643.65
+  },
+  {
+   "w": "hundred",
+   "s": 643.65,
+   "e": 644.063
+  },
+  {
+   "w": "million",
+   "s": 644.063,
+   "e": 644.45
+  },
+  {
+   "w": "euros.",
+   "s": 644.45,
+   "e": 645.3
+  },
+  {
+   "w": "Investigators",
+   "s": 646.048,
+   "e": 646.848
+  },
+  {
+   "w": "said",
+   "s": 646.848,
+   "e": 647.111
+  },
+  {
+   "w": "Temu",
+   "s": 647.111,
+   "e": 647.561
+  },
+  {
+   "w": "hadn't",
+   "s": 647.561,
+   "e": 647.936
+  },
+  {
+   "w": "properly",
+   "s": 647.936,
+   "e": 648.548
+  },
+  {
+   "w": "assessed",
+   "s": 648.548,
+   "e": 648.973
+  },
+  {
+   "w": "the",
+   "s": 648.973,
+   "e": 649.111
+  },
+  {
+   "w": "risk",
+   "s": 649.111,
+   "e": 649.448
+  },
+  {
+   "w": "of",
+   "s": 649.448,
+   "e": 649.548
+  },
+  {
+   "w": "illegal",
+   "s": 649.548,
+   "e": 650.023
+  },
+  {
+   "w": "products",
+   "s": 650.023,
+   "e": 650.523
+  },
+  {
+   "w": "on",
+   "s": 650.523,
+   "e": 650.661
+  },
+  {
+   "w": "its",
+   "s": 650.661,
+   "e": 650.798
+  },
+  {
+   "w": "platform.",
+   "s": 650.798,
+   "e": 651.748
+  },
+  {
+   "w": "Mystery",
+   "s": 652.415,
+   "e": 652.828
+  },
+  {
+   "w": "shoppers",
+   "s": 652.828,
+   "e": 653.315
+  },
+  {
+   "w": "had",
+   "s": 653.315,
+   "e": 653.49
+  },
+  {
+   "w": "found",
+   "s": 653.49,
+   "e": 653.803
+  },
+  {
+   "w": "things",
+   "s": 653.803,
+   "e": 654.165
+  },
+  {
+   "w": "like",
+   "s": 654.165,
+   "e": 654.403
+  },
+  {
+   "w": "dangerous",
+   "s": 654.403,
+   "e": 654.94
+  },
+  {
+   "w": "baby",
+   "s": 654.94,
+   "e": 655.29
+  },
+  {
+   "w": "toys",
+   "s": 655.29,
+   "e": 655.715
+  },
+  {
+   "w": "and",
+   "s": 655.715,
+   "e": 655.853
+  },
+  {
+   "w": "faulty",
+   "s": 655.853,
+   "e": 656.265
+  },
+  {
+   "w": "chargers.",
+   "s": 656.265,
+   "e": 657.065
+  },
+  {
+   "w": "It",
+   "s": 658.065,
+   "e": 658.178
+  },
+  {
+   "w": "was",
+   "s": 658.178,
+   "e": 658.353
+  },
+  {
+   "w": "only",
+   "s": 658.353,
+   "e": 658.69
+  },
+  {
+   "w": "the",
+   "s": 658.69,
+   "e": 658.828
+  },
+  {
+   "w": "second",
+   "s": 658.828,
+   "e": 659.228
+  },
+  {
+   "w": "fine",
+   "s": 659.228,
+   "e": 659.628
+  },
+  {
+   "w": "ever",
+   "s": 659.628,
+   "e": 659.94
+  },
+  {
+   "w": "handed",
+   "s": 659.94,
+   "e": 660.365
+  },
+  {
+   "w": "out",
+   "s": 660.365,
+   "e": 660.615
+  },
+  {
+   "w": "under",
+   "s": 660.615,
+   "e": 660.878
+  },
+  {
+   "w": "Europe's",
+   "s": 660.878,
+   "e": 661.34
+  },
+  {
+   "w": "new",
+   "s": 661.34,
+   "e": 661.603
+  },
+  {
+   "w": "digital",
+   "s": 661.603,
+   "e": 661.99
+  },
+  {
+   "w": "rules.",
+   "s": 661.99,
+   "e": 662.765
+  },
+  {
+   "w": "The",
+   "s": 663.427,
+   "e": 663.54
+  },
+  {
+   "w": "first",
+   "s": 663.54,
+   "e": 663.84
+  },
+  {
+   "w": "one",
+   "s": 663.84,
+   "e": 663.977
+  },
+  {
+   "w": "went",
+   "s": 663.977,
+   "e": 664.14
+  },
+  {
+   "w": "to",
+   "s": 664.14,
+   "e": 664.252
+  },
+  {
+   "w": "Elon",
+   "s": 664.252,
+   "e": 664.64
+  },
+  {
+   "w": "Musk's",
+   "s": 664.64,
+   "e": 665.215
+  },
+  {
+   "w": "X.",
+   "s": 665.215,
+   "e": 665.515
+  },
+  {
+   "w": "Temu",
+   "s": 665.515,
+   "e": 665.94
+  },
+  {
+   "w": "said",
+   "s": 665.94,
+   "e": 666.14
+  },
+  {
+   "w": "it",
+   "s": 666.14,
+   "e": 666.29
+  },
+  {
+   "w": "disagreed",
+   "s": 666.29,
+   "e": 666.952
+  },
+  {
+   "w": "with",
+   "s": 666.952,
+   "e": 667.09
+  },
+  {
+   "w": "the",
+   "s": 667.09,
+   "e": 667.177
+  },
+  {
+   "w": "decision.",
+   "s": 667.177,
+   "e": 668.052
+  },
+  {
+   "w": "So",
+   "s": 669.077,
+   "e": 669.177
+  },
+  {
+   "w": "where",
+   "s": 669.177,
+   "e": 669.315
+  },
+  {
+   "w": "does",
+   "s": 669.315,
+   "e": 669.452
+  },
+  {
+   "w": "that",
+   "s": 669.452,
+   "e": 669.702
+  },
+  {
+   "w": "leave",
+   "s": 669.702,
+   "e": 669.89
+  },
+  {
+   "w": "the",
+   "s": 669.89,
+   "e": 670.002
+  },
+  {
+   "w": "empire",
+   "s": 670.002,
+   "e": 670.477
+  },
+  {
+   "w": "today?",
+   "s": 670.477,
+   "e": 671.127
+  },
+  {
+   "w": "Still",
+   "s": 672.227,
+   "e": 672.502
+  },
+  {
+   "w": "huge.",
+   "s": 672.502,
+   "e": 673.202
+  },
+  {
+   "w": "In",
+   "s": 674.256,
+   "e": 674.356
+  },
+  {
+   "w": "twenty",
+   "s": 674.356,
+   "e": 674.656
+  },
+  {
+   "w": "twenty",
+   "s": 674.656,
+   "e": 674.969
+  },
+  {
+   "w": "five,",
+   "s": 674.969,
+   "e": 675.406
+  },
+  {
+   "w": "PDD",
+   "s": 675.494,
+   "e": 676.094
+  },
+  {
+   "w": "Holdings",
+   "s": 676.094,
+   "e": 676.631
+  },
+  {
+   "w": "made",
+   "s": 676.631,
+   "e": 676.894
+  },
+  {
+   "w": "more",
+   "s": 676.894,
+   "e": 677.131
+  },
+  {
+   "w": "than",
+   "s": 677.131,
+   "e": 677.344
+  },
+  {
+   "w": "four",
+   "s": 677.344,
+   "e": 677.681
+  },
+  {
+   "w": "hundred",
+   "s": 677.681,
+   "e": 678.169
+  },
+  {
+   "w": "and",
+   "s": 678.169,
+   "e": 678.381
+  },
+  {
+   "w": "thirty",
+   "s": 678.381,
+   "e": 678.806
+  },
+  {
+   "w": "billion",
+   "s": 678.806,
+   "e": 679.256
+  },
+  {
+   "w": "yuan",
+   "s": 679.256,
+   "e": 679.756
+  },
+  {
+   "w": "in",
+   "s": 679.756,
+   "e": 679.906
+  },
+  {
+   "w": "revenue.",
+   "s": 679.906,
+   "e": 680.756
+  },
+  {
+   "w": "That's",
+   "s": 681.52,
+   "e": 681.758
+  },
+  {
+   "w": "around",
+   "s": 681.758,
+   "e": 682.095
+  },
+  {
+   "w": "sixty",
+   "s": 682.095,
+   "e": 682.445
+  },
+  {
+   "w": "two",
+   "s": 682.445,
+   "e": 682.645
+  },
+  {
+   "w": "billion",
+   "s": 682.645,
+   "e": 683.045
+  },
+  {
+   "w": "dollars.",
+   "s": 683.045,
+   "e": 683.87
+  },
+  {
+   "w": "But",
+   "s": 684.604,
+   "e": 684.717
+  },
+  {
+   "w": "its",
+   "s": 684.717,
+   "e": 684.879
+  },
+  {
+   "w": "profit",
+   "s": 684.879,
+   "e": 685.329
+  },
+  {
+   "w": "fell.",
+   "s": 685.329,
+   "e": 685.979
+  },
+  {
+   "w": "And",
+   "s": 687.054,
+   "e": 687.204
+  },
+  {
+   "w": "in",
+   "s": 687.204,
+   "e": 687.329
+  },
+  {
+   "w": "its",
+   "s": 687.329,
+   "e": 687.542
+  },
+  {
+   "w": "latest",
+   "s": 687.542,
+   "e": 687.979
+  },
+  {
+   "w": "results,",
+   "s": 687.979,
+   "e": 688.479
+  },
+  {
+   "w": "published",
+   "s": 688.529,
+   "e": 689.004
+  },
+  {
+   "w": "in",
+   "s": 689.004,
+   "e": 689.129
+  },
+  {
+   "w": "November",
+   "s": 689.129,
+   "e": 689.679
+  },
+  {
+   "w": "twenty",
+   "s": 689.679,
+   "e": 689.979
+  },
+  {
+   "w": "twenty",
+   "s": 689.979,
+   "e": 690.292
+  },
+  {
+   "w": "six,",
+   "s": 690.292,
+   "e": 690.804
+  },
+  {
+   "w": "revenue",
+   "s": 690.917,
+   "e": 691.392
+  },
+  {
+   "w": "stopped",
+   "s": 691.392,
+   "e": 691.792
+  },
+  {
+   "w": "growing.",
+   "s": 691.792,
+   "e": 692.629
+  },
+  {
+   "w": "The",
+   "s": 693.238,
+   "e": 693.313
+  },
+  {
+   "w": "part",
+   "s": 693.313,
+   "e": 693.551
+  },
+  {
+   "w": "of",
+   "s": 693.551,
+   "e": 693.626
+  },
+  {
+   "w": "the",
+   "s": 693.626,
+   "e": 693.713
+  },
+  {
+   "w": "business",
+   "s": 693.713,
+   "e": 694.226
+  },
+  {
+   "w": "most",
+   "s": 694.226,
+   "e": 694.601
+  },
+  {
+   "w": "linked",
+   "s": 694.601,
+   "e": 694.913
+  },
+  {
+   "w": "to",
+   "s": 694.913,
+   "e": 695.051
+  },
+  {
+   "w": "Temu",
+   "s": 695.051,
+   "e": 695.501
+  },
+  {
+   "w": "went",
+   "s": 695.501,
+   "e": 695.688
+  },
+  {
+   "w": "down",
+   "s": 695.688,
+   "e": 696.013
+  },
+  {
+   "w": "by",
+   "s": 696.013,
+   "e": 696.188
+  },
+  {
+   "w": "twelve",
+   "s": 696.188,
+   "e": 696.513
+  },
+  {
+   "w": "percent.",
+   "s": 696.513,
+   "e": 697.288
+  },
+  {
+   "w": "And",
+   "s": 697.933,
+   "e": 698.046
+  },
+  {
+   "w": "the",
+   "s": 698.046,
+   "e": 698.133
+  },
+  {
+   "w": "company",
+   "s": 698.133,
+   "e": 698.646
+  },
+  {
+   "w": "is",
+   "s": 698.646,
+   "e": 698.808
+  },
+  {
+   "w": "now",
+   "s": 698.808,
+   "e": 699.058
+  },
+  {
+   "w": "spending",
+   "s": 699.058,
+   "e": 699.508
+  },
+  {
+   "w": "less",
+   "s": 699.508,
+   "e": 699.796
+  },
+  {
+   "w": "on",
+   "s": 699.796,
+   "e": 699.983
+  },
+  {
+   "w": "marketing",
+   "s": 699.983,
+   "e": 700.558
+  },
+  {
+   "w": "than",
+   "s": 700.558,
+   "e": 700.683
+  },
+  {
+   "w": "it",
+   "s": 700.683,
+   "e": 700.808
+  },
+  {
+   "w": "did",
+   "s": 700.808,
+   "e": 700.946
+  },
+  {
+   "w": "a",
+   "s": 700.946,
+   "e": 701.046
+  },
+  {
+   "w": "year",
+   "s": 701.046,
+   "e": 701.358
+  },
+  {
+   "w": "ago.",
+   "s": 701.358,
+   "e": 702.033
+  },
+  {
+   "w": "In",
+   "s": 703.058,
+   "e": 703.158
+  },
+  {
+   "w": "America,",
+   "s": 703.158,
+   "e": 703.733
+  },
+  {
+   "w": "some",
+   "s": 703.833,
+   "e": 703.971
+  },
+  {
+   "w": "of",
+   "s": 703.971,
+   "e": 704.071
+  },
+  {
+   "w": "Temu's",
+   "s": 704.071,
+   "e": 704.483
+  },
+  {
+   "w": "users",
+   "s": 704.483,
+   "e": 704.821
+  },
+  {
+   "w": "have",
+   "s": 704.821,
+   "e": 704.958
+  },
+  {
+   "w": "come",
+   "s": 704.958,
+   "e": 705.208
+  },
+  {
+   "w": "back.",
+   "s": 705.208,
+   "e": 705.783
+  },
+  {
+   "w": "But",
+   "s": 706.517,
+   "e": 706.63
+  },
+  {
+   "w": "the",
+   "s": 706.63,
+   "e": 706.767
+  },
+  {
+   "w": "old",
+   "s": 706.767,
+   "e": 707.055
+  },
+  {
+   "w": "Temu,",
+   "s": 707.055,
+   "e": 707.467
+  },
+  {
+   "w": "the",
+   "s": 707.542,
+   "e": 707.642
+  },
+  {
+   "w": "one",
+   "s": 707.642,
+   "e": 707.867
+  },
+  {
+   "w": "with",
+   "s": 707.867,
+   "e": 708.055
+  },
+  {
+   "w": "free",
+   "s": 708.055,
+   "e": 708.33
+  },
+  {
+   "w": "gifts,",
+   "s": 708.33,
+   "e": 708.817
+  },
+  {
+   "w": "Super",
+   "s": 708.93,
+   "e": 709.317
+  },
+  {
+   "w": "Bowl",
+   "s": 709.317,
+   "e": 709.605
+  },
+  {
+   "w": "ads,",
+   "s": 709.605,
+   "e": 709.967
+  },
+  {
+   "w": "and",
+   "s": 710.005,
+   "e": 710.117
+  },
+  {
+   "w": "almost",
+   "s": 710.117,
+   "e": 710.542
+  },
+  {
+   "w": "no",
+   "s": 710.542,
+   "e": 710.755
+  },
+  {
+   "w": "taxes",
+   "s": 710.755,
+   "e": 711.317
+  },
+  {
+   "w": "on",
+   "s": 711.317,
+   "e": 711.455
+  },
+  {
+   "w": "its",
+   "s": 711.455,
+   "e": 711.592
+  },
+  {
+   "w": "packages,",
+   "s": 711.592,
+   "e": 712.167
+  },
+  {
+   "w": "is",
+   "s": 712.217,
+   "e": 712.38
+  },
+  {
+   "w": "gone.",
+   "s": 712.38,
+   "e": 713.192
+  },
+  {
+   "w": "So,",
+   "s": 714.767,
+   "e": 714.892
+  },
+  {
+   "w": "what",
+   "s": 714.93,
+   "e": 715.055
+  },
+  {
+   "w": "was",
+   "s": 715.055,
+   "e": 715.217
+  },
+  {
+   "w": "Temu,",
+   "s": 715.217,
+   "e": 715.517
+  },
+  {
+   "w": "really?",
+   "s": 715.567,
+   "e": 716.317
+  },
+  {
+   "w": "A",
+   "s": 717.617,
+   "e": 717.705
+  },
+  {
+   "w": "shop?",
+   "s": 717.705,
+   "e": 718.317
+  },
+  {
+   "w": "Yes.",
+   "s": 719.451,
+   "e": 720.026
+  },
+  {
+   "w": "But",
+   "s": 721.007,
+   "e": 721.12
+  },
+  {
+   "w": "also",
+   "s": 721.12,
+   "e": 721.445
+  },
+  {
+   "w": "a",
+   "s": 721.445,
+   "e": 721.52
+  },
+  {
+   "w": "giant",
+   "s": 721.52,
+   "e": 721.845
+  },
+  {
+   "w": "experiment.",
+   "s": 721.845,
+   "e": 722.732
+  },
+  {
+   "w": "What",
+   "s": 723.633,
+   "e": 723.783
+  },
+  {
+   "w": "happens",
+   "s": 723.783,
+   "e": 724.283
+  },
+  {
+   "w": "if",
+   "s": 724.283,
+   "e": 724.408
+  },
+  {
+   "w": "you",
+   "s": 724.408,
+   "e": 724.583
+  },
+  {
+   "w": "sell",
+   "s": 724.583,
+   "e": 724.946
+  },
+  {
+   "w": "almost",
+   "s": 724.946,
+   "e": 725.446
+  },
+  {
+   "w": "everything",
+   "s": 725.446,
+   "e": 725.983
+  },
+  {
+   "w": "at",
+   "s": 725.983,
+   "e": 726.146
+  },
+  {
+   "w": "almost",
+   "s": 726.146,
+   "e": 726.633
+  },
+  {
+   "w": "no",
+   "s": 726.633,
+   "e": 726.871
+  },
+  {
+   "w": "price,",
+   "s": 726.871,
+   "e": 727.333
+  },
+  {
+   "w": "and",
+   "s": 727.408,
+   "e": 727.546
+  },
+  {
+   "w": "pay",
+   "s": 727.546,
+   "e": 727.846
+  },
+  {
+   "w": "for",
+   "s": 727.846,
+   "e": 728.033
+  },
+  {
+   "w": "it",
+   "s": 728.033,
+   "e": 728.183
+  },
+  {
+   "w": "with",
+   "s": 728.183,
+   "e": 728.321
+  },
+  {
+   "w": "the",
+   "s": 728.321,
+   "e": 728.421
+  },
+  {
+   "w": "profits",
+   "s": 728.421,
+   "e": 728.933
+  },
+  {
+   "w": "of",
+   "s": 728.933,
+   "e": 729.033
+  },
+  {
+   "w": "another",
+   "s": 729.033,
+   "e": 729.471
+  },
+  {
+   "w": "giant",
+   "s": 729.471,
+   "e": 729.896
+  },
+  {
+   "w": "business",
+   "s": 729.896,
+   "e": 730.333
+  },
+  {
+   "w": "back",
+   "s": 730.333,
+   "e": 730.608
+  },
+  {
+   "w": "home,",
+   "s": 730.608,
+   "e": 731.108
+  },
+  {
+   "w": "for",
+   "s": 731.208,
+   "e": 731.333
+  },
+  {
+   "w": "as",
+   "s": 731.333,
+   "e": 731.483
+  },
+  {
+   "w": "long",
+   "s": 731.483,
+   "e": 731.708
+  },
+  {
+   "w": "as",
+   "s": 731.708,
+   "e": 731.833
+  },
+  {
+   "w": "it",
+   "s": 731.833,
+   "e": 731.933
+  },
+  {
+   "w": "takes",
+   "s": 731.933,
+   "e": 732.233
+  },
+  {
+   "w": "to",
+   "s": 732.233,
+   "e": 732.321
+  },
+  {
+   "w": "become",
+   "s": 732.321,
+   "e": 732.658
+  },
+  {
+   "w": "a",
+   "s": 732.658,
+   "e": 732.733
+  },
+  {
+   "w": "habit?",
+   "s": 732.733,
+   "e": 733.558
+  },
+  {
+   "w": "For",
+   "s": 734.583,
+   "e": 734.696
+  },
+  {
+   "w": "a",
+   "s": 734.696,
+   "e": 734.758
+  },
+  {
+   "w": "while,",
+   "s": 734.758,
+   "e": 734.983
+  },
+  {
+   "w": "it",
+   "s": 735.021,
+   "e": 735.108
+  },
+  {
+   "w": "worked.",
+   "s": 735.108,
+   "e": 735.708
+  },
+  {
+   "w": "A",
+   "s": 736.554,
+   "e": 736.642
+  },
+  {
+   "w": "five",
+   "s": 736.642,
+   "e": 736.979
+  },
+  {
+   "w": "month",
+   "s": 736.979,
+   "e": 737.167
+  },
+  {
+   "w": "old",
+   "s": 737.167,
+   "e": 737.379
+  },
+  {
+   "w": "app",
+   "s": 737.379,
+   "e": 737.617
+  },
+  {
+   "w": "on",
+   "s": 737.617,
+   "e": 737.717
+  },
+  {
+   "w": "the",
+   "s": 737.717,
+   "e": 737.804
+  },
+  {
+   "w": "biggest",
+   "s": 737.804,
+   "e": 738.129
+  },
+  {
+   "w": "stage",
+   "s": 738.129,
+   "e": 738.492
+  },
+  {
+   "w": "in",
+   "s": 738.492,
+   "e": 738.567
+  },
+  {
+   "w": "America.",
+   "s": 738.567,
+   "e": 739.404
+  },
+  {
+   "w": "A",
+   "s": 740.142,
+   "e": 740.217
+  },
+  {
+   "w": "quiet",
+   "s": 740.217,
+   "e": 740.592
+  },
+  {
+   "w": "engineer",
+   "s": 740.592,
+   "e": 741.142
+  },
+  {
+   "w": "who",
+   "s": 741.142,
+   "e": 741.255
+  },
+  {
+   "w": "became",
+   "s": 741.255,
+   "e": 741.58
+  },
+  {
+   "w": "the",
+   "s": 741.58,
+   "e": 741.667
+  },
+  {
+   "w": "richest",
+   "s": 741.667,
+   "e": 742.067
+  },
+  {
+   "w": "man",
+   "s": 742.067,
+   "e": 742.305
+  },
+  {
+   "w": "in",
+   "s": 742.305,
+   "e": 742.442
+  },
+  {
+   "w": "China.",
+   "s": 742.442,
+   "e": 743.092
+  },
+  {
+   "w": "A",
+   "s": 743.851,
+   "e": 743.926
+  },
+  {
+   "w": "young",
+   "s": 743.926,
+   "e": 744.176
+  },
+  {
+   "w": "company",
+   "s": 744.176,
+   "e": 744.551
+  },
+  {
+   "w": "that",
+   "s": 744.551,
+   "e": 744.701
+  },
+  {
+   "w": "passed",
+   "s": 744.701,
+   "e": 745.014
+  },
+  {
+   "w": "Alibaba.",
+   "s": 745.014,
+   "e": 745.776
+  },
+  {
+   "w": "And",
+   "s": 746.826,
+   "e": 746.939
+  },
+  {
+   "w": "then,",
+   "s": 746.939,
+   "e": 747.101
+  },
+  {
+   "w": "one",
+   "s": 747.151,
+   "e": 747.376
+  },
+  {
+   "w": "small",
+   "s": 747.376,
+   "e": 747.676
+  },
+  {
+   "w": "customs",
+   "s": 747.676,
+   "e": 748.126
+  },
+  {
+   "w": "rule",
+   "s": 748.126,
+   "e": 748.414
+  },
+  {
+   "w": "changed.",
+   "s": 748.414,
+   "e": 749.201
+  },
+  {
+   "w": "And",
+   "s": 749.904,
+   "e": 750.029
+  },
+  {
+   "w": "half",
+   "s": 750.029,
+   "e": 750.292
+  },
+  {
+   "w": "of",
+   "s": 750.292,
+   "e": 750.367
+  },
+  {
+   "w": "the",
+   "s": 750.367,
+   "e": 750.454
+  },
+  {
+   "w": "American",
+   "s": 750.454,
+   "e": 750.929
+  },
+  {
+   "w": "users",
+   "s": 750.929,
+   "e": 751.329
+  },
+  {
+   "w": "were",
+   "s": 751.329,
+   "e": 751.454
+  },
+  {
+   "w": "gone.",
+   "s": 751.454,
+   "e": 752.104
+  },
+  {
+   "w": "Shop",
+   "s": 753.579,
+   "e": 753.792
+  },
+  {
+   "w": "like",
+   "s": 753.792,
+   "e": 753.917
+  },
+  {
+   "w": "a",
+   "s": 753.917,
+   "e": 753.979
+  },
+  {
+   "w": "billionaire,",
+   "s": 753.979,
+   "e": 754.429
+  },
+  {
+   "w": "the",
+   "s": 754.467,
+   "e": 754.617
+  },
+  {
+   "w": "ad",
+   "s": 754.617,
+   "e": 754.879
+  },
+  {
+   "w": "said.",
+   "s": 754.879,
+   "e": 755.479
+  },
+  {
+   "w": "And",
+   "s": 756.27,
+   "e": 756.395
+  },
+  {
+   "w": "for",
+   "s": 756.395,
+   "e": 756.508
+  },
+  {
+   "w": "a",
+   "s": 756.508,
+   "e": 756.595
+  },
+  {
+   "w": "few",
+   "s": 756.595,
+   "e": 756.82
+  },
+  {
+   "w": "years,",
+   "s": 756.82,
+   "e": 757.27
+  },
+  {
+   "w": "the",
+   "s": 757.32,
+   "e": 757.42
+  },
+  {
+   "w": "billionaires",
+   "s": 757.42,
+   "e": 758.095
+  },
+  {
+   "w": "were",
+   "s": 758.095,
+   "e": 758.208
+  },
+  {
+   "w": "the",
+   "s": 758.208,
+   "e": 758.295
+  },
+  {
+   "w": "ones",
+   "s": 758.295,
+   "e": 758.583
+  },
+  {
+   "w": "paying.",
+   "s": 758.583,
+   "e": 759.395
+  },
+  {
+   "w": "Which",
+   "s": 760.42,
+   "e": 760.595
+  },
+  {
+   "w": "hidden",
+   "s": 760.595,
+   "e": 760.87
+  },
+  {
+   "w": "empire",
+   "s": 760.87,
+   "e": 761.345
+  },
+  {
+   "w": "should",
+   "s": 761.345,
+   "e": 761.483
+  },
+  {
+   "w": "we",
+   "s": 761.483,
+   "e": 761.62
+  },
+  {
+   "w": "open",
+   "s": 761.62,
+   "e": 761.945
+  },
+  {
+   "w": "next?",
+   "s": 761.945,
+   "e": 762.595
+  },
+  {
+   "w": "Tell",
+   "s": 763.485,
+   "e": 763.648
+  },
+  {
+   "w": "me",
+   "s": 763.648,
+   "e": 763.748
+  },
+  {
+   "w": "in",
+   "s": 763.748,
+   "e": 763.823
+  },
+  {
+   "w": "the",
+   "s": 763.823,
+   "e": 763.91
+  },
+  {
+   "w": "comments.",
+   "s": 763.91,
+   "e": 764.71
+  },
+  {
+   "w": "And",
+   "s": 765.603,
+   "e": 765.716
+  },
+  {
+   "w": "if",
+   "s": 765.716,
+   "e": 765.816
+  },
+  {
+   "w": "you",
+   "s": 765.816,
+   "e": 765.903
+  },
+  {
+   "w": "want",
+   "s": 765.903,
+   "e": 766.103
+  },
+  {
+   "w": "more",
+   "s": 766.103,
+   "e": 766.328
+  },
+  {
+   "w": "stories",
+   "s": 766.328,
+   "e": 766.766
+  },
+  {
+   "w": "like",
+   "s": 766.766,
+   "e": 766.978
+  },
+  {
+   "w": "this,",
+   "s": 766.978,
+   "e": 767.178
+  },
+  {
+   "w": "subscribe.",
+   "s": 767.228,
+   "e": 768.153
+  },
+  {
+   "w": "The",
+   "s": 768.808,
+   "e": 768.883
+  },
+  {
+   "w": "next",
+   "s": 768.883,
+   "e": 769.146
+  },
+  {
+   "w": "one",
+   "s": 769.146,
+   "e": 769.271
+  },
+  {
+   "w": "might",
+   "s": 769.271,
+   "e": 769.458
+  },
+  {
+   "w": "surprise",
+   "s": 769.458,
+   "e": 769.958
+  },
+  {
+   "w": "you",
+   "s": 769.958,
+   "e": 770.108
+  },
+  {
+   "w": "even",
+   "s": 770.108,
+   "e": 770.408
+  },
+  {
+   "w": "more.",
+   "s": 770.408,
+   "e": 771.033
+  }
+ ]
+}
