@@ -1,0 +1,368 @@
+{
+ "ec_fine": {
+  "file": "ec_fine.png",
+  "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-temu-eu200-million-breaching-digital-services-act",
+  "domain": "ec.europa.eu",
+  "h1": [
+   68,
+   260,
+   1372,
+   408
+  ],
+  "mark": [
+   [
+    423.46875,
+    217,
+    505.453125,
+    234
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "euronews_fine": {
+  "file": "euronews_fine.png",
+  "url": "https://www.euronews.com/next/2026/05/28/eu-fines-chinese-e-commerce-giant-temu-200-million-for-dangerous-baby-toys-and-faulty-char",
+  "domain": "euronews.com",
+  "h1": [
+   117,
+   260,
+   967,
+   416
+  ],
+  "mark": [
+   [
+    582.640625,
+    311,
+    919.296875,
+    365
+   ],
+   [
+    117,
+    363,
+    618.953125,
+    417
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "ark_ag": {
+  "file": "ark_ag.png",
+  "url": "https://arkansasag.gov/news_releases/attorney-general-griffin-sues-chinese-e-commerce-company-temu-for-deceiving-arkansans-illegally-accessing-their-personal-information/",
+  "domain": "arkansasag.gov",
+  "h1": [
+   250,
+   260,
+   1190,
+   404
+  ],
+  "mark": [
+   [
+    316.625,
+    755.75,
+    594.859375,
+    779.75
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "house_report": {
+  "file": "house_report.png",
+  "url": "https://chinaselectcommittee.house.gov/media/press-releases/select-committee-releases-interim-findings-shein-temu-forced-labor",
+  "domain": "house.gov",
+  "h1": [
+   491.9375,
+   89,
+   948.0625,
+   156.1875
+  ],
+  "mark": [
+   [
+    311.4375,
+    958,
+    616,
+    977
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "bof_forced": {
+  "file": "bof_forced.png",
+  "url": "https://www.businessoffashion.com/articles/sustainability/temu-congress-forced-labour-xinjiang-china-shein/",
+  "domain": "businessoffashion.com",
+  "h1": [
+   272,
+   128,
+   910.25,
+   178
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "nbc_dau": {
+  "file": "nbc_dau.png",
+  "url": "https://www.nbcnews.com/business/business-news/shein-temu-see-us-demand-plunge-loophole-cheap-goods-closes-rcna211130",
+  "domain": "cnbc.com via nbcnews.com",
+  "h1": [
+   340,
+   260,
+   1300,
+   380
+  ],
+  "mark": [
+   [
+    642.0625,
+    958,
+    749.34375,
+    979
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "fortune_richest": {
+  "file": "fortune_richest.png",
+  "url": "https://fortune.com/asia/2024/08/09/colin-huang-pdd-founder-pinduoduo-temu-china-richest-person-overtakes-zhong-shanshan/",
+  "domain": "fortune.com",
+  "h1": [
+   89,
+   260.59375,
+   181.015625,
+   280.59375
+  ],
+  "mark": [
+   [
+    290.46875,
+    508,
+    565.640625,
+    556
+   ],
+   [
+    48,
+    556,
+    177.640625,
+    604
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "fortune_alibaba": {
+  "file": "fortune_alibaba.png",
+  "url": "https://fortune.com/2023/11/30/alibaba-market-value-below-pdd-china/",
+  "domain": "fortune.com",
+  "h1": [
+   89,
+   260.59375,
+   181.015625,
+   280.59375
+  ],
+  "mark": [
+   [
+    181.5,
+    1009.875,
+    405.078125,
+    1029.875
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "techcrunch_alibaba": {
+  "file": "techcrunch_alibaba.png",
+  "url": "https://techcrunch.com/2023/11/30/as-temu-shakes-up-global-ecommerce-pdd-nears-overtaking-alibaba/",
+  "domain": "techcrunch.com",
+  "h1": [
+   142.5,
+   260,
+   896.5,
+   348
+  ],
+  "mark": [
+   [
+    142.5,
+    306,
+    691.828125,
+    346
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "wiki_temu": {
+  "file": "wiki_temu.png",
+  "url": "https://en.wikipedia.org/wiki/Temu",
+  "domain": "wikipedia.org",
+  "h1": [
+   264,
+   90.046875,
+   1031.296875,
+   129.640625
+  ],
+  "mark": [
+   [
+    269.671875,
+    550.390625,
+    424.40625,
+    567.390625
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "wiki_pdd": {
+  "file": "wiki_pdd.png",
+  "url": "https://en.wikipedia.org/wiki/PDD_Holdings",
+  "domain": "wikipedia.org",
+  "h1": [
+   264,
+   260.625,
+   1031.296875,
+   300.21875
+  ],
+  "mark": [
+   [
+    1001.0625,
+    1087.8125,
+    1078.546875,
+    1103.8125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "wiki_huang": {
+  "file": "wiki_huang.png",
+  "url": "https://en.wikipedia.org/wiki/Colin_Huang",
+  "domain": "wikipedia.org",
+  "h1": [
+   264,
+   90.046875,
+   1031.296875,
+   129.640625
+  ],
+  "mark": [
+   [
+    395.65625,
+    785.859375,
+    447.25,
+    802.859375
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "wiki_deminimis": {
+  "file": "wiki_deminimis.png",
+  "url": "https://en.wikipedia.org/wiki/De_minimis_exemption",
+  "domain": "wikipedia.org",
+  "h1": [
+   264,
+   90.046875,
+   1031.296875,
+   129.640625
+  ],
+  "mark": [
+   [
+    738.890625,
+    918.203125,
+    774.5,
+    935.203125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "irish_times": {
+  "file": "irish_times.png",
+  "url": "https://www.irishtimes.com/business/2026/05/28/eu-fines-chinas-temu-200mn-for-failing-to-prevent-sale-of-illegal-goods/",
+  "domain": "irishtimes.com",
+  "h1": [
+   72,
+   181,
+   1368,
+   287.375
+  ],
+  "mark": [
+   [
+    394.625,
+    307.375,
+    826.84375,
+    337.375
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "retailgazette": {
+  "file": "retailgazette.png",
+  "url": "https://www.retailgazette.co.uk/blog/2023/06/temu-forced-labour/",
+  "domain": "retailgazette.co.uk",
+  "h1": [
+   552.8125,
+   260.6875,
+   887.1875,
+   313.6875
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "malwarebytes": {
+  "file": "malwarebytes.png",
+  "url": "https://www.malwarebytes.com/blog/news/2024/06/temu-sued-for-being-dangerous-malware-by-arkansas-attorney-general",
+  "domain": "malwarebytes.com",
+  "h1": [
+   135,
+   242.484375,
+   605,
+   407.484375
+  ],
+  "mark": [
+   [
+    153.796875,
+    299.484375,
+    484.15625,
+    350.484375
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ }
+}
