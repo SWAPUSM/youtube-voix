@@ -1,0 +1,1044 @@
+1
+00:00:00,035 --> 00:00:04,072
+In February twenty twenty three, more than a hundred million Americans
+
+2
+00:00:03,972 --> 00:00:06,088
+sat down to watch the Super Bowl.
+
+3
+00:00:06,307 --> 00:00:09,312
+And in the middle of the game, they saw an ad for an app most
+
+4
+00:00:09,212 --> 00:00:10,759
+of them had never heard of.
+
+5
+00:00:11,310 --> 00:00:12,762
+The app was five months old.
+
+6
+00:00:13,615 --> 00:00:14,544
+Five months.
+
+7
+00:00:14,948 --> 00:00:18,736
+And it had just paid around seven million dollars for thirty seconds
+
+8
+00:00:18,635 --> 00:00:19,522
+of airtime.
+
+9
+00:00:19,696 --> 00:00:22,422
+Then it paid again, for a second spot, in the same game.
+
+10
+00:00:22,972 --> 00:00:24,332
+Its slogan was simple.
+
+11
+00:00:24,757 --> 00:00:25,972
+Shop like a billionaire.
+
+12
+00:00:26,521 --> 00:00:30,114
+Within a year, it was the most downloaded free app on the iPhone
+
+13
+00:00:30,013 --> 00:00:30,841
+in America.
+
+14
+00:00:30,998 --> 00:00:34,640
+People were buying phone cases for two dollars, dresses for six,
+
+15
+00:00:34,627 --> 00:00:35,859
+drones for twenty.
+
+16
+00:00:36,408 --> 00:00:37,771
+And here's the strange part.
+
+17
+00:00:37,947 --> 00:00:41,585
+According to one estimate, on a typical order, the company was
+
+18
+00:00:41,484 --> 00:00:43,405
+losing about thirty dollars.
+
+19
+00:00:43,982 --> 00:00:45,615
+So who was paying for all of this?
+
+20
+00:00:45,902 --> 00:00:49,463
+Who's the quiet man behind it, who became the richest person in
+
+21
+00:00:49,363 --> 00:00:49,969
+China?
+
+22
+00:00:50,305 --> 00:00:54,312
+And how did one small customs rule, almost nobody had ever heard
+
+23
+00:00:54,212 --> 00:00:56,667
+of, cut its American users in half?
+
+24
+00:00:57,216 --> 00:00:58,945
+This is the hidden story of Temu.
+
+25
+00:00:59,814 --> 00:01:03,689
+To understand Temu, you first have to meet a man who almost never
+
+26
+00:01:03,588 --> 00:01:04,661
+gives interviews.
+
+27
+00:01:05,212 --> 00:01:06,625
+His name is Colin Huang.
+
+28
+00:01:07,001 --> 00:01:10,844
+He was born in Hangzhou, China, on the first of January, nineteen
+
+29
+00:01:10,745 --> 00:01:11,244
+eighty.
+
+30
+00:01:11,436 --> 00:01:12,619
+A gifted student.
+
+31
+00:01:12,951 --> 00:01:16,928
+He studied computer science at Zhejiang University, then went
+
+32
+00:01:16,828 --> 00:01:21,275
+to America, to the University of Wisconsin, for his master's degree.
+
+33
+00:01:21,825 --> 00:01:23,835
+In two thousand four, he joined Google.
+
+34
+00:01:23,968 --> 00:01:26,609
+A young engineer, in the right place, at the right time.
+
+35
+00:01:26,778 --> 00:01:30,363
+A couple of years later, he helped launch Google's office in China.
+
+36
+00:01:30,927 --> 00:01:31,891
+Then he left.
+
+37
+00:01:32,206 --> 00:01:33,894
+He started his own companies.
+
+38
+00:01:34,207 --> 00:01:36,402
+A few online shops, a gaming business.
+
+39
+00:01:36,614 --> 00:01:37,706
+Some of them did well.
+
+40
+00:01:38,055 --> 00:01:39,009
+He made money.
+
+41
+00:01:39,418 --> 00:01:43,042
+And then, according to people close to him, he got sick, stepped
+
+42
+00:01:42,942 --> 00:01:45,016
+back, and spent about a year at home.
+
+43
+00:01:45,158 --> 00:01:45,925
+Thinking.
+
+44
+00:01:46,775 --> 00:01:49,222
+What he came up with was a very old idea.
+
+45
+00:01:49,393 --> 00:01:50,421
+Buying together.
+
+46
+00:01:50,971 --> 00:01:54,004
+In twenty fifteen, he launched an app called Pinduoduo.
+
+47
+00:01:54,155 --> 00:01:57,049
+Roughly, it means: together, more savings, more fun.
+
+48
+00:01:57,614 --> 00:01:58,745
+Here's how it worked.
+
+49
+00:01:59,180 --> 00:02:00,345
+You see a product.
+
+50
+00:02:00,688 --> 00:02:01,929
+Say, a box of fruit.
+
+51
+00:02:02,313 --> 00:02:04,137
+If you buy alone, you pay one price.
+
+52
+00:02:04,239 --> 00:02:07,163
+But if you get your friends to buy with you, the price drops.
+
+53
+00:02:07,370 --> 00:02:10,444
+So people shared the deals with their friends, on their phones,
+
+54
+00:02:10,419 --> 00:02:11,468
+again and again.
+
+55
+00:02:12,019 --> 00:02:14,162
+It started with fruit and farm products.
+
+56
+00:02:14,419 --> 00:02:17,745
+Cheap stuff, for people in smaller Chinese cities that the big
+
+57
+00:02:17,645 --> 00:02:19,460
+platforms mostly ignored.
+
+58
+00:02:20,009 --> 00:02:21,080
+And it exploded.
+
+59
+00:02:21,651 --> 00:02:25,575
+Just three years later, in twenty eighteen, Pinduoduo was listed
+
+60
+00:02:25,475 --> 00:02:27,234
+on the Nasdaq, in New York.
+
+61
+00:02:27,437 --> 00:02:29,944
+Valued at more than thirty two billion dollars.
+
+62
+00:02:30,192 --> 00:02:34,079
+In twenty twenty one, Colin Huang stepped down as chairman, and
+
+63
+00:02:33,979 --> 00:02:36,359
+pretty much disappeared from public view.
+
+64
+00:02:37,210 --> 00:02:39,102
+But the company he built wasn't done.
+
+65
+00:02:39,312 --> 00:02:40,729
+It was looking at America.
+
+66
+00:02:41,298 --> 00:02:45,061
+In September twenty twenty two, a new app quietly went live in
+
+67
+00:02:44,961 --> 00:02:46,121
+the United States.
+
+68
+00:02:46,246 --> 00:02:48,015
+Its headquarters were in Boston.
+
+69
+00:02:48,353 --> 00:02:49,554
+Its name was Temu.
+
+70
+00:02:50,122 --> 00:02:50,961
+And the name?
+
+71
+00:02:51,449 --> 00:02:53,283
+It's said to come from a little phrase.
+
+72
+00:02:53,417 --> 00:02:54,657
+Team up, price down.
+
+73
+00:02:55,228 --> 00:02:58,769
+Now, from the outside, Temu looked like any other online store.
+
+74
+00:02:58,889 --> 00:03:02,229
+But behind the screen, it worked in a very unusual way.
+
+75
+00:03:02,798 --> 00:03:06,128
+Most marketplaces let sellers do everything themselves.
+
+76
+00:03:06,288 --> 00:03:09,460
+Set their prices, ship their products, handle the customers.
+
+77
+00:03:09,604 --> 00:03:10,734
+Temu flipped that.
+
+78
+00:03:11,086 --> 00:03:14,948
+A factory in China agrees on a price with Temu, and sends its
+
+79
+00:03:14,848 --> 00:03:16,644
+goods to a Temu warehouse.
+
+80
+00:03:16,837 --> 00:03:18,581
+And from there, Temu does the rest.
+
+81
+00:03:18,686 --> 00:03:20,151
+It decides the price you see.
+
+82
+00:03:20,312 --> 00:03:23,270
+It handles the shipping, the ads, the customer service.
+
+83
+00:03:23,820 --> 00:03:26,574
+And if another factory can make the same thing cheaper?
+
+84
+00:03:26,907 --> 00:03:28,989
+Temu can simply go with the cheaper one.
+
+85
+00:03:29,538 --> 00:03:31,674
+For the factories, that meant huge orders.
+
+86
+00:03:31,818 --> 00:03:33,245
+But also huge pressure.
+
+87
+00:03:33,612 --> 00:03:37,350
+In twenty twenty four, dozens of suppliers showed up at Temu's
+
+88
+00:03:37,251 --> 00:03:39,572
+offices in Guangzhou to protest.
+
+89
+00:03:39,724 --> 00:03:42,808
+They said they were being hit with fines they couldn't understand.
+
+90
+00:03:42,978 --> 00:03:46,239
+One supplier said it had received two hundred and seventy nine
+
+91
+00:03:46,139 --> 00:03:46,824
+fines.
+
+92
+00:03:47,043 --> 00:03:50,775
+Around sixteen million dollars in total, according to reports.
+
+93
+00:03:51,626 --> 00:03:52,962
+There was one more piece.
+
+94
+00:03:53,295 --> 00:03:55,676
+And it might have been the most important one of all.
+
+95
+00:03:56,227 --> 00:03:57,772
+It's a rule called de minimis.
+
+96
+00:03:57,973 --> 00:04:00,707
+It's Latin, more or less, for: too small to matter.
+
+97
+00:04:01,259 --> 00:04:05,060
+Under this rule, a package worth less than eight hundred dollars
+
+98
+00:04:04,960 --> 00:04:08,576
+could enter the United States without paying import taxes.
+
+99
+00:04:08,804 --> 00:04:10,296
+Temu's parcels were small.
+
+100
+00:04:10,639 --> 00:04:11,507
+Very small.
+
+101
+00:04:11,868 --> 00:04:15,055
+They often went straight from China to your door, one by one.
+
+102
+00:04:15,633 --> 00:04:17,421
+So millions of little packages.
+
+103
+00:04:17,779 --> 00:04:19,850
+And almost no taxes on any of them.
+
+104
+00:04:20,764 --> 00:04:21,980
+Remember that rule.
+
+105
+00:04:22,327 --> 00:04:23,801
+Because it's going to come back.
+
+106
+00:04:24,401 --> 00:04:26,942
+Back to that Super Bowl in twenty twenty three.
+
+107
+00:04:27,076 --> 00:04:28,671
+Temu wasn't just buying an ad.
+
+108
+00:04:28,874 --> 00:04:31,344
+It was buying attention, at almost any price.
+
+109
+00:04:31,476 --> 00:04:35,093
+It ran the ad twice, and promised ten million dollars in gifts
+
+110
+00:04:34,992 --> 00:04:35,939
+and coupons.
+
+111
+00:04:36,490 --> 00:04:37,572
+And the next year?
+
+112
+00:04:38,072 --> 00:04:39,286
+It came back bigger.
+
+113
+00:04:39,670 --> 00:04:42,185
+Five ads in the twenty twenty four Super Bowl.
+
+114
+00:04:42,372 --> 00:04:44,249
+Three during the game, two right after.
+
+115
+00:04:44,399 --> 00:04:47,778
+Each thirty second spot cost around seven million dollars.
+
+116
+00:04:48,004 --> 00:04:50,893
+Some critics called them some of the worst ads of the night.
+
+117
+00:04:51,442 --> 00:04:52,552
+But did that matter?
+
+118
+00:04:53,129 --> 00:04:54,059
+Not really.
+
+119
+00:04:54,440 --> 00:04:56,033
+Because the app kept climbing.
+
+120
+00:04:56,382 --> 00:04:59,883
+In twenty twenty three, it was the most downloaded free app in
+
+121
+00:04:59,783 --> 00:05:01,149
+America's App Store.
+
+122
+00:05:01,365 --> 00:05:04,230
+Hundreds of millions of downloads around the world.
+
+123
+00:05:05,086 --> 00:05:06,545
+So here's the big question.
+
+124
+00:05:06,755 --> 00:05:09,432
+How do you make money selling a dress for six dollars?
+
+125
+00:05:09,982 --> 00:05:11,956
+The short answer is, at first, you don't.
+
+126
+00:05:12,524 --> 00:05:16,079
+In twenty twenty three, the magazine Wired looked at the numbers.
+
+127
+00:05:16,213 --> 00:05:17,197
+Its estimate?
+
+128
+00:05:17,788 --> 00:05:21,164
+Temu was losing around thirty dollars on the average order.
+
+129
+00:05:21,365 --> 00:05:24,858
+That's free shipping on a small parcel from Guangzhou, plus the
+
+130
+00:05:24,757 --> 00:05:26,432
+discounts, plus the ads.
+
+131
+00:05:26,603 --> 00:05:29,903
+Add it all up, and that could mean hundreds of millions of dollars
+
+132
+00:05:29,802 --> 00:05:30,436
+a year.
+
+133
+00:05:30,985 --> 00:05:33,197
+Other analysts doubted that exact number.
+
+134
+00:05:33,396 --> 00:05:35,391
+Temu doesn't publish its own results.
+
+135
+00:05:35,557 --> 00:05:37,701
+But almost everyone agreed on one thing.
+
+136
+00:05:37,862 --> 00:05:39,677
+Temu was spending money like crazy.
+
+137
+00:05:39,824 --> 00:05:40,956
+Not by accident.
+
+138
+00:05:41,350 --> 00:05:42,328
+On purpose.
+
+139
+00:05:43,189 --> 00:05:44,385
+The plan was simple.
+
+140
+00:05:44,762 --> 00:05:46,014
+Get you to open the app.
+
+141
+00:05:46,244 --> 00:05:47,644
+Then get you to come back.
+
+142
+00:05:47,783 --> 00:05:48,467
+Again.
+
+143
+00:05:48,807 --> 00:05:49,635
+And again.
+
+144
+00:05:49,975 --> 00:05:52,095
+Until shopping on Temu became a habit.
+
+145
+00:05:52,644 --> 00:05:55,427
+And to keep you coming back, the app played games with you.
+
+146
+00:05:55,598 --> 00:05:56,403
+Literally.
+
+147
+00:05:56,994 --> 00:05:58,550
+Spin a wheel, to win a coupon.
+
+148
+00:05:58,718 --> 00:05:59,979
+Grow a virtual puppy.
+
+149
+00:06:00,278 --> 00:06:02,182
+Invite your friends, to get free stuff.
+
+150
+00:06:02,387 --> 00:06:03,963
+Little timers counting down.
+
+151
+00:06:04,375 --> 00:06:07,016
+Messages telling you an item is almost sold out.
+
+152
+00:06:07,569 --> 00:06:08,180
+Fun?
+
+153
+00:06:08,685 --> 00:06:09,345
+Maybe.
+
+154
+00:06:09,750 --> 00:06:12,265
+But in Europe, consumer groups saw it differently.
+
+155
+00:06:12,459 --> 00:06:14,896
+In twenty twenty four, they filed a complaint.
+
+156
+00:06:15,059 --> 00:06:18,684
+Later that year, European authorities pointed to what they called
+
+157
+00:06:18,584 --> 00:06:21,247
+forced gamification, and fake discounts.
+
+158
+00:06:21,401 --> 00:06:25,307
+Temu agreed to remove the mandatory wheel in the European Union.
+
+159
+00:06:26,170 --> 00:06:28,751
+Still, for a while, the strategy looked like genius.
+
+160
+00:06:29,300 --> 00:06:32,996
+On the thirtieth of November, twenty twenty three, something happened
+
+161
+00:06:32,896 --> 00:06:35,064
+that nobody in China expected.
+
+162
+00:06:35,235 --> 00:06:39,636
+The company behind Temu, now called PDD Holdings, briefly became
+
+163
+00:06:39,536 --> 00:06:41,114
+worth more than Alibaba.
+
+164
+00:06:41,288 --> 00:06:42,951
+The giant created by Jack Ma.
+
+165
+00:06:43,500 --> 00:06:46,925
+Alibaba had ruled Chinese online shopping for twenty years.
+
+166
+00:06:47,093 --> 00:06:50,124
+And now, this younger company had passed it, in New York.
+
+167
+00:06:50,247 --> 00:06:54,197
+Inside Alibaba, Jack Ma reportedly told his teams that they had
+
+168
+00:06:54,096 --> 00:06:55,227
+to change course.
+
+169
+00:06:55,778 --> 00:06:59,229
+The following summer, in August twenty twenty four, Bloomberg
+
+170
+00:06:59,129 --> 00:07:02,066
+named Colin Huang the richest person in China.
+
+171
+00:07:02,199 --> 00:07:04,059
+About forty eight billion dollars.
+
+172
+00:07:04,608 --> 00:07:08,167
+The quiet man who had disappeared from public life was now at
+
+173
+00:07:08,067 --> 00:07:08,735
+the top.
+
+174
+00:07:08,843 --> 00:07:12,612
+And PDD had moved its headquarters to Dublin, in Ireland.
+
+175
+00:07:13,512 --> 00:07:17,564
+But the faster Temu grew, the more people started asking questions.
+
+176
+00:07:18,132 --> 00:07:21,282
+In June twenty twenty three, a committee of the U.S.
+
+177
+00:07:21,182 --> 00:07:23,824
+House of Representatives published a report.
+
+178
+00:07:23,930 --> 00:07:27,821
+It said there was an extremely high risk that Temu's supply chain
+
+179
+00:07:27,721 --> 00:07:29,483
+was tainted by forced labor.
+
+180
+00:07:29,665 --> 00:07:33,734
+The report said Temu didn't expressly ban products from Xinjiang,
+
+181
+00:07:33,721 --> 00:07:37,134
+a region at the heart of these concerns, and didn't run audits
+
+182
+00:07:37,033 --> 00:07:37,693
+to check.
+
+183
+00:07:38,257 --> 00:07:39,664
+Then came the app itself.
+
+184
+00:07:40,069 --> 00:07:43,820
+In twenty twenty three, Google pulled the Chinese Pinduoduo app
+
+185
+00:07:43,720 --> 00:07:47,501
+from its Play Store, saying some versions contained malware.
+
+186
+00:07:47,617 --> 00:07:49,335
+That was the Chinese app, not Temu.
+
+187
+00:07:49,548 --> 00:07:51,659
+But it belonged to the same parent company.
+
+188
+00:07:52,209 --> 00:07:56,088
+And in June twenty twenty four, the attorney general of Arkansas
+
+189
+00:07:55,988 --> 00:07:56,845
+sued Temu.
+
+190
+00:07:57,007 --> 00:08:00,414
+The lawsuit claimed that Temu was, in its words, functionally
+
+191
+00:08:00,314 --> 00:08:01,692
+malware and spyware.
+
+192
+00:08:02,257 --> 00:08:03,612
+Temu denied all of it.
+
+193
+00:08:03,964 --> 00:08:07,282
+It said it takes privacy seriously, and that it doesn't allow
+
+194
+00:08:07,182 --> 00:08:08,191
+forced labor.
+
+195
+00:08:08,382 --> 00:08:10,843
+Those claims were allegations, and Temu fought them.
+
+196
+00:08:11,692 --> 00:08:14,684
+But in the end, what hit Temu hardest wasn't a lawsuit.
+
+197
+00:08:14,889 --> 00:08:16,233
+It was that little rule.
+
+198
+00:08:16,620 --> 00:08:17,385
+Remember?
+
+199
+00:08:17,927 --> 00:08:18,794
+De minimis.
+
+200
+00:08:19,362 --> 00:08:23,112
+In twenty twenty five, the United States ended it for packages
+
+201
+00:08:23,012 --> 00:08:24,175
+coming from China.
+
+202
+00:08:24,324 --> 00:08:27,764
+From the second of May, those small parcels were suddenly taxed.
+
+203
+00:08:27,920 --> 00:08:29,370
+And the taxes were brutal.
+
+204
+00:08:29,721 --> 00:08:31,075
+Up to ninety percent.
+
+205
+00:08:31,625 --> 00:08:33,295
+The effect was almost immediate.
+
+206
+00:08:34,184 --> 00:08:37,697
+According to the data firm Sensor Tower, in May twenty twenty
+
+207
+00:08:37,596 --> 00:08:42,610
+five, Temu's daily active users in America fell by fifty two percent,
+
+208
+00:08:42,610 --> 00:08:43,882
+compared with March.
+
+209
+00:08:44,448 --> 00:08:45,408
+More than half.
+
+210
+00:08:45,830 --> 00:08:46,849
+In a few weeks.
+
+211
+00:08:47,412 --> 00:08:48,644
+Temu cut its ads.
+
+212
+00:08:48,979 --> 00:08:50,403
+Prices on the app went up.
+
+213
+00:08:50,561 --> 00:08:54,277
+It started recruiting American sellers who already had goods in
+
+214
+00:08:54,177 --> 00:08:55,635
+American warehouses.
+
+215
+00:08:55,773 --> 00:08:57,916
+And it turned its attention somewhere else.
+
+216
+00:08:58,135 --> 00:08:58,815
+Europe.
+
+217
+00:08:59,365 --> 00:09:01,051
+But Europe was waiting for it, too.
+
+218
+00:09:01,900 --> 00:09:05,632
+On the twenty eighth of May, twenty twenty six, the European Commission
+
+219
+00:09:05,532 --> 00:09:08,243
+fined Temu two hundred million euros.
+
+220
+00:09:08,458 --> 00:09:12,672
+Investigators said Temu hadn't properly assessed the risk of illegal
+
+221
+00:09:12,572 --> 00:09:14,158
+products on its platform.
+
+222
+00:09:14,297 --> 00:09:17,908
+Mystery shoppers had found things like dangerous baby toys and
+
+223
+00:09:17,808 --> 00:09:18,926
+faulty chargers.
+
+224
+00:09:19,475 --> 00:09:23,170
+It was only the second fine ever handed out under Europe's new
+
+225
+00:09:23,070 --> 00:09:24,192
+digital rules.
+
+226
+00:09:24,330 --> 00:09:26,588
+The first one went to Elon Musk's X.
+
+227
+00:09:26,488 --> 00:09:28,899
+Temu said it disagreed with the decision.
+
+228
+00:09:29,469 --> 00:09:31,493
+So where does that leave the empire today?
+
+229
+00:09:32,085 --> 00:09:33,022
+Still huge.
+
+230
+00:09:33,452 --> 00:09:37,465
+In twenty twenty five, PDD Holdings made more than four hundred
+
+231
+00:09:37,365 --> 00:09:39,724
+and thirty billion yuan in revenue.
+
+232
+00:09:39,937 --> 00:09:42,182
+That's around sixty two billion dollars.
+
+233
+00:09:42,365 --> 00:09:43,667
+But its profit fell.
+
+234
+00:09:44,216 --> 00:09:47,611
+And in its latest results, published in November twenty twenty
+
+235
+00:09:47,511 --> 00:09:49,740
+six, revenue stopped growing.
+
+236
+00:09:49,849 --> 00:09:53,295
+The part of the business most linked to Temu went down by twelve
+
+237
+00:09:53,195 --> 00:09:53,838
+percent.
+
+238
+00:09:53,957 --> 00:09:57,141
+And the company is now spending less on marketing than it did
+
+239
+00:09:57,041 --> 00:09:57,965
+a year ago.
+
+240
+00:09:58,533 --> 00:10:01,221
+In America, some of Temu's users have come back.
+
+241
+00:10:01,404 --> 00:10:05,218
+But the old Temu, the one with free gifts, Super Bowl ads, and
+
+242
+00:10:05,118 --> 00:10:08,048
+almost no taxes on its packages, is gone.
+
+243
+00:10:09,149 --> 00:10:10,590
+So, what was Temu, really?
+
+244
+00:10:11,311 --> 00:10:12,038
+A shop?
+
+245
+00:10:12,578 --> 00:10:13,199
+Yes.
+
+246
+00:10:13,605 --> 00:10:15,258
+But also a giant experiment.
+
+247
+00:10:15,600 --> 00:10:19,451
+What happens if you sell almost everything at almost no price,
+
+248
+00:10:19,426 --> 00:10:22,826
+and pay for it with the profits of another giant business back
+
+249
+00:10:22,725 --> 00:10:25,531
+home, for as long as it takes to become a habit?
+
+250
+00:10:26,081 --> 00:10:27,214
+For a while, it worked.
+
+251
+00:10:27,509 --> 00:10:30,295
+A five month old app on the biggest stage in America.
+
+252
+00:10:30,485 --> 00:10:33,385
+A quiet engineer who became the richest man in China.
+
+253
+00:10:33,595 --> 00:10:35,494
+A young company that passed Alibaba.
+
+254
+00:10:36,043 --> 00:10:38,345
+And then, one small customs rule changed.
+
+255
+00:10:38,523 --> 00:10:40,594
+And half of the American users were gone.
+
+256
+00:10:41,596 --> 00:10:43,365
+Shop like a billionaire, the ad said.
+
+257
+00:10:43,581 --> 00:10:46,524
+And for a few years, the billionaires were the ones paying.
+
+258
+00:10:47,075 --> 00:10:49,224
+Which hidden empire should we open next?
+
+259
+00:10:49,583 --> 00:10:50,793
+Tell me in the comments.
+
+260
+00:10:51,160 --> 00:10:53,687
+And if you want more stories like this, subscribe.
+
+261
+00:10:53,817 --> 00:10:55,949
+The next one might surprise you even more.
+
