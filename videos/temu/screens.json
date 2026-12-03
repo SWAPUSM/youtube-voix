@@ -1,0 +1,98 @@
+[
+ {
+  "key": "ec_fine",
+  "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-temu-eu200-million-breaching-digital-services-act",
+  "mark": "€200 million",
+  "domain": "ec.europa.eu"
+ },
+ {
+  "key": "euronews_fine",
+  "url": "https://www.euronews.com/next/2026/05/28/eu-fines-chinese-e-commerce-giant-temu-200-million-for-dangerous-baby-toys-and-faulty-char",
+  "mark": "dangerous baby toys and faulty chargers",
+  "domain": "euronews.com"
+ },
+ {
+  "key": "ark_ag",
+  "url": "https://arkansasag.gov/news_releases/attorney-general-griffin-sues-chinese-e-commerce-company-temu-for-deceiving-arkansans-illegally-accessing-their-personal-information/",
+  "mark": "functionally malware and spyware",
+  "domain": "arkansasag.gov"
+ },
+ {
+  "key": "house_report",
+  "url": "https://chinaselectcommittee.house.gov/media/press-releases/select-committee-releases-interim-findings-shein-temu-forced-labor",
+  "mark": "Temu has no system to ensure compliance",
+  "domain": "house.gov"
+ },
+ {
+  "key": "bof_forced",
+  "url": "https://www.businessoffashion.com/articles/sustainability/temu-congress-forced-labour-xinjiang-china-shein/",
+  "mark": "extremely high risk",
+  "domain": "businessoffashion.com"
+ },
+ {
+  "key": "nbc_dau",
+  "url": "https://www.nbcnews.com/business/business-news/shein-temu-see-us-demand-plunge-loophole-cheap-goods-closes-rcna211130",
+  "mark": "dropped 52%",
+  "domain": "cnbc.com via nbcnews.com"
+ },
+ {
+  "key": "fortune_richest",
+  "url": "https://fortune.com/asia/2024/08/09/colin-huang-pdd-founder-pinduoduo-temu-china-richest-person-overtakes-zhong-shanshan/",
+  "mark": "China’s richest person",
+  "domain": "fortune.com"
+ },
+ {
+  "key": "fortune_alibaba",
+  "url": "https://fortune.com/2023/11/30/alibaba-market-value-below-pdd-china/",
+  "mark": "Alibaba briefly lost its position",
+  "domain": "fortune.com"
+ },
+ {
+  "key": "techcrunch_alibaba",
+  "url": "https://techcrunch.com/2023/11/30/as-temu-shakes-up-global-ecommerce-pdd-nears-overtaking-alibaba/",
+  "mark": "PDD nears overtaking Alibaba",
+  "domain": "techcrunch.com"
+ },
+ {
+  "key": "wiki_temu",
+  "url": "https://en.wikipedia.org/wiki/Temu",
+  "mark": "Team Up, Price Down",
+  "domain": "wikipedia.org"
+ },
+ {
+  "key": "wiki_pdd",
+  "url": "https://en.wikipedia.org/wiki/PDD_Holdings",
+  "mark": "Colin Huang",
+  "domain": "wikipedia.org"
+ },
+ {
+  "key": "wiki_huang",
+  "url": "https://en.wikipedia.org/wiki/Colin_Huang",
+  "mark": "Google",
+  "domain": "wikipedia.org"
+ },
+ {
+  "key": "wiki_deminimis",
+  "url": "https://en.wikipedia.org/wiki/De_minimis_exemption",
+  "mark": "$800",
+  "domain": "wikipedia.org"
+ },
+ {
+  "key": "irish_times",
+  "url": "https://www.irishtimes.com/business/2026/05/28/eu-fines-chinas-temu-200mn-for-failing-to-prevent-sale-of-illegal-goods/",
+  "mark": "second company to be punished",
+  "domain": "irishtimes.com"
+ },
+ {
+  "key": "retailgazette",
+  "url": "https://www.retailgazette.co.uk/blog/2023/06/temu-forced-labour/",
+  "mark": "extremely high risk",
+  "domain": "retailgazette.co.uk"
+ },
+ {
+  "key": "malwarebytes",
+  "url": "https://www.malwarebytes.com/blog/news/2024/06/temu-sued-for-being-dangerous-malware-by-arkansas-attorney-general",
+  "mark": "dangerous malware",
+  "domain": "malwarebytes.com"
+ }
+]
