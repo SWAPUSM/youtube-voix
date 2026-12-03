@@ -99,10 +99,10 @@ P[5] = [{"phone": True, "speed": 1300, "bubbles": ["#1 app", "2023"], "cues": {"
         {"cols": [{"big": "$2", "sub": "phone case"}, {"big": "$6", "sub": "dress"},
                   {"big": "$20", "sub": "drone", "highlight": True}], "at": "People were buying",
          "cues": {"c0": "phone cases", "c1": "dresses", "c2": "drones"}}]
-P[6] = [clip("money_burn:1", 3, big="The strange part", cues={"big": "strange part"}),
+P[6] = [clip("phone_shop:0", 3, big="The strange part", cues={"big": "strange part"}),
         stat(None, 30, at="on a typical", cue="thirty dollars", prefix="-$", kicker="Loss per order",
              sub="Estimate (Wired, 2023)")]
-P[7] = [clip("money_burn:3", 2, big="Who was paying?", cues={"big": "who was paying"}),
+P[7] = [clip("stock:2", 2, big="Who was paying?", cues={"big": "who was paying"}),
         clip("city_china:2", 2, at="Who's the quiet", big="The richest man in China", cues={"big": "richest person"}),
         clip("cargo:1", 1, at="And how did", big="One tiny customs rule", cues={"big": "customs rule"})]
 P[8] = [title("TEMU", kicker="Hidden Empires", size=260, glow=True)]
@@ -116,7 +116,7 @@ P[10] = [profile("hangzhou:3", "Colin Huang", ["Born 1 Jan. 1980 · Hangzhou", "
          real("madison:1", at="then went to", label="University of Wisconsin · Madison", move="push")]
 P[11] = [tl(YEARS, 1980, 2004, "Google", cues={"move": "two thousand four"}),
          real("google:5", at="he joined Google", label="Google · Mountain View"),
-         real("google:2", at="A couple of", label="Google", big="Google China", cues={"big": "Google's office in China"})]
+         real("google:2", at="A couple of", label="Google", big="Then: Google China", cues={"big": "Google's office in China"}, style="lower")]
 P[12] = [clip("computer:1", 2, big="His own companies", cues={"big": "his own companies"}),
          clip("computer:4", 2, at="He made money.", label="Online shops · gaming"),
          clip("countdown:0", 2, at="And then,", big="A year at home. Thinking.", cues={"big": "Thinking"})]
@@ -154,7 +154,7 @@ P[23] = [{"org": {"title": "The usual marketplace", "top": "Seller", "top_sub": 
                            {"label": "Customer service"}]},
           "at": "Temu flipped that.", "cues": {"top": "Temu does the rest", "k0": "the price you see",
                                               "k1": "shipping", "k2": "the ads", "k3": "customer service"}},
-         clip("factory:3", 2, at="A factory in", label="Factory → Temu warehouse")]
+         real("factory:0", at="A factory in", label="Factory → Temu warehouse", move="push")]
 P[24] = [{"bars": [{"label": "Factory A", "value": 5, "text": "$5"},
                    {"label": "Factory B", "value": 3.5, "text": "$3.50", "highlight": True}],
           "title": "Who gets the order?", "note": "Illustration",
@@ -164,16 +164,16 @@ P[25] = [clip("warehouse:0", 2, big="Huge orders. Huge pressure.", cues={"big": 
               cues={"big": "to protest"}, style="lower"),
          {"cols": [{"big": "279", "sub": "fines"}, {"big": "≈$16M", "sub": "in total", "highlight": True}],
           "title": "One supplier", "note": "As reported", "at": "One supplier said",
-          "cues": {"c0": "two hundred and seventy nine", "c1": "sixteen million"}}]
+          "cues": {"c1": "sixteen million"}}]
 P[26] = [clip("cargo:4", 2, big="One more piece", cues={"big": "one more piece"})]
 P[27] = [words(["De minimis:", "*too small to matter.*"], cues=["de minimis", "too small to matter"], size=130)]
 P[28] = [screen("wiki_deminimis", mark="Under this rule,"),
          stat("customs:5", 800, at="Under this rule,", cue="eight hundred dollars", prefix="< $",
               kicker="No import tax below", sub="U.S. de minimis rule (until 2025)", side="right"),
          real("parcels:2", at="Temu's parcels", label="Sorting small parcels", move="push"),
-         clip("parcel_door:0", 1, at="They often", big="China → your door", cues={"big": "to your door"})]
+         clip("parcel_door:3", 1, at="They often", big="China → your door", cues={"big": "to your door"})]
 P[29] = [real("parcels:5", big="Millions of little packages", cues={"big": "millions of little packages"}),
-         words(["Taxes:", "*almost zero.*"], at="And almost", cues=["almost no taxes", "any of them"], size=150)]
+         words(["Taxes:", "*almost zero.*"], at="And almost", cues=["And almost", "no taxes"], size=150)]
 P[30] = [words(["Remember", "*that rule.*"], cues=["Remember", "that rule"], size=160, style="stamp")]
 # ------------------------------------------------------------------ chapitre 3
 P[31] = [title("Shop like a billionaire", kicker="Chapter 3"),
@@ -200,19 +200,19 @@ P[37] = [stat("parcels:6", 30, cue="thirty dollars", prefix="-$", kicker="Averag
          {"cols": [{"big": "Free", "sub": "shipping from Guangzhou"}, {"big": "-%", "sub": "discounts"},
                   {"big": "Ads", "sub": "everywhere", "highlight": True}],
           "at": "That's free", "cues": {"c0": "free shipping", "c1": "the discounts", "c2": "the ads"}},
-         clip("money_burn:1", 8, at="Add it all", big="Hundreds of millions a year", cues={"big": "hundreds of millions"})]
+         clip("warehouse:1", 4, at="Add it all", big="Hundreds of millions a year", cues={"big": "hundreds of millions"})]
 P[38] = [words(["Temu's own results:", "*not published.*"], cues=["doubted", "own results"], size=120),
          clip("money_burn:3", 6, at="But almost", big="On purpose.", cues={"big": "On purpose"})]
 P[39] = [clip("phone_shop:1", 1, big="Open the app", cues={"big": "open the app"}),
          clip("phone_shop:4", 1, at="Then get you", big="Again. And again.", cues={"big": "Again"}),
          words(["A", "*habit.*"], at="Until shopping", cues=["Until shopping", "habit"], size=200)]
 P[40] = [words(["The app", "*played games.*"], cues=["the app played", "games"], size=150)]
-P[41] = [clip("countdown:5", 2, big="Spin the wheel", cues={"big": "Spin a wheel"}),
+P[41] = [words(["Spin the", "*wheel.*"], cues=["Spin a", "wheel"], size=170),
          clip("puppy:0", 1, at="Grow a", big="A virtual puppy", cues={"big": "virtual puppy"}),
          clip("hacker:4", 1, at="Invite your", big="Invite friends", cues={"big": "Invite your friends"}),
          clip("countdown:4", 4, at="Little timers", big="Almost sold out!", cues={"big": "almost sold out"})]
 P[42] = [clip("europe:0", 2, big="Europe saw it differently", cues={"big": "saw it differently"}),
-         words(["'Forced", "*gamification*'"], at="Later that", cues=["Later that year", "forced gamification"],
+         words(["Forced", "*gamification.*"], at="Later that", cues=["Later that year", "forced gamification"],
                size=140),
          real("berlaymont:3", at="Temu agreed", big="The mandatory wheel: removed (EU)", cues={"big": "mandatory wheel"},
               style="lower")]
@@ -239,7 +239,7 @@ P[49] = [real("capitol:6", label="U.S. House of Representatives · June 2023", m
          screen("house_report", at="It said", mark="extremely high risk"),
          real("xinjiang:6", at="The report said", label="Xinjiang region", big="No ban. No audits.",
               cues={"big": "didn't run audits"}, style="lower")]
-P[50] = [clip("hacker:5", 1, big="The app itself", cues={"big": "the app itself"}),
+P[50] = [clip("computer:0", 4, big="The app itself", cues={"big": "the app itself"}),
          words(["Pinduoduo (China):", "*pulled by Google*"], at="Google pulled", cues=["Google pulled", "malware"],
                size=120),
          words(["Not Temu.", "*Same parent company.*"], at="That was", cues=["not Temu", "same parent company"],
@@ -253,17 +253,17 @@ P[53] = [title("The rule", kicker="Chapter 7"),
          words(["Remember?", "*De minimis.*"], at="Remember?", cues=["Remember?", "De minimis"], size=150)]
 P[54] = [tl(YEARS, 2024, 2025, "2 May 2025", cues={"move": "twenty twenty five"}),
          real("customs:0", at="From the second", label="U.S. Customs · 2 May 2025", big="Taxed", cues={"big": "suddenly taxed"}),
-         stat("container:7", 90, at="Up to", cue="ninety percent", prefix="up to ", suffix="%",
-              kicker="Tax on small parcels from China", sub="May 2025")]
+         stat("container:7", 90, at="Up to", cue="ninety percent", suffix="%",
+              kicker="Up to · tax on small parcels from China", sub="May 2025")]
 P[55] = [words(["*Almost immediate.*"], cues=["almost immediate"], size=170, style="stamp")]
 P[56] = [{"line": [{"label": "March", "value": 100, "text": "100"}, {"label": "May", "value": 48, "text": "-52%"}],
           "crash": 1, "title": "Temu daily users · U.S.", "source": "Sensor Tower via CNBC",
-          "cues": {"p0": "Sensor Tower", "p1": "fifty two percent"}},
+          "cues": {"p0": "Sensor Tower", "p1": "fell by"}},
          screen("nbc_dau", at="compared with", mark="fifty two")]
 P[57] = [words(["More than half.", "*In a few weeks.*"], cues=["More than half", "few weeks"], size=150)]
 P[58] = [clip("stock:3", 1, big="Ads cut", cues={"big": "cut its ads"}),
          {"phone": True, "speed": 500, "bubbles": ["Prices ↑"], "at": "Prices on", "cues": {"u0": "went up"}},
-         clip("warehouse:3", 1, at="It started", label="American warehouses"),
+         clip("warehouse:5", 1, at="It started", label="Goods in U.S. warehouses"),
          {"map": {"from": [-130, 15, -60, 55], "to": [-12, 35, 32, 62], "highlight": [
              "France", "Germany", "Italy", "Spain", "Poland", "Netherlands", "Belgium", "Ireland"], "move_time": 1.4},
           "at": "And it turned", "label": "New focus: Europe"}]
@@ -282,16 +282,18 @@ P[63] = [stat("shanghai:2", 431.8, cue="four hundred and thirty billion", prefix
 P[64] = [{"cols": [{"big": "≈0%", "sub": "revenue growth · Q3 2026"}, {"big": "-12%", "sub": "the part linked to Temu",
                                                                        "highlight": True},
                    {"big": "↓", "sub": "marketing spend"}],
-          "cues": {"c0": "stopped growing", "c1": "twelve percent", "c2": "spending less"},
+          "cues": {"c1": "twelve percent", "c2": "spending less"},
           "source": "PDD Holdings, Q3 2026 results"}]
 P[65] = [clip("phone_shop:5", 2, big="Some users came back", cues={"big": "come back"}),
          words(["The old Temu:", "*gone.*"], at="But the old", cues=["the old Temu", "is gone"], size=160)]
 P[66] = [words(["What was Temu,", "*really?*"], cues=["what was Temu", "really"], size=150)]
 P[67] = [clip("cheap:0", 1, big="A shop?", cues={"big": "A shop"}),
-         clip("cargo:5", 2, at="But also", big="A giant experiment", cues={"big": "giant experiment"})]
+         clip("cargo:5", 2, at="But also", big="A giant experiment", cues={"big": "giant experiment"}),
+         words(["Almost everything.", "*Almost no price.*"], at="What happens", cues=["What happens", "no price"], size=130),
+         clip("money_burn:3", 4, at="as long as", big="Until it's a habit", cues={"big": "become a habit"})]
 P[68] = [real("superbowl:0", label="A 5-month-old app on the biggest stage", move="push"),
-         real("hangzhou:6", at="A quiet engineer", label="The richest man in China"),
-         real("jackma:0", at="A young company", label="Passed Alibaba")]
+         real("shanghai:1", at="A quiet engineer", label="The richest man in China"),
+         words(["Bigger than", "*Alibaba.*"], at="A young company", cues=["young company", "passed Alibaba"], size=160)]
 P[69] = [real("container:5", big="One rule changed", cues={"big": "one small customs rule"}),
          words(["U.S. users:", "*half gone.*"], at="And half", cues=["half", "were gone"], size=150)]
 P[70] = [words(["Shop like", "*a billionaire.*"], cues=["Shop like", "billionaire"], size=150),

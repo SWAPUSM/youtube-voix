@@ -389,7 +389,7 @@
    "p": 6,
    "shots": [
     {
-     "clip": "clips:money_burn:1",
+     "clip": "clips:phone_shop:0",
      "start": 3,
      "big": "The strange part",
      "cues": {
@@ -414,7 +414,7 @@
    "p": 7,
    "shots": [
     {
-     "clip": "clips:money_burn:3",
+     "clip": "clips:stock:2",
      "start": 2,
      "big": "Who was paying?",
      "cues": {
@@ -532,10 +532,11 @@
      "img": true,
      "pick": "real:google:2",
      "label": "Google",
-     "big": "Google China",
+     "big": "Then: Google China",
      "cues": {
       "big": "Google's office in China"
      },
+     "style": "lower",
      "at": "A couple of"
     }
    ]
@@ -898,9 +899,10 @@
      }
     },
     {
-     "clip": "clips:factory:3",
-     "start": 2,
+     "img": true,
+     "pick": "real:factory:0",
      "label": "Factory → Temu warehouse",
+     "move": "push",
      "at": "A factory in"
     }
    ]
@@ -969,7 +971,6 @@
      "note": "As reported",
      "at": "One supplier said",
      "cues": {
-      "c0": "two hundred and seventy nine",
       "c1": "sixteen million"
      }
     }
@@ -1035,7 +1036,7 @@
      "at": "Temu's parcels"
     },
     {
-     "clip": "clips:parcel_door:0",
+     "clip": "clips:parcel_door:3",
      "start": 1,
      "big": "China → your door",
      "cues": {
@@ -1063,8 +1064,8 @@
      ],
      "size": 150,
      "cues": {
-      "w0": "almost no taxes",
-      "w1": "any of them"
+      "w0": "And almost",
+      "w1": "no taxes"
      },
      "at": "And almost"
     }
@@ -1292,8 +1293,8 @@
      }
     },
     {
-     "clip": "clips:money_burn:1",
-     "start": 8,
+     "clip": "clips:warehouse:1",
+     "start": 4,
      "big": "Hundreds of millions a year",
      "cues": {
       "big": "hundreds of millions"
@@ -1381,11 +1382,14 @@
    "p": 41,
    "shots": [
     {
-     "clip": "clips:countdown:5",
-     "start": 2,
-     "big": "Spin the wheel",
+     "words": [
+      "Spin the",
+      "*wheel.*"
+     ],
+     "size": 170,
      "cues": {
-      "big": "Spin a wheel"
+      "w0": "Spin a",
+      "w1": "wheel"
      }
     },
     {
@@ -1430,8 +1434,8 @@
     },
     {
      "words": [
-      "'Forced",
-      "*gamification*'"
+      "Forced",
+      "*gamification.*"
      ],
      "size": 140,
      "cues": {
@@ -1629,8 +1633,8 @@
    "p": 50,
    "shots": [
     {
-     "clip": "clips:hacker:5",
-     "start": 1,
+     "clip": "clips:computer:0",
+     "start": 4,
      "big": "The app itself",
      "cues": {
       "big": "the app itself"
@@ -1761,9 +1765,8 @@
     {
      "stat": {
       "to": 90,
-      "prefix": "up to ",
       "suffix": "%",
-      "kicker": "Tax on small parcels from China",
+      "kicker": "Up to · tax on small parcels from China",
       "sub": "May 2025"
      },
      "pick": "real:container:7",
@@ -1810,7 +1813,7 @@
      "source": "Sensor Tower via CNBC",
      "cues": {
       "p0": "Sensor Tower",
-      "p1": "fifty two percent"
+      "p1": "fell by"
      }
     },
     {
@@ -1861,9 +1864,9 @@
      }
     },
     {
-     "clip": "clips:warehouse:3",
+     "clip": "clips:warehouse:5",
      "start": 1,
-     "label": "American warehouses",
+     "label": "Goods in U.S. warehouses",
      "at": "It started"
     },
     {
@@ -2026,7 +2029,6 @@
       }
      ],
      "cues": {
-      "c0": "stopped growing",
       "c1": "twelve percent",
       "c2": "spending less"
      },
@@ -2094,6 +2096,27 @@
       "big": "giant experiment"
      },
      "at": "But also"
+    },
+    {
+     "words": [
+      "Almost everything.",
+      "*Almost no price.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "What happens",
+      "w1": "no price"
+     },
+     "at": "What happens"
+    },
+    {
+     "clip": "clips:money_burn:3",
+     "start": 4,
+     "big": "Until it's a habit",
+     "cues": {
+      "big": "become a habit"
+     },
+     "at": "as long as"
     }
    ]
   },
@@ -2108,14 +2131,20 @@
     },
     {
      "img": true,
-     "pick": "real:hangzhou:6",
+     "pick": "real:shanghai:1",
      "label": "The richest man in China",
      "at": "A quiet engineer"
     },
     {
-     "img": true,
-     "pick": "real:jackma:0",
-     "label": "Passed Alibaba",
+     "words": [
+      "Bigger than",
+      "*Alibaba.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "young company",
+      "w1": "passed Alibaba"
+     },
      "at": "A young company"
     }
    ]
