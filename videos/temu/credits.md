@@ -6,8 +6,8 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 
 - "University of Phoenix Stadium aerial.jpg" by Gerald Nino/CBP (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:University_of_Phoenix_Stadium_aerial.jpg
 - "stadium, field, sports, football, ball, game, grass, competition, city, architec" by Valentin_Aleksandrov (Pixabay License), Pixabay: https://pixabay.com/videos/id-239973/
-- "flare-up, warmth, chimney, hot, joy fire, campfire, conflagration, flammable, bu" by juphotography (Pixabay License), Pixabay: https://pixabay.com/videos/id-15178/
-- "fire, burn, flame, hot, heat, glow, burning, fireplace, light" by Christopher_OToole_Images (Pixabay License), Pixabay: https://pixabay.com/videos/id-21531/
+- "phone, smartphone, mobile, portable, screen, digital, communication, texting, bu" by Natures_Embrace (Pixabay License), Pixabay: https://pixabay.com/videos/id-202987/
+- "finance, money, currency, growth, investment, success, financial, banking, accou" by MuhammadAhmad10 (Pixabay License), Pixabay: https://pixabay.com/videos/id-349089/
 - "buildings, skyscrapers, skyline, night, city, cityscape, asia, urban, architectu" by TungArt7 (Pixabay License), Pixabay: https://pixabay.com/videos/id-220942/
 - "container ship, transport, logistics, cargo, container, shipping, export, ship, " by bellergy (Pixabay License), Pixabay: https://pixabay.com/videos/id-23215/
 - "Shanghai skyline unsplash.jpg" by Adi Constantin (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Shanghai_skyline_unsplash.jpg
@@ -25,23 +25,24 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "20191112 Lujiazui skyline-22.jpg" by Balon Greyjoy (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:20191112_Lujiazui_skyline-22.jpg
 - "Boston Back Bay reflection.jpg" by Robbie Shade (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Boston_Back_Bay_reflection.jpg
 - "stock room, warehouse, storage, logistics" by fokus_media (Pixabay License), Pixabay: https://pixabay.com/videos/id-208160/
-- "pharmacy, production, factory, chemistry, product drug, medical, health, healthy" by chuduyen215 (Pixabay License), Pixabay: https://pixabay.com/videos/id-45675/
+- "Electronics factory in Shenzhen.jpg" by Steve Jurvetson from Menlo Park, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Electronics_factory_in_Shenzhen.jpg
 - "container terminal, harbor, container, cargo, port, export, shipping, terminal, " by bellergy (Pixabay License), Pixabay: https://pixabay.com/videos/id-23008/
 - "Zhujiang New Town of Guangzhou at night 01.jpg" by Shujianyang (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zhujiang_New_Town_of_Guangzhou_at_night_01.jpg
 - "container, terminal, night, cargo, port, logistics, shipping, trade, export, shi" by bellergy (Pixabay License), Pixabay: https://pixabay.com/videos/id-23759/
 - "wikipedia.org" by wikipedia.org (screenshot (commentary)), Screenshot: https://en.wikipedia.org/wiki/De_minimis_exemption
 - "U S Customs and Border Protection Seattle, Mobile VACIS System (5764585629).jpg" by CBP Photography (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:U_S_Customs_and_Border_Protection_Seattle,_Mobile_VACIS_System_(5764585629).jpg
 - "MCIPAC’s Santa Claus- Postal distributes mail through the holidays (8806731).jpg" by U.S. Marine Corps photo by Cpl. Thomas Sheng (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:MCIPAC%E2%80%99s_Santa_Claus-_Postal_distributes_mail_through_the_holidays_(8806731).jpg
-- "christmas, delivery, gift, parcel, holiday, doorstep, shopping, ribbon, festive," by Suraajm20 (Pixabay License), Pixabay: https://pixabay.com/videos/id-388479/
+- "box, taper, industrial, production, packaging, cardboard, line, industry, postal" by matlevesque (Pixabay License), Pixabay: https://pixabay.com/videos/id-8686/
 - "MCIPAC’s Santa Claus- Postal distributes mail through the holidays (8806732).jpg" by U.S. Marine Corps photo by Cpl. Thomas Sheng (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:MCIPAC%E2%80%99s_Santa_Claus-_Postal_distributes_mail_through_the_holidays_(8806732).jpg
 - "University of Phoenix Stadium no field.jpg" by Dlz28 at English Wikipedia (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:University_of_Phoenix_Stadium_no_field.jpg
 - "Las Vegas (5152659900-Cropped2).jpg" by Jeffrey Hayes - Las Vegas (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Las_Vegas_(5152659900-Cropped2).jpg
 - "2024-0901 Vegas Kickoff Classic" by Bobak Ha'Eri (CC BY 3.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=152899267
 - "woman, smartphone, education, navigation, lifestyle, mobile, money safe, store, " by SYG_Anime (Pixabay License), Pixabay: https://pixabay.com/videos/id-130652/
 - "Delivering the Season- Postal Clerks keep holiday mail moving (9391352).jpg" by U.S. Air Force photo by Senior Airman Renan Arredondo (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Delivering_the_Season-_Postal_Clerks_keep_holiday_mail_moving_(9391352).jpg
+- "container, port, cargo, ship, crane, shipping, industry, industrial, transport, " by postcardtrip (Pixabay License), Pixabay: https://pixabay.com/videos/id-29021/
+- "fire, burn, flame, hot, heat, glow, burning, fireplace, light" by Christopher_OToole_Images (Pixabay License), Pixabay: https://pixabay.com/videos/id-21531/
 - "woman, phone, smartphone, technology, mobile, telephone, cellphone, person, fema" by mephala1980 (Pixabay License), Pixabay: https://pixabay.com/videos/id-38084/
 - "man, phone, smartphone, mobile" by u_etjkkdz15b (Pixabay License), Pixabay: https://pixabay.com/videos/id-142641/
-- "time, clock, watch, loop, hours, minutes, day, looping, deadline, countdown, bus" by maraexsoft (Pixabay License), Pixabay: https://pixabay.com/videos/id-15604/
 - "dog, pug, sleep, animal, pet, puppy, cute, doggy, adorable, nature, wildlife, sm" by WizardWorkLT (Pixabay License), Pixabay: https://pixabay.com/videos/id-45587/
 - "smartphone, cellphone, text, message, woman, discuss, technology" by conte_public (Pixabay License), Pixabay: https://pixabay.com/videos/id-204527/
 - "clock, time, minute, loop, timer, second, timing" by asabovebelowloa (Pixabay License), Pixabay: https://pixabay.com/videos/id-50803/
@@ -58,7 +59,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 derivative work: O.J. (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg
 - "house.gov" by house.gov (screenshot (commentary)), Screenshot: https://chinaselectcommittee.house.gov/media/press-releases/select-committee-releases-interim-findings-shein-temu-forced-labor
 - "Xinjiang Wuqia County (4).jpg" by Radosław Botev (CC BY 3.0 pl), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Xinjiang_Wuqia_County_(4).jpg
-- "woman, smartphone, communication, mobile, internet, technology, digital" by u_xhp5h45w73 (Pixabay License), Pixabay: https://pixabay.com/videos/id-211636/
+- "coding, screen, hacker, data, network, communication, laptop, software, hacking," by viarami (Pixabay License), Pixabay: https://pixabay.com/videos/id-41263/
 - "Arkansas State Capitol - 54118566570" by xiquinhosilva (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=155776392
 - "arkansasag.gov" by arkansasag.gov (screenshot (commentary)), Screenshot: https://arkansasag.gov/news_releases/attorney-general-griffin-sues-chinese-e-commerce-company-temu-for-deceiving-arkansans-illegally-accessing-their-personal-information/
 - "malwarebytes.com" by malwarebytes.com (screenshot (commentary)), Screenshot: https://www.malwarebytes.com/blog/news/2024/06/temu-sued-for-being-dangerous-malware-by-arkansas-attorney-general
@@ -66,7 +67,7 @@ derivative work: O.J. (Public domain), Wikimedia Commons: https://commons.wikime
 - "Free container ship port image" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/5925310/photo-image-background-public-domain-free
 - "cnbc.com via nbcnews.com" by cnbc.com via nbcnews.com (screenshot (commentary)), Screenshot: https://www.nbcnews.com/business/business-news/shein-temu-see-us-demand-plunge-loophole-cheap-goods-closes-rcna211130
 - "finance, money, currency, growth, investment, success, financial, banking, accou" by MuhammadAhmad10 (Pixabay License), Pixabay: https://pixabay.com/videos/id-349091/
-- "containers, cargo, shipping shipping, freight, port, transport, export export, s" by TungArt7 (Pixabay License), Pixabay: https://pixabay.com/videos/id-203404/
+- "pallet, stack, timber, industry, wood, wooden, manufacturing, no people, storage" by Oleh_77 (Pixabay License), Pixabay: https://pixabay.com/videos/id-187954/
 - "flag, europe, european, country, nation, symbol, eu, wind" by swistakens (Pixabay License), Pixabay: https://pixabay.com/videos/id-57657/
 - "Berlaymont building Brussels.jpg" by KenSwe72 (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg
 - "ec.europa.eu" by ec.europa.eu (screenshot (commentary)), Screenshot: https://digital-strategy.ec.europa.eu/en/news/commission-fines-temu-eu200-million-breaching-digital-services-act
@@ -76,7 +77,7 @@ derivative work: O.J. (Public domain), Wikimedia Commons: https://commons.wikime
 - "iphone, smartphone, scrolling, mobile, device, technology, cellphone, smart phon" by elchao (Pixabay License), Pixabay: https://pixabay.com/videos/id-736/
 - "supermarket, cart, market, mall, buy, retail, buyer, price, shopping, consumer, " by Buvrix27 (Pixabay License), Pixabay: https://pixabay.com/videos/id-1735/
 - "ship, boat, sea, sail, ocean, travel, shipping, shipwreck, san francisco, blue, " by thenickmurphy (Pixabay License), Pixabay: https://pixabay.com/videos/id-32052/
-- "Jack Ma (292160777).jpg" by JD Lasica from Pleasanton, CA, US (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Jack_Ma_(292160777).jpg
+- "Shanghai skyline from the bund.jpg" by https://www.pxfuel.com/en/free-photo-ovozr (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Shanghai_skyline_from_the_bund.jpg
 - "Peel Ports Dublin. Marine Terminals Ltd MTL Dublin 5148.jpg" by ImagePerson (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Peel_Ports_Dublin._Marine_Terminals_Ltd_MTL_Dublin_5148.jpg
 - "Boston Back Bay skyline at night (51526138311).jpg" by Chris Rycroft from Cambridge, Massachusetts, United States (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Boston_Back_Bay_skyline_at_night_(51526138311).jpg
 - "shanghai, tall buildings, the bund, night view, city, lights, night, landscape" by 素君 (Pixabay License), Pixabay: https://pixabay.com/videos/id-212404/
