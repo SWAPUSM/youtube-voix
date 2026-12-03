@@ -1,0 +1,2199 @@
+{
+ "engine": "motion",
+ "ready": true,
+ "crf": 22,
+ "music": [
+  {
+   "p": 1,
+   "mood": "calm"
+  },
+  {
+   "p": 5,
+   "mood": "tense"
+  },
+  {
+   "p": 9,
+   "mood": "calm"
+  },
+  {
+   "p": 17,
+   "mood": "build"
+  },
+  {
+   "p": 19,
+   "mood": "build"
+  },
+  {
+   "p": 26,
+   "mood": "tense"
+  },
+  {
+   "p": 31,
+   "mood": "peak"
+  },
+  {
+   "p": 35,
+   "mood": "tense"
+  },
+  {
+   "p": 43,
+   "mood": "peak"
+  },
+  {
+   "p": 48,
+   "mood": "dark"
+  },
+  {
+   "p": 53,
+   "mood": "tense"
+  },
+  {
+   "p": 56,
+   "mood": "dark"
+  },
+  {
+   "p": 62,
+   "mood": "calm"
+  },
+  {
+   "p": 66,
+   "mood": "build"
+  }
+ ],
+ "palette": [
+  [
+   1,
+   [
+    255,
+    112,
+    24
+   ]
+  ],
+  [
+   9,
+   [
+    70,
+    90,
+    120
+   ]
+  ],
+  [
+   19,
+   [
+    255,
+    112,
+    24
+   ]
+  ],
+  [
+   26,
+   [
+    40,
+    110,
+    150
+   ]
+  ],
+  [
+   31,
+   [
+    255,
+    196,
+    70
+   ]
+  ],
+  [
+   35,
+   [
+    150,
+    40,
+    50
+   ]
+  ],
+  [
+   43,
+   [
+    255,
+    196,
+    70
+   ]
+  ],
+  [
+   48,
+   [
+    150,
+    40,
+    50
+   ]
+  ],
+  [
+   53,
+   [
+    40,
+    110,
+    150
+   ]
+  ],
+  [
+   62,
+   [
+    255,
+    112,
+    24
+   ]
+  ]
+ ],
+ "shorts": [
+  {
+   "key": "superbowl",
+   "title": "A 5-month-old app\\Nat the Super Bowl",
+   "from": 31,
+   "to": 38
+  },
+  {
+   "key": "huang",
+   "title": "The quiet man\\Nbehind Temu",
+   "from": 9,
+   "to": 18
+  },
+  {
+   "key": "rule",
+   "title": "The rule that\\Nbroke Temu",
+   "from": 53,
+   "to": 61
+  },
+  {
+   "key": "games",
+   "title": "Why Temu\\Nfeels like a game",
+   "from": 39,
+   "to": 47
+  }
+ ],
+ "outro": 16,
+ "channel": "Hidden Empires",
+ "theme": {
+  "accent": [
+   255,
+   112,
+   24
+  ],
+  "gold": [
+   255,
+   196,
+   70
+  ],
+  "bg": [
+   14,
+   9,
+   6
+  ],
+  "glows": [
+   [
+    80,
+    36,
+    8
+   ],
+   [
+    70,
+    54,
+    18
+   ],
+   [
+    40,
+    20,
+    10
+   ]
+  ]
+ },
+ "title": "Temu: The App That Lost Money on Purpose",
+ "titles": [
+  "Temu: The App That Lost Money on Purpose",
+  "Shop Like a Billionaire: The Hidden Story of Temu",
+  "How One Tiny Rule Broke Temu"
+ ],
+ "description": "In February 2023, a five-month-old app paid around $7 million for 30 seconds at the Super Bowl. Its slogan: Shop like a billionaire. Within a year it was the most downloaded free iPhone app in America, and by one estimate it was losing about $30 on a typical order.\n\nThe hidden story of Temu: Colin Huang, the former Google engineer who built Pinduoduo, 'Team up, price down', the fully managed model, the de minimis rule, Super Bowl ads, gamification, PDD passing Alibaba, forced-labor and spyware allegations (denied by Temu), the end of de minimis in May 2025, the EU's €200 million fine, and where the empire stands today.\n\nLoss-per-order figures are estimates (Wired, 2023): PDD does not publish Temu's own results. Allegations described in the video were contested by Temu.",
+ "tags": [
+  "Temu",
+  "PDD Holdings",
+  "Pinduoduo",
+  "Colin Huang",
+  "de minimis",
+  "Super Bowl ad",
+  "Shop like a billionaire",
+  "Alibaba",
+  "e-commerce",
+  "business documentary",
+  "China",
+  "Digital Services Act"
+ ],
+ "thumbnails": [
+  {
+   "style": "photo",
+   "pick": "real:superbowl:0",
+   "dark": 0.5,
+   "lines": [
+    {
+     "text": "TEMU",
+     "x": 60,
+     "y": 40,
+     "size": 190,
+     "color": [
+      255,
+      112,
+      24
+     ]
+    },
+    {
+     "text": "LOST MONEY",
+     "x": 60,
+     "y": 260,
+     "size": 140
+    },
+    {
+     "text": "*ON PURPOSE*",
+     "x": 60,
+     "y": 420,
+     "size": 180
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "p": 1,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:superbowl:0",
+     "label": "Super Bowl LVII · Feb. 2023",
+     "big": "100,000,000+ viewers",
+     "cues": {
+      "big": "hundred million"
+     },
+     "move": "push"
+    },
+    {
+     "clip": "clips:stadium:5",
+     "start": 1,
+     "big": "An ad for an unknown app",
+     "cues": {
+      "big": "never heard of"
+     },
+     "at": "And in the"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "shots": [
+    {
+     "words": [
+      "The app was",
+      "*5 months old.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "app was",
+      "w1": "five months old"
+     }
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "shots": [
+    {
+     "stat": {
+      "to": 7,
+      "prefix": "$",
+      "suffix": "M",
+      "kicker": "30 seconds of airtime",
+      "sub": "Super Bowl LVII · estimate"
+     },
+     "cues": {
+      "count": "seven million"
+     },
+     "at": "And it had"
+    },
+    {
+     "words": [
+      "Then it paid",
+      "*again.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Then it paid",
+      "w1": "second spot"
+     },
+     "at": "Then it paid"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "shots": [
+    {
+     "words": [
+      "Shop like",
+      "*a billionaire.*"
+     ],
+     "size": 150,
+     "style": "stamp",
+     "cues": {
+      "w0": "Shop like",
+      "w1": "billionaire"
+     }
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "shots": [
+    {
+     "phone": true,
+     "speed": 1300,
+     "bubbles": [
+      "#1 app",
+      "2023"
+     ],
+     "cues": {
+      "u0": "most downloaded",
+      "u1": "iPhone"
+     }
+    },
+    {
+     "cols": [
+      {
+       "big": "$2",
+       "sub": "phone case"
+      },
+      {
+       "big": "$6",
+       "sub": "dress"
+      },
+      {
+       "big": "$20",
+       "sub": "drone",
+       "highlight": true
+      }
+     ],
+     "at": "People were buying",
+     "cues": {
+      "c0": "phone cases",
+      "c1": "dresses",
+      "c2": "drones"
+     }
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "shots": [
+    {
+     "clip": "clips:money_burn:1",
+     "start": 3,
+     "big": "The strange part",
+     "cues": {
+      "big": "strange part"
+     }
+    },
+    {
+     "stat": {
+      "to": 30,
+      "prefix": "-$",
+      "kicker": "Loss per order",
+      "sub": "Estimate (Wired, 2023)"
+     },
+     "cues": {
+      "count": "thirty dollars"
+     },
+     "at": "on a typical"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "shots": [
+    {
+     "clip": "clips:money_burn:3",
+     "start": 2,
+     "big": "Who was paying?",
+     "cues": {
+      "big": "who was paying"
+     }
+    },
+    {
+     "clip": "clips:city_china:2",
+     "start": 2,
+     "big": "The richest man in China",
+     "cues": {
+      "big": "richest person"
+     },
+     "at": "Who's the quiet"
+    },
+    {
+     "clip": "clips:cargo:1",
+     "start": 1,
+     "big": "One tiny customs rule",
+     "cues": {
+      "big": "customs rule"
+     },
+     "at": "And how did"
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "shots": [
+    {
+     "title": "TEMU",
+     "size": 260,
+     "glow": true,
+     "kicker": "Hidden Empires"
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "shots": [
+    {
+     "title": "The quiet man",
+     "kicker": "Chapter 1"
+    },
+    {
+     "img": true,
+     "pick": "real:shanghai:3",
+     "label": "China",
+     "move": "push",
+     "at": "a man who"
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "shots": [
+    {
+     "profile": {
+      "name": "Colin Huang",
+      "facts": [
+       "Born 1 Jan. 1980 · Hangzhou",
+       "Computer science · Zhejiang Univ.",
+       "*Master's · Univ. of Wisconsin*"
+      ],
+      "kicker": "The founder of Pinduoduo and Temu"
+     },
+     "img": true,
+     "pick": "real:hangzhou:3",
+     "cues": {
+      "f0": "nineteen eighty",
+      "f1": "computer science",
+      "f2": "Wisconsin"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:madison:1",
+     "label": "University of Wisconsin · Madison",
+     "move": "push",
+     "at": "then went to"
+    }
+   ]
+  },
+  {
+   "p": 11,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1980,
+       2004,
+       2015,
+       2018,
+       2022,
+       2023,
+       2024,
+       2025,
+       2026
+      ],
+      "from": 1980,
+      "focus": 2004,
+      "caption": "Google"
+     },
+     "cues": {
+      "move": "two thousand four"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:google:5",
+     "label": "Google · Mountain View",
+     "at": "he joined Google"
+    },
+    {
+     "img": true,
+     "pick": "real:google:2",
+     "label": "Google",
+     "big": "Google China",
+     "cues": {
+      "big": "Google's office in China"
+     },
+     "at": "A couple of"
+    }
+   ]
+  },
+  {
+   "p": 12,
+   "shots": [
+    {
+     "clip": "clips:computer:1",
+     "start": 2,
+     "big": "His own companies",
+     "cues": {
+      "big": "his own companies"
+     }
+    },
+    {
+     "clip": "clips:computer:4",
+     "start": 2,
+     "label": "Online shops · gaming",
+     "at": "He made money."
+    },
+    {
+     "clip": "clips:countdown:0",
+     "start": 2,
+     "big": "A year at home. Thinking.",
+     "cues": {
+      "big": "Thinking"
+     },
+     "at": "And then,"
+    }
+   ]
+  },
+  {
+   "p": 13,
+   "shots": [
+    {
+     "words": [
+      "A very old idea:",
+      "*buying together.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "very old idea",
+      "w1": "Buying together"
+     }
+    }
+   ]
+  },
+  {
+   "p": 14,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1980,
+       2004,
+       2015,
+       2018,
+       2022,
+       2023,
+       2024,
+       2025,
+       2026
+      ],
+      "from": 2004,
+      "focus": 2015,
+      "caption": "Pinduoduo"
+     },
+     "cues": {
+      "move": "twenty fifteen"
+     }
+    },
+    {
+     "words": [
+      "Together.",
+      "More savings.",
+      "*More fun.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "together,",
+      "w1": "more savings",
+      "w2": "more fun"
+     },
+     "at": "Roughly, it"
+    }
+   ]
+  },
+  {
+   "p": 15,
+   "shots": [
+    {
+     "clip": "clips:fruit:0",
+     "start": 1,
+     "big": "1 buyer = 1 price",
+     "cues": {
+      "big": "you pay one price"
+     }
+    },
+    {
+     "bars": [
+      {
+       "label": "Alone",
+       "value": 10,
+       "text": "$10"
+      },
+      {
+       "label": "With 2 friends",
+       "value": 7,
+       "text": "$7"
+      },
+      {
+       "label": "With 10 friends",
+       "value": 4,
+       "text": "$4",
+       "highlight": true
+      }
+     ],
+     "title": "Team up, price down",
+     "note": "Illustration",
+     "at": "But if you",
+     "cues": {
+      "b0": "buy alone",
+      "b1": "your friends",
+      "b2": "again and again"
+     }
+    }
+   ]
+  },
+  {
+   "p": 16,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:fruitmarket:1",
+     "label": "Fruit & farm products",
+     "move": "left"
+    },
+    {
+     "clip": "clips:fruit:4",
+     "start": 1,
+     "big": "Smaller cities",
+     "cues": {
+      "big": "smaller Chinese cities"
+     },
+     "at": "Cheap stuff,"
+    }
+   ]
+  },
+  {
+   "p": 17,
+   "shots": [
+    {
+     "words": [
+      "*It exploded.*"
+     ],
+     "size": 190,
+     "style": "stamp",
+     "cues": {
+      "w0": "exploded"
+     }
+    }
+   ]
+  },
+  {
+   "p": 18,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:nasdaq:1",
+     "label": "Nasdaq · New York · 2018",
+     "move": "push"
+    },
+    {
+     "stat": {
+      "to": 32,
+      "prefix": "$",
+      "suffix": "B+",
+      "kicker": "Valuation at IPO · 2018"
+     },
+     "cues": {
+      "count": "thirty two billion"
+     },
+     "at": "Valued at"
+    },
+    {
+     "img": true,
+     "pick": "real:shanghai:7",
+     "big": "Steps down · 2021",
+     "cues": {
+      "big": "stepped down"
+     },
+     "style": "lower",
+     "at": "In twenty twenty"
+    }
+   ]
+  },
+  {
+   "p": 19,
+   "shots": [
+    {
+     "title": "Team up, price down",
+     "kicker": "Chapter 2"
+    },
+    {
+     "map": {
+      "from": [
+       -170,
+       -58,
+       190,
+       78
+      ],
+      "to": [
+       -130,
+       15,
+       -60,
+       55
+      ],
+      "highlight": [
+       "United States of America"
+      ],
+      "move_time": 1.2
+     },
+     "at": "It was looking",
+     "label": "Next target: America"
+    }
+   ]
+  },
+  {
+   "p": 20,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1980,
+       2004,
+       2015,
+       2018,
+       2022,
+       2023,
+       2024,
+       2025,
+       2026
+      ],
+      "from": 2015,
+      "focus": 2022,
+      "caption": "Temu"
+     },
+     "cues": {
+      "move": "September twenty twenty two"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:boston:5",
+     "label": "Boston · Massachusetts",
+     "move": "push",
+     "at": "Its headquarters"
+    },
+    {
+     "title": "TEMU",
+     "size": 240,
+     "glow": true,
+     "kicker": "September 2022",
+     "at": "Its name was"
+    }
+   ]
+  },
+  {
+   "p": 21,
+   "shots": [
+    {
+     "words": [
+      "Team up,",
+      "*price down.*"
+     ],
+     "size": 160,
+     "style": "stamp",
+     "cues": {
+      "w0": "Team up",
+      "w1": "price down"
+     }
+    }
+   ]
+  },
+  {
+   "p": 22,
+   "shots": [
+    {
+     "phone": true,
+     "speed": 600,
+     "at": "Now, from"
+    },
+    {
+     "clip": "clips:warehouse:2",
+     "start": 1,
+     "big": "Behind the screen",
+     "cues": {
+      "big": "behind the screen"
+     },
+     "at": "But behind"
+    }
+   ]
+  },
+  {
+   "p": 23,
+   "shots": [
+    {
+     "org": {
+      "title": "The usual marketplace",
+      "top": "Seller",
+      "top_sub": "DOES EVERYTHING",
+      "kids": [
+       {
+        "label": "Price"
+       },
+       {
+        "label": "Shipping"
+       },
+       {
+        "label": "Customers"
+       }
+      ]
+     },
+     "cues": {
+      "top": "Most marketplaces",
+      "k0": "Set their prices",
+      "k1": "ship their products",
+      "k2": "handle the customers"
+     }
+    },
+    {
+     "org": {
+      "title": "Temu's model",
+      "top": "Temu",
+      "top_sub": "DECIDES ALMOST EVERYTHING",
+      "kids": [
+       {
+        "label": "Your price",
+        "highlight": true
+       },
+       {
+        "label": "Shipping"
+       },
+       {
+        "label": "Ads"
+       },
+       {
+        "label": "Customer service"
+       }
+      ]
+     },
+     "at": "Temu flipped that.",
+     "cues": {
+      "top": "Temu does the rest",
+      "k0": "the price you see",
+      "k1": "shipping",
+      "k2": "the ads",
+      "k3": "customer service"
+     }
+    },
+    {
+     "clip": "clips:factory:3",
+     "start": 2,
+     "label": "Factory → Temu warehouse",
+     "at": "A factory in"
+    }
+   ]
+  },
+  {
+   "p": 24,
+   "shots": [
+    {
+     "bars": [
+      {
+       "label": "Factory A",
+       "value": 5,
+       "text": "$5"
+      },
+      {
+       "label": "Factory B",
+       "value": 3.5,
+       "text": "$3.50",
+       "highlight": true
+      }
+     ],
+     "title": "Who gets the order?",
+     "note": "Illustration",
+     "cues": {
+      "b0": "another factory",
+      "b1": "the cheaper one"
+     }
+    }
+   ]
+  },
+  {
+   "p": 25,
+   "shots": [
+    {
+     "clip": "clips:warehouse:0",
+     "start": 2,
+     "big": "Huge orders. Huge pressure.",
+     "cues": {
+      "big": "huge pressure"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:guangzhou:4",
+     "label": "Guangzhou · 2024",
+     "big": "Suppliers protest",
+     "cues": {
+      "big": "to protest"
+     },
+     "style": "lower",
+     "at": "In twenty twenty"
+    },
+    {
+     "cols": [
+      {
+       "big": "279",
+       "sub": "fines"
+      },
+      {
+       "big": "≈$16M",
+       "sub": "in total",
+       "highlight": true
+      }
+     ],
+     "title": "One supplier",
+     "note": "As reported",
+     "at": "One supplier said",
+     "cues": {
+      "c0": "two hundred and seventy nine",
+      "c1": "sixteen million"
+     }
+    }
+   ]
+  },
+  {
+   "p": 26,
+   "shots": [
+    {
+     "clip": "clips:cargo:4",
+     "start": 2,
+     "big": "One more piece",
+     "cues": {
+      "big": "one more piece"
+     }
+    }
+   ]
+  },
+  {
+   "p": 27,
+   "shots": [
+    {
+     "words": [
+      "De minimis:",
+      "*too small to matter.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "de minimis",
+      "w1": "too small to matter"
+     }
+    }
+   ]
+  },
+  {
+   "p": 28,
+   "shots": [
+    {
+     "screen": "wiki_deminimis",
+     "cues": {
+      "mark": "Under this rule,"
+     }
+    },
+    {
+     "stat": {
+      "to": 800,
+      "prefix": "< $",
+      "kicker": "No import tax below",
+      "sub": "U.S. de minimis rule (until 2025)",
+      "side": "right"
+     },
+     "pick": "real:customs:5",
+     "cues": {
+      "count": "eight hundred dollars"
+     },
+     "at": "Under this rule,"
+    },
+    {
+     "img": true,
+     "pick": "real:parcels:2",
+     "label": "Sorting small parcels",
+     "move": "push",
+     "at": "Temu's parcels"
+    },
+    {
+     "clip": "clips:parcel_door:0",
+     "start": 1,
+     "big": "China → your door",
+     "cues": {
+      "big": "to your door"
+     },
+     "at": "They often"
+    }
+   ]
+  },
+  {
+   "p": 29,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:parcels:5",
+     "big": "Millions of little packages",
+     "cues": {
+      "big": "millions of little packages"
+     }
+    },
+    {
+     "words": [
+      "Taxes:",
+      "*almost zero.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "almost no taxes",
+      "w1": "any of them"
+     },
+     "at": "And almost"
+    }
+   ]
+  },
+  {
+   "p": 30,
+   "shots": [
+    {
+     "words": [
+      "Remember",
+      "*that rule.*"
+     ],
+     "size": 160,
+     "style": "stamp",
+     "cues": {
+      "w0": "Remember",
+      "w1": "that rule"
+     }
+    }
+   ]
+  },
+  {
+   "p": 31,
+   "shots": [
+    {
+     "title": "Shop like a billionaire",
+     "kicker": "Chapter 3"
+    },
+    {
+     "img": true,
+     "pick": "real:superbowl:1",
+     "label": "Super Bowl LVII · Glendale, Arizona",
+     "move": "push",
+     "at": "Temu wasn't"
+    },
+    {
+     "cols": [
+      {
+       "big": "×2",
+       "sub": "ads in one game"
+      },
+      {
+       "big": "$10M",
+       "sub": "gifts & coupons",
+       "highlight": true
+      }
+     ],
+     "at": "It ran the",
+     "cues": {
+      "c0": "ran the ad twice",
+      "c1": "ten million"
+     }
+    }
+   ]
+  },
+  {
+   "p": 32,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:superbowl24:0",
+     "label": "Super Bowl LVIII · Las Vegas · 2024",
+     "move": "left"
+    },
+    {
+     "cols": [
+      {
+       "big": "5",
+       "sub": "ads"
+      },
+      {
+       "big": "≈$7M",
+       "sub": "per 30 seconds",
+       "highlight": true
+      }
+     ],
+     "at": "Five ads",
+     "cues": {
+      "c0": "Five ads",
+      "c1": "seven million"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:superbowl24:5",
+     "big": "'Among the worst ads'",
+     "cues": {
+      "big": "worst ads"
+     },
+     "style": "lower",
+     "at": "Some critics"
+    }
+   ]
+  },
+  {
+   "p": 33,
+   "shots": [
+    {
+     "words": [
+      "Did it",
+      "*matter?*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "did that",
+      "w1": "matter"
+     }
+    }
+   ]
+  },
+  {
+   "p": 34,
+   "shots": [
+    {
+     "words": [
+      "*No.*"
+     ],
+     "size": 220,
+     "style": "stamp",
+     "cues": {
+      "w0": "Not really"
+     }
+    },
+    {
+     "phone": true,
+     "speed": 1600,
+     "bubbles": [
+      "#1",
+      "free app",
+      "2023"
+     ],
+     "at": "In twenty twenty",
+     "cues": {
+      "u0": "most downloaded",
+      "u1": "free app",
+      "u2": "App Store"
+     }
+    },
+    {
+     "clip": "clips:phone_shop:3",
+     "start": 2,
+     "big": "Hundreds of millions of downloads",
+     "cues": {
+      "big": "Hundreds of millions"
+     },
+     "at": "Hundreds of"
+    }
+   ]
+  },
+  {
+   "p": 35,
+   "shots": [
+    {
+     "title": "Losing money on purpose",
+     "kicker": "Chapter 4"
+    },
+    {
+     "words": [
+      "A dress for",
+      "*$6?*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "How do you",
+      "w1": "six dollars"
+     },
+     "at": "How do you"
+    }
+   ]
+  },
+  {
+   "p": 36,
+   "shots": [
+    {
+     "words": [
+      "At first:",
+      "*you don't.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "at first",
+      "w1": "you don't"
+     }
+    }
+   ]
+  },
+  {
+   "p": 37,
+   "shots": [
+    {
+     "stat": {
+      "to": 30,
+      "prefix": "-$",
+      "kicker": "Average loss per order",
+      "sub": "Wired estimate · 2023"
+     },
+     "source": "Wired, 2023 (estimate)",
+     "pick": "real:parcels:6",
+     "cues": {
+      "count": "thirty dollars"
+     }
+    },
+    {
+     "cols": [
+      {
+       "big": "Free",
+       "sub": "shipping from Guangzhou"
+      },
+      {
+       "big": "-%",
+       "sub": "discounts"
+      },
+      {
+       "big": "Ads",
+       "sub": "everywhere",
+       "highlight": true
+      }
+     ],
+     "at": "That's free",
+     "cues": {
+      "c0": "free shipping",
+      "c1": "the discounts",
+      "c2": "the ads"
+     }
+    },
+    {
+     "clip": "clips:money_burn:1",
+     "start": 8,
+     "big": "Hundreds of millions a year",
+     "cues": {
+      "big": "hundreds of millions"
+     },
+     "at": "Add it all"
+    }
+   ]
+  },
+  {
+   "p": 38,
+   "shots": [
+    {
+     "words": [
+      "Temu's own results:",
+      "*not published.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "doubted",
+      "w1": "own results"
+     }
+    },
+    {
+     "clip": "clips:money_burn:3",
+     "start": 6,
+     "big": "On purpose.",
+     "cues": {
+      "big": "On purpose"
+     },
+     "at": "But almost"
+    }
+   ]
+  },
+  {
+   "p": 39,
+   "shots": [
+    {
+     "clip": "clips:phone_shop:1",
+     "start": 1,
+     "big": "Open the app",
+     "cues": {
+      "big": "open the app"
+     }
+    },
+    {
+     "clip": "clips:phone_shop:4",
+     "start": 1,
+     "big": "Again. And again.",
+     "cues": {
+      "big": "Again"
+     },
+     "at": "Then get you"
+    },
+    {
+     "words": [
+      "A",
+      "*habit.*"
+     ],
+     "size": 200,
+     "cues": {
+      "w0": "Until shopping",
+      "w1": "habit"
+     },
+     "at": "Until shopping"
+    }
+   ]
+  },
+  {
+   "p": 40,
+   "shots": [
+    {
+     "words": [
+      "The app",
+      "*played games.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "the app played",
+      "w1": "games"
+     }
+    }
+   ]
+  },
+  {
+   "p": 41,
+   "shots": [
+    {
+     "clip": "clips:countdown:5",
+     "start": 2,
+     "big": "Spin the wheel",
+     "cues": {
+      "big": "Spin a wheel"
+     }
+    },
+    {
+     "clip": "clips:puppy:0",
+     "start": 1,
+     "big": "A virtual puppy",
+     "cues": {
+      "big": "virtual puppy"
+     },
+     "at": "Grow a"
+    },
+    {
+     "clip": "clips:hacker:4",
+     "start": 1,
+     "big": "Invite friends",
+     "cues": {
+      "big": "Invite your friends"
+     },
+     "at": "Invite your"
+    },
+    {
+     "clip": "clips:countdown:4",
+     "start": 4,
+     "big": "Almost sold out!",
+     "cues": {
+      "big": "almost sold out"
+     },
+     "at": "Little timers"
+    }
+   ]
+  },
+  {
+   "p": 42,
+   "shots": [
+    {
+     "clip": "clips:europe:0",
+     "start": 2,
+     "big": "Europe saw it differently",
+     "cues": {
+      "big": "saw it differently"
+     }
+    },
+    {
+     "words": [
+      "'Forced",
+      "*gamification*'"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "Later that year",
+      "w1": "forced gamification"
+     },
+     "at": "Later that"
+    },
+    {
+     "img": true,
+     "pick": "real:berlaymont:3",
+     "big": "The mandatory wheel: removed (EU)",
+     "cues": {
+      "big": "mandatory wheel"
+     },
+     "style": "lower",
+     "at": "Temu agreed"
+    }
+   ]
+  },
+  {
+   "p": 43,
+   "shots": [
+    {
+     "title": "Bigger than Alibaba",
+     "kicker": "Chapter 5"
+    }
+   ]
+  },
+  {
+   "p": 44,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1980,
+       2004,
+       2015,
+       2018,
+       2022,
+       2023,
+       2024,
+       2025,
+       2026
+      ],
+      "from": 2022,
+      "focus": 2023,
+      "caption": "30 Nov. 2023"
+     },
+     "cues": {
+      "move": "thirtieth of November"
+     }
+    },
+    {
+     "bars": [
+      {
+       "label": "PDD",
+       "value": 196,
+       "text": "$196B",
+       "highlight": true
+      },
+      {
+       "label": "Alibaba",
+       "value": 190,
+       "text": "$190B"
+      }
+     ],
+     "title": "Market value · 30 Nov. 2023",
+     "note": "Bloomberg, New York close",
+     "at": "The company behind",
+     "cues": {
+      "b0": "PDD Holdings",
+      "b1": "Alibaba"
+     }
+    }
+   ]
+  },
+  {
+   "p": 45,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:alibaba:0",
+     "label": "Alibaba"
+    },
+    {
+     "screen": "fortune_alibaba",
+     "cues": {
+      "mark": "this younger company"
+     },
+     "at": "And now,"
+    },
+    {
+     "img": true,
+     "pick": "real:jackma:5",
+     "label": "Jack Ma",
+     "big": "'Change course'",
+     "cues": {
+      "big": "change course"
+     },
+     "style": "side",
+     "at": "Inside Alibaba,"
+    }
+   ]
+  },
+  {
+   "p": 46,
+   "shots": [
+    {
+     "screen": "fortune_richest",
+     "cues": {
+      "mark": "Bloomberg named"
+     }
+    },
+    {
+     "stat": {
+      "to": 48.6,
+      "prefix": "$",
+      "suffix": "B",
+      "dec": 1,
+      "kicker": "Colin Huang · Aug. 2024",
+      "sub": "Richest person in China (Bloomberg)"
+     },
+     "pick": "real:hangzhou:6",
+     "cues": {
+      "count": "forty eight billion"
+     },
+     "at": "About forty"
+    }
+   ]
+  },
+  {
+   "p": 47,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:hangzhou:2",
+     "big": "At the top",
+     "cues": {
+      "big": "at the top"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:dublin:2",
+     "label": "Dublin · Ireland",
+     "big": "New headquarters",
+     "cues": {
+      "big": "Dublin"
+     },
+     "style": "lower",
+     "at": "And PDD"
+    }
+   ]
+  },
+  {
+   "p": 48,
+   "shots": [
+    {
+     "title": "The questions",
+     "kicker": "Chapter 6"
+    }
+   ]
+  },
+  {
+   "p": 49,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:capitol:6",
+     "label": "U.S. House of Representatives · June 2023",
+     "move": "push"
+    },
+    {
+     "screen": "house_report",
+     "cues": {
+      "mark": "extremely high risk"
+     },
+     "at": "It said"
+    },
+    {
+     "img": true,
+     "pick": "real:xinjiang:6",
+     "label": "Xinjiang region",
+     "big": "No ban. No audits.",
+     "cues": {
+      "big": "didn't run audits"
+     },
+     "style": "lower",
+     "at": "The report said"
+    }
+   ]
+  },
+  {
+   "p": 50,
+   "shots": [
+    {
+     "clip": "clips:hacker:5",
+     "start": 1,
+     "big": "The app itself",
+     "cues": {
+      "big": "the app itself"
+     }
+    },
+    {
+     "words": [
+      "Pinduoduo (China):",
+      "*pulled by Google*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "Google pulled",
+      "w1": "malware"
+     },
+     "at": "Google pulled"
+    },
+    {
+     "words": [
+      "Not Temu.",
+      "*Same parent company.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "not Temu",
+      "w1": "same parent company"
+     },
+     "at": "That was"
+    }
+   ]
+  },
+  {
+   "p": 51,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:littlerock:5",
+     "label": "Arkansas State Capitol · Little Rock",
+     "move": "push"
+    },
+    {
+     "screen": "ark_ag",
+     "cues": {
+      "mark": "functionally malware and spyware"
+     },
+     "at": "The lawsuit"
+    }
+   ]
+  },
+  {
+   "p": 52,
+   "shots": [
+    {
+     "words": [
+      "Temu",
+      "*denies it all.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Temu denied",
+      "w1": "all of it"
+     }
+    },
+    {
+     "screen": "malwarebytes",
+     "cues": {
+      "mark": "Temu fought them"
+     },
+     "at": "Those claims"
+    }
+   ]
+  },
+  {
+   "p": 53,
+   "shots": [
+    {
+     "title": "The rule",
+     "kicker": "Chapter 7"
+    },
+    {
+     "words": [
+      "Remember?",
+      "*De minimis.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Remember?",
+      "w1": "De minimis"
+     },
+     "at": "Remember?"
+    }
+   ]
+  },
+  {
+   "p": 54,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1980,
+       2004,
+       2015,
+       2018,
+       2022,
+       2023,
+       2024,
+       2025,
+       2026
+      ],
+      "from": 2024,
+      "focus": 2025,
+      "caption": "2 May 2025"
+     },
+     "cues": {
+      "move": "twenty twenty five"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:customs:0",
+     "label": "U.S. Customs · 2 May 2025",
+     "big": "Taxed",
+     "cues": {
+      "big": "suddenly taxed"
+     },
+     "at": "From the second"
+    },
+    {
+     "stat": {
+      "to": 90,
+      "prefix": "up to ",
+      "suffix": "%",
+      "kicker": "Tax on small parcels from China",
+      "sub": "May 2025"
+     },
+     "pick": "real:container:7",
+     "cues": {
+      "count": "ninety percent"
+     },
+     "at": "Up to"
+    }
+   ]
+  },
+  {
+   "p": 55,
+   "shots": [
+    {
+     "words": [
+      "*Almost immediate.*"
+     ],
+     "size": 170,
+     "style": "stamp",
+     "cues": {
+      "w0": "almost immediate"
+     }
+    }
+   ]
+  },
+  {
+   "p": 56,
+   "shots": [
+    {
+     "line": [
+      {
+       "label": "March",
+       "value": 100,
+       "text": "100"
+      },
+      {
+       "label": "May",
+       "value": 48,
+       "text": "-52%"
+      }
+     ],
+     "crash": 1,
+     "title": "Temu daily users · U.S.",
+     "source": "Sensor Tower via CNBC",
+     "cues": {
+      "p0": "Sensor Tower",
+      "p1": "fifty two percent"
+     }
+    },
+    {
+     "screen": "nbc_dau",
+     "cues": {
+      "mark": "fifty two"
+     },
+     "at": "compared with"
+    }
+   ]
+  },
+  {
+   "p": 57,
+   "shots": [
+    {
+     "words": [
+      "More than half.",
+      "*In a few weeks.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "More than half",
+      "w1": "few weeks"
+     }
+    }
+   ]
+  },
+  {
+   "p": 58,
+   "shots": [
+    {
+     "clip": "clips:stock:3",
+     "start": 1,
+     "big": "Ads cut",
+     "cues": {
+      "big": "cut its ads"
+     }
+    },
+    {
+     "phone": true,
+     "speed": 500,
+     "bubbles": [
+      "Prices ↑"
+     ],
+     "at": "Prices on",
+     "cues": {
+      "u0": "went up"
+     }
+    },
+    {
+     "clip": "clips:warehouse:3",
+     "start": 1,
+     "label": "American warehouses",
+     "at": "It started"
+    },
+    {
+     "map": {
+      "from": [
+       -130,
+       15,
+       -60,
+       55
+      ],
+      "to": [
+       -12,
+       35,
+       32,
+       62
+      ],
+      "highlight": [
+       "France",
+       "Germany",
+       "Italy",
+       "Spain",
+       "Poland",
+       "Netherlands",
+       "Belgium",
+       "Ireland"
+      ],
+      "move_time": 1.4
+     },
+     "at": "And it turned",
+     "label": "New focus: Europe"
+    }
+   ]
+  },
+  {
+   "p": 59,
+   "shots": [
+    {
+     "clip": "clips:europe:1",
+     "start": 2,
+     "big": "Europe was waiting",
+     "cues": {
+      "big": "Europe was waiting"
+     }
+    }
+   ]
+  },
+  {
+   "p": 60,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:berlaymont:1",
+     "label": "European Commission · Brussels",
+     "move": "push"
+    },
+    {
+     "screen": "ec_fine",
+     "cues": {
+      "mark": "two hundred million"
+     },
+     "at": "the European Commission"
+    },
+    {
+     "cols": [
+      {
+       "big": "Dangerous",
+       "sub": "baby toys"
+      },
+      {
+       "big": "Faulty",
+       "sub": "chargers",
+       "highlight": true
+      }
+     ],
+     "title": "Mystery shoppers found",
+     "at": "Mystery shoppers",
+     "cues": {
+      "c0": "baby toys",
+      "c1": "chargers"
+     }
+    }
+   ]
+  },
+  {
+   "p": 61,
+   "shots": [
+    {
+     "screen": "irish_times",
+     "cues": {
+      "mark": "second fine"
+     }
+    },
+    {
+     "words": [
+      "Temu:",
+      "*'We disagree.'*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Temu said",
+      "w1": "disagreed"
+     },
+     "at": "Temu said"
+    }
+   ]
+  },
+  {
+   "p": 62,
+   "shots": [
+    {
+     "title": "Today",
+     "kicker": "Chapter 8"
+    },
+    {
+     "img": true,
+     "pick": "real:guangzhou:0",
+     "label": "Guangzhou",
+     "move": "push",
+     "at": "leave the"
+    }
+   ]
+  },
+  {
+   "p": 63,
+   "shots": [
+    {
+     "stat": {
+      "to": 431.8,
+      "prefix": "¥",
+      "suffix": "B",
+      "dec": 1,
+      "kicker": "PDD Holdings revenue · 2025",
+      "sub": "≈ $62B · profit down"
+     },
+     "source": "PDD Holdings, 2025 results",
+     "pick": "real:shanghai:2",
+     "cues": {
+      "count": "four hundred and thirty billion"
+     }
+    }
+   ]
+  },
+  {
+   "p": 64,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "≈0%",
+       "sub": "revenue growth · Q3 2026"
+      },
+      {
+       "big": "-12%",
+       "sub": "the part linked to Temu",
+       "highlight": true
+      },
+      {
+       "big": "↓",
+       "sub": "marketing spend"
+      }
+     ],
+     "cues": {
+      "c0": "stopped growing",
+      "c1": "twelve percent",
+      "c2": "spending less"
+     },
+     "source": "PDD Holdings, Q3 2026 results"
+    }
+   ]
+  },
+  {
+   "p": 65,
+   "shots": [
+    {
+     "clip": "clips:phone_shop:5",
+     "start": 2,
+     "big": "Some users came back",
+     "cues": {
+      "big": "come back"
+     }
+    },
+    {
+     "words": [
+      "The old Temu:",
+      "*gone.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "the old Temu",
+      "w1": "is gone"
+     },
+     "at": "But the old"
+    }
+   ]
+  },
+  {
+   "p": 66,
+   "shots": [
+    {
+     "words": [
+      "What was Temu,",
+      "*really?*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "what was Temu",
+      "w1": "really"
+     }
+    }
+   ]
+  },
+  {
+   "p": 67,
+   "shots": [
+    {
+     "clip": "clips:cheap:0",
+     "start": 1,
+     "big": "A shop?",
+     "cues": {
+      "big": "A shop"
+     }
+    },
+    {
+     "clip": "clips:cargo:5",
+     "start": 2,
+     "big": "A giant experiment",
+     "cues": {
+      "big": "giant experiment"
+     },
+     "at": "But also"
+    }
+   ]
+  },
+  {
+   "p": 68,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:superbowl:0",
+     "label": "A 5-month-old app on the biggest stage",
+     "move": "push"
+    },
+    {
+     "img": true,
+     "pick": "real:hangzhou:6",
+     "label": "The richest man in China",
+     "at": "A quiet engineer"
+    },
+    {
+     "img": true,
+     "pick": "real:jackma:0",
+     "label": "Passed Alibaba",
+     "at": "A young company"
+    }
+   ]
+  },
+  {
+   "p": 69,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:container:5",
+     "big": "One rule changed",
+     "cues": {
+      "big": "one small customs rule"
+     }
+    },
+    {
+     "words": [
+      "U.S. users:",
+      "*half gone.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "half",
+      "w1": "were gone"
+     },
+     "at": "And half"
+    }
+   ]
+  },
+  {
+   "p": 70,
+   "shots": [
+    {
+     "words": [
+      "Shop like",
+      "*a billionaire.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Shop like",
+      "w1": "billionaire"
+     }
+    },
+    {
+     "words": [
+      "Who paid?",
+      "*The billionaires.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "for a few years",
+      "w1": "the ones paying"
+     },
+     "at": "And for"
+    }
+   ]
+  },
+  {
+   "p": 71,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:boston:0",
+     "big": "Which empire next?",
+     "cues": {
+      "big": "comments"
+     }
+    },
+    {
+     "clip": "clips:city_china:0",
+     "start": 2,
+     "big": "Subscribe",
+     "cues": {
+      "big": "subscribe"
+     },
+     "at": "And if you"
+    }
+   ]
+  }
+ ]
+}
