@@ -226,7 +226,21 @@ def make_audio(pipeline, script: Path) -> Path:
                 except Exception as err:
                     print(f"    prononciation ignoree ({err})")
                     chunks, ws, t = run_pipeline(pipeline, sent, s0, voice, s_speed)
-                pieces.extend(chunks)
+                # on enleve le silence que Kokoro laisse avant et apres chaque phrase,
+                # pour que seules nos pauses comptent
+                audio = np.concatenate(chunks) if chunks else np.zeros(1, dtype=np.float32)
+                loud = np.flatnonzero(np.abs(audio) > 0.01)
+                if len(loud):
+                    keep = int(SAMPLE_RATE * 0.05)
+                    a = max(0, loud[0] - keep)
+                    b = min(len(audio), loud[-1] + keep)
+                    shift = a / SAMPLE_RATE
+                    audio = audio[a:b]
+                    for w in ws:
+                        w["s"] = round(max(s0, w["s"] - shift), 3)
+                        w["e"] = round(min(s0 + len(audio) / SAMPLE_RATE, max(w["s"], w["e"] - shift)), 3)
+                    t = s0 + len(audio) / SAMPLE_RATE
+                pieces.append(audio)
                 words.extend(ws)
                 if j < len(sents) - 1:
                     pieces.append(np.zeros(int(SAMPLE_RATE * s_pause), dtype=np.float32))
@@ -239,7 +253,7 @@ def make_audio(pipeline, script: Path) -> Path:
                 chunks, ws, t = run_pipeline(pipeline, plain, start, voice, p_speed)
             pieces.extend(chunks)
             words.extend(ws)
-        gap = opts.get("pause", PAUSE_SECONDS + (0.15 if HUMAN else 0))
+        gap = opts.get("pause", PAUSE_SECONDS + (0.2 if HUMAN else 0))
         pieces.append(np.zeros(int(SAMPLE_RATE * gap), dtype=np.float32))
         t += gap
         timing.append({"index": i, "text": plain, "start": round(start, 3), "end": round(t, 3)})
