@@ -98,6 +98,7 @@ jobs:
             if grep -q '"engine": "motion"' "videos/$n/scenes.json"; then
               python motion.py "$n"
               python qa.py "$n" || true
+              python motion.py "$n" --vertical || echo "Shorts verticaux impossibles pour $n"
               python shorts.py "$n" || echo "Shorts impossibles pour $n"
             else
               python render.py "$n"

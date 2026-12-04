@@ -1,0 +1,59 @@
+name: Refaire les Shorts (vertical)
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Nom de la video (ex. temu)"
+        required: true
+      tag:
+        description: "Release de la video longue (pour le son)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Installer les outils
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt pillow opencv-python-headless scipy
+
+      - name: Reprendre la video longue (son des Shorts)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "work/${{ inputs.video }}"
+          gh release download "${{ inputs.tag }}" -p "${{ inputs.video }}.mp4" -D "work/${{ inputs.video }}" --clobber
+
+      - name: Fabriquer les Shorts verticaux
+        run: |
+          python motion.py "${{ inputs.video }}" --vertical
+          python shorts.py "${{ inputs.video }}"
+
+      - name: Publier (onglet Releases)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n="${{ inputs.video }}"
+          tag="$n-shorts-$(date -u +%Y%m%d-%H%M)"
+          echo "Shorts verticaux $n" > /tmp/notes.md
+          gh release create "$tag" work/$n/short_*.mp4 --title "Shorts $n ($tag)" --notes-file /tmp/notes.md --target main

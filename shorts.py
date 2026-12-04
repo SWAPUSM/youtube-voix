@@ -85,6 +85,21 @@ def main(name):
         ass = work / f"short_{sh['key']}.ass"
         build_ass(ass, sh["title"], words, a, dur, channel)
         out = work / f"short_{sh['key']}.mp4"
+        vs = work / f"vshort_{sh['key']}.mp4"
+        if vs.exists():   # vrai Short vertical fabrique par motion.py --vertical
+            off = a - json.loads((work / f"vshort_{sh['key']}.json").read_text())["t0"]
+            body = dur - 2.2
+            vf = (f"[0:v]trim={off:.3f}:{off + body:.3f},setpts=PTS-STARTPTS,"
+                  f"tpad=stop_mode=clone:stop_duration=2.2,ass={ass}:fontsdir={FONT_DIR}[out];"
+                  f"[1:a]atrim=0:{body:.2f},asetpts=PTS-STARTPTS,apad=pad_dur=2.2[aud]")
+            cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(vs), "-ss", f"{a:.2f}", "-t", f"{dur:.2f}",
+                   "-i", str(src), "-filter_complex", vf, "-map", "[out]", "-map", "[aud]", "-t", f"{dur:.2f}",
+                   "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac",
+                   "-b:a", "160k", "-movflags", "+faststart", str(out)]
+            subprocess.run(cmd, check=True)
+            made.append(out)
+            print(f"short vertical {sh['key']}: {dur:.0f}s -> {out}")
+            continue
         fg_y = 540
         body = dur - 2.2
         vf = (f"[0:v]trim=0:{body:.2f},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=2.2,split[a][b];"

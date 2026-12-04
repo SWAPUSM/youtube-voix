@@ -181,6 +181,7 @@ def soft_shadow(frame, x0, y0, x1, y1, radius=26, strength=0.55, spread=30):
 def install(M):
     """Ajoute les nouveaux plans au moteur M (module motion)."""
     W, H = M.W, M.H
+    V = M.VERT
     ease_out, prog, back_out, ease_in_out = M.ease_out, M.prog, M.back_out, M.ease_in_out
     text_sprite, blit, rect = M.text_sprite, M.blit, M.rect
 
@@ -211,7 +212,7 @@ def install(M):
                            max_w=1100) if tag.get("role") else None
         w = max(name.shape[1], role.shape[1] if role is not None else 0) + 70
         h = name.shape[0] + (role.shape[0] - 10 if role is not None else 0) + 20
-        x0, y1 = 80, H - 120
+        x0, y1 = (60, 1330) if V else (80, H - 120)
         y0 = y1 - h
         panel(f, x0, y0 + 20 * (1 - p), x0 + w * (0.6 + 0.4 * p), y1 + 20 * (1 - p), alpha=p, dark=0.5)
         rect(f, x0, y0 + 18 + 20 * (1 - p), x0 + 6, y1 - 18 + 20 * (1 - p), accent(), p)
@@ -232,11 +233,16 @@ def install(M):
             self.photo = M.Photo(self.assets.get("img"))
             self.blur = M.Photo(self.assets.get("img"), blur=True)
 
+        def frame_v(self, t, pr, u, f):
+            return profile_v(self, t, pr, u, f)
+
         def frame(self, t):
             pr = self.s["profile"]
             u = t / max(self.dur, 0.1)
             f = M.kenburns(self.blur, "in", u)
             f *= 0.7
+            if V:
+                return self.frame_v(t, pr, u, f)
             # cadre photo
             pw, ph = 620, 780
             x0, y0 = 170, (H - ph) / 2
@@ -273,9 +279,103 @@ def install(M):
                 y += s.shape[0] + 6
             return f
 
+    def profile_v(self, t, pr, u, f):
+        """Vertical : la photo en haut, le nom et les faits en dessous."""
+        pw, ph = 440, 440
+        x0, y0 = (W - pw) / 2, 450
+        p = ease_out(prog(t, 0.0, 0.6))
+        yy = y0 + 60 * (1 - p)
+        soft_shadow(f, x0, yy, x0 + pw, yy + ph, strength=0.6 * p)
+        img = photo_card(self.photo, pw, ph, 1.08 + 0.08 * u, pr.get("fx", 0.5), pr.get("fy", 0.4))
+        paste(f, img, x0, yy, alpha=p, radius=22)
+        pr_ = ease_out(prog(t, 0.3, 0.5))
+        if pr_ > 0:
+            cv2.rectangle(f, (int(x0 - 14), int(yy - 14)), (int(x0 + pw + 14), int(yy + ph + 14)),
+                          tuple(c / 255 * pr_ for c in gold()), 2, cv2.LINE_AA)
+        tx = 90
+        y = y0 + ph + 50
+        name = text_sprite(pr["name"], FONT_SERIF, min(pr.get("size", 128), 110), (255, 255, 255), max_w=W - 140)
+        pn = ease_out(prog(t, 0.35, 0.6))
+        blit(f, name, W / 2, y + name.shape[0] / 2 + 30 * (1 - pn), alpha=pn)
+        y += name.shape[0] - 10
+        pl = ease_in_out(prog(t, 0.6, 0.6))
+        rect(f, W / 2 - 200 * pl, y, W / 2 + 200 * pl, y + 4, gold(), 1)
+        y += 30
+        for k, fact in enumerate(pr.get("facts", [])):
+            st = self.cue(f"f{k}", 0.9 + 0.45 * k)
+            pf = ease_out(prog(t, st, 0.45))
+            txt, col = M.rich_color(fact)
+            col = gold() if col != M.WHITE else (225, 230, 240)
+            s = text_sprite(txt, FONT_UI, 42, col, align="left", max_w=W - tx - 120)
+            if pf > 0:
+                glow_dot(f, tx + 8, y + s.shape[0] / 2 - 2, 6, gold(), pf)
+                blit(f, s, tx + 40 + s.shape[1] / 2 - 20 + 30 * (1 - pf), y + s.shape[0] / 2, alpha=pf)
+            y += s.shape[0] + 2
+        return f
+
     # ------------------------------------------------------------ organigramme de propriete
     class OrgShot(M.Shot):
+        def frame_v(self, t):
+            """Vertical : la boite du haut, puis les boites empilees reliees par une tige a gauche."""
+            o = self.s["org"]
+            f = self.bg(t)
+            f *= 0.75
+            kids = o.get("kids", [])
+            n = max(1, len(kids))
+            kh, kgap = 120, 30
+            top_h = 190
+            total = top_h + 90 + n * kh + (n - 1) * kgap
+            ty0 = max(470, H / 2 - total / 2 + 20)
+            if o.get("title"):
+                kicker_text(f, o["title"], W / 2, ty0 - 50, t, 0.05, align="center")
+            tx0, tx1 = 70, W - 70
+            pt = ease_out(prog(t, self.cue("top", 0.2), 0.5))
+            soft_shadow(f, tx0, ty0, tx1, ty0 + top_h, strength=0.5 * pt)
+            panel(f, tx0, ty0 + 30 * (1 - pt), tx1, ty0 + top_h + 30 * (1 - pt), alpha=pt, border=gold(), dark=0.65)
+            nm = text_sprite(o["top"], FONT_SERIF, 70, (255, 255, 255), max_w=tx1 - tx0 - 40)
+            blit(f, nm, W / 2, ty0 + 72 + 30 * (1 - pt), alpha=pt)
+            if o.get("top_sub"):
+                sb = text_sprite(o["top_sub"], FONT_UI, 30, gold(), shadow=False, max_w=tx1 - tx0 - 40)
+                blit(f, sb, W / 2, ty0 + 145 + 30 * (1 - pt), alpha=pt)
+            spine = 110
+            ky = ty0 + top_h + 90
+            for k, kid in enumerate(kids):
+                st = self.cue(f"k{k}", pt and (0.8 + 0.4 * k))
+                pk = ease_out(prog(t, st, 0.5))
+                y0 = ky + k * (kh + kgap)
+                cy = y0 + kh / 2
+                pl = ease_in_out(prog(t, st - 0.25, 0.4))
+                if pl > 0:
+                    ya = ty0 + top_h if k == 0 else cy - kh - kgap
+                    line(f, spine, ya, spine, ya + (cy - ya) * pl, gold(), 3)
+                    if pl >= 1:
+                        line(f, spine, cy, spine + 60 * pk, cy, gold(), 3)
+                        glow_dot(f, spine, cy, 6, gold(), pk)
+                bx0 = spine + 60
+                panel(f, bx0, y0 + 20 * (1 - pk), W - 70, y0 + kh + 20 * (1 - pk), alpha=pk,
+                      border=(120, 130, 150) if not kid.get("highlight") else gold(), dark=0.6)
+                lb = text_sprite(kid["label"], FONT_SERIF, 60, (255, 255, 255), max_w=W - 70 - bx0 - 40)
+                blit(f, lb, (bx0 + W - 70) / 2, cy - (12 if kid.get("sub") else 0) + 20 * (1 - pk), alpha=pk)
+                if kid.get("sub"):
+                    sb = text_sprite(kid["sub"], FONT_UI, 28, (190, 198, 214), shadow=False, max_w=W - 70 - bx0 - 40)
+                    blit(f, sb, (bx0 + W - 70) / 2, cy + 36 + 20 * (1 - pk), alpha=pk)
+            nos = o.get("none", [])
+            y = ky + n * (kh + kgap) + 30
+            for k, x in enumerate(nos):
+                s_ = text_sprite(x, FONT_UIB, 50, (240, 242, 248), shadow=True)
+                st = self.cue(f"n{k}", 1.6 + 0.4 * k)
+                pn = ease_out(prog(t, st, 0.3))
+                px = ease_in_out(prog(t, st + 0.25, 0.3))
+                blit(f, s_, W / 2, y + 20 * (1 - pn), alpha=pn * (1 - 0.45 * px))
+                if px > 0:
+                    rect(f, W / 2 - s_.shape[1] / 2 - 10, y - 4, W / 2 - s_.shape[1] / 2 - 10 + (s_.shape[1] + 20) * px,
+                         y + 5, (215, 45, 55), 1)
+                y += 80
+            return f
+
         def frame(self, t):
+            if V:
+                return self.frame_v(t)
             o = self.s["org"]
             f = self.bg(t)
             f *= 0.75
@@ -392,13 +492,16 @@ def install(M):
             txt = f"{depth:,.0f} m"
             col = gold() if p >= 0.999 else (255, 255, 255)
             spr = text_sprite.__wrapped__(txt, M.R.FONT_ANTON, 210, col, max_w=1400)
-            blit(f, spr, 640, H / 2 - 20)
+            cxd = (W - 260) / 2 if V else 640
+            if V and spr.shape[1] > W - 300:
+                spr = cv2.resize(spr, (int(W - 300), int(spr.shape[0] * (W - 300) / spr.shape[1])))
+            blit(f, spr, cxd, H / 2 - 20)
             if d.get("kicker"):
-                kicker_text(f, d["kicker"], 640, H / 2 - 190, t, 0.1, align="center")
+                kicker_text(f, d["kicker"], cxd, H / 2 - 190, t, 0.1, align="center")
             if d.get("sub") and p > 0.98:
                 ps = ease_out(prog(t, 0.1 + length, 0.4))
                 s = text_sprite(d["sub"], FONT_UI, 46, (225, 230, 240), shadow=False, max_w=1000)
-                blit(f, s, 640, H / 2 + 140 + 20 * (1 - ps), alpha=ps)
+                blit(f, s, cxd, H / 2 + 140 + 20 * (1 - ps), alpha=ps)
             return f
 
     # ------------------------------------------------------------ citation
@@ -409,7 +512,7 @@ def install(M):
             text = self.s["quote"]
             toks = text.split()
             size = self.s.get("size", 92 if len(text) < 70 else 76)
-            maxw = 1400
+            maxw = W - 200 if V else 1400
             # mise en lignes
             sps = [word_sprite(w, FONT_ITAL, size) for w in toks]
             gap = int(size * 0.22) - 24
@@ -449,7 +552,7 @@ def install(M):
     class FileShot(M.Shot):
         def setup(self):
             rnd = np.random.default_rng(11)
-            pw, ph = 1180, 860
+            pw, ph = (W - 80, 1000) if V else (1180, 860)
             paper = np.ones((ph, pw, 3), np.float32) * np.array([0.93, 0.89, 0.78], np.float32)
             noise = rnd.normal(0, 0.025, (ph // 4, pw // 4, 1)).astype(np.float32)
             paper += cv2.resize(noise, (pw, ph))[..., None]
@@ -553,8 +656,8 @@ def install(M):
             f = M.kenburns(self.photo, self.s.get("move", "in"), u)
             f *= 0.8
             side = st.get("side", "left")
-            pw, ph = 860, 520
-            x0 = 120 if side == "left" else W - 120 - pw
+            pw, ph = (W - 100, 520) if V else (860, 520)
+            x0 = 50 if V else (120 if side == "left" else W - 120 - pw)
             y0 = (H - ph) / 2
             p = ease_out(prog(t, 0.1, 0.5))
             soft_shadow(f, x0, y0, x0 + pw, y0 + ph, strength=0.5 * p)
