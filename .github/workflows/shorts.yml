@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: pipeline
+  group: shorts-${{ inputs.video }}
   cancel-in-progress: false
 
 jobs:
