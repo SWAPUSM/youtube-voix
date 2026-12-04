@@ -322,10 +322,11 @@ def install(M):
             f *= 0.75
             kids = o.get("kids", [])
             n = max(1, len(kids))
-            kh, kgap = 120, 30
-            top_h = 190
-            total = top_h + 90 + n * kh + (n - 1) * kgap
-            ty0 = max(470, H / 2 - total / 2 + 20)
+            kh, kgap = 110, 24
+            top_h = 170
+            nos = o.get("none", [])
+            total = top_h + 70 + n * kh + (n - 1) * kgap + 62 * len(nos)
+            ty0 = max(560, min(H / 2 - total / 2 + 20, 1200 - total))
             if o.get("title"):
                 kicker_text(f, o["title"], W / 2, ty0 - 50, t, 0.05, align="center")
             tx0, tx1 = 70, W - 70
@@ -338,7 +339,7 @@ def install(M):
                 sb = text_sprite(o["top_sub"], FONT_UI, 30, gold(), shadow=False, max_w=tx1 - tx0 - 40)
                 blit(f, sb, W / 2, ty0 + 145 + 30 * (1 - pt), alpha=pt)
             spine = 110
-            ky = ty0 + top_h + 90
+            ky = ty0 + top_h + 70
             for k, kid in enumerate(kids):
                 st = self.cue(f"k{k}", pt and (0.8 + 0.4 * k))
                 pk = ease_out(prog(t, st, 0.5))
@@ -359,10 +360,9 @@ def install(M):
                 if kid.get("sub"):
                     sb = text_sprite(kid["sub"], FONT_UI, 28, (190, 198, 214), shadow=False, max_w=W - 70 - bx0 - 40)
                     blit(f, sb, (bx0 + W - 70) / 2, cy + 36 + 20 * (1 - pk), alpha=pk)
-            nos = o.get("none", [])
-            y = ky + n * (kh + kgap) + 30
+            y = ky + n * (kh + kgap) + 20
             for k, x in enumerate(nos):
-                s_ = text_sprite(x, FONT_UIB, 50, (240, 242, 248), shadow=True)
+                s_ = text_sprite(x, FONT_UIB, 42, (240, 242, 248), shadow=True)
                 st = self.cue(f"n{k}", 1.6 + 0.4 * k)
                 pn = ease_out(prog(t, st, 0.3))
                 px = ease_in_out(prog(t, st + 0.25, 0.3))
@@ -370,7 +370,7 @@ def install(M):
                 if px > 0:
                     rect(f, W / 2 - s_.shape[1] / 2 - 10, y - 4, W / 2 - s_.shape[1] / 2 - 10 + (s_.shape[1] + 20) * px,
                          y + 5, (215, 45, 55), 1)
-                y += 80
+                y += 62
             return f
 
         def frame(self, t):
