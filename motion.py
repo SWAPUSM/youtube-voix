@@ -37,7 +37,7 @@ ROOT = Path(__file__).parent
 VERT = "--vertical" in sys.argv          # Shorts fabriques directement en 9:16
 W, H, FPS = (1080, 1920, 30) if VERT else (1920, 1080, 30)
 # en vertical : on garde le haut (titre du Short) et le bas (sous-titres) libres
-TOP_Y = 440 if VERT else 90
+TOP_Y = 480 if VERT else 90
 NAVY = np.array([11, 15, 26], np.float32) / 255
 RED = (232, 36, 66)
 YELLOW = (255, 204, 41)
@@ -234,7 +234,7 @@ def finish(frame, i):
     if wm is not None:
         rgb, a, shadow = wm
         h, w = a.shape[:2]
-        x, y = (W - w - 40, H - h - 44) if not VERT else (W - w - 44, 1280)
+        x, y = (W - w - 40, H - h - 44) if not VERT else (44, 1250)
         zone = frame[y + 3:y + 3 + h, x + 3:x + 3 + w]
         zone *= 1 - shadow
         zone = frame[y:y + h, x:x + w]
@@ -1435,7 +1435,7 @@ class ScreenShot(Shot):
         side = 1 if self.seed % 2 else -1
         win = perspective(win, tilt_y=side * 16 * (1 - p), tilt_x=6 * (1 - p))
         sc = 0.92 + 0.05 * u
-        y = H / 2 + 20 + 120 * (1 - p) - 110 * VERT
+        y = H / 2 + 20 + 120 * (1 - p) - 70 * VERT
         drop_shadow(f, win, W / 2, y, sc, p)
         blit(f, win, W / 2, y, scale=sc, alpha=min(1, p * 1.6))
         return f
