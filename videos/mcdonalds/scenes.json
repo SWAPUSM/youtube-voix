@@ -1,0 +1,2709 @@
+{
+ "engine": "motion",
+ "ready": true,
+ "crf": 22,
+ "music": [
+  {
+   "p": 1,
+   "mood": "calm"
+  },
+  {
+   "p": 4,
+   "mood": "tense"
+  },
+  {
+   "p": 6,
+   "mood": "calm"
+  },
+  {
+   "p": 12,
+   "mood": "build"
+  },
+  {
+   "p": 22,
+   "mood": "build"
+  },
+  {
+   "p": 28,
+   "mood": "tense"
+  },
+  {
+   "p": 34,
+   "mood": "peak"
+  },
+  {
+   "p": 44,
+   "mood": "tense"
+  },
+  {
+   "p": 52,
+   "mood": "dark"
+  },
+  {
+   "p": 63,
+   "mood": "build"
+  },
+  {
+   "p": 67,
+   "mood": "peak"
+  },
+  {
+   "p": 75,
+   "mood": "tense"
+  },
+  {
+   "p": 80,
+   "mood": "peak"
+  },
+  {
+   "p": 89,
+   "mood": "calm"
+  }
+ ],
+ "palette": [
+  [
+   1,
+   [
+    218,
+    30,
+    40
+   ]
+  ],
+  [
+   6,
+   [
+    190,
+    120,
+    40
+   ]
+  ],
+  [
+   22,
+   [
+    255,
+    199,
+    44
+   ]
+  ],
+  [
+   34,
+   [
+    218,
+    30,
+    40
+   ]
+  ],
+  [
+   44,
+   [
+    150,
+    40,
+    50
+   ]
+  ],
+  [
+   63,
+   [
+    255,
+    199,
+    44
+   ]
+  ],
+  [
+   67,
+   [
+    60,
+    90,
+    140
+   ]
+  ],
+  [
+   75,
+   [
+    218,
+    30,
+    40
+   ]
+  ],
+  [
+   89,
+   [
+    255,
+    199,
+    44
+   ]
+  ]
+ ],
+ "shorts": [
+  {
+   "key": "realestate",
+   "title": "McDonald's is\\Nsecretly a landlord",
+   "from": 34,
+   "to": 43,
+   "start_at": "His name was",
+   "cover": "real:arches:0",
+   "hook_line": "Not a *burger* company",
+   "hook": "McDonald's sells billions of burgers. But one of the men who built it said they weren't really in the food business. They were in the real estate business."
+  },
+  {
+   "key": "buyout",
+   "title": "The $2.7 million\\Nhandshake",
+   "from": 46,
+   "to": 56,
+   "cover": "real:sanbernardino:0",
+   "hook_line": "The *handshake* deal",
+   "hook": "The McDonald brothers sold their name for two point seven million dollars. According to their family, they were also promised a cut of every sale. Forever. It never came."
+  },
+  {
+   "key": "speedee",
+   "title": "They closed McDonald's\\Nto save it",
+   "from": 10,
+   "to": 21,
+   "cover": "real:downey:0",
+   "hook_line": "They *closed* it",
+   "hook": "In nineteen forty eight, the McDonald brothers had a busy, successful restaurant. So they closed it. That decision invented fast food."
+  },
+  {
+   "key": "moscow",
+   "title": "30,000 people\\Nfor one burger",
+   "from": 67,
+   "to": 74,
+   "cover": "real:moscow:0",
+   "hook_line": "*30,000* people",
+   "hook": "In nineteen ninety, thirty thousand people stood in the freezing cold in Moscow. For one thing. A Big Mac."
+  }
+ ],
+ "outro": 16,
+ "channel": "Hidden Empires",
+ "parallax": true,
+ "theme": {
+  "accent": [
+   218,
+   30,
+   40
+  ],
+  "gold": [
+   255,
+   199,
+   44
+  ],
+  "bg": [
+   12,
+   7,
+   7
+  ],
+  "glows": [
+   [
+    90,
+    20,
+    20
+   ],
+   [
+    80,
+    62,
+    12
+   ],
+   [
+    40,
+    14,
+    14
+   ]
+  ]
+ },
+ "title": "McDonald's Is Secretly a Landlord",
+ "titles": [
+  "McDonald's Is Secretly a Landlord",
+  "The Hidden Story of McDonald's: Not a Burger Company",
+  "The $2.7 Million Handshake That Built McDonald's"
+ ],
+ "description": "McDonald's serves tens of millions of people every day. But one of the men who built it reportedly said they were not really in the food business. They were in the real estate business.\n\nThe hidden story of McDonald's: Dick and Mac McDonald and the Speedee Service System (1948), Ray Kroc the Multimixer salesman, Harry Sonneborn and Franchise Realty Corporation, the $2.7 million buyout of 1961, the disputed handshake royalty, The Big M, the 1990 opening in Moscow, and the numbers behind the empire today.\n\nFigures: McDonald's 2025 results (published Feb. 2026). The handshake royalty is the McDonald family's account and is disputed; Sonneborn's quote is as reported.",
+ "tags": [
+  "McDonald's",
+  "Ray Kroc",
+  "McDonald brothers",
+  "Harry Sonneborn",
+  "real estate",
+  "franchise",
+  "The Founder",
+  "Speedee Service System",
+  "Big Mac",
+  "business documentary",
+  "fast food history"
+ ],
+ "thumbnails": [],
+ "scenes": [
+  {
+   "p": 1,
+   "shots": [
+    {
+     "clip": "clips:city_night:0",
+     "start": 1,
+     "big": "Tens of millions. Every day.",
+     "cues": {
+      "big": "tens of millions"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 45000,
+      "suffix": "+",
+      "kicker": "McDonald's restaurants",
+      "sub": "End of 2025"
+     },
+     "cues": {
+      "count": "forty five thousand"
+     },
+     "pick": "real:arches:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "More than forty"
+    },
+    {
+     "clip": "clips:grill:0",
+     "start": 1,
+     "big": "A burger every second",
+     "cues": {
+      "big": "fraction of a second"
+     },
+     "at": "A burger sold"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:restaurant:6",
+     "label": "McDonald's",
+     "move": "push"
+    },
+    {
+     "words": [
+      "Burgers are",
+      "*not what they sell.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "Burgers are not",
+      "w1": "what they sell"
+     },
+     "at": "Burgers are not"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:chicago:0",
+     "label": "Chicago · McDonald's home city",
+     "move": "left"
+    },
+    {
+     "quote": "We are not technically in the food business. We are in the real estate business.",
+     "by": "Harry Sonneborn · first president of McDonald's (reported)",
+     "cues": {
+      "w0": "real estate business"
+     },
+     "at": "We are not"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "shots": [
+    {
+     "clip": "clips:burger:0",
+     "start": 1,
+     "big": "Then what is it selling?",
+     "cues": {
+      "big": "what is it selling"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:sanbernardino:0",
+     "big": "The brothers who invented it",
+     "cues": {
+      "big": "two brothers"
+     },
+     "style": "lower",
+     "at": "Why did the"
+    },
+    {
+     "clip": "clips:office:4",
+     "start": 1,
+     "big": "A 52-year-old salesman",
+     "cues": {
+      "big": "milkshake machine salesman"
+     },
+     "at": "And how did"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "McDonald's",
+      "kicker": "The hidden story of"
+     },
+     "pick": "real:arches:1",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "Two brothers",
+      "kicker": "Chapter 1"
+     },
+     "pick": "real:route66:0",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:route66:2",
+     "label": "The road west · California",
+     "move": "left"
+    },
+    {
+     "words": [
+      "Movies:",
+      "*didn't work.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "didn't work",
+      "w1": "tried food"
+     },
+     "at": "It didn't work."
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1940,
+       1948,
+       1954,
+       1955,
+       1956,
+       1961,
+       1990,
+       2025
+      ],
+      "from": 1940,
+      "focus": 1940,
+      "caption": "San Bernardino"
+     },
+     "cues": {
+      "move": "fifteenth of May"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:sanbernardino:1",
+     "label": "San Bernardino, California · 1940",
+     "move": "push",
+     "at": "they opened"
+    },
+    {
+     "img": true,
+     "pick": "real:arches:4",
+     "big": "Waitresses on roller skates",
+     "cues": {
+      "big": "roller skates"
+     },
+     "at": "Barbecue,"
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:cadillac:7",
+     "label": "A new Cadillac every year",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "shots": [
+    {
+     "clip": "clips:grill:1",
+     "start": 1,
+     "big": "Something strange",
+     "cues": {
+      "big": "something strange"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 80,
+      "suffix": "%",
+      "kicker": "Of sales",
+      "sub": "Hamburgers"
+     },
+     "cues": {
+      "count": "eighty percent"
+     },
+     "pick": "real:restaurant:3",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "About eighty"
+    },
+    {
+     "screen": "history_80",
+     "cues": {
+      "mark": "Just burgers"
+     },
+     "at": "Not barbecue."
+    }
+   ]
+  },
+  {
+   "p": 11,
+   "shots": [
+    {
+     "words": [
+      "Cooks quit.",
+      "Waitresses left.",
+      "*Dishes broke.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "Cooks who quit",
+      "w1": "Waitresses who left",
+      "w2": "Dishes that broke"
+     }
+    }
+   ]
+  },
+  {
+   "p": 12,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1940,
+       1948,
+       1954,
+       1955,
+       1956,
+       1961,
+       1990,
+       2025
+      ],
+      "from": 1940,
+      "focus": 1948,
+      "caption": "1948"
+     },
+     "cues": {
+      "move": "nineteen forty eight"
+     }
+    },
+    {
+     "words": [
+      "They",
+      "*closed it.*"
+     ],
+     "size": 170,
+     "style": "stamp",
+     "cues": {
+      "w0": "While the money",
+      "w1": "closed the restaurant"
+     },
+     "at": "While the money"
+    }
+   ]
+  },
+  {
+   "p": 13,
+   "shots": [
+    {
+     "words": [
+      "*3 months.*"
+     ],
+     "size": 200,
+     "cues": {
+      "w0": "three months"
+     }
+    }
+   ]
+  },
+  {
+   "p": 14,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "Burger"
+      },
+      {
+       "big": "Fries"
+      },
+      {
+       "big": "Shake",
+       "highlight": true
+      }
+     ],
+     "title": "A tiny menu",
+     "cues": {
+      "c0": "Hamburger.",
+      "c1": "Fries.",
+      "c2": "Shakes."
+     }
+    },
+    {
+     "words": [
+      "No plates.",
+      "*No forks.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "No plates",
+      "w1": "no forks"
+     },
+     "at": "No plates,"
+    }
+   ]
+  },
+  {
+   "p": 15,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:fordline:0",
+     "label": "Henry Ford's assembly line",
+     "move": "push"
+    },
+    {
+     "clip": "clips:fries:0",
+     "start": 1,
+     "big": "Every movement planned",
+     "cues": {
+      "big": "Every movement planned"
+     },
+     "at": "One man on"
+    }
+   ]
+  },
+  {
+   "p": 16,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:speedee:0",
+     "label": "Speedee · the first mascot",
+     "move": "push"
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 15,
+      "suffix": "¢",
+      "kicker": "One hamburger",
+      "sub": "Speedee Service System · 1948"
+     },
+     "cues": {
+      "count": "fifteen cents"
+     },
+     "pick": "real:downey:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "A hamburger for"
+    },
+    {
+     "screen": "henryford",
+     "cues": {
+      "mark": "Speedee Service System"
+     },
+     "at": "ready in seconds"
+    }
+   ]
+  },
+  {
+   "p": 17,
+   "shots": [
+    {
+     "words": [
+      "Sales",
+      "*dropped.*"
+     ],
+     "size": 180,
+     "cues": {
+      "w0": "sales dropped"
+     }
+    },
+    {
+     "words": [
+      "A huge",
+      "*mistake?*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "For a few weeks",
+      "w1": "huge mistake"
+     },
+     "at": "For a few weeks"
+    }
+   ]
+  },
+  {
+   "p": 18,
+   "shots": [
+    {
+     "clip": "clips:queue:0",
+     "start": 1,
+     "big": "Then the families came",
+     "cues": {
+      "big": "families came"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:downey:1",
+     "label": "An early McDonald's · Downey, California",
+     "move": "push",
+     "at": "The lines got"
+    }
+   ]
+  },
+  {
+   "p": 19,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 1,
+      "prefix": "$",
+      "suffix": "M",
+      "kicker": "The brothers' goal",
+      "sub": "Before turning 50"
+     },
+     "cues": {
+      "count": "million dollars"
+     },
+     "pick": "real:downey:2",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "clip": "clips:handshake:0",
+     "start": 1,
+     "big": "A few franchises",
+     "cues": {
+      "big": "selling franchises"
+     },
+     "at": "They started selling"
+    }
+   ]
+  },
+  {
+   "p": 20,
+   "shots": [
+    {
+     "words": [
+      "They didn't want",
+      "*an empire.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "didn't want",
+      "w1": "an empire"
+     }
+    }
+   ]
+  },
+  {
+   "p": 21,
+   "shots": [
+    {
+     "words": [
+      "But someone",
+      "*else did.*"
+     ],
+     "size": 170,
+     "style": "stamp",
+     "cues": {
+      "w0": "But someone",
+      "w1": "else did"
+     }
+    }
+   ]
+  },
+  {
+   "p": 22,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The salesman",
+      "kicker": "Chapter 2"
+     },
+     "pick": "real:sanbernardino:0",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    },
+    {
+     "timeline": {
+      "years": [
+       1940,
+       1948,
+       1954,
+       1955,
+       1956,
+       1961,
+       1990,
+       2025
+      ],
+      "from": 1948,
+      "focus": 1954,
+      "caption": "1954"
+     },
+     "cues": {
+      "move": "nineteen fifty four"
+     },
+     "at": "In nineteen fifty"
+    }
+   ]
+  },
+  {
+   "p": 23,
+   "shots": [
+    {
+     "words": [
+      "Ray Kroc.",
+      "*52 years old.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Ray Kroc",
+      "w1": "fifty two"
+     }
+    },
+    {
+     "clip": "clips:highway:3",
+     "start": 1,
+     "big": "Selling across America",
+     "cues": {
+      "big": "driven across America"
+     },
+     "at": "For years,"
+    },
+    {
+     "words": [
+      "The Multimixer:",
+      "*5 shakes at once.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "It could make",
+      "w1": "five milkshakes"
+     },
+     "at": "It could make"
+    }
+   ]
+  },
+  {
+   "p": 24,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "1–2",
+       "sub": "most restaurants"
+      },
+      {
+       "big": "8",
+       "sub": "San Bernardino",
+       "highlight": true
+      }
+     ],
+     "title": "Multimixers ordered",
+     "cues": {
+      "c0": "Maybe two",
+      "c1": "ordered eight"
+     }
+    }
+   ]
+  },
+  {
+   "p": 25,
+   "shots": [
+    {
+     "clip": "clips:grill:4",
+     "start": 1,
+     "big": "The speed",
+     "cues": {
+      "big": "The speed"
+     }
+    },
+    {
+     "clip": "clips:grill:1",
+     "start": 2,
+     "big": "Again and again",
+     "cues": {
+      "big": "again and again"
+     },
+     "at": "The same perfect"
+    }
+   ]
+  },
+  {
+   "p": 26,
+   "shots": [
+    {
+     "map": {
+      "from": [
+       -130,
+       15,
+       -60,
+       55
+      ],
+      "to": [
+       -128,
+       22,
+       -64,
+       52
+      ],
+      "highlight": [
+       "United States of America"
+      ],
+      "move_time": 1.2
+     },
+     "label": "Hundreds of restaurants",
+     "cues": {}
+    },
+    {
+     "words": [
+      "*Everywhere.*"
+     ],
+     "size": 200,
+     "cues": {
+      "w0": "All across"
+     },
+     "at": "All across"
+    }
+   ]
+  },
+  {
+   "p": 27,
+   "shots": [
+    {
+     "clip": "clips:handshake:1",
+     "start": 1,
+     "big": "Let me sell your franchises",
+     "cues": {
+      "big": "Let me sell"
+     }
+    }
+   ]
+  },
+  {
+   "p": 28,
+   "shots": [
+    {
+     "clip": "clips:contract:0",
+     "start": 1,
+     "big": "A problem nobody saw",
+     "cues": {
+      "big": "problem nobody saw"
+     }
+    }
+   ]
+  },
+  {
+   "p": 29,
+   "shots": [
+    {
+     "hf": "model_flow",
+     "data": {
+      "title": "The first deal",
+      "labels": [
+       "Restaurant",
+       "Kroc",
+       "Brothers"
+      ],
+      "icons": [
+       "store",
+       "person",
+       "person"
+      ],
+      "chips": [
+       "1.9% of sales",
+       "0.5% to the brothers"
+      ]
+     },
+     "cues": {
+      "top": "small fee",
+      "k0": "one point nine",
+      "k1": "half percent"
+     },
+     "sfx": [
+      [
+       "pop",
+       "k0",
+       0.9
+      ],
+      [
+       "pop",
+       "k1",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 30,
+   "shots": [
+    {
+     "words": [
+      "Very little",
+      "*money.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "very little money"
+     }
+    },
+    {
+     "cols": [
+      {
+       "big": "Menu",
+       "sub": "no change"
+      },
+      {
+       "big": "Buildings",
+       "sub": "no change"
+      },
+      {
+       "big": "Approval",
+       "sub": "in writing",
+       "highlight": true
+      }
+     ],
+     "at": "Kroc couldn't",
+     "cues": {
+      "c0": "change the menu",
+      "c1": "change the buildings",
+      "c2": "written approval"
+     }
+    }
+   ]
+  },
+  {
+   "p": 31,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1940,
+       1948,
+       1954,
+       1955,
+       1956,
+       1961,
+       1990,
+       2025
+      ],
+      "from": 1954,
+      "focus": 1955,
+      "caption": "Des Plaines"
+     },
+     "cues": {
+      "move": "April nineteen fifty five"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:desplaines:0",
+     "label": "McDonald's · Des Plaines, Illinois · 1955",
+     "move": "push",
+     "at": "Kroc opened"
+    },
+    {
+     "clip": "clips:construction:0",
+     "start": 1,
+     "big": "Then another. And another.",
+     "cues": {
+      "big": "And another"
+     },
+     "at": "Then another."
+    }
+   ]
+  },
+  {
+   "p": 32,
+   "shots": [
+    {
+     "words": [
+      "Growing fast.",
+      "*Barely profitable.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "growing fast",
+      "w1": "barely making money"
+     }
+    },
+    {
+     "clip": "clips:money:0",
+     "start": 1,
+     "big": "In debt",
+     "cues": {
+      "big": "in debt"
+     },
+     "at": "After a few"
+    }
+   ]
+  },
+  {
+   "p": 33,
+   "shots": [
+    {
+     "clip": "clips:office:2",
+     "start": 1,
+     "big": "An idea that changed everything",
+     "cues": {
+      "big": "changed everything"
+     }
+    }
+   ]
+  },
+  {
+   "p": 34,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The real secret",
+      "kicker": "Chapter 3"
+     },
+     "pick": "real:chicago:1",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    },
+    {
+     "words": [
+      "Harry Sonneborn.",
+      "*Not a burger guy.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "Harry Sonneborn",
+      "w1": "burger guy"
+     },
+     "at": "His name was"
+    }
+   ]
+  },
+  {
+   "p": 35,
+   "shots": [
+    {
+     "words": [
+      "Forget the food.",
+      "*Think about the land.*"
+     ],
+     "size": 140,
+     "style": "stamp",
+     "cues": {
+      "w0": "thinking about the food",
+      "w1": "about the land"
+     }
+    }
+   ]
+  },
+  {
+   "p": 36,
+   "shots": [
+    {
+     "clip": "clips:aerial_land:0",
+     "start": 1,
+     "big": "Find the spot",
+     "cues": {
+      "big": "find the spot"
+     }
+    },
+    {
+     "hf": "model_flow",
+     "data": {
+      "title": "The Sonneborn model",
+      "labels": [
+       "Land",
+       "McDonald's",
+       "Franchisee"
+      ],
+      "icons": [
+       "land",
+       "key",
+       "person"
+      ],
+      "chips": [
+       "Buy or lease",
+       "Rent it out",
+       "Big markup"
+      ]
+     },
+     "cues": {
+      "top": "It would buy",
+      "k0": "lease it",
+      "k1": "rent that land",
+      "k2": "big markup"
+     },
+     "sfx": [
+      [
+       "pop",
+       "k0",
+       0.8
+      ],
+      [
+       "pop",
+       "k1",
+       0.9
+      ],
+      [
+       "pop",
+       "k2",
+       1.0
+      ]
+     ],
+     "at": "It would buy"
+    }
+   ]
+  },
+  {
+   "p": 37,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1940,
+       1948,
+       1954,
+       1955,
+       1956,
+       1961,
+       1990,
+       2025
+      ],
+      "from": 1955,
+      "focus": 1956,
+      "caption": "1956"
+     },
+     "cues": {
+      "move": "nineteen fifty six"
+     }
+    },
+    {
+     "hf": "fine_stamp",
+     "data": {
+      "title": "Franchise Realty Corporation",
+      "date": "1956",
+      "stamp": "LAND",
+      "stamp_sub": "OWNED"
+     },
+     "cues": {
+      "stamp": "Franchise Realty"
+     },
+     "sfx": [
+      [
+       "impact",
+       "stamp",
+       1.0
+      ]
+     ],
+     "at": "It was called"
+    }
+   ]
+  },
+  {
+   "p": 38,
+   "shots": [
+    {
+     "words": [
+      "He was",
+      "*the landlord.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "He was the",
+      "w1": "landlord"
+     },
+     "at": "He was the"
+    },
+    {
+     "clip": "clips:contract:1",
+     "start": 1,
+     "big": "He could take it back",
+     "cues": {
+      "big": "take the restaurant back"
+     },
+     "at": "He could take"
+    }
+   ]
+  },
+  {
+   "p": 39,
+   "shots": [
+    {
+     "words": [
+      "The burger paid",
+      "*the rent.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "not the product",
+      "w1": "paid the rent"
+     }
+    }
+   ]
+  },
+  {
+   "p": 40,
+   "shots": [
+    {
+     "screen": "wm_realestate",
+     "cues": {
+      "mark": "fifteen cent hamburgers"
+     }
+    },
+    {
+     "clip": "clips:money:5",
+     "start": 1,
+     "big": "Burgers → rent",
+     "cues": {
+      "big": "pay rent"
+     },
+     "at": "they produced"
+    }
+   ]
+  },
+  {
+   "p": 41,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:chicago:0",
+     "big": "What business am I in?",
+     "cues": {
+      "big": "What business am I in"
+     }
+    }
+   ]
+  },
+  {
+   "p": 42,
+   "shots": [
+    {
+     "words": [
+      "\"The hamburger",
+      "*business.*\""
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "They laughed",
+      "w1": "hamburger business"
+     }
+    }
+   ]
+  },
+  {
+   "p": 43,
+   "shots": [
+    {
+     "words": [
+      "\"My business is",
+      "*real estate.*\""
+     ],
+     "size": 150,
+     "style": "stamp",
+     "cues": {
+      "w0": "My business is",
+      "w1": "real estate"
+     }
+    }
+   ]
+  },
+  {
+   "p": 44,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The buyout",
+      "kicker": "Chapter 4"
+     },
+     "pick": "real:desplaines:1",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    },
+    {
+     "words": [
+      "Money. A plan.",
+      "*The land.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "Now Kroc had",
+      "w1": "had the land"
+     },
+     "at": "Now Kroc had"
+    }
+   ]
+  },
+  {
+   "p": 45,
+   "shots": [
+    {
+     "words": [
+      "*The brothers.*"
+     ],
+     "size": 190,
+     "style": "stamp",
+     "cues": {
+      "w0": "The brothers"
+     }
+    }
+   ]
+  },
+  {
+   "p": 46,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:downey:2",
+     "label": "The brothers still owned the name",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "p": 47,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1940,
+       1948,
+       1954,
+       1955,
+       1956,
+       1961,
+       1990,
+       2025
+      ],
+      "from": 1956,
+      "focus": 1961,
+      "caption": "1961"
+     },
+     "cues": {
+      "move": "nineteen sixty one"
+     }
+    },
+    {
+     "clip": "clips:office:4",
+     "start": 8,
+     "big": "How much to get out?",
+     "cues": {
+      "big": "How much"
+     },
+     "at": "How much"
+    }
+   ]
+  },
+  {
+   "p": 48,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 2.7,
+      "prefix": "$",
+      "suffix": "M",
+      "dec": 1,
+      "kicker": "The brothers' price · 1961",
+      "sub": "Cash"
+     },
+     "cues": {
+      "count": "two point seven million"
+     },
+     "pick": "real:sanbernardino:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "cols": [
+      {
+       "big": "$1M",
+       "sub": "Dick"
+      },
+      {
+       "big": "$1M",
+       "sub": "Mac"
+      },
+      {
+       "big": "$0.7M",
+       "sub": "taxes",
+       "highlight": true
+      }
+     ],
+     "at": "One million for",
+     "cues": {
+      "c0": "One million",
+      "c2": "seven hundred thousand"
+     }
+    }
+   ]
+  },
+  {
+   "p": 49,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:chicago:6",
+     "label": "Kroc's office · Chicago",
+     "move": "push"
+    },
+    {
+     "words": [
+      "Pay over time?",
+      "*No. Cash.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "pay a little",
+      "w1": "Cash, all"
+     },
+     "at": "He asked to"
+    }
+   ]
+  },
+  {
+   "p": 50,
+   "shots": [
+    {
+     "clip": "clips:money:1",
+     "start": 1,
+     "big": "Borrowed money",
+     "cues": {
+      "big": "borrowed the money"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 14,
+      "prefix": "$",
+      "suffix": "M",
+      "kicker": "What it really cost him",
+      "sub": "By Kroc's own account (TIME, 1973)"
+     },
+     "cues": {
+      "count": "fourteen million"
+     },
+     "pick": "real:chicago:5",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "ended up"
+    }
+   ]
+  },
+  {
+   "p": 51,
+   "shots": [
+    {
+     "words": [
+      "\"What are you going to do",
+      "*with a name like Kroc?*\""
+     ],
+     "size": 110,
+     "cues": {
+      "w0": "What are you",
+      "w1": "name like Kroc"
+     },
+     "at": "What are you"
+    }
+   ]
+  },
+  {
+   "p": 52,
+   "shots": [
+    {
+     "words": [
+      "It gets",
+      "*darker.*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "story gets",
+      "w1": "darker"
+     }
+    }
+   ]
+  },
+  {
+   "p": 53,
+   "shots": [
+    {
+     "clip": "clips:handshake:3",
+     "start": 1,
+     "big": "Just a handshake",
+     "cues": {
+      "big": "Just a handshake"
+     }
+    },
+    {
+     "hf": "model_flow",
+     "data": {
+      "title": "The handshake deal (according to the family)",
+      "labels": [
+       "Sales",
+       "Kroc",
+       "Brothers"
+      ],
+      "icons": [
+       "money",
+       "person",
+       "person"
+      ],
+      "chips": [
+       "0.5% forever"
+      ]
+     },
+     "cues": {
+      "top": "The brothers would",
+      "k0": "Forever"
+     },
+     "sfx": [
+      [
+       "pop",
+       "k0",
+       0.9
+      ]
+     ],
+     "at": "The brothers would"
+    }
+   ]
+  },
+  {
+   "p": 54,
+   "shots": [
+    {
+     "words": [
+      "The money",
+      "*never came.*"
+     ],
+     "size": 170,
+     "style": "stamp",
+     "cues": {
+      "w0": "The money",
+      "w1": "never came"
+     }
+    }
+   ]
+  },
+  {
+   "p": 55,
+   "shots": [
+    {
+     "words": [
+      "Kroc's book:",
+      "*not a word.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "never mentioned it",
+      "w1": "in his book"
+     }
+    },
+    {
+     "words": [
+      "Never written down.",
+      "*Never paid.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "brothers' nephew",
+      "w1": "were cheated"
+     },
+     "at": "But the brothers'"
+    }
+   ]
+  },
+  {
+   "p": 56,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 15,
+      "prefix": "$",
+      "suffix": "M/yr",
+      "kicker": "0.5% royalty · late 1970s",
+      "sub": "Historian's estimate (contested)"
+     },
+     "cues": {
+      "count": "fifteen million"
+     },
+     "pick": "real:downey:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "words": [
+      "Today:",
+      "*hundreds of millions.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "Today, it",
+      "w1": "hundreds of millions"
+     },
+     "at": "Today, it"
+    }
+   ]
+  },
+  {
+   "p": 57,
+   "shots": [
+    {
+     "words": [
+      "One last",
+      "*insult.*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "one last",
+      "w1": "insult"
+     }
+    }
+   ]
+  },
+  {
+   "p": 58,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:sanbernardino:1",
+     "label": "The original restaurant · San Bernardino",
+     "move": "push"
+    },
+    {
+     "words": [
+      "Take the sign",
+      "*down.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "take the sign down",
+      "w1": "Their own name"
+     },
+     "at": "So they had"
+    }
+   ]
+  },
+  {
+   "p": 59,
+   "shots": [
+    {
+     "title": "THE BIG M",
+     "size": 220,
+     "glow": true,
+     "kicker": "The new name"
+    }
+   ]
+  },
+  {
+   "p": 60,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:restaurant:3",
+     "big": "A new McDonald's, down the street",
+     "cues": {
+      "big": "just down the street"
+     }
+    },
+    {
+     "words": [
+      "The Big M:",
+      "*closed.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "A few years",
+      "w1": "closed for good"
+     },
+     "at": "A few years"
+    }
+   ]
+  },
+  {
+   "p": 61,
+   "shots": [
+    {
+     "words": [
+      "Fast food's birthplace",
+      "*lost its name.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "fast food was invented",
+      "w1": "its own name"
+     }
+    }
+   ]
+  },
+  {
+   "p": 62,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:sanbernardino:2",
+     "big": "'No regrets'",
+     "cues": {
+      "big": "no regrets"
+     },
+     "style": "lower"
+    },
+    {
+     "words": [
+      "$1M each.",
+      "*A quiet life.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "million each",
+      "w1": "quiet life"
+     },
+     "at": "They had their million"
+    }
+   ]
+  },
+  {
+   "p": 63,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The machine",
+      "kicker": "Chapter 5"
+     },
+     "pick": "real:hamburgeru:0",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 64,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:hamburgeru:1",
+     "label": "Hamburger University",
+     "move": "push"
+    },
+    {
+     "cols": [
+      {
+       "big": "Look"
+      },
+      {
+       "big": "Taste"
+      },
+      {
+       "big": "Run",
+       "highlight": true
+      }
+     ],
+     "title": "Everywhere the same",
+     "at": "He made every",
+     "cues": {
+      "c0": "look the same",
+      "c1": "taste the same",
+      "c2": "run the same"
+     }
+    }
+   ]
+  },
+  {
+   "p": 65,
+   "shots": [
+    {
+     "clip": "clips:construction:3",
+     "start": 1,
+     "big": "New restaurant = new land",
+     "cues": {
+      "big": "new land"
+     }
+    },
+    {
+     "words": [
+      "More land.",
+      "*More rent.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Every piece",
+      "w1": "more rent"
+     },
+     "at": "Every piece"
+    }
+   ]
+  },
+  {
+   "p": 66,
+   "shots": [
+    {
+     "map": {
+      "from": [
+       -128,
+       22,
+       -64,
+       52
+      ],
+      "to": [
+       -170,
+       -58,
+       190,
+       78
+      ],
+      "highlight": [],
+      "move_time": 1.4
+     },
+     "label": "Around the world"
+    }
+   ]
+  },
+  {
+   "p": 67,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1940,
+       1948,
+       1954,
+       1955,
+       1956,
+       1961,
+       1990,
+       2025
+      ],
+      "from": 1961,
+      "focus": 1990,
+      "caption": "31 Jan. 1990"
+     },
+     "cues": {
+      "move": "thirty first of January"
+     }
+    },
+    {
+     "words": [
+      "Nobody thought it",
+      "*was possible.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "something happened",
+      "w1": "possible"
+     },
+     "at": "something happened"
+    }
+   ]
+  },
+  {
+   "p": 68,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:kremlin:0",
+     "label": "Moscow · Soviet Union",
+     "move": "push"
+    },
+    {
+     "img": true,
+     "pick": "real:pushkin:0",
+     "label": "Pushkin Square · Moscow",
+     "big": "The biggest McDonald's on Earth",
+     "cues": {
+      "big": "biggest restaurant"
+     },
+     "style": "lower",
+     "at": "And in the"
+    }
+   ]
+  },
+  {
+   "p": 69,
+   "shots": [
+    {
+     "clip": "clips:snow_city:0",
+     "start": 1,
+     "big": "Lining up at 4 a.m.",
+     "cues": {
+      "big": "four in the morning"
+     }
+    },
+    {
+     "screen": "cbc_moscow",
+     "cues": {
+      "mark": "freezing cold"
+     },
+     "at": "In the freezing"
+    }
+   ]
+  },
+  {
+   "p": 70,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 30000,
+      "suffix": "+",
+      "kicker": "Customers on day one",
+      "sub": "Moscow · 31 Jan. 1990"
+     },
+     "cues": {
+      "count": "thirty thousand"
+     },
+     "pick": "real:moscow:2",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "words": [
+      "A Big Mac:",
+      "*half a day's pay.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "A Big Mac",
+      "w1": "half a day"
+     },
+     "at": "A Big Mac"
+    }
+   ]
+  },
+  {
+   "p": 71,
+   "shots": [
+    {
+     "clip": "clips:burger:0",
+     "start": 3,
+     "big": "Boxes kept. Washed. Reused.",
+     "cues": {
+      "big": "washed them"
+     }
+    }
+   ]
+  },
+  {
+   "p": 72,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:moscow:0",
+     "label": "Pushkin Square restaurant · Moscow",
+     "big": "A taste of the West",
+     "cues": {
+      "big": "taste of the West"
+     },
+     "style": "lower"
+    }
+   ]
+  },
+  {
+   "p": 73,
+   "shots": [
+    {
+     "words": [
+      "The part",
+      "*nobody knew.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "the part",
+      "w1": "nobody knew"
+     }
+    }
+   ]
+  },
+  {
+   "p": 74,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:kremlin:2",
+     "label": "Moscow",
+     "move": "left"
+    },
+    {
+     "words": [
+      "Even in Moscow:",
+      "*a landlord.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "Even in the",
+      "w1": "a landlord"
+     },
+     "at": "Even in the"
+    }
+   ]
+  },
+  {
+   "p": 75,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The empire today",
+      "kicker": "Chapter 6"
+     },
+     "pick": "real:chicago:7",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 76,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:chicago:4",
+     "label": "Chicago · McDonald's home city",
+     "move": "push"
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 95,
+      "prefix": "≈",
+      "suffix": "%",
+      "kicker": "Restaurants run by franchise owners",
+      "sub": "End of 2025"
+     },
+     "cues": {
+      "count": "ninety five percent"
+     },
+     "pick": "real:restaurant:4",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "Around ninety"
+    }
+   ]
+  },
+  {
+   "p": 77,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 139,
+      "prefix": "$",
+      "suffix": "B",
+      "kicker": "Spent in McDonald's restaurants · 2025",
+      "sub": "Systemwide sales"
+     },
+     "cues": {
+      "count": "one hundred and thirty nine billion"
+     },
+     "pick": "real:timessquare:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "screen": "results2025",
+     "cues": {
+      "mark": "around the world"
+     },
+     "at": "in McDonald's restaurants"
+    }
+   ]
+  },
+  {
+   "p": 78,
+   "shots": [
+    {
+     "hf": "race",
+     "data": {
+      "kicker": "2025",
+      "title": "Where the money goes",
+      "items": [
+       {
+        "name": "Customers spent",
+        "value": 139
+       },
+       {
+        "name": "McDonald's revenue",
+        "value": 27,
+        "hl": true
+       }
+      ],
+      "flash": "Most stays with franchisees",
+      "source": "McDonald's 2025 results"
+     },
+     "cues": {
+      "b0": "only reported",
+      "b1": "twenty seven billion",
+      "flash": "stays with the franchise owners"
+     },
+     "sfx": [
+      [
+       "impact",
+       "flash",
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 79,
+   "shots": [
+    {
+     "words": [
+      "Fees.",
+      "*Rent.*"
+     ],
+     "size": 180,
+     "style": "stamp",
+     "cues": {
+      "w0": "Fees.",
+      "w1": "Lots of rent"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 16.5,
+      "prefix": "$",
+      "suffix": "B",
+      "dec": 1,
+      "kicker": "Revenue from franchised restaurants",
+      "sub": "2025 · rent, royalties, fees"
+     },
+     "cues": {
+      "count": "sixteen and a half billion"
+     },
+     "pick": "real:arches:2",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "Revenue from"
+    }
+   ]
+  },
+  {
+   "p": 80,
+   "shots": [
+    {
+     "clip": "clips:money:3",
+     "start": 1,
+     "big": "Look at this number",
+     "cues": {
+      "big": "look at this number"
+     }
+    }
+   ]
+  },
+  {
+   "p": 81,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 46,
+      "suffix": "%",
+      "kicker": "Operating margin · 2025",
+      "sub": "McDonald's 2025 results"
+     },
+     "cues": {
+      "count": "Forty six percent"
+     },
+     "pick": "real:nyse:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 82,
+   "shots": [
+    {
+     "clip": "clips:grill:0",
+     "start": 3,
+     "big": "Cooking: hard",
+     "cues": {
+      "big": "cooking food is hard"
+     }
+    },
+    {
+     "words": [
+      "Collecting rent:",
+      "*easy.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Collecting rent",
+      "w1": "is not"
+     },
+     "at": "Collecting rent"
+    }
+   ]
+  },
+  {
+   "p": 83,
+   "shots": [
+    {
+     "clip": "clips:aerial_land:5",
+     "start": 1,
+     "big": "More than half the land",
+     "cues": {
+      "big": "more than half of the land"
+     }
+    },
+    {
+     "clip": "clips:city_night:4",
+     "start": 1,
+     "big": "The best street corners",
+     "cues": {
+      "big": "street corners"
+     },
+     "at": "Some of the"
+    }
+   ]
+  },
+  {
+   "p": 84,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:timessquare:3",
+     "label": "Times Square · New York",
+     "move": "push"
+    },
+    {
+     "clip": "clips:highway:5",
+     "start": 1,
+     "big": "Only more expensive",
+     "cues": {
+      "big": "more expensive"
+     },
+     "at": "Busy highways."
+    }
+   ]
+  },
+  {
+   "p": 85,
+   "shots": [
+    {
+     "words": [
+      "Not",
+      "*slowing down.*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "not slowing down"
+     }
+    }
+   ]
+  },
+  {
+   "p": 86,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1940,
+       1948,
+       1954,
+       1955,
+       1956,
+       1961,
+       1990,
+       2025
+      ],
+      "from": 1990,
+      "focus": 2025,
+      "caption": "2025"
+     },
+     "cues": {
+      "move": "twenty twenty five"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 50000,
+      "kicker": "Restaurants by end of 2027",
+      "sub": "Company target"
+     },
+     "cues": {
+      "count": "fifty thousand"
+     },
+     "pick": "real:arches:3",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "Its goal"
+    }
+   ]
+  },
+  {
+   "p": 87,
+   "shots": [
+    {
+     "clip": "clips:money:2",
+     "start": 1,
+     "big": "A price war",
+     "cues": {
+      "big": "price war"
+     }
+    },
+    {
+     "screen": "fortune_value",
+     "cues": {
+      "mark": "under three dollars"
+     },
+     "at": "it launched"
+    }
+   ]
+  },
+  {
+   "p": 88,
+   "shots": [
+    {
+     "words": [
+      "Who takes",
+      "*the hit?*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "who really",
+      "w1": "takes the hit"
+     }
+    },
+    {
+     "words": [
+      "The rent:",
+      "*still due.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "The rent,",
+      "w1": "still has to be paid"
+     },
+     "at": "The rent,"
+    }
+   ]
+  },
+  {
+   "p": 89,
+   "shots": [
+    {
+     "words": [
+      "The real",
+      "*story.*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "the real",
+      "w1": "story"
+     }
+    }
+   ]
+  },
+  {
+   "p": 90,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:sanbernardino:1",
+     "label": "Dick & Mac McDonald's first restaurant",
+     "move": "push"
+    },
+    {
+     "words": [
+      "They got",
+      "*exactly that.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "They got",
+      "w1": "exactly that"
+     },
+     "at": "They got"
+    }
+   ]
+  },
+  {
+   "p": 91,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:desplaines:0",
+     "label": "Ray Kroc's first McDonald's",
+     "move": "left"
+    },
+    {
+     "words": [
+      "Not the burger.",
+      "Not the system.",
+      "*Not the real estate idea.*"
+     ],
+     "size": 110,
+     "cues": {
+      "w0": "invent the burger",
+      "w1": "invent the system",
+      "w2": "real estate idea"
+     },
+     "at": "He didn't invent"
+    }
+   ]
+  },
+  {
+   "p": 92,
+   "shots": [
+    {
+     "words": [
+      "The money was never",
+      "*in the burger.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "never in the burger",
+      "w1": "in the burger"
+     }
+    },
+    {
+     "words": [
+      "It was",
+      "*under it.*"
+     ],
+     "size": 180,
+     "style": "stamp",
+     "cues": {
+      "w0": "It was under",
+      "w1": "under it"
+     },
+     "at": "It was under"
+    }
+   ]
+  },
+  {
+   "p": 93,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:arches:0",
+     "label": "The golden arches",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "p": 94,
+   "shots": [
+    {
+     "words": [
+      "A",
+      "*landlord.*"
+     ],
+     "size": 210,
+     "style": "stamp",
+     "cues": {
+      "w0": "looking at a",
+      "w1": "landlord"
+     }
+    }
+   ]
+  },
+  {
+   "p": 95,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:arches:1",
+     "big": "Which empire next?",
+     "cues": {
+      "big": "comments"
+     }
+    },
+    {
+     "clip": "clips:city_night:1",
+     "start": 2,
+     "big": "Subscribe",
+     "cues": {
+      "big": "subscribe"
+     },
+     "at": "And if you"
+    }
+   ]
+  }
+ ]
+}
