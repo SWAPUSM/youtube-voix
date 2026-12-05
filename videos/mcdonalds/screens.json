@@ -1,0 +1,44 @@
+[
+ {
+  "key": "history_80",
+  "url": "https://www.history.com/articles/how-mcdonalds-became-fast-food-giant",
+  "mark": "80 percent of their sales came from hamburgers",
+  "domain": "history.com"
+ },
+ {
+  "key": "henryford",
+  "url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2020/05/13/the-first-mcdonald's-location-turns-80",
+  "mark": "Speedee Service System",
+  "domain": "thehenryford.org"
+ },
+ {
+  "key": "wm_realestate",
+  "url": "https://www.wealthmanagement.com/investment-news/under-new-leadership-will-mcdonald-s-grill-up-a-new-real-estate-strategy-",
+  "mark": "We are in the real estate business",
+  "domain": "wealthmanagement.com"
+ },
+ {
+  "key": "nzherald",
+  "url": "https://nzherald.co.nz/business/revealed-the-unsavoury-past-of-mcdonalds-founders/DDB74XGPSHLPITPEYZ6Y37I5IA",
+  "mark": "cheated by Ray Kroc",
+  "domain": "nzherald.co.nz"
+ },
+ {
+  "key": "cbc_moscow",
+  "url": "https://www.cbc.ca/archives/first-mcdonalds-moscow-1990-1.4980247",
+  "mark": "as early as 4 a.m.",
+  "domain": "cbc.ca"
+ },
+ {
+  "key": "results2025",
+  "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/Q4-full-year-2025-results.html",
+  "mark": "over $139 billion",
+  "domain": "corporate.mcdonalds.com"
+ },
+ {
+  "key": "fortune_value",
+  "url": "https://fortune.com/2026/04/02/mcdonalds-joins-the-value-menu-simpler-is-better-trend-with-10-items-at-less-than-3-each/",
+  "mark": "10 items that each cost under $3",
+  "domain": "fortune.com"
+ }
+]
