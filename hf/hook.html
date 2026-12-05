@@ -24,7 +24,7 @@
 const TR = !!D.transparent;
 if (TR) { document.documentElement.style.background = "transparent"; document.body.style.background = "transparent";
   $("#st").style.background = "transparent"; $("#bg").style.display = "none"; $(".grain").style.display = "none";
-  $(".vig").style.background = "radial-gradient(ellipse at 50% 42%, rgba(0,0,0,.35) 20%, rgba(0,0,0,.7) 100%)"; }
+  $(".vig").style.background = "radial-gradient(ellipse at 50% 42%, rgba(0,0,0,.18) 25%, rgba(0,0,0,.55) 100%)"; }
 if (D.img) $("#bg").style.backgroundImage = `url("${img(D.img)}")`;
 const L = $("#line");
 const toks = (D.line || "").split(" ");

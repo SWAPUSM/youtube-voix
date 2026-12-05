@@ -142,26 +142,27 @@ def hook_montage(sh, work, dur, vs, info, shots, specs):
     t0v = info["t0"]
     end = t0v + float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                       str(vs)], capture_output=True, text=True).stdout.strip() or 0)
+    seg = 0.7
     cands = []
-    for x in shots:
-        if x["kind"] not in ("clip", "img", "hf") or x["t0"] < t0v or x["t0"] + x["dur"] > end:
+    for x in shots:   # seulement des videos et photos, et seulement la partie sans texte a l'ecran
+        if x["kind"] not in ("clip", "img") or x["t0"] < t0v or x["t0"] + x["dur"] > end:
             continue
         sp = specs.get(x["key"], {})
-        if x["kind"] == "hf" and sp.get("hf") not in ("hero_number",):
+        if sp.get("label") or sp.get("card") or sp.get("profile"):
             continue
-        score = {"clip": 3, "img": 2, "hf": 1}[x["kind"]] - (1 if sp.get("big") or sp.get("label") else 0)
-        cands.append((score, x))
-    seg = 0.7
-    n = max(3, int(dur / seg + 0.999))
+        lim = (x.get("cues") or {}).get("big", x["dur"]) - 0.1 if sp.get("big") else x["dur"] - 0.1
+        if lim - 0.2 < 0.7:
+            continue
+        cands.append(({"clip": 2, "img": 1}[x["kind"]], dict(x, _st=x["t0"] - t0v + 0.2)))
     if len(cands) < 3:
         return None
-    best = sorted(cands, key=lambda c: -c[0])[:max(n, 6)]
-    best = sorted(best, key=lambda c: c[1]["t0"])
-    step = len(best) / n
-    picks = [best[int(i * step) % len(best)][1] for i in range(n)]
+    n = min(len(cands), max(3, int(dur / seg + 0.999)))
+    seg = dur / n + 0.05      # moins de plans disponibles = coupes un peu plus longues
+    best = sorted(cands, key=lambda c: -c[0])[:n]
+    picks = [c[1] for c in sorted(best, key=lambda c: c[1]["t0"])]
     parts = []
     for i, x in enumerate(picks):
-        st = max(0.0, x["t0"] - t0v + min(1.0, x["dur"] * 0.35))
+        st = max(0.0, x["_st"])
         parts.append(f"[0:v]trim={st:.3f}:{st + seg:.3f},setpts=PTS-STARTPTS,fps=30,scale=1080:1920,setsar=1[s{i}]")
     vf = ";".join(parts) + ";" + "".join(f"[s{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[v]"
     out = work / f"hook_{sh['key']}_bg.mp4"
@@ -210,7 +211,7 @@ def make_hook(sh, work, cover_img, theme, vs=None, info=None, shots=None, specs=
         render_hf.render("hook", txt, dur, 1080, 1920, {"img": "", "line": sh.get("hook_line", ""), "transparent": True},
                          {}, th, alpha=True)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(bg), "-i", str(txt), "-filter_complex",
-                        "[0:v]eq=brightness=-0.12:saturation=1.15,format=yuv420p[b];[b][1:v]overlay=0:0:format=auto,"
+                        "[0:v]eq=saturation=1.15:contrast=1.05,format=yuv420p[b];[b][1:v]overlay=0:0:format=auto,"
                         "format=yuv420p[v]", "-map", "[v]", "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "medium",
                         "-crf", "16", "-r", "30", str(silent)], check=True)
     else:
