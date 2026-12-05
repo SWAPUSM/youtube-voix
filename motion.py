@@ -1792,7 +1792,15 @@ def main():
             lst.write_text("".join(f"file '{(work / 'shots_v' / f'{i:04d}.mp4').resolve()}'\n" for i in idx))
             R.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy",
                    str(work / f"vshort_{x['key']}.mp4")])
-            (work / f"vshort_{x['key']}.json").write_text(json.dumps({"t0": shots[idx[0]]["t0"]}))
+            # photo de la miniature du Short : celle choisie, sinon la 1re vraie photo du passage
+            ref = x.get("cover") or next((shots[i]["spec"].get("pick") for i in idx
+                                          if str(shots[i]["spec"].get("pick", "")).startswith("real:")), None)
+            cover = None
+            if ref:
+                cand = resolve(pools, ref)
+                pic = finder.fetch(cand) if cand else None
+                cover = str(Path(pic["file"]).resolve()) if pic else None
+            (work / f"vshort_{x['key']}.json").write_text(json.dumps({"t0": shots[idx[0]]["t0"], "cover": cover}))
             print(f"Short vertical {x['key']} : {len(idx)} plans")
         return
 

@@ -37,7 +37,7 @@ def chunks(words, max_words=3, max_gap=0.35):
     return out
 
 
-def build_ass(path, title, words, t0, dur, channel):
+def build_ass(path, title, words, t0, dur, channel, tail=2.2, cover=False):
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -48,15 +48,16 @@ WrapStyle: 0
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,Anton,104,&H0040D6FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,7,3,2,60,60,430,1
 Style: Title,Anton,88,&H00FFFFFF,&H00FFFFFF,&H004224E8,&H004224E8,0,0,0,0,100,100,1,0,3,16,0,8,70,70,170,1
-Style: End,Anton,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB4000000,0,0,0,0,100,100,1,0,3,24,0,5,80,80,0,1
+Style: End,Anton,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB4000000,0,0,0,0,100,100,1,0,3,24,0,{end_al},80,80,{end_mv},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    lines = [f"Dialogue: 1,{ass_time(0)},{ass_time(dur)},Title,,0,0,0,,{title.upper()}"]
+    head = head.replace("{end_al}", "2" if cover else "5").replace("{end_mv}", "300" if cover else "0")
+    lines = [f"Dialogue: 1,{ass_time(0)},{ass_time(dur - (tail if cover else 0))},Title,,0,0,0,,{title.upper()}"]
     for ch in chunks(words):
         a, b = ch[0]["s"] - t0, ch[-1]["e"] - t0 + 0.12
-        if a > dur - 2.2:
+        if a > dur - tail:
             break
         parts, prev = [], a
         for w in ch:
@@ -67,6 +68,58 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     lines.append(f"Dialogue: 2,{ass_time(dur - 2.2)},{ass_time(dur)},End,,0,0,0,,"
                  f"FULL STORY ON YOUTUBE\\N{{\\c&H0040D6FF&}}{channel.upper()}")
     Path(path).write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
+
+
+def make_cover(photo, title, accent, out):
+    """Miniature du Short (1080x1920) : vraie photo, titre en gros dans la zone 3:4 du profil Instagram."""
+    from PIL import Image, ImageDraw, ImageFilter, ImageFont
+    W, H = 1080, 1920
+    im = Image.open(photo).convert("RGB")
+    sc = max(W / im.width, H / im.height)
+    im = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)
+    x0, y0 = (im.width - W) // 2, (im.height - H) // 2
+    im = im.crop((x0, y0, x0 + W, y0 + H))
+    shade = Image.new("L", (W, H))
+    d = ImageDraw.Draw(shade)
+    for y in range(H):   # plus sombre au centre, la ou est le titre
+        dist = abs(y - 900) / 900
+        d.line([(0, y), (W, y)], fill=int(200 - 110 * min(1, dist)))
+    im = Image.composite(Image.new("RGB", (W, H), (8, 8, 12)), im, shade)
+    d = ImageDraw.Draw(im)
+    font_path = str(Path(FONT_DIR) / "Anton-Regular.ttf")
+    words = title.replace("\\N", " ").upper().split()
+    size = 230
+    while size > 90:   # le plus gros possible, sur 4 lignes au maximum
+        f = ImageFont.truetype(font_path, size)
+        lines, cur = [], ""
+        for w in words:
+            t = (cur + " " + w).strip()
+            if cur and d.textlength(t, font=f) > W - 110:
+                lines.append(cur)
+                cur = w
+            else:
+                cur = t
+        lines.append(cur)
+        if len(lines) <= 4 and max(d.textlength(l, font=f) for l in lines) <= W - 110:
+            break
+        size -= 8
+    lh = int(size * 1.12)
+    total = lh * len(lines)
+    y = 900 - total // 2
+    kf = ImageFont.truetype(font_path, 54)
+    k = "HIDDEN EMPIRES"
+    kw = d.textlength(k, font=kf)
+    d.rectangle([W / 2 - kw / 2 - 22, y - 120, W / 2 + kw / 2 + 22, y - 40], fill=tuple(accent))
+    d.text((W / 2, y - 80), k, font=kf, fill=(255, 255, 255), anchor="mm")
+    for i, l in enumerate(lines):
+        col = tuple(accent) if (i >= (len(lines) + 1) // 2 and len(lines) > 1) else (255, 255, 255)
+        d.text((W / 2, y + lh * i + lh // 2), l, font=f, fill=col, anchor="mm", stroke_width=6,
+               stroke_fill=(0, 0, 0))
+    logo = Image.open("assets/logo.png").convert("RGBA")
+    logo = logo.resize((int(logo.width * 110 / logo.height), 110))
+    im.paste(logo, (W // 2 - logo.width // 2, y + total + 60), logo)
+    im.save(out, quality=92)
+    return out
 
 
 def main(name):
@@ -87,13 +140,35 @@ def main(name):
         out = work / f"short_{sh['key']}.mp4"
         vs = work / f"vshort_{sh['key']}.mp4"
         if vs.exists():   # vrai Short vertical fabrique par motion.py --vertical
-            off = a - json.loads((work / f"vshort_{sh['key']}.json").read_text())["t0"]
+            info = json.loads((work / f"vshort_{sh['key']}.json").read_text())
+            off = a - info["t0"]
             body = dur - 2.2
-            vf = (f"[0:v]trim={off:.3f}:{off + body:.3f},setpts=PTS-STARTPTS,"
-                  f"tpad=stop_mode=clone:stop_duration=2.2,ass={ass}:fontsdir={FONT_DIR}[out];"
-                  f"[1:a]atrim=0:{body:.2f},asetpts=PTS-STARTPTS,apad=pad_dur=2.2[aud]")
+            cover = None
+            if info.get("cover"):
+                try:
+                    accent = scenes.get("theme", {}).get("accent", [232, 36, 66])
+                    cover = make_cover(info["cover"], sh["title"], accent, work / f"cover_{sh['key']}.jpg")
+                except Exception as err:
+                    print("miniature impossible :", err)
+            if cover:   # fin = la miniature (2,7 s), que Buffer prend comme couverture
+                tail = 2.7
+                dur = body + tail
+                build_ass(ass, sh["title"], words, a, dur, channel, tail=tail, cover=True)
+                vf = (f"[0:v]trim={off:.3f}:{off + body:.3f},setpts=PTS-STARTPTS[m];"
+                      f"[2:v]loop=loop=-1:size=1:start=0,trim=0:{tail},fps=30,scale=1080:1920,setsar=1,"
+                      f"format=yuv420p,setpts=PTS-STARTPTS[c];"
+                      f"[m]format=yuv420p,setsar=1[m2];[m2][c]concat=n=2:v=1:a=0,ass={ass}:fontsdir={FONT_DIR}[out];"
+                      f"[1:a]atrim=0:{body:.2f},asetpts=PTS-STARTPTS,apad=pad_dur={tail}[aud]")
+                (work / f"short_{sh['key']}.json").write_text(json.dumps({"thumb_ms": int((body + 0.3) * 1000),
+                                                                           "dur": round(dur, 2)}))
+                extra = ["-i", str(cover)]
+            else:
+                vf = (f"[0:v]trim={off:.3f}:{off + body:.3f},setpts=PTS-STARTPTS,"
+                      f"tpad=stop_mode=clone:stop_duration=2.2,ass={ass}:fontsdir={FONT_DIR}[out];"
+                      f"[1:a]atrim=0:{body:.2f},asetpts=PTS-STARTPTS,apad=pad_dur=2.2[aud]")
+                extra = []
             cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(vs), "-ss", f"{a:.2f}", "-t", f"{dur:.2f}",
-                   "-i", str(src), "-filter_complex", vf, "-map", "[out]", "-map", "[aud]", "-t", f"{dur:.2f}",
+                   "-i", str(src)] + extra + ["-filter_complex", vf, "-map", "[out]", "-map", "[aud]", "-t", f"{dur:.2f}",
                    "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac",
                    "-b:a", "160k", "-movflags", "+faststart", str(out)]
             subprocess.run(cmd, check=True)
