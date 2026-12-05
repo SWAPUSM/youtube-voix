@@ -22,10 +22,12 @@ def ass_time(t):
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
 
-def chunks(words, max_words=3, max_gap=0.35):
+def chunks(words, max_words=4, max_gap=0.35, max_chars=20):
+    """Petits groupes de mots qui tiennent toujours sur UNE ligne (pas de saut haut/bas)."""
     out, cur = [], []
     for w in words:
-        if cur and (len(cur) >= max_words or w["s"] - cur[-1]["e"] > max_gap):
+        size = sum(len(x["w"]) + 1 for x in cur) + len(w["w"])
+        if cur and (len(cur) >= max_words or size > max_chars or w["s"] - cur[-1]["e"] > max_gap):
             out.append(cur)
             cur = []
         cur.append(w)
@@ -42,11 +44,11 @@ def build_ass(path, title, words, t0, dur, channel, tail=2.2, cover=False):
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
-WrapStyle: 0
+WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Anton,104,&H0040D6FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,7,3,2,60,60,430,1
+Style: Cap,Montserrat,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,5,2,2,40,40,470,1
 Style: Title,Anton,88,&H00FFFFFF,&H00FFFFFF,&H004224E8,&H004224E8,0,0,0,0,100,100,1,0,3,16,0,8,70,70,170,1
 Style: End,Anton,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB4000000,0,0,0,0,100,100,1,0,3,24,0,{{end_al}},80,80,{{end_mv}},1
 
@@ -55,16 +57,15 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     head = head.replace("{end_al}", "2" if cover else "5").replace("{end_mv}", "300" if cover else "0")
     lines = [f"Dialogue: 1,{ass_time(0)},{ass_time(dur - (tail if cover else 0))},Title,,0,0,0,,{title.upper()}"]
-    for ch in chunks(words):
+    groups = chunks(words)
+    for gi, ch in enumerate(groups):
         a, b = ch[0]["s"] - t0, ch[-1]["e"] - t0 + 0.12
+        if gi + 1 < len(groups):   # jamais deux legendes en meme temps (sinon elles s'empilent)
+            b = min(b, groups[gi + 1][0]["s"] - t0 - 0.01)
         if a > dur - tail:
             break
-        parts, prev = [], a
-        for w in ch:
-            k = max(1, int(round((w["s"] - t0 - prev) * 100)))
-            prev = w["s"] - t0
-            parts.append(f"{{\\k{k}}}{w['w'].upper()} ")
-        lines.append(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Cap,,0,0,0,,{''.join(parts).strip()}")
+        text = " ".join(w["w"] for w in ch).strip()
+        lines.append(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Cap,,0,0,0,,{{\\fad(60,0)}}{text}")
     lines.append(f"Dialogue: 2,{ass_time(dur - 2.2)},{ass_time(dur)},End,,0,0,0,,"
                  f"FULL STORY ON YOUTUBE\\N{{\\c&H0040D6FF&}}{channel.upper()}")
     Path(path).write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
