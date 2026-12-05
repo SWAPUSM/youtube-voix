@@ -16,16 +16,8 @@ Loss-per-order figures are estimates (Wired, 2023): PDD does not publish Temu's 
 
 Chapters:
 00:00 Intro
-00:59 The quiet man
-02:37 Team up, price down
-04:24 Shop like a billionaire
-05:05 Losing money on purpose
-06:26 Bigger than Alibaba
-07:13 The questions
-08:11 The rule
-09:29 Today
 
-Photos and footage (CC BY, CC0, public domain) via Wikimedia Commons and Flickr, by: Gerald Nino/CBP, Valentin_Aleksandrov, Natures_Embrace, MuhammadAhmad10, TungArt7, bellergy, Adi Constantin, Peter Dowley from Dubai, United Arab Emi, Phil Roeder from Des Moines, IA, USA, Gianluca Cogoli, Austin McKinley, Coverr-Free-Footage, MattHrusc, andrej567, The Erica Chang, sharaed, Luca Marfè at Italia all'ONU, Balon Greyjoy, Robbie Shade, fokus_media, Steve Jurvetson from Menlo Park, USA, Shujianyang, wikipedia.org (screenshot, CBP Photography, U.S. Marine Corps photo by Cpl. Thomas S, matlevesque, Dlz28 at English Wikipedia, Jeffrey Hayes - Las Vegas, Bobak Ha'Eri, SYG_Anime, U.S. Air Force photo by Senior Airman Re, postcardtrip, Christopher_OToole_Images, mephala1980, u_etjkkdz15b, WizardWorkLT, conte_public, asabovebelowloa, fspik, Fred Romero from Paris, France, The Conmunity - Pop Culture Geek from Lo, fortune.com (screenshot, Foundations World Economic Forum, Takashishin, J Aaron Farr, Metro Centric, house.gov (screenshot, Radosław Botev, viarami, xiquinhosilva, arkansasag.gov (screenshot, malwarebytes.com (screenshot, cnbc.com via nbcnews.com (screenshot, Oleh_77, swistakens, KenSwe72, ec.europa.eu (screenshot, irishtimes.com (screenshot, William Alen, Larry Qian, elchao, Buvrix27, thenickmurphy, https://www.pxfuel.com/en/free-photo-ovo, ImagePerson, Chris Rycroft from Cambridge, Massachuse, 素君. Map: Natural Earth.
+Photos and footage (CC BY, CC0, public domain) via Wikimedia Commons and Flickr, by: Gerald Nino/CBP, Valentin_Aleksandrov, Dlz28 at English Wikipedia, Natures_Embrace, MuhammadAhmad10, TungArt7, bellergy, Chris Rycroft from Cambridge, Massachuse, J Aaron Farr, Adi Constantin, Peter Dowley from Dubai, United Arab Emi, Phil Roeder from Des Moines, IA, USA, Gianluca Cogoli, Austin McKinley, Coverr-Free-Footage, MattHrusc, andrej567, The Erica Chang, sharaed, Luca Marfè at Italia all'ONU, Balon Greyjoy, Robbie Shade, fokus_media, Steve Jurvetson from Menlo Park, USA, Shujianyang, wikipedia.org (screenshot, U.S. Marine Corps photo by Cpl. Thomas S, matlevesque, Jeffrey Hayes - Las Vegas, Bobak Ha'Eri, SYG_Anime, U.S. Air Force photo by Senior Airman Re, postcardtrip, Christopher_OToole_Images, mephala1980, u_etjkkdz15b, fspik, Fred Romero from Paris, France, The Conmunity - Pop Culture Geek from Lo, fortune.com (screenshot, Foundations World Economic Forum, Takashishin, Metro Centric, house.gov (screenshot, Radosław Botev, viarami, xiquinhosilva, arkansasag.gov (screenshot, malwarebytes.com (screenshot, CBP Photography, cnbc.com via nbcnews.com (screenshot, Oleh_77, swistakens, KenSwe72, ec.europa.eu (screenshot, irishtimes.com (screenshot, William Alen, Larry Qian, elchao, Buvrix27, thenickmurphy, https://www.pxfuel.com/en/free-photo-ovo, ImagePerson, 素君. Map: Natural Earth.
 
 Narration: AI voice (Kokoro). Music and sound effects: original.
 

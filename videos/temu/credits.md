@@ -6,10 +6,13 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 
 - "University of Phoenix Stadium aerial.jpg" by Gerald Nino/CBP (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:University_of_Phoenix_Stadium_aerial.jpg
 - "stadium, field, sports, football, ball, game, grass, competition, city, architec" by Valentin_Aleksandrov (Pixabay License), Pixabay: https://pixabay.com/videos/id-239973/
+- "University of Phoenix Stadium no field.jpg" by Dlz28 at English Wikipedia (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:University_of_Phoenix_Stadium_no_field.jpg
 - "phone, smartphone, mobile, portable, screen, digital, communication, texting, bu" by Natures_Embrace (Pixabay License), Pixabay: https://pixabay.com/videos/id-202987/
 - "finance, money, currency, growth, investment, success, financial, banking, accou" by MuhammadAhmad10 (Pixabay License), Pixabay: https://pixabay.com/videos/id-349089/
 - "buildings, skyscrapers, skyline, night, city, cityscape, asia, urban, architectu" by TungArt7 (Pixabay License), Pixabay: https://pixabay.com/videos/id-220942/
 - "container ship, transport, logistics, cargo, container, shipping, export, ship, " by bellergy (Pixabay License), Pixabay: https://pixabay.com/videos/id-23215/
+- "Boston Back Bay skyline at night (51526138311).jpg" by Chris Rycroft from Cambridge, Massachusetts, United States (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Boston_Back_Bay_skyline_at_night_(51526138311).jpg
+- "Hangzhou West Lake at Night" by J Aaron Farr (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=16891436
 - "Shanghai skyline unsplash.jpg" by Adi Constantin (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Shanghai_skyline_unsplash.jpg
 - "File:Sunset at West Lake (Xi Hu), Hangzhou (2790877585).jpg" by Peter Dowley from Dubai, United Arab Emirates (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=32187889
 - "Bascom Hall (14986778586)" by Phil Roeder from Des Moines, IA, USA (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=75742875
@@ -30,11 +33,9 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Zhujiang New Town of Guangzhou at night 01.jpg" by Shujianyang (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zhujiang_New_Town_of_Guangzhou_at_night_01.jpg
 - "container, terminal, night, cargo, port, logistics, shipping, trade, export, shi" by bellergy (Pixabay License), Pixabay: https://pixabay.com/videos/id-23759/
 - "wikipedia.org" by wikipedia.org (screenshot (commentary)), Screenshot: https://en.wikipedia.org/wiki/De_minimis_exemption
-- "U S Customs and Border Protection Seattle, Mobile VACIS System (5764585629).jpg" by CBP Photography (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:U_S_Customs_and_Border_Protection_Seattle,_Mobile_VACIS_System_(5764585629).jpg
 - "MCIPAC’s Santa Claus- Postal distributes mail through the holidays (8806731).jpg" by U.S. Marine Corps photo by Cpl. Thomas Sheng (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:MCIPAC%E2%80%99s_Santa_Claus-_Postal_distributes_mail_through_the_holidays_(8806731).jpg
 - "box, taper, industrial, production, packaging, cardboard, line, industry, postal" by matlevesque (Pixabay License), Pixabay: https://pixabay.com/videos/id-8686/
 - "MCIPAC’s Santa Claus- Postal distributes mail through the holidays (8806732).jpg" by U.S. Marine Corps photo by Cpl. Thomas Sheng (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:MCIPAC%E2%80%99s_Santa_Claus-_Postal_distributes_mail_through_the_holidays_(8806732).jpg
-- "University of Phoenix Stadium no field.jpg" by Dlz28 at English Wikipedia (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:University_of_Phoenix_Stadium_no_field.jpg
 - "Las Vegas (5152659900-Cropped2).jpg" by Jeffrey Hayes - Las Vegas (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Las_Vegas_(5152659900-Cropped2).jpg
 - "2024-0901 Vegas Kickoff Classic" by Bobak Ha'Eri (CC BY 3.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=152899267
 - "woman, smartphone, education, navigation, lifestyle, mobile, money safe, store, " by SYG_Anime (Pixabay License), Pixabay: https://pixabay.com/videos/id-130652/
@@ -43,9 +44,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "fire, burn, flame, hot, heat, glow, burning, fireplace, light" by Christopher_OToole_Images (Pixabay License), Pixabay: https://pixabay.com/videos/id-21531/
 - "woman, phone, smartphone, technology, mobile, telephone, cellphone, person, fema" by mephala1980 (Pixabay License), Pixabay: https://pixabay.com/videos/id-38084/
 - "man, phone, smartphone, mobile" by u_etjkkdz15b (Pixabay License), Pixabay: https://pixabay.com/videos/id-142641/
-- "dog, pug, sleep, animal, pet, puppy, cute, doggy, adorable, nature, wildlife, sm" by WizardWorkLT (Pixabay License), Pixabay: https://pixabay.com/videos/id-45587/
-- "smartphone, cellphone, text, message, woman, discuss, technology" by conte_public (Pixabay License), Pixabay: https://pixabay.com/videos/id-204527/
-- "clock, time, minute, loop, timer, second, timing" by asabovebelowloa (Pixabay License), Pixabay: https://pixabay.com/videos/id-50803/
 - "european union, eu flags, flags waving, european parliament, brussels, europe, p" by fspik (Pixabay License), Pixabay: https://pixabay.com/videos/id-276971/
 - "Bruxelles - Commission Européenne Berlaymont (23191436909).jpg" by Fred Romero from Paris, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bruxelles_-_Commission_Europ%C3%A9enne_Berlaymont_(23191436909).jpg
 - "CES 2012 - Alibaba (6791664308).jpg" by The Conmunity -  Pop Culture Geek from Los Angeles, CA, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:CES_2012_-_Alibaba_(6791664308).jpg
@@ -53,7 +51,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "20th Anniversary Schwab Foundation Gala Dinner (44887783681).jpg" by Foundations World Economic Forum (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:20th_Anniversary_Schwab_Foundation_Gala_Dinner_(44887783681).jpg
 - "fortune.com" by fortune.com (screenshot (commentary)), Screenshot: https://fortune.com/asia/2024/08/09/colin-huang-pdd-founder-pinduoduo-temu-china-richest-person-overtakes-zhong-shanshan/
 - "West Lake, Hangzhou 2025" by Takashishin (CC BY 4.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=184763887
-- "Hangzhou West Lake at Night" by J Aaron Farr (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=16891436
 - "Dublin Docklands buildings in 2019.jpg" by Metro Centric (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Dublin_Docklands_buildings_in_2019.jpg
 - "United States Capitol west front edit2.jpg" by United_States_Capitol_-_west_front.jpg: Architect of the Capitol
 derivative work: O.J. (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg
@@ -72,6 +69,7 @@ derivative work: O.J. (Public domain), Wikimedia Commons: https://commons.wikime
 - "Berlaymont building Brussels.jpg" by KenSwe72 (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg
 - "ec.europa.eu" by ec.europa.eu (screenshot (commentary)), Screenshot: https://digital-strategy.ec.europa.eu/en/news/commission-fines-temu-eu200-million-breaching-digital-services-act
 - "irishtimes.com" by irishtimes.com (screenshot (commentary)), Screenshot: https://www.irishtimes.com/business/2026/05/28/eu-fines-chinas-temu-200mn-for-failing-to-prevent-sale-of-illegal-goods/
+- "Zhujiang New Town 02589-Guangzhou (32894232332)- cropped.jpg" by xiquinhosilva (CC BY 2.5), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zhujiang_New_Town_02589-Guangzhou_(32894232332)-_cropped.jpg
 - "Zhujiang New Town at sunset (217673035).jpg" by William Alen (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zhujiang_New_Town_at_sunset_(217673035).jpg
 - "Shanghai Lujiazui night skyline 2017 - Flickr.jpg" by Larry Qian (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Shanghai_Lujiazui_night_skyline_2017_-_Flickr.jpg
 - "iphone, smartphone, scrolling, mobile, device, technology, cellphone, smart phon" by elchao (Pixabay License), Pixabay: https://pixabay.com/videos/id-736/
@@ -79,5 +77,4 @@ derivative work: O.J. (Public domain), Wikimedia Commons: https://commons.wikime
 - "ship, boat, sea, sail, ocean, travel, shipping, shipwreck, san francisco, blue, " by thenickmurphy (Pixabay License), Pixabay: https://pixabay.com/videos/id-32052/
 - "Shanghai skyline from the bund.jpg" by https://www.pxfuel.com/en/free-photo-ovozr (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Shanghai_skyline_from_the_bund.jpg
 - "Peel Ports Dublin. Marine Terminals Ltd MTL Dublin 5148.jpg" by ImagePerson (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Peel_Ports_Dublin._Marine_Terminals_Ltd_MTL_Dublin_5148.jpg
-- "Boston Back Bay skyline at night (51526138311).jpg" by Chris Rycroft from Cambridge, Massachusetts, United States (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Boston_Back_Bay_skyline_at_night_(51526138311).jpg
 - "shanghai, tall buildings, the bund, night view, city, lights, night, landscape" by 素君 (Pixabay License), Pixabay: https://pixabay.com/videos/id-212404/
