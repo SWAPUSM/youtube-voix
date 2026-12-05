@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.wrap { position: absolute; left: 8%; right: 8%; top: 50%; transform: translateY(-50%); }
+html.v .wrap { left: 7%; right: 7%; }
+.head { margin-bottom: calc(50 * var(--u)); }
+.t { font-family: Anton; font-size: calc(70 * var(--u)); text-transform: uppercase; }
+.row { position: relative; height: calc(170 * var(--u)); margin: calc(26 * var(--u)) 0; }
+.name { font-family: Anton; font-size: calc(56 * var(--u)); margin-bottom: calc(10 * var(--u)); text-transform: uppercase; }
+.bar { height: calc(96 * var(--u)); border-radius: calc(14 * var(--u)); background: #4b5470; position: relative; }
+.bar.hl { background: linear-gradient(90deg, #b8480c, var(--acc)); box-shadow: 0 0 calc(40 * var(--u)) rgba(255,112,24,.5); }
+.val { position: absolute; top: 50%; transform: translateY(-50%); font-family: Anton; font-size: calc(70 * var(--u)); white-space: nowrap; }
+.flash { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); font-family: Anton; font-size: calc(110 * var(--u));
+  color: var(--gold); white-space: nowrap; text-shadow: 0 0 calc(40 * var(--u)) rgba(255,196,70,.6); }
+.src { position: absolute; left: 8%; bottom: 6%; }
+html.v .src { bottom: 31%; }
+</style></head>
+<body>
+<div class="stage">
+  <div class="glow" id="g"></div>
+  <div class="wrap">
+    <div class="head"><div class="kicker" id="kick"></div><div class="t" id="title"></div></div>
+    <div class="row" id="r0"><div class="name"></div><div class="bar"><div class="val"></div></div></div>
+    <div class="row" id="r1"><div class="name"></div><div class="bar"><div class="val"></div></div></div>
+  </div>
+  <div class="flash" id="flash"></div>
+  <div class="note src" id="src"></div>
+  <div class="grain"></div>
+</div>
+<script src="lib.js"></script>
+<script>
+// data : items [{name, value, text, hl, start}], kicker, title, flash, source, max   cues : b0, b1, flash
+const items = D.items || [];
+$("#kick").textContent = D.kicker || ""; $("#title").textContent = D.title || "";
+$("#src").textContent = D.source ? "Source: " + D.source : ""; $("#flash").textContent = D.flash || "";
+const g = $("#g"), S = Math.max(W, H) * .5; g.style.width = g.style.height = S + "px"; g.style.background = ACC;
+g.style.left = (W * .7 - S / 2) + "px"; g.style.top = (H * .5 - S / 2) + "px";
+const vmax = D.max || Math.max(...items.map(i => Math.max(i.value, i.start || 0))) * 1.25;
+const rows = items.map((it, i) => { const r = $("#r" + i); r.querySelector(".name").textContent = it.name;
+  if (it.hl) r.querySelector(".bar").classList.add("hl"); return r; });
+const tf = cue("flash", DUR * 0.62);
+function render(t) {
+  $(".head").style.opacity = eOut(prog(t, 0, 0.5));
+  const full = rows[0].querySelector(".bar").parentElement.getBoundingClientRect().width;
+  items.forEach((it, i) => {
+    const r = rows[i], bar = r.querySelector(".bar"), val = r.querySelector(".val");
+    const st = cue("b" + i, 0.3 + 0.3 * i);
+    const p = eInOut(prog(t, st, Math.max(0.6, tf - st)));
+    const v = lerp(it.start || 0, it.value, p);
+    const wpx = Math.max(8, full * 0.8 * v / vmax);
+    bar.style.width = wpx + "px";
+    val.textContent = (it.prefix || "$") + fmt(v, 0) + (it.suffix || "B");
+    const inside = wpx > full * 0.62;
+    val.style.left = inside ? "auto" : (wpx + 24) + "px"; val.style.right = inside ? "24px" : "auto";
+    r.style.opacity = eOut(prog(t, st - 0.2, 0.4));
+  });
+  const pf = prog(t, tf, 0.4);
+  const fl = $("#flash"); fl.style.opacity = pf > 0 ? 1 : 0;
+  fl.style.top = (V ? H * 0.72 : H * 0.86) + "px";
+  fl.style.transform = `translate(-50%,-50%) scale(${lerp(1.8, 1, eOut(pf))})`;
+  $("#src").style.opacity = .9 * eOut(prog(t, tf + 0.3, 0.4));
+  g.style.opacity = 0.12 + 0.2 * eOut(pf);
+}
+window.__render = render; render(0); window.__ready = true;
+</script></body></html>

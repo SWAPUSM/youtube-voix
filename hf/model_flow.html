@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+svg.links { position: absolute; inset: 0; width: 100%; height: 100%; }
+.node { position: absolute; transform: translate(-50%,-50%); display: flex; flex-direction: column; align-items: center; gap: calc(14 * var(--u)); }
+.box { border-radius: calc(28 * var(--u)); display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(160deg, #1d212d, #12141c); border: calc(2 * var(--u)) solid rgba(255,255,255,.12);
+  box-shadow: 0 calc(30 * var(--u)) calc(90 * var(--u)) rgba(0,0,0,.55); }
+.box svg { width: 56%; height: 56%; }
+.lab { font-family: Anton; font-size: calc(46 * var(--u)); text-transform: uppercase; letter-spacing: .03em; }
+.hub .box { background: radial-gradient(circle at 40% 30%, var(--acc), #7a2d00); border-color: rgba(255,255,255,.3); }
+.hub .lab { color: var(--acc); }
+.chip { position: absolute; transform: translate(-50%,-50%); font-family: Inter; font-weight: 700; font-size: calc(32 * var(--u));
+  padding: calc(12 * var(--u)) calc(26 * var(--u)); border-radius: calc(40 * var(--u)); background: rgba(20,22,30,.92);
+  border: calc(2 * var(--u)) solid var(--acc); white-space: nowrap; }
+.chip.hl { background: var(--acc); }
+.pk { position: absolute; width: calc(26 * var(--u)); height: calc(20 * var(--u)); border-radius: calc(4 * var(--u)); background: var(--gold);
+  box-shadow: 0 0 calc(18 * var(--u)) var(--gold); transform: translate(-50%,-50%); }
+.title { position: absolute; left: 0; right: 0; text-align: center; }
+</style></head>
+<body>
+<div class="stage">
+  <div class="glow" id="g"></div>
+  <svg class="links"><path id="l1" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="4" stroke-dasharray="10 12"/>
+    <path id="l2" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="4" stroke-dasharray="10 12"/></svg>
+  <div class="kicker title" id="title"></div>
+  <div class="node" id="n0"><div class="box"><svg viewBox="0 0 24 24"><path d="M2 21V10l6 3V10l6 3V6h2l1-4h2l1 4h2v15z" fill="none" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></div><div class="lab">Factory</div></div>
+  <div class="node hub" id="n1"><div class="box"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4z M3 7l9 4 9-4 M12 11v10" fill="none" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg></div><div class="lab" id="hubl">Temu</div></div>
+  <div class="node" id="n2"><div class="box"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7" fill="none" stroke="#fff" stroke-width="1.4"/></svg></div><div class="lab">You</div></div>
+  <div class="grain"></div>
+</div>
+<script src="lib.js"></script>
+<script>
+// data : chips ["Your price", "Shipping", "Ads", "Customer service"], title   cues : k0..k3, top
+const chips = D.chips || ["Your price", "Shipping", "Ads", "Customer service"];
+$("#title").textContent = D.title || "";
+const u = Math.min(W, H) / 1080;
+const g = $("#g"), S = Math.max(W, H) * .55; g.style.width = g.style.height = S + "px"; g.style.background = ACC;
+const pos = V ? [[W / 2, H * 0.30], [W / 2, H * 0.50], [W / 2, H * 0.69]] : [[W * 0.17, H * 0.52], [W * 0.5, H * 0.52], [W * 0.83, H * 0.52]];
+const size = [200, 280, 200];
+["#n0", "#n1", "#n2"].forEach((s, i) => { const n = $(s); n.style.left = pos[i][0] + "px"; n.style.top = pos[i][1] + "px";
+  const b = n.querySelector(".box"); b.style.width = b.style.height = size[i] * u + "px"; });
+g.style.left = (pos[1][0] - S / 2) + "px"; g.style.top = (pos[1][1] - S / 2) + "px";
+$("#title").style.top = (V ? H * 0.2 : H * 0.12) + "px";
+const off = 170 * u;
+function seg(a, b, k) { // chemin entre deux noeuds (en evitant les boites)
+  if (V) return `M${a[0]} ${a[1] + off * (k ? 0.9 : 0.75)} L${b[0]} ${b[1] - off * (k ? 0.75 : 0.9)}`;
+  return `M${a[0] + off * (k ? 0.9 : 0.65)} ${a[1] - 25 * u} L${b[0] - off * (k ? 0.65 : 0.9)} ${b[1] - 25 * u}`;
+}
+$("#l1").setAttribute("d", seg(pos[0], pos[1], 0)); $("#l2").setAttribute("d", seg(pos[1], pos[2], 1));
+const L1 = $("#l1"), L2 = $("#l2"), len1 = L1.getTotalLength(), len2 = L2.getTotalLength();
+const chipEls = chips.map((c, i) => el("div", "chip" + (i === 0 ? " hl" : ""), $(".stage"), c));
+const pks = [];
+for (let i = 0; i < 6; i++) pks.push(el("div", "pk", $(".stage")));
+const tTop = cue("top", 0.2);
+function render(t) {
+  ["#n0", "#n1", "#n2"].forEach((s, i) => {
+    const p = eBack(prog(t, [0.1, tTop, 0.5][i], 0.55));
+    $(s).style.transform = `translate(-50%,-50%) scale(${p})`; $(s).style.opacity = clamp(p * 2);
+  });
+  const pl = eInOut(prog(t, 0.5, 0.8));
+  [L1, L2].forEach((L, i) => { const len = i ? len2 : len1; L.style.strokeDashoffset = 0; L.style.opacity = prog(t, 0.5 + i * 0.25, 0.4); });
+  $("#title").style.opacity = eOut(prog(t, 0, 0.5));
+  // colis qui circulent
+  pks.forEach((p, i) => {
+    const L = i % 2 ? L2 : L1, len = i % 2 ? len2 : len1;
+    const ph = ((t * 0.45 + i / 6) % 1);
+    const on = t > 0.9;
+    const pt = L.getPointAtLength(len * ph);
+    p.style.left = pt.x + "px"; p.style.top = pt.y + "px"; p.style.opacity = on ? Math.sin(ph * Math.PI) : 0;
+  });
+  // ce que Temu controle : des pastilles autour du hub
+  const n = chips.length;
+  chipEls.forEach((c, i) => {
+    const st = cue("k" + i, 1.2 + 0.45 * i);
+    const p = prog(t, st, 0.5);
+    const ang = V ? (-0.5 + (i % 2)) * 2.6 + (i < 2 ? -0.25 : 0.25) : (-Math.PI / 2) + (i - (n - 1) / 2) * 0.62 + (i >= n / 2 ? 0 : 0);
+    let x, y;
+    if (V) { x = pos[1][0] + (i % 2 ? 1 : -1) * 300 * u; y = pos[1][1] + (i < 2 ? -1 : 1) * 210 * u; }
+    else { x = pos[1][0] + Math.cos(ang) * 300 * u * (1 + 0.15 * Math.abs(i - (n - 1) / 2)); y = pos[1][1] + Math.sin(ang) * 270 * u - 40 * u; }
+    const e = eBack(p);
+    c.style.left = lerp(pos[1][0], x, eOut(p)) + "px"; c.style.top = lerp(pos[1][1], y, eOut(p)) + "px";
+    c.style.transform = `translate(-50%,-50%) scale(${e})`; c.style.opacity = clamp(p * 3);
+  });
+  g.style.opacity = 0.18 + 0.15 * eOut(prog(t, tTop, 0.8));
+}
+window.__render = render; render(0); window.__ready = true;
+</script></body></html>

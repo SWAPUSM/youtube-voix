@@ -1,0 +1,17 @@
+@font-face { font-family: Anton; src: url("../fonts/Anton-Regular.ttf"); }
+@font-face { font-family: Inter; src: url("../fonts/Inter-Bold.otf"); font-weight: 700; }
+@font-face { font-family: Inter; src: url("../fonts/Inter-Medium.otf"); font-weight: 500; }
+@font-face { font-family: Crimson; src: url("../fonts/CrimsonText-SemiBold.ttf"); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: var(--W); height: var(--H); overflow: hidden; background: #07080c; color: #fff;
+  font-family: Inter, sans-serif; font-weight: 700; }
+.stage { position: absolute; inset: 0; overflow: hidden; }
+.bgimg { position: absolute; inset: -6%; background-size: cover; background-position: center; will-change: transform; }
+.shade { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, rgba(7,8,12,.35), rgba(7,8,12,.92) 75%); }
+.glow { position: absolute; border-radius: 50%; filter: blur(calc(120 * var(--u))); opacity: .55; }
+.anton { font-family: Anton, sans-serif; font-weight: 400; letter-spacing: .01em; }
+.kicker { font-family: Inter; font-weight: 700; letter-spacing: .32em; text-transform: uppercase; color: var(--gold);
+  font-size: calc(30 * var(--u)); }
+.note { font-family: Inter; font-weight: 500; color: rgba(255,255,255,.55); font-size: calc(24 * var(--u)); letter-spacing: .04em; }
+.grain { position: absolute; inset: 0; pointer-events: none; opacity: .07; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>"); }

@@ -83,6 +83,28 @@ def stat(ref, to, at=None, cue=None, **kw):
     return at_(s, at)
 
 
+def hf(tpl, data=None, at=None, cues=None, pick=None, sfx=None, **kw):
+    """Animation motion design (dossier hf/, rendue en HTML image par image)."""
+    s = {"hf": tpl, "data": data or {}, **kw}
+    if cues:
+        s["cues"] = cues
+    if pick:
+        s["pick"] = pick if ":" in pick and pick.split(":")[0] in ("real", "clips") else "real:" + pick
+    if sfx:
+        s["sfx"] = sfx
+    return at_(s, at)
+
+
+def hero(value, cue, at=None, pick=None, **data):
+    return hf("hero_number", {"value": value, **data}, at=at, cues={"count": cue}, pick=pick,
+              sfx=[["impact", "count", 0.9]])
+
+
+def chapter(text, kicker, pick=None, at=None):
+    return hf("chapter", {"title": text, "kicker": kicker}, at=at, pick=pick,
+              sfx=[["riser", -1.3, 0.7], ["impact", 0.3, 0.7]])
+
+
 YEARS = [1980, 2004, 2015, 2018, 2022, 2023, 2024, 2025, 2026]
 
 P = {}
@@ -91,8 +113,8 @@ P[1] = [real("superbowl:0", label="Super Bowl LVII · Feb. 2023", big="100,000,0
              cues={"big": "hundred million"}, move="push"),
         clip("stadium:5", 1, at="And in the", big="An ad for an unknown app", cues={"big": "never heard of"})]
 P[2] = [words(["The app was", "*5 months old.*"], cues=["app was", "five months old"], size=150)]
-P[3] = [stat(None, 7, at="And it had", cue="seven million", prefix="$", suffix="M", kicker="30 seconds of airtime",
-             sub="Super Bowl LVII · estimate"),
+P[3] = [hero(7, "seven million", at="And it had", pick="superbowl:1", prefix="$", suffix="M",
+             kicker="30 seconds of airtime", sub="Super Bowl LVII · estimate"),
         words(["Then it paid", "*again.*"], at="Then it paid", cues=["Then it paid", "second spot"], size=150)]
 P[4] = [words(["Shop like", "*a billionaire.*"], cues=["Shop like", "billionaire"], size=150, style="stamp")]
 P[5] = [{"phone": True, "speed": 1300, "bubbles": ["#1 app", "2023"], "cues": {"u0": "most downloaded", "u1": "iPhone"}},
@@ -100,14 +122,14 @@ P[5] = [{"phone": True, "speed": 1300, "bubbles": ["#1 app", "2023"], "cues": {"
                   {"big": "$20", "sub": "drone", "highlight": True}], "at": "People were buying",
          "cues": {"c0": "phone cases", "c1": "dresses", "c2": "drones"}}]
 P[6] = [clip("phone_shop:0", 3, big="The strange part", cues={"big": "strange part"}),
-        stat(None, 30, at="on a typical", cue="thirty dollars", prefix="-$", kicker="Loss per order",
+        hero(30, "thirty dollars", at="on a typical", prefix="-$", neg=True, kicker="Loss per order",
              sub="Estimate (Wired, 2023)")]
 P[7] = [clip("stock:2", 2, big="Who was paying?", cues={"big": "who was paying"}),
         clip("city_china:2", 2, at="Who's the quiet", big="The richest man in China", cues={"big": "richest person"}),
         clip("cargo:1", 1, at="And how did", big="One tiny customs rule", cues={"big": "customs rule"})]
-P[8] = [title("TEMU", kicker="Hidden Empires", size=260, glow=True)]
+P[8] = [chapter("Temu", "The hidden story of", pick="boston:0")]
 # ------------------------------------------------------------------ chapitre 1
-P[9] = [title("The quiet man", kicker="Chapter 1"),
+P[9] = [chapter("The quiet man", "Chapter 1", pick="hangzhou:2"),
         real("shanghai:3", at="a man who", label="China", move="push")]
 P[10] = [profile("hangzhou:3", "Colin Huang", ["Born 1 Jan. 1980 · Hangzhou", "Computer science · Zhejiang Univ.",
                                                "*Master's · Univ. of Wisconsin*"],
@@ -125,19 +147,18 @@ P[14] = [tl(YEARS, 2004, 2015, "Pinduoduo", cues={"move": "twenty fifteen"}),
          words(["Together.", "More savings.", "*More fun.*"], at="Roughly, it", cues=["together,", "more savings", "more fun"],
                size=130)]
 P[15] = [clip("fruit:0", 1, big="1 buyer = 1 price", cues={"big": "you pay one price"}),
-         {"bars": [{"label": "Alone", "value": 10, "text": "$10"}, {"label": "With 2 friends", "value": 7, "text": "$7"},
-                   {"label": "With 10 friends", "value": 4, "text": "$4", "highlight": True}],
-          "title": "Team up, price down", "note": "Illustration", "at": "But if you",
-          "cues": {"b0": "buy alone", "b1": "your friends", "b2": "again and again"}}]
+         hf("group_buy", {}, at="But if you", cues={"b0": "But if you", "b1": "the price drops", "b2": "again and again"},
+            sfx=[["pop", "b0", 0.8], ["pop", "b1", 1.0], ["pop", "b2", 1.0]])]
 P[16] = [real("fruitmarket:1", label="Fruit & farm products", move="left"),
          clip("fruit:4", 1, at="Cheap stuff,", big="Smaller cities", cues={"big": "smaller Chinese cities"})]
 P[17] = [words(["*It exploded.*"], cues=["exploded"], size=190, style="stamp")]
 P[18] = [real("nasdaq:1", label="Nasdaq · New York · 2018", move="push"),
-         stat(None, 32, at="Valued at", cue="thirty two billion", prefix="$", suffix="B+", kicker="Valuation at IPO · 2018"),
+         hero(32, "thirty two billion", at="Valued at", pick="nasdaq:1", prefix="$", suffix="B+",
+              kicker="Valuation at IPO · 2018", sub="Nasdaq · New York"),
          real("shanghai:7", at="In twenty twenty", big="Steps down · 2021", cues={"big": "stepped down"},
               style="lower")]
 # ------------------------------------------------------------------ chapitre 2
-P[19] = [title("Team up, price down", kicker="Chapter 2"),
+P[19] = [chapter("Team up, price down", "Chapter 2", pick="boston:5"),
          {"map": {"from": [-170, -58, 190, 78], "to": [-130, 15, -60, 55], "highlight": ["United States of America"],
                   "move_time": 1.2}, "at": "It was looking", "label": "Next target: America"}]
 P[20] = [tl(YEARS, 2015, 2022, "Temu", cues={"move": "September twenty twenty two"}),
@@ -149,12 +170,11 @@ P[22] = [{"phone": True, "speed": 600, "at": "Now, from"},
 P[23] = [{"org": {"title": "The usual marketplace", "top": "Seller", "top_sub": "DOES EVERYTHING",
                   "kids": [{"label": "Price"}, {"label": "Shipping"}, {"label": "Customers"}]},
           "cues": {"top": "Most marketplaces", "k0": "Set their prices", "k1": "ship their products", "k2": "handle the customers"}},
-         {"org": {"title": "Temu's model", "top": "Temu", "top_sub": "DECIDES ALMOST EVERYTHING",
-                  "kids": [{"label": "Your price", "highlight": True}, {"label": "Shipping"}, {"label": "Ads"},
-                           {"label": "Customer service"}]},
-          "at": "Temu flipped that.", "cues": {"top": "Temu does the rest", "k0": "the price you see",
-                                              "k1": "shipping", "k2": "the ads", "k3": "customer service"}},
-         real("factory:0", at="A factory in", label="Factory → Temu warehouse", move="push")]
+         real("factory:0", at="Temu flipped that.", label="Factory → Temu warehouse", move="push"),
+         hf("model_flow", {"title": "Temu's model"}, at="And from there,",
+            cues={"top": "Temu does the rest", "k0": "the price you see", "k1": "shipping", "k2": "the ads",
+                  "k3": "customer service"},
+            sfx=[["pop", "k0", 0.9], ["pop", "k1", 0.8], ["pop", "k2", 0.8], ["pop", "k3", 0.8]])]
 P[24] = [{"bars": [{"label": "Factory A", "value": 5, "text": "$5"},
                    {"label": "Factory B", "value": 3.5, "text": "$3.50", "highlight": True}],
           "title": "Who gets the order?", "note": "Illustration",
@@ -168,15 +188,15 @@ P[25] = [clip("warehouse:0", 2, big="Huge orders. Huge pressure.", cues={"big": 
 P[26] = [clip("cargo:4", 2, big="One more piece", cues={"big": "one more piece"})]
 P[27] = [words(["De minimis:", "*too small to matter.*"], cues=["de minimis", "too small to matter"], size=130)]
 P[28] = [screen("wiki_deminimis", mark="Under this rule,"),
-         stat("customs:5", 800, at="Under this rule,", cue="eight hundred dollars", prefix="< $",
-              kicker="No import tax below", sub="U.S. de minimis rule (until 2025)", side="right"),
+         hf("parcel_flood", {"kicker": "U.S. de minimis rule", "cap": "import tax per package"}, at="Under this rule,",
+            cues={"panel": "eight hundred dollars"}, sfx=[["impact", "panel", 0.7]]),
          real("parcels:2", at="Temu's parcels", label="Sorting small parcels", move="push"),
          clip("parcel_door:3", 1, at="They often", big="China → your door", cues={"big": "to your door"})]
 P[29] = [real("parcels:5", big="Millions of little packages", cues={"big": "millions of little packages"}),
          words(["Taxes:", "*almost zero.*"], at="And almost", cues=["And almost", "no taxes"], size=150)]
 P[30] = [words(["Remember", "*that rule.*"], cues=["Remember", "that rule"], size=160, style="stamp")]
 # ------------------------------------------------------------------ chapitre 3
-P[31] = [title("Shop like a billionaire", kicker="Chapter 3"),
+P[31] = [chapter("Shop like a billionaire", "Chapter 3", pick="superbowl:0"),
          real("superbowl:1", at="Temu wasn't", label="Super Bowl LVII · Glendale, Arizona", move="push"),
          {"cols": [{"big": "×2", "sub": "ads in one game"}, {"big": "$10M", "sub": "gifts & coupons", "highlight": True}],
           "at": "It ran the", "cues": {"c0": "ran the ad twice", "c1": "ten million"}}]
@@ -192,10 +212,10 @@ P[34] = [words(["*No.*"], cues=["Not really"], size=220, style="stamp"),
          clip("phone_shop:3", 2, at="Hundreds of", big="Hundreds of millions of downloads",
               cues={"big": "Hundreds of millions"})]
 # ------------------------------------------------------------------ chapitre 4
-P[35] = [title("Losing money on purpose", kicker="Chapter 4"),
+P[35] = [chapter("Losing money on purpose", "Chapter 4", pick="parcels:5"),
          words(["A dress for", "*$6?*"], at="How do you", cues=["How do you", "six dollars"], size=150)]
 P[36] = [words(["At first:", "*you don't.*"], cues=["at first", "you don't"], size=160)]
-P[37] = [stat("parcels:6", 30, cue="thirty dollars", prefix="-$", kicker="Average loss per order",
+P[37] = [hero(30, "thirty dollars", pick="parcels:6", prefix="-$", neg=True, kicker="Average loss per order",
               sub="Wired estimate · 2023", source="Wired, 2023 (estimate)"),
          {"cols": [{"big": "Free", "sub": "shipping from Guangzhou"}, {"big": "-%", "sub": "discounts"},
                   {"big": "Ads", "sub": "everywhere", "highlight": True}],
@@ -207,34 +227,34 @@ P[39] = [clip("phone_shop:1", 1, big="Open the app", cues={"big": "open the app"
          clip("phone_shop:4", 1, at="Then get you", big="Again. And again.", cues={"big": "Again"}),
          words(["A", "*habit.*"], at="Until shopping", cues=["Until shopping", "habit"], size=200)]
 P[40] = [words(["The app", "*played games.*"], cues=["the app played", "games"], size=150)]
-P[41] = [words(["Spin the", "*wheel.*"], cues=["Spin a", "wheel"], size=170),
-         clip("puppy:0", 1, at="Grow a", big="A virtual puppy", cues={"big": "virtual puppy"}),
-         clip("hacker:4", 1, at="Invite your", big="Invite friends", cues={"big": "Invite your friends"}),
-         clip("countdown:4", 4, at="Little timers", big="Almost sold out!", cues={"big": "almost sold out"})]
+P[41] = [hf("game_phone", {"pops": ["Spin the wheel!", "Grow a puppy", "Invite friends", "Almost sold out!"]},
+            cues={"w0": "Spin a wheel", "w1": "virtual puppy", "w2": "Invite your friends", "w3": "almost sold out"},
+            sfx=[["pop", "w0", 0.9], ["pop", "w1", 0.9], ["pop", "w2", 0.9], ["pop", "w3", 1.0]])]
 P[42] = [clip("europe:0", 2, big="Europe saw it differently", cues={"big": "saw it differently"}),
          words(["Forced", "*gamification.*"], at="Later that", cues=["Later that year", "forced gamification"],
                size=140),
          real("berlaymont:3", at="Temu agreed", big="The mandatory wheel: removed (EU)", cues={"big": "mandatory wheel"},
               style="lower")]
 # ------------------------------------------------------------------ chapitre 5
-P[43] = [title("Bigger than Alibaba", kicker="Chapter 5")]
+P[43] = [chapter("Bigger than Alibaba", "Chapter 5", pick="alibaba:0")]
 P[44] = [tl(YEARS, 2022, 2023, "30 Nov. 2023", cues={"move": "thirtieth of November"}),
-         {"bars": [{"label": "PDD", "value": 196, "text": "$196B", "highlight": True},
-                   {"label": "Alibaba", "value": 190, "text": "$190B"}],
-          "title": "Market value · 30 Nov. 2023", "note": "Bloomberg, New York close", "at": "The company behind",
-          "cues": {"b0": "PDD Holdings", "b1": "Alibaba"}}]
+         hf("race", {"kicker": "Market value", "title": "30 Nov. 2023 · New York",
+                     "items": [{"name": "PDD (Temu)", "value": 196, "hl": True}, {"name": "Alibaba", "value": 190}],
+                     "flash": "PDD passes Alibaba", "source": "Bloomberg"}, at="The company behind",
+            cues={"b0": "PDD Holdings", "b1": "Alibaba", "flash": "worth more than Alibaba"},
+            sfx=[["impact", "flash", 0.8]])]
 P[45] = [real("alibaba:0", label="Alibaba"),
          screen("fortune_alibaba", at="And now,", mark="this younger company"),
          real("jackma:5", at="Inside Alibaba,", label="Jack Ma", big="'Change course'", cues={"big": "change course"},
               style="side")]
 P[46] = [screen("fortune_richest", mark="Bloomberg named"),
-         stat("hangzhou:6", 48.6, at="About forty", cue="forty eight billion", prefix="$", suffix="B", dec=1,
+         hero(48.6, "forty eight billion", at="About forty", pick="hangzhou:6", prefix="$", suffix="B", dec=1,
               kicker="Colin Huang · Aug. 2024", sub="Richest person in China (Bloomberg)")]
 P[47] = [real("hangzhou:2", big="At the top", cues={"big": "at the top"}),
          real("dublin:2", at="And PDD", label="Dublin · Ireland", big="New headquarters", cues={"big": "Dublin"},
               style="lower")]
 # ------------------------------------------------------------------ chapitre 6
-P[48] = [title("The questions", kicker="Chapter 6")]
+P[48] = [chapter("The questions", "Chapter 6", pick="capitol:6")]
 P[49] = [real("capitol:6", label="U.S. House of Representatives · June 2023", move="push"),
          screen("house_report", at="It said", mark="extremely high risk"),
          real("xinjiang:6", at="The report said", label="Xinjiang region", big="No ban. No audits.",
@@ -249,16 +269,18 @@ P[51] = [real("littlerock:5", label="Arkansas State Capitol · Little Rock", mov
 P[52] = [words(["Temu", "*denies it all.*"], cues=["Temu denied", "all of it"], size=150),
          screen("malwarebytes", at="Those claims", mark="Temu fought them")]
 # ------------------------------------------------------------------ chapitre 7
-P[53] = [title("The rule", kicker="Chapter 7"),
+P[53] = [chapter("The rule", "Chapter 7", pick="customs:0"),
          words(["Remember?", "*De minimis.*"], at="Remember?", cues=["Remember?", "De minimis"], size=150)]
 P[54] = [tl(YEARS, 2024, 2025, "2 May 2025", cues={"move": "twenty twenty five"}),
          real("customs:0", at="From the second", label="U.S. Customs · 2 May 2025", big="Taxed", cues={"big": "suddenly taxed"}),
-         stat("container:7", 90, at="Up to", cue="ninety percent", suffix="%",
-              kicker="Up to · tax on small parcels from China", sub="May 2025")]
+         hero(90, "ninety percent", at="Up to", pick="container:7", suffix="%", prefix="up to ",
+              kicker="Tax on small parcels from China", sub="From 2 May 2025")]
 P[55] = [words(["*Almost immediate.*"], cues=["almost immediate"], size=170, style="stamp")]
-P[56] = [{"line": [{"label": "March", "value": 100, "text": "100"}, {"label": "May", "value": 48, "text": "-52%"}],
-          "crash": 1, "title": "Temu daily users · U.S.", "source": "Sensor Tower via CNBC",
-          "cues": {"p0": "Sensor Tower", "p1": "fell by"}},
+P[56] = [hf("crash", {"kicker": "Daily active users · U.S.", "title": "Temu", "pct": "-52%",
+                      "source": "Sensor Tower via CNBC",
+                      "points": [{"label": "March 2025", "value": 100, "text": "100"},
+                                 {"label": "May 2025", "value": 48, "text": "48"}]},
+            cues={"p0": "Sensor Tower", "p1": "fell by"}, sfx=[["impact", "p1", 1.1]]),
          screen("nbc_dau", at="compared with", mark="fifty two")]
 P[57] = [words(["More than half.", "*In a few weeks.*"], cues=["More than half", "few weeks"], size=150)]
 P[58] = [clip("stock:3", 1, big="Ads cut", cues={"big": "cut its ads"}),
@@ -269,15 +291,18 @@ P[58] = [clip("stock:3", 1, big="Ads cut", cues={"big": "cut its ads"}),
           "at": "And it turned", "label": "New focus: Europe"}]
 P[59] = [clip("europe:1", 2, big="Europe was waiting", cues={"big": "Europe was waiting"})]
 P[60] = [real("berlaymont:1", label="European Commission · Brussels", move="push"),
-         screen("ec_fine", at="the European Commission", mark="two hundred million"),
+         hf("fine_stamp", {"title": "Digital Services Act — decision on Temu", "date": "28 May 2026",
+                           "stamp": "€200M", "stamp_sub": "FINE"}, at="the European Commission",
+            cues={"stamp": "two hundred million"}, sfx=[["impact", "stamp", 1.2]]),
+         screen("ec_fine", at="Investigators said", mark="illegal products"),
          {"cols": [{"big": "Dangerous", "sub": "baby toys"}, {"big": "Faulty", "sub": "chargers", "highlight": True}],
           "title": "Mystery shoppers found", "at": "Mystery shoppers", "cues": {"c0": "baby toys", "c1": "chargers"}}]
 P[61] = [screen("irish_times", mark="second fine"),
          words(["Temu:", "*'We disagree.'*"], at="Temu said", cues=["Temu said", "disagreed"], size=150)]
 # ------------------------------------------------------------------ aujourd'hui
-P[62] = [title("Today", kicker="Chapter 8"),
+P[62] = [chapter("Today", "Chapter 8", pick="guangzhou:6"),
          real("guangzhou:0", at="leave the", label="Guangzhou", move="push")]
-P[63] = [stat("shanghai:2", 431.8, cue="four hundred and thirty billion", prefix="¥", suffix="B", dec=1,
+P[63] = [hero(431.8, "four hundred and thirty billion", pick="shanghai:2", prefix="¥", suffix="B", dec=1,
               kicker="PDD Holdings revenue · 2025", sub="≈ $62B · profit down", source="PDD Holdings, 2025 results")]
 P[64] = [{"cols": [{"big": "≈0%", "sub": "revenue growth · Q3 2026"}, {"big": "-12%", "sub": "the part linked to Temu",
                                                                        "highlight": True},
@@ -344,6 +369,7 @@ if __name__ == "__main__":
     scenes = [{"p": k, "shots": P[k]} for k in sorted(P)]
     data = {"engine": "motion", "ready": True, "crf": 22, "music": MUSIC, "palette": PALETTE, "shorts": SHORTS,
             "outro": 16, "channel": "Hidden Empires",
+            "parallax": True,
             "theme": {"accent": ORANGE, "gold": GOLD, "bg": [14, 9, 6],
                       "glows": [[80, 36, 8], [70, 54, 18], [40, 20, 10]]},
             "title": "Temu: The App That Lost Money on Purpose",

@@ -193,12 +193,14 @@ def sfx_events(shots):
     prev_kind = None
     for sh in shots:
         s, t0, cues = sh["spec"], sh["t0"], sh["cues"]
-        kind = next((k for k in ("boxes", "bars", "cols", "line", "news", "screen", "collage", "card", "map", "phone",
+        kind = next((k for k in ("hf", "boxes", "bars", "cols", "line", "news", "screen", "collage", "card", "map", "phone",
                                  "timeline", "split", "words", "count", "title", "img") if k in s), "img")
         if kind == "title":
             ev.append((t0 - 1.4, "riser", 0.8))
             ev.append((t0, "impact", 0.7))
             ev.append((t0, "whoosh", 1.0))
+        elif kind == "hf":
+            ev.append((t0 - 0.12, "whoosh", 0.8))
         elif kind in ("split", "map", "count", "bars", "cols", "line", "news", "screen", "collage", "card", "phone",
                       "boxes", "timeline") or prev_kind == "title":
             ev.append((t0 - 0.12, "whoosh", 0.7))
@@ -243,6 +245,10 @@ def sfx_events(shots):
             ev.append((t0 + cues.get("big", 0.05), "impact", 1.3))
         if s.get("drop"):
             ev.append((t0, "impact", 1.1))
+        for fx in s.get("sfx", []):   # bruitages demandes par une animation : [type, repere ou secondes, force]
+            k, at = fx[0], fx[1]
+            tt = cues.get(at, 0.5) if isinstance(at, str) else float(at)
+            ev.append((t0 + tt, k, fx[2] if len(fx) > 2 else 1.0))
         prev_kind = kind
     # debut calme : pendant les 25 premieres secondes, seulement les gros impacts, et moins forts
     ev = [e if e[0] >= 25 else (e[0], e[1], e[2] * 0.5) for e in ev if e[0] >= 25 or e[1] == "impact"]

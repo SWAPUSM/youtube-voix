@@ -265,16 +265,17 @@ class Photo:
             img = cv2.resize(img, (2400, 1350)) * 0.45
         self.img = img
 
-    def view(self, zoom, fx, fy, out_w=None, out_h=None):
+    def view(self, zoom, fx, fy, out_w=None, out_h=None, arr=None):
         """zoom >= 1 ; fx, fy = centre du cadrage (0-1) dans la photo."""
         out_w, out_h = out_w or W, out_h or H
+        src = self.img if arr is None else arr
         sh, sw = self.img.shape[:2]
         scale = max(out_w / sw, out_h / sh) * zoom
         vw, vh = out_w / scale, out_h / scale
         cx = clamp(fx * sw, vw / 2, sw - vw / 2)
         cy = clamp(fy * sh, vh / 2, sh - vh / 2)
         M = np.float32([[scale, 0, out_w / 2 - scale * cx], [0, scale, out_h / 2 - scale * cy]])
-        return cv2.warpAffine(self.img, M, (out_w, out_h), flags=cv2.INTER_LINEAR,
+        return cv2.warpAffine(src, M, (out_w, out_h), flags=cv2.INTER_LINEAR,
                               borderMode=cv2.BORDER_REFLECT)
 
 
@@ -423,13 +424,52 @@ class Shot:
         return tint(f, self.s.get("_tint"))
 
 
+def load_depth(path):
+    """Carte de profondeur (0 = loin, 1 = pres) calculee par depth.py, alignee sur Photo (2400x1350)."""
+    try:
+        d = np.load(path).astype(np.float32)
+        if d.shape != (1350, 2400):
+            d = cv2.resize(d, (2400, 1350))
+        return cv2.GaussianBlur(d, (0, 0), 3)
+    except Exception:
+        return None
+
+
 class ImgShot(Shot):
     def setup(self):
         self.photo = Photo(self.assets.get("img"))
         self.move = self.s.get("move") or ["in", "left", "out", "right", "up", "push"][self.seed % 6]
+        self.depth = load_depth(self.assets["depth"]) if self.assets.get("depth") else None
+        self._grid = None
+
+    def parallax(self, p):
+        """Effet 3D : le premier plan glisse plus que le fond, comme une vraie camera qui bouge."""
+        (z0, x0, y0), (z1, x1, y1) = MOVES.get(self.move, MOVES["in"])
+        e = ease_in_out(p) * 0.85 + p * 0.15
+        z, fx, fy = z0 + (z1 - z0) * e, x0 + (x1 - x0) * e, y0 + (y1 - y0) * e
+        img = self.photo.view(z * 1.04, fx, fy)
+        dep = self.photo.view(z * 1.04, fx, fy, arr=self.depth)
+        if self._grid is None:
+            self._grid = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
+        gx, gy = self._grid
+        amp = 0.022 * W
+        # deplacement lateral (ou vertical) selon le mouvement, plus un leger "travelling avant" sur le premier plan
+        dirx = {"left": -1, "right": 1}.get(self.move, 0.6)
+        diry = {"up": -1, "down": 1}.get(self.move, 0.0)
+        k = (e - 0.5) * 2
+        d = dep - 0.45
+        mx = gx - d * amp * dirx * k
+        my = gy - d * amp * 0.6 * (diry * k - 0.3 * e)
+        zoom = 1 + d * 0.035 * e   # le premier plan grossit un peu plus que le fond
+        mx = W / 2 + (mx - W / 2) / zoom
+        my = H / 2 + (my - H / 2) / zoom
+        return cv2.remap(img, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
     def frame(self, t):
-        f = kenburns(self.photo, self.move, t / max(self.dur, 0.1))
+        if self.depth is not None:
+            f = self.parallax(t / max(self.dur, 0.1))
+        else:
+            f = kenburns(self.photo, self.move, t / max(self.dur, 0.1))
         if self.s.get("dim"):
             f *= 1 - self.s["dim"]
         if self.s.get("label"):
@@ -1117,6 +1157,44 @@ class ClipShot(Shot):
         return f
 
 
+class HFShot(Shot):
+    """Animation "motion design" faite en HTML (dossier hf/), rendue image par image (render_hf.py)."""
+
+    def setup(self):
+        self.cap, self.last = None, None
+        out = self.assets.get("hf_out")
+        if not out:
+            return
+        data = dict(self.s.get("data", {}))
+        if self.assets.get("img"):
+            data["img"] = str(Path(self.assets["img"]).resolve())
+        theme = self.s.get("_theme") or {}
+        try:
+            import render_hf
+            render_hf.render(self.s["hf"], out, self.dur + 0.1, W, H, data, self.cues,
+                             {"accent": theme.get("accent", list(RED)), "gold": theme.get("gold", list(YELLOW))})
+            self.cap = cv2.VideoCapture(str(out))
+        except Exception as err:
+            print("animation HTML impossible :", self.s["hf"], err)
+
+    def frame(self, t):
+        f = None
+        if self.cap is not None:
+            ok, bgr = self.cap.read()
+            if ok:
+                f = bgr[..., ::-1].astype(np.float32) / 255
+                if f.shape[0] != H or f.shape[1] != W:
+                    f = cv2.resize(f, (W, H))
+                self.last = f
+            elif self.last is not None:
+                f = self.last.copy()
+        if f is None:
+            f = dark_bg(t, self.seed)
+            if self.s.get("fallback"):
+                draw_big(f, self.s["fallback"], None, t, 0.2, style="band")
+        return f
+
+
 class LineShot(Shot):
     """Courbe qui se dessine point par point, puis s'ecroule en rouge (avec secousse)."""
 
@@ -1469,6 +1547,7 @@ KINDS = [("endscreen", EndShot), ("clip", ClipShot), ("boxes", BoxesShot), ("bar
 
 
 KINDS[:0] = modern.install(sys.modules[__name__])
+KINDS.insert(0, ("hf", HFShot))
 
 
 def apply_theme(theme):
@@ -1759,6 +1838,19 @@ def main():
                                 "-i", assets["clip"], "-frames:v", "1", str(jpg)], check=False)
             if jpg.exists():
                 stills[i] = str(jpg)
+    # cartes de profondeur des vraies photos (effet 3D)
+    if scenes.get("parallax", False) and not preview:
+        try:
+            import depth as DEPTH
+            pics = [a["img"] for i, spec, dur, sh, a, out in prepared
+                    if a.get("img") and kind_of(spec)[0] == "img" and not spec.get("flat")]
+            dmap = DEPTH.compute(pics)
+            for i, spec, dur, sh, a, out in prepared:
+                if a.get("img") and str(a["img"]) in dmap and kind_of(spec)[0] == "img" and not spec.get("flat"):
+                    a["depth"] = dmap[str(a["img"])]
+            print(f"profondeur : {len(dmap)} photos")
+        except Exception as err:
+            print("profondeur impossible :", err)
     palette = sorted(scenes.get("palette", []), key=lambda x: x[0])
     for i, spec, dur, sh, assets, out in prepared:
         near = sorted(stills, key=lambda j: (abs(j - i), j > i))
@@ -1769,6 +1861,9 @@ def main():
         for start_p, col in palette:
             if sh["p"] >= start_p:
                 spec["_tint"] = col
+        if "hf" in spec:
+            (work / "hf").mkdir(exist_ok=True)
+            assets["hf_out"] = str((work / "hf" / f"{i:04d}_{W}x{H}.mp4").resolve())
         if VERT:
             if sh["key"] != "end" and any(x["from"] <= sh["p"] <= x["to"] for x in scenes.get("shorts", [])) \
                     and (only is None or i in only):

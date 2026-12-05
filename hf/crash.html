@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.head { position: absolute; left: 8%; top: 12%; }
+html.v .head { top: 27%; }
+.t { font-family: Anton; font-size: calc(66 * var(--u)); text-transform: uppercase; }
+.pct { position: absolute; font-family: Anton; font-size: calc(230 * var(--u)); color: #ff4057; transform: translate(-50%,-50%);
+  text-shadow: 0 0 calc(60 * var(--u)) rgba(255,40,70,.6); white-space: nowrap; }
+.lab { position: absolute; font-family: Inter; font-weight: 700; font-size: calc(34 * var(--u)); color: rgba(255,255,255,.7); transform: translate(-50%, 0); }
+.vlab { position: absolute; font-family: Anton; font-size: calc(54 * var(--u)); transform: translate(-50%, -130%); }
+.src { position: absolute; left: 8%; bottom: 6%; }
+html.v .src { bottom: 31%; }
+.flash { position: absolute; inset: 0; background: #ff2040; mix-blend-mode: screen; }
+</style></head>
+<body>
+<div class="stage" id="st">
+  <div class="glow" id="g"></div>
+  <svg id="s"><defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="rgba(255,64,87,.45)"/><stop offset="1" stop-color="rgba(255,64,87,0)"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+    <g id="grid"></g><path id="area" fill="url(#fill)"/><path id="line" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/></svg>
+  <div class="head"><div class="kicker" id="kick"></div><div class="t" id="title"></div></div>
+  <div class="pct" id="pct"></div>
+  <div class="note src" id="src"></div>
+  <div class="flash" id="flash"></div>
+  <div class="grain"></div>
+</div>
+<script src="lib.js"></script>
+<script>
+// data : points [{label, value}], kicker, title, pct ("-52%"), source   cues : p0, p1 (chute)
+const pts = D.points || [{label: "March", value: 100}, {label: "May", value: 48}];
+$("#kick").textContent = D.kicker || ""; $("#title").textContent = D.title || ""; $("#src").textContent = D.source ? "Source: " + D.source : "";
+$("#pct").textContent = D.pct || "";
+const u = Math.min(W, H) / 1080;
+const x0 = V ? W * 0.12 : W * 0.12, x1 = V ? W * 0.88 : W * 0.62, y0 = V ? H * 0.40 : H * 0.30, y1 = V ? H * 0.64 : H * 0.82;
+const vmax = Math.max(...pts.map(p => p.value)) * 1.1;
+const XY = pts.map((p, i) => [lerp(x0, x1, i / (pts.length - 1)), y1 - (y1 - y0) * p.value / vmax]);
+const g = $("#g"), S = Math.max(W, H) * .5; g.style.width = g.style.height = S + "px"; g.style.background = "rgba(255,40,70,.6)";
+g.style.left = (XY[XY.length - 1][0] - S / 2) + "px"; g.style.top = (XY[XY.length - 1][1] - S / 2) + "px";
+let grid = ""; for (let k = 0; k <= 4; k++) { const y = lerp(y0, y1, k / 4); grid += `<line x1="${x0}" x2="${x1}" y1="${y}" y2="${y}" stroke="rgba(255,255,255,.08)" stroke-width="2"/>`; }
+$("#grid").innerHTML = grid;
+const labs = pts.map((p, i) => { const l = el("div", "lab", $("#st"), p.label); l.style.left = XY[i][0] + "px"; l.style.top = (y1 + 20 * u) + "px"; return l; });
+const vls = pts.map((p, i) => { const l = el("div", "vlab", $("#st"), p.text || String(p.value)); l.style.left = XY[i][0] + "px"; l.style.top = XY[i][1] + "px"; return l; });
+const dots = pts.map(() => el("div", "", $("#st")));
+dots.forEach(d => { d.style.cssText = `position:absolute;width:${26 * u}px;height:${26 * u}px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);box-shadow:0 0 ${20 * u}px #fff`; });
+const tc = cue("p1", 1.6);
+function render(t) {
+  $(".head").style.opacity = eOut(prog(t, 0, 0.5));
+  const p0 = cue("p0", 0.4);
+  // ligne qui se dessine jusqu'au point de chute
+  const pl = eIn(prog(t, Math.min(p0 + 0.3, tc - 0.35), Math.max(0.3, tc - p0 - 0.3)));
+  const pts2 = [XY[0]];
+  for (let i = 1; i < XY.length; i++) {
+    const a = XY[i - 1], b = XY[i];
+    const q = clamp(pl * (XY.length - 1) - (i - 1));
+    if (q <= 0) break;
+    pts2.push([lerp(a[0], b[0], q), lerp(a[1], b[1], q)]);
+  }
+  const d = "M" + pts2.map(p => p.join(" ")).join(" L");
+  $("#line").setAttribute("d", d);
+  const last = pts2[pts2.length - 1];
+  $("#area").setAttribute("d", d + ` L${last[0]} ${y1} L${x0} ${y1} Z`);
+  $("#line").setAttribute("stroke", pl >= 1 ? "#ff4057" : "#fff");
+  dots.forEach((dd, i) => { const vis = i === 0 ? t > p0 : pl >= 1; dd.style.left = XY[i][0] + "px"; dd.style.top = XY[i][1] + "px";
+    dd.style.opacity = vis ? 1 : 0; dd.style.background = i > 0 ? "#ff4057" : "#fff"; });
+  vls.forEach((l, i) => l.style.opacity = i === 0 ? eOut(prog(t, p0, 0.4)) : eOut(prog(t, tc, 0.4)));
+  labs.forEach((l, i) => l.style.opacity = i === 0 ? eOut(prog(t, p0, 0.4)) : eOut(prog(t, tc - 0.2, 0.4)));
+  const pp = prog(t, tc + 0.05, 0.35);
+  const P = $("#pct"); P.style.left = (V ? W / 2 : W * 0.8) + "px"; P.style.top = (V ? H * 0.32 : H * 0.55) + "px";
+  P.style.opacity = pp > 0 ? 1 : 0; P.style.transform = `translate(-50%,-50%) scale(${lerp(2.2, 1, eOut(pp))})`;
+  // secousse + eclair rouge a l'impact
+  const sh = prog(t, tc, 0.45), amp = sh > 0 && sh < 1 ? (1 - sh) * 14 * u : 0;
+  $("#st").style.transform = `translate(${Math.sin(t * 90) * amp}px, ${Math.cos(t * 77) * amp}px)`;
+  $("#flash").style.opacity = sh > 0 && sh < 1 ? (1 - sh) * 0.25 : 0;
+  g.style.opacity = 0.1 + 0.25 * eOut(prog(t, tc, 0.5));
+  $("#src").style.opacity = .9 * eOut(prog(t, tc + 0.4, 0.4));
+}
+window.__render = render; render(0); window.__ready = true;
+</script></body></html>
