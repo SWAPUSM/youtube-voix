@@ -5,7 +5,7 @@ svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .head { position: absolute; left: 8%; top: 12%; }
 html.v .head { top: 27%; }
 .t { font-family: Anton; font-size: calc(66 * var(--u)); text-transform: uppercase; }
-.pct { position: absolute; font-family: Anton; font-size: calc(230 * var(--u)); color: #ff4057; transform: translate(-50%,-50%);
+.pct { position: absolute; font-family: Anton; font-size: calc(200 * var(--u)); color: #ff4057; transform: translate(-50%,-50%);
   text-shadow: 0 0 calc(60 * var(--u)) rgba(255,40,70,.6); white-space: nowrap; }
 .lab { position: absolute; font-family: Inter; font-weight: 700; font-size: calc(34 * var(--u)); color: rgba(255,255,255,.7); transform: translate(-50%, 0); }
 .vlab { position: absolute; font-family: Anton; font-size: calc(54 * var(--u)); transform: translate(-50%, -130%); }
@@ -32,7 +32,7 @@ const pts = D.points || [{label: "March", value: 100}, {label: "May", value: 48}
 $("#kick").textContent = D.kicker || ""; $("#title").textContent = D.title || ""; $("#src").textContent = D.source ? "Source: " + D.source : "";
 $("#pct").textContent = D.pct || "";
 const u = Math.min(W, H) / 1080;
-const x0 = V ? W * 0.12 : W * 0.12, x1 = V ? W * 0.88 : W * 0.62, y0 = V ? H * 0.40 : H * 0.30, y1 = V ? H * 0.64 : H * 0.82;
+const x0 = V ? W * 0.12 : W * 0.1, x1 = V ? W * 0.88 : W * 0.56, y0 = V ? H * 0.40 : H * 0.30, y1 = V ? H * 0.64 : H * 0.82;
 const vmax = Math.max(...pts.map(p => p.value)) * 1.1;
 const XY = pts.map((p, i) => [lerp(x0, x1, i / (pts.length - 1)), y1 - (y1 - y0) * p.value / vmax]);
 const g = $("#g"), S = Math.max(W, H) * .5; g.style.width = g.style.height = S + "px"; g.style.background = "rgba(255,40,70,.6)";
@@ -66,7 +66,7 @@ function render(t) {
   vls.forEach((l, i) => l.style.opacity = i === 0 ? eOut(prog(t, p0, 0.4)) : eOut(prog(t, tc, 0.4)));
   labs.forEach((l, i) => l.style.opacity = i === 0 ? eOut(prog(t, p0, 0.4)) : eOut(prog(t, tc - 0.2, 0.4)));
   const pp = prog(t, tc + 0.05, 0.35);
-  const P = $("#pct"); P.style.left = (V ? W / 2 : W * 0.8) + "px"; P.style.top = (V ? H * 0.32 : H * 0.55) + "px";
+  const P = $("#pct"); P.style.left = (V ? W / 2 : W * 0.77) + "px"; P.style.top = (V ? H * 0.32 : H * 0.55) + "px";
   P.style.opacity = pp > 0 ? 1 : 0; P.style.transform = `translate(-50%,-50%) scale(${lerp(2.2, 1, eOut(pp))})`;
   // secousse + eclair rouge a l'impact
   const sh = prog(t, tc, 0.45), amp = sh > 0 && sh < 1 ? (1 - sh) * 14 * u : 0;

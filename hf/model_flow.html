@@ -55,7 +55,7 @@ for (let i = 0; i < 6; i++) pks.push(el("div", "pk", $(".stage")));
 const tTop = cue("top", 0.2);
 function render(t) {
   ["#n0", "#n1", "#n2"].forEach((s, i) => {
-    const p = eBack(prog(t, [0.1, tTop, 0.5][i], 0.55));
+    const p = eBack(prog(t, [0.05, 0.2, 0.35][i], 0.55));
     $(s).style.transform = `translate(-50%,-50%) scale(${p})`; $(s).style.opacity = clamp(p * 2);
   });
   const pl = eInOut(prog(t, 0.5, 0.8));

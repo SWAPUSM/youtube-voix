@@ -51,7 +51,7 @@ const land = Math.max(0.9, cue("count", 1.4));
 function render(t) {
   const u = t / DUR;
   $("#bg").style.transform = `scale(${1.12 + 0.06 * u}) translate(${-1.5 * u}%, ${-1 * u}%)`;
-  $("#bg").style.filter = `blur(${lerp(6, 2, eOut(prog(t, 0, 1)))}px) brightness(.6)`;
+  $("#bg").style.filter = `blur(${lerp(6, 1.5, eOut(prog(t, 0, 1)))}px) brightness(.7) saturate(.9)`;
   const pk = eOut(prog(t, 0.05, 0.6));
   $("#kick").style.opacity = pk; $("#kick").style.letterSpacing = lerp(.6, .32, pk) + "em";
   ["#b1", "#b2"].forEach(s => $(s).style.width = (90 * pk * Math.min(W, H) / 1080) + "px");
@@ -73,7 +73,7 @@ function render(t) {
   const pr = prog(t, land, 0.9), ring = $("#ring");
   const rs = Math.min(W, H) * lerp(0.35, 1.1, eOut(pr));
   ring.style.width = ring.style.height = rs + "px"; ring.style.opacity = pr > 0 ? (1 - pr) * 0.8 : 0;
-  g1.style.opacity = 0.25 + 0.35 * eOut(prog(t, land - 0.2, 0.6));
+  g1.style.opacity = (D.img ? 0.08 : 0.2) + (D.img ? 0.12 : 0.25) * eOut(prog(t, land - 0.2, 0.6));
   sparks.forEach(s => {
     const q = prog(t, land, 1.4);
     const d = Math.min(W, H) * (0.2 + 0.5 * eOut(q) * s.sp);
