@@ -137,37 +137,37 @@ def find_start(words, para, phrase):
     return para["start"] - 0.15
 
 
-def hook_montage(sh, work, dur, vs, info, shots, specs):
-    """Fond de l'accroche : des morceaux de 0,7 s des plus beaux plans du Short (videos et photos), en coupes rapides."""
-    t0v = info["t0"]
-    end = t0v + float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
-                                      str(vs)], capture_output=True, text=True).stdout.strip() or 0)
-    seg = 0.7
+def hook_montage(sh, work, dur, src, shots, specs, paras):
+    """Fond de l'accroche : des morceaux courts des plus belles videos et photos (sans texte a l'ecran),
+    pris dans la video longue et recadres en vertical, en coupes rapides."""
+    lo, hi = paras[sh["from"]]["start"], paras[sh["to"]]["end"]
     cands = []
-    for x in shots:   # seulement des videos et photos, et seulement la partie sans texte a l'ecran
-        if x["kind"] not in ("clip", "img") or x["t0"] < t0v or x["t0"] + x["dur"] > end:
+    for x in shots:
+        if x["kind"] not in ("clip", "img"):
             continue
         sp = specs.get(x["key"], {})
-        if sp.get("label") or sp.get("card") or sp.get("profile"):
+        if sp.get("card") or sp.get("profile") or sp.get("style") == "side":   # (les etiquettes, en haut a gauche, sortent du cadre vertical)
             continue
-        lim = (x.get("cues") or {}).get("big", x["dur"]) - 0.1 if sp.get("big") else x["dur"] - 0.1
-        if lim - 0.2 < 0.7:
+        lim = (x.get("cues") or {}).get("big", x["dur"]) - 0.15 if sp.get("big") else x["dur"] - 0.15
+        if lim - 0.25 < 0.6:
             continue
-        cands.append(({"clip": 2, "img": 1}[x["kind"]], dict(x, _st=x["t0"] - t0v + 0.2)))
+        mid = x["t0"] + x["dur"] / 2
+        dist = 0 if lo <= mid <= hi else min(abs(mid - lo), abs(mid - hi))
+        cands.append((dist - (5 if x["kind"] == "clip" else 0), x))
     if len(cands) < 3:
         return None
-    n = min(len(cands), max(3, int(dur / seg + 0.999)))
-    seg = dur / n + 0.05      # moins de plans disponibles = coupes un peu plus longues
-    best = sorted(cands, key=lambda c: -c[0])[:n]
-    picks = [c[1] for c in sorted(best, key=lambda c: c[1]["t0"])]
-    parts = []
-    for i, x in enumerate(picks):
-        st = max(0.0, x["_st"])
-        parts.append(f"[0:v]trim={st:.3f}:{st + seg:.3f},setpts=PTS-STARTPTS,fps=30,scale=1080:1920,setsar=1[s{i}]")
+    n = min(len(cands), max(4, int(dur / 0.65 + 0.999)))
+    seg = dur / n + 0.05
+    picks = [c[1] for c in sorted(cands, key=lambda c: c[0])[:n]]
+    picks.sort(key=lambda x: x["t0"])
+    inputs, parts = [], []
+    for i, x in enumerate(picks):   # une entree par morceau (lecture rapide, peu de memoire)
+        inputs += ["-ss", f"{x['t0'] + 0.25:.3f}", "-t", f"{seg:.3f}", "-i", str(src)]
+        parts.append(f"[{i}:v]fps=30,scale=-2:1920,crop=1080:1920,setsar=1,setpts=PTS-STARTPTS[s{i}]")
     vf = ";".join(parts) + ";" + "".join(f"[s{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[v]"
     out = work / f"hook_{sh['key']}_bg.mp4"
     try:
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(vs), "-filter_complex", vf, "-map", "[v]",
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error"] + inputs + ["-filter_complex", vf, "-map", "[v]",
                         "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", str(out)], check=True)
         return out
     except Exception as err:
@@ -175,7 +175,7 @@ def hook_montage(sh, work, dur, vs, info, shots, specs):
         return None
 
 
-def make_hook(sh, work, cover_img, theme, vs=None, info=None, shots=None, specs=None):
+def make_hook(sh, work, cover_img, theme, src=None, shots=None, specs=None, paras=None):
     """Accroche des 3 premieres secondes : une phrase choc dite par la meme voix, sur une image forte."""
     import numpy as np
     import wave
@@ -205,7 +205,7 @@ def make_hook(sh, work, cover_img, theme, vs=None, info=None, shots=None, specs=
         w.writeframes((mix * 32767).astype(np.int16).tobytes())
     silent = work / f"hook_{sh['key']}_v.mp4"
     th = {"accent": theme.get("accent", [232, 36, 66]), "gold": theme.get("gold", [255, 200, 60])}
-    bg = hook_montage(sh, work, dur, vs, info, shots, specs) if vs else None
+    bg = hook_montage(sh, work, dur, src, shots, specs, paras) if (src and shots) else None
     if bg:   # titre transparent par-dessus un montage rapide des meilleurs plans du Short
         txt = work / f"hook_{sh['key']}_t.mov"
         render_hf.render("hook", txt, dur, 1080, 1920, {"img": "", "line": sh.get("hook_line", ""), "transparent": True},
@@ -259,7 +259,7 @@ def main(name):
             hook = None
             if sh.get("hook") and cover:
                 try:
-                    hook = make_hook(sh, work, info.get("cover"), scenes.get("theme", {}), vs, info, shots, specs)
+                    hook = make_hook(sh, work, info.get("cover"), scenes.get("theme", {}), src, shots, specs, paras)
                 except Exception as err:
                     print("accroche impossible :", err)
             if cover and hook:   # accroche + histoire + miniature

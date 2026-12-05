@@ -36,7 +36,7 @@ function render(t) {
   const z = 1.35 - 0.2 * eExpo(prog(t, 0, 0.6)) + 0.05 * (t / DUR);
   $("#bg").style.transform = `scale(${z})`;
   $("#bg").style.filter = `brightness(${0.55 + 0.1 * eOut(prog(t, 0, .8))}) saturate(1.1) contrast(1.1)`;
-  $("#flash").style.opacity = TR ? 0 : 0.85 * (1 - eOut(prog(t, 0, 0.35)));
+  $("#flash").style.opacity = 0;
   L.style.top = (V ? H * 0.36 : H * 0.3) + "px";
   ws.forEach((s, i) => {
     const p = prog(t, 0.12 + 0.11 * i, 0.32);
