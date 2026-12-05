@@ -1,0 +1,156 @@
+{
+ "history_80": {
+  "file": "history_80.png",
+  "url": "https://www.history.com/articles/how-mcdonalds-became-fast-food-giant",
+  "domain": "history.com",
+  "h1": [
+   331.203125,
+   248,
+   1108.796875,
+   397.53125
+  ],
+  "mark": [
+   [
+    380.359375,
+    2023.296875,
+    768.890625,
+    2052.296875
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "henryford": {
+  "file": "henryford.png",
+  "url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2020/05/13/the-first-mcdonald's-location-turns-80",
+  "domain": "thehenryford.org",
+  "h1": [
+   48,
+   260,
+   928,
+   375.1875
+  ],
+  "mark": [
+   [
+    896.546875,
+    1660.375,
+    1062.015625,
+    1679.375
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "wm_realestate": {
+  "file": "wm_realestate.png",
+  "url": "https://www.wealthmanagement.com/investment-news/under-new-leadership-will-mcdonald-s-grill-up-a-new-real-estate-strategy-",
+  "domain": "wealthmanagement.com",
+  "h1": [
+   202,
+   196,
+   1238,
+   295
+  ],
+  "mark": [
+   [
+    561.640625,
+    4353.6875,
+    845.109375,
+    4377.6875
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "nzherald": {
+  "file": "nzherald.png",
+  "url": "https://nzherald.co.nz/business/revealed-the-unsavoury-past-of-mcdonalds-founders/DDB74XGPSHLPITPEYZ6Y37I5IA",
+  "domain": "nzherald.co.nz",
+  "h1": [
+   235,
+   260,
+   1205,
+   381
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "cbc_moscow": {
+  "file": "cbc_moscow.png",
+  "url": "https://www.cbc.ca/archives/first-mcdonalds-moscow-1990-1.4980247",
+  "domain": "cbc.ca",
+  "h1": [
+   177,
+   260.375,
+   907,
+   343.5625
+  ],
+  "mark": [
+   [
+    242,
+    1317.546875,
+    382.234375,
+    1339.546875
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "results2025": {
+  "file": "results2025.png",
+  "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/Q4-full-year-2025-results.html",
+  "domain": "corporate.mcdonalds.com",
+  "h1": [
+   135,
+   188,
+   1305,
+   302
+  ],
+  "mark": [
+   [
+    816.078125,
+    765,
+    936.46875,
+    785
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "fortune_value": {
+  "file": "fortune_value.png",
+  "url": "https://fortune.com/2026/04/02/mcdonalds-joins-the-value-menu-simpler-is-better-trend-with-10-items-at-less-than-3-each/",
+  "domain": "fortune.com",
+  "h1": [
+   89,
+   260.59375,
+   181.015625,
+   280.59375
+  ],
+  "mark": [
+   [
+    634.0625,
+    1563.515625,
+    870.71875,
+    1583.515625
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ }
+}
