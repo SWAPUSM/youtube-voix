@@ -118,7 +118,7 @@ P[2] = [real("restaurant:6", label="McDonald's", move="push"),
               size=140)]
 P[3] = [real("chicago:0", label="Chicago · McDonald's home city", move="left"),
         quote("We are not technically in the food business. We are in the real estate business.",
-              "Harry Sonneborn · first president of McDonald's (reported)", at="We are not", cue="real estate business")]
+              "Harry Sonneborn · first president of McDonald's (reported)", at="We are not", cue="We are not")]
 P[4] = [clip("burger:0", 1, big="Then what is it selling?", cues={"big": "what is it selling"}),
         real("sanbernardino:0", at="Why did the", big="The brothers who invented it", cues={"big": "two brothers"},
              style="lower"),
@@ -135,7 +135,8 @@ P[9] = [real("cadillac:7", label="A new Cadillac every year", move="push")]
 P[10] = [clip("grill:1", 1, big="Something strange", cues={"big": "something strange"}),
          hero(80, "eighty percent", at="About eighty", pick="restaurant:3", suffix="%", kicker="Of sales",
               sub="Hamburgers"),
-         screen("history_80", at="Not barbecue.", mark="Just burgers")]
+         words(["Not barbecue.", "*Just burgers.*"], at="Not barbecue.", cues=["Not barbecue", "Just burgers"],
+               size=150)]
 P[11] = [words(["Cooks quit.", "Waitresses left.", "*Dishes broke.*"], cues=["Cooks who quit", "Waitresses who left",
                                                                          "Dishes that broke"], size=130)]
 P[12] = [tl(YEARS, 1940, 1948, "1948", cues={"move": "nineteen forty eight"}),
@@ -149,8 +150,7 @@ P[15] = [real("fordline:0", label="Henry Ford's assembly line", move="push"),
          clip("fries:0", 1, at="One man on", big="Every movement planned", cues={"big": "Every movement planned"})]
 P[16] = [real("speedee:0", label="Speedee · the first mascot", move="push"),
          hero(15, "fifteen cents", at="A hamburger for", pick="downey:0", suffix="¢", kicker="One hamburger",
-              sub="Speedee Service System · 1948"),
-         screen("henryford", at="ready in seconds", mark="Speedee Service System")]
+              sub="Speedee Service System · 1948")]
 P[17] = [words(["Sales", "*dropped.*"], cues=["sales dropped"], size=180),
          words(["A huge", "*mistake?*"], at="For a few weeks", cues=["For a few weeks", "huge mistake"], size=160)]
 P[18] = [clip("queue:0", 1, big="Then the families came", cues={"big": "families came"}),
@@ -203,7 +203,7 @@ P[36] = [clip("aerial_land:0", 1, big="Find the spot", cues={"big": "find the sp
             sfx=[["pop", "k0", 0.8], ["pop", "k1", 0.9], ["pop", "k2", 1.0]])]
 P[37] = [tl(YEARS, 1955, 1956, "1956", cues={"move": "nineteen fifty six"}),
          hf("fine_stamp", {"title": "Franchise Realty Corporation", "date": "1956", "stamp": "LAND",
-                           "stamp_sub": "OWNED"}, at="It was called", cues={"stamp": "Franchise Realty"},
+                           "stamp_sub": "OWNED", "org": "McDonald's · company records", "noflag": True}, at="It was called", cues={"stamp": "Franchise Realty"},
             sfx=[["impact", "stamp", 1.0]])]
 P[38] = [words(["He was", "*the landlord.*"], at="He was the", cues=["He was the", "landlord"], size=160),
          clip("contract:1", 1, at="He could take", big="He could take it back", cues={"big": "take the restaurant back"})]
@@ -211,8 +211,8 @@ P[39] = [words(["The burger paid", "*the rent.*"], cues=["not the product", "pai
 P[40] = [screen("wm_realestate", mark="fifteen cent hamburgers"),
          clip("money:5", 1, at="they produced", big="Burgers → rent", cues={"big": "pay rent"})]
 P[41] = [real("chicago:0", big="What business am I in?", cues={"big": "What business am I in"})]
-P[42] = [words(["\"The hamburger", "*business.*\""], cues=["They laughed", "hamburger business"], size=150)]
-P[43] = [words(["\"My business is", "*real estate.*\""], cues=["My business is", "real estate"], size=150,
+P[42] = [words(["\"The hamburger", "*business.\"*"], cues=["They laughed", "hamburger business"], size=150)]
+P[43] = [words(["\"My business is", "*real estate.\"*"], cues=["My business is", "real estate"], size=150,
                style="stamp")]
 # ------------------------------------------------------------------ chapitre 4
 P[44] = [chapter("The buyout", "Chapter 4", pick="desplaines:1"),
@@ -231,7 +231,7 @@ P[49] = [real("chicago:6", label="Kroc's office · Chicago", move="push"),
 P[50] = [clip("money:1", 1, big="Borrowed money", cues={"big": "borrowed the money"}),
          hero(14, "fourteen million", at="ended up", pick="chicago:5", prefix="$", suffix="M",
               kicker="What it really cost him", sub="By Kroc's own account (TIME, 1973)")]
-P[51] = [words(["\"What are you going to do", "*with a name like Kroc?*\""], at="What are you",
+P[51] = [words(["\"What are you going to do", "*with a name like Kroc?\"*"], at="What are you",
                cues=["What are you", "name like Kroc"], size=110)]
 P[52] = [words(["It gets", "*darker.*"], cues=["story gets", "darker"], size=170)]
 P[53] = [clip("handshake:3", 1, big="Just a handshake", cues={"big": "Just a handshake"}),
@@ -255,7 +255,7 @@ P[60] = [real("restaurant:3", big="A new McDonald's, down the street", cues={"bi
          words(["The Big M:", "*closed.*"], at="A few years", cues=["A few years", "closed for good"], size=150)]
 P[61] = [words(["Fast food's birthplace", "*lost its name.*"], cues=["fast food was invented", "its own name"],
                size=120)]
-P[62] = [real("sanbernardino:2", big="'No regrets'", cues={"big": "no regrets"}, style="lower"),
+P[62] = [real("sanbernardino:0", big="'No regrets'", cues={"big": "no regrets"}, style="lower"),
          words(["$1M each.", "*A quiet life.*"], at="They had their million", cues=["million each", "quiet life"],
                size=140)]
 # ------------------------------------------------------------------ chapitre 5

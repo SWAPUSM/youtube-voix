@@ -311,7 +311,7 @@
      "quote": "We are not technically in the food business. We are in the real estate business.",
      "by": "Harry Sonneborn · first president of McDonald's (reported)",
      "cues": {
-      "w0": "real estate business"
+      "w0": "We are not"
      },
      "at": "We are not"
     }
@@ -507,9 +507,14 @@
      "at": "About eighty"
     },
     {
-     "screen": "history_80",
+     "words": [
+      "Not barbecue.",
+      "*Just burgers.*"
+     ],
+     "size": 150,
      "cues": {
-      "mark": "Just burgers"
+      "w0": "Not barbecue",
+      "w1": "Just burgers"
      },
      "at": "Not barbecue."
     }
@@ -671,13 +676,6 @@
       ]
      ],
      "at": "A hamburger for"
-    },
-    {
-     "screen": "henryford",
-     "cues": {
-      "mark": "Speedee Service System"
-     },
-     "at": "ready in seconds"
     }
    ]
   },
@@ -1287,7 +1285,9 @@
       "title": "Franchise Realty Corporation",
       "date": "1956",
       "stamp": "LAND",
-      "stamp_sub": "OWNED"
+      "stamp_sub": "OWNED",
+      "org": "McDonald's · company records",
+      "noflag": true
      },
      "cues": {
       "stamp": "Franchise Realty"
@@ -1384,7 +1384,7 @@
     {
      "words": [
       "\"The hamburger",
-      "*business.*\""
+      "*business.\"*"
      ],
      "size": 150,
      "cues": {
@@ -1400,7 +1400,7 @@
     {
      "words": [
       "\"My business is",
-      "*real estate.*\""
+      "*real estate.\"*"
      ],
      "size": 150,
      "style": "stamp",
@@ -1621,7 +1621,7 @@
     {
      "words": [
       "\"What are you going to do",
-      "*with a name like Kroc?*\""
+      "*with a name like Kroc?\"*"
      ],
      "size": 110,
      "cues": {
@@ -1871,7 +1871,7 @@
    "shots": [
     {
      "img": true,
-     "pick": "real:sanbernardino:2",
+     "pick": "real:sanbernardino:0",
      "big": "'No regrets'",
      "cues": {
       "big": "no regrets"

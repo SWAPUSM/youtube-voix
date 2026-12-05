@@ -35,7 +35,8 @@ html:not(.v) .doc { width: calc(760 * var(--u)); height: calc(900 * var(--u)); }
 $("#org").textContent = D.org || "European Commission"; $("#ttl").textContent = D.title || "";
 $("#date").textContent = D.date || ""; $("#sa").textContent = D.stamp || ""; $("#sb").textContent = D.stamp_sub || "FINE";
 const u = Math.min(W, H) / 1080;
-for (let i = 0; i < 12; i++) { const s = el("div", "star", $("#stars"), "★"); const a = i / 12 * Math.PI * 2;
+if (D.noflag) $("#stars").style.display = "none";
+for (let i = 0; i < (D.noflag ? 0 : 12); i++) { const s = el("div", "star", $("#stars"), "★"); const a = i / 12 * Math.PI * 2;
   s.style.left = (50 + 34 * Math.cos(a)) + "%"; s.style.top = (50 + 34 * Math.sin(a)) + "%"; }
 const g = $("#g"), S = Math.max(W, H) * .6; g.style.width = g.style.height = S + "px"; g.style.background = "rgba(60,90,200,.6)";
 g.style.left = (W / 2 - S / 2) + "px"; g.style.top = (H / 2 - S / 2) + "px";
