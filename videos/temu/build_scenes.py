@@ -241,7 +241,7 @@ P[44] = [tl(YEARS, 2022, 2023, "30 Nov. 2023", cues={"move": "thirtieth of Novem
          hf("race", {"kicker": "Market value", "title": "30 Nov. 2023 · New York",
                      "items": [{"name": "PDD (Temu)", "value": 196, "hl": True}, {"name": "Alibaba", "value": 190}],
                      "flash": "PDD passes Alibaba", "source": "Bloomberg"}, at="The company behind",
-            cues={"b0": "PDD Holdings", "b1": "Alibaba", "flash": "worth more than Alibaba"},
+            cues={"b0": "now called", "b1": "PDD Holdings", "flash": "than Alibaba"},
             sfx=[["impact", "flash", 0.8]])]
 P[45] = [real("alibaba:0", label="Alibaba"),
          screen("fortune_alibaba", at="And now,", mark="this younger company"),
