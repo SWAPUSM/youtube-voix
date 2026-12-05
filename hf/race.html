@@ -56,7 +56,7 @@ function render(t) {
     r.style.opacity = eOut(prog(t, st - 0.2, 0.4));
   });
   const pf = prog(t, tf, 0.4);
-  const fl = $("#flash"); fl.style.opacity = pf > 0 ? 1 : 0;
+  const fl = $("#flash"); fl.style.opacity = pf > 0 && !V ? 1 : 0;
   fl.style.top = (V ? H * 0.665 : H * 0.5) + "px"; fl.style.left = (V ? W * 0.5 : W * 0.8) + "px";
   fl.style.whiteSpace = V ? "nowrap" : "normal"; fl.style.width = V ? "auto" : (W * 0.3) + "px"; fl.style.textAlign = "center";
   fl.style.transform = `translate(-50%,-50%) scale(${lerp(1.8, 1, eOut(pf))})`;
