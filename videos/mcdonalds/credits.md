@@ -1,0 +1,76 @@
+# Credits images
+
+Images sous licence libre (domaine public, CC0 ou CC BY).
+
+Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette video.
+
+- "city, hong kong, night, aerial view, cityscape, flight, traffic" by bellergy (Pixabay License), Pixabay: https://pixabay.com/videos/id-2860/
+- "McDonald's Sign.jpg" by Ewkada (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:McDonald%27s_Sign.jpg
+- "burger, barbecue, bbq, grill, meat, grilling, food, cooking" by srb_films (Pixabay License), Pixabay: https://pixabay.com/videos/id-124823/
+- "McDonalds - Next to Seminole Casino - Broward (50496749212).jpg" by Rob Olivera (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:McDonalds_-_Next_to_Seminole_Casino_-_Broward_(50496749212).jpg
+- "Morning view of the downtown skyline from near Morgan Point along Lakefront Trail, Chicago, 2025.jpg" by DimiTalen (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Morning_view_of_the_downtown_skyline_from_near_Morgan_Point_along_Lakefront_Trail,_Chicago,_2025.jpg
+- "beef, patty, hamburger, burger, grill, electric grill, meal, flesh, tasty, close" by Kaffeesüchtig (Pixabay License), Pixabay: https://pixabay.com/videos/id-199545/
+- "San Bernardino (50670319657).jpg" by Jeremy Thompson from Los Angeles, California (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:San_Bernardino_(50670319657).jpg
+- "to write, to study, work, desk, office, feel, men, task, issue, student, school" by Dx21 (Pixabay License), Pixabay: https://pixabay.com/videos/id-131989/
+- "McDonald’s pylon sign.jpg" by Quintin Soloviev (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:McDonald%E2%80%99s_pylon_sign.jpg
+- "Historic Route 66.jpg" by Randy Heinitz (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Historic_Route_66.jpg
+- "Route 66 at Roy's" by Dave Johnson from Arroyo Grande, Ca., U.S. (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=16480633
+- "San Bernardino (50669497703).jpg" by Jeremy Thompson from Los Angeles, California (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:San_Bernardino_(50669497703).jpg
+- "McDonald's golden arches neon sign" by Carol M Highsmith (CC0), rawpixel: https://www.rawpixel.com/image/3093301/free-photo-image-advertising-signs-america-american-sign-museum
+- "'55 Cadillac Coupe (Orange Julep '10).jpg" by Bull-Doser (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%2755_Cadillac_Coupe_(Orange_Julep_%2710).jpg
+- "McDonald’s - Crawfordville, FL - Crawfordville Hwy.jpg" by Winnebaggo (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:McDonald%E2%80%99s_-_Crawfordville,_FL_-_Crawfordville_Hwy.jpg
+- "history.com" by history.com (screenshot (commentary)), Screenshot: https://www.history.com/articles/how-mcdonalds-became-fast-food-giant
+- "Ford assembly line - 1913.jpg" by Unknown authorUnknown author (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg
+- "potato, fries, french fries, frying, food, nutrition, kitchen, restaurant, calor" by Engin_Akyurt (Pixabay License), Pixabay: https://pixabay.com/videos/id-72025/
+- "20210819 25 Muncie, Indiana.jpg" by David Wilson (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:20210819_25_Muncie,_Indiana.jpg
+- "Historic Downey McDonalds and Museum.jpg" by Northwalker (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Historic_Downey_McDonalds_and_Museum.jpg
+- "thehenryford.org" by thehenryford.org (screenshot (commentary)), Screenshot: https://www.thehenryford.org/collections/explore/articles/detail/articles/2020/05/13/the-first-mcdonald's-location-turns-80
+- "airport, slide, slider, passengers, plane, gate, waiting, sitting, glass, reflec" by Activedia (Pixabay License), Pixabay: https://pixabay.com/videos/id-1383/
+- "Downey McDonalds in 2014.jpg" by Northwalker (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Downey_McDonalds_in_2014.jpg
+- "Historic Downey McDonalds and Museum" by Northwalker (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=30512113
+- "meeting, hello, business, office, people, handshake, partnership" by MaxMedyk (Pixabay License), Pixabay: https://pixabay.com/videos/id-211204/
+- "highway, bridge, aerial view, drone, traffic, meal, dusseldorf, a52, ruhr valley" by tmeier1964 (Pixabay License), Pixabay: https://pixabay.com/videos/id-109756/
+- "charcoal, delicious, grilling, burger, bbq, cooking, grilled, fire, food" by srb_films (Pixabay License), Pixabay: https://pixabay.com/videos/id-124831/
+- "handshake, business, meeting, corporate, finance, city, rooftop, hello, building" by MaxMedyk (Pixabay License), Pixabay: https://pixabay.com/videos/id-318026/
+- "attorney, law, judge, legal, entrepreneur, sign, warning, contract, agreement, f" by Roque_dg (Pixabay License), Pixabay: https://pixabay.com/videos/id-198901/
+- "McDonald's (35431821536).jpg" by Michel Curi (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:McDonald%27s_(35431821536).jpg
+- "construction site, construction workers, construction, worker, site, builder, bu" by chuduyen215 (Pixabay License), Pixabay: https://pixabay.com/videos/id-42923/
+- "money, income, salary, dollars, counting cash, payment, counting, finance, pay, " by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-50622/
+- "office, desk, team work, insurance, writing, facts, thinking" by Kathanhero (Pixabay License), Pixabay: https://pixabay.com/videos/id-80314/
+- "Chicago skyline (4592585863).jpg" by Ryan from Toronto, Canada (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chicago_skyline_(4592585863).jpg
+- "neighborhood, country, drone, aerial, field, mountain, hill, farm, suburban, sub" by NewLayer (Pixabay License), Pixabay: https://pixabay.com/videos/id-27199/
+- "contract, agreement, firm, business, office, balance, attorney, law, legal" by Roque_dg (Pixabay License), Pixabay: https://pixabay.com/videos/id-198890/
+- "wealthmanagement.com" by wealthmanagement.com (screenshot (commentary)), Screenshot: https://www.wealthmanagement.com/investment-news/under-new-leadership-will-mcdonald-s-grill-up-a-new-real-estate-strategy-
+- "money, income, salary, dollars, counting cash, payment, counting, finance, pay, " by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-50625/
+- "McDonald's (35431825576).jpg" by Michel Curi (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:McDonald%27s_(35431825576).jpg
+- "Chicago skyline at dawn" by Joe M500 (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=8650441
+- "money, income, salary, dollars, counting cash, payment, counting, finance, pay, " by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-50628/
+- "Chicago skyline, viewed from John Hancock Center" by Allen McGregor (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=42374451
+- "business, cooperation, communicate" by huchideng0769 (Pixabay License), Pixabay: https://pixabay.com/videos/id-46284/
+- "Site Plan - Wall Street Gold Mill, Twentynine Palms, San Bernardino County, CA HAER CAL,36-TNPAL.V,2- (sheet 2 of 9).png" by Connell, Ruth, creator (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Site_Plan_-_Wall_Street_Gold_Mill,_Twentynine_Palms,_San_Bernardino_County,_CA_HAER_CAL,36-TNPAL.V,2-_(sheet_2_of_9).png
+- "Hamburger University entrance (August 2024).jpg" by AlphaBeta135 (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Hamburger_University_entrance_(August_2024).jpg
+- "Hamburger University entrance (August 2024)" by AlphaBeta135 (CC BY 4.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=151749081
+- "construction, site, excavator, house, new house, development, aerial, drone, bui" by D-GM (Pixabay License), Pixabay: https://pixabay.com/videos/id-121409/
+- "Kremlin wall in winter, Moscow, Russia.jpg" by Vyacheslav Argenberg (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Kremlin_wall_in_winter,_Moscow,_Russia.jpg
+- "Moscow, Pushkinskaya Square (26103309242).jpg" by Gennady Grachev from Moscow, Russia (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Moscow,_Pushkinskaya_Square_(26103309242).jpg
+- "snow, cold, winter, dark, night, 4k, evening, snowing, city, urban, shops, stree" by Matthias_Groeneveld (Pixabay License), Pixabay: https://pixabay.com/videos/id-63970/
+- "cbc.ca" by cbc.ca (screenshot (commentary)), Screenshot: https://www.cbc.ca/archives/first-mcdonalds-moscow-1990-1.4980247
+- "McDonald's in Moscow, 2008.jpg" by Zac allan (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:McDonald%27s_in_Moscow,_2008.jpg
+- "Closed McDonalds in front of the Kremlin (19778319879).jpg" by Jorge Láscar from Melbourne, Australia (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Closed_McDonalds_in_front_of_the_Kremlin_(19778319879).jpg
+- "Moscow Kremlin (8281675670).jpg" by Pavel Kazachkov from Moscow, Russia (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_(8281675670).jpg
+- "<div class='fn'> Chicago Skyline</div>" by Jesse Collins (CC BY 3.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=71470874
+- "Chicago Skyline April 2024.jpg" by Gianaccordi (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Chicago_Skyline_April_2024.jpg
+- "McDonald’s Little Havana Calle Ocho Miami FL August 2023 - exterior.jpg" by Phillip Pessar (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:McDonald%E2%80%99s_Little_Havana_Calle_Ocho_Miami_FL_August_2023_-_exterior.jpg
+- "McDonalds, Times Square (7352339732).jpg" by Daniel from Glasgow, United Kingdom (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:McDonalds,_Times_Square_(7352339732).jpg
+- "corporate.mcdonalds.com" by corporate.mcdonalds.com (screenshot (commentary)), Screenshot: https://corporate.mcdonalds.com/corpmcd/our-stories/article/Q4-full-year-2025-results.html
+- "A modern McDonald's restaurant in Hiawassee, Georgia 01.jpg" by Harrison Keely (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:A_modern_McDonald%27s_restaurant_in_Hiawassee,_Georgia_01.jpg
+- "money, man, key, dollar, to buy, count, stack, rich, days wealthy, luxury, save " by RoyBuri (Pixabay License), Pixabay: https://pixabay.com/videos/id-109146/
+- "New York Stock Exchange Broad Street facade, 20231002 1720 1842.jpg" by Jakub Hałun (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg
+- "cars, roundabout, rondo, flowers, road, city, sidewalk, aerial view" by adamduda (Pixabay License), Pixabay: https://pixabay.com/videos/id-168811/
+- "city, urban, water, billboards, downtown, panoramic, 4k, hd, bridge, building, d" by plugrafico (Pixabay License), Pixabay: https://pixabay.com/videos/id-20170/
+- "McDonalds Times Square.JPG" by Sallicio (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:McDonalds_Times_Square.JPG
+- "highway, transportation, traffic, interchange, above, speed, expressway, freeway" by TungArt7 (Pixabay License), Pixabay: https://pixabay.com/videos/id-248450/
+- "Old-style McDonald's 'golden arches' sign" by Carol M Highsmith (CC0), rawpixel: https://www.rawpixel.com/image/3092526/free-photo-image-america-arch-sign-carol-highsmith
+- "cash, bills, banknotes, income, business, currency, dollar, finance, money, coun" by 34168960 (Pixabay License), Pixabay: https://pixabay.com/videos/id-153460/
+- "fortune.com" by fortune.com (screenshot (commentary)), Screenshot: https://fortune.com/2026/04/02/mcdonalds-joins-the-value-menu-simpler-is-better-trend-with-10-items-at-less-than-3-each/
+- "road, beach, cityscape, night, traffic, drone, aerial" by teolaza (Pixabay License), Pixabay: https://pixabay.com/videos/id-152397/
