@@ -507,14 +507,11 @@
      "at": "About eighty"
     },
     {
-     "words": [
-      "Not barbecue.",
-      "*Just burgers.*"
-     ],
-     "size": 150,
+     "clip": "clips:grill:3",
+     "start": 1,
+     "big": "Just burgers.",
      "cues": {
-      "w0": "Not barbecue",
-      "w1": "Just burgers"
+      "big": "Just burgers"
      },
      "at": "Not barbecue."
     }
@@ -524,16 +521,11 @@
    "p": 11,
    "shots": [
     {
-     "words": [
-      "Cooks quit.",
-      "Waitresses left.",
-      "*Dishes broke.*"
-     ],
-     "size": 130,
+     "clip": "clips:kitchen:0",
+     "start": 2,
+     "big": "Cooks quit. Waitresses left.",
      "cues": {
-      "w0": "Cooks who quit",
-      "w1": "Waitresses who left",
-      "w2": "Dishes that broke"
+      "big": "Waitresses who left"
      }
     }
    ]
@@ -580,12 +572,11 @@
    "p": 13,
    "shots": [
     {
-     "words": [
-      "*3 months.*"
-     ],
-     "size": 200,
+     "img": true,
+     "pick": "real:downey:0",
+     "big": "Closed for 3 months",
      "cues": {
-      "w0": "three months"
+      "big": "three months"
      }
     }
    ]
@@ -614,14 +605,11 @@
      }
     },
     {
-     "words": [
-      "No plates.",
-      "*No forks.*"
-     ],
-     "size": 150,
+     "clip": "clips:burger:0",
+     "start": 4,
+     "big": "No plates. No forks.",
      "cues": {
-      "w0": "No plates",
-      "w1": "no forks"
+      "big": "no forks"
      },
      "at": "No plates,"
     }

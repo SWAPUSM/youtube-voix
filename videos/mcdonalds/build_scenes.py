@@ -135,17 +135,15 @@ P[9] = [real("cadillac:7", label="A new Cadillac every year", move="push")]
 P[10] = [clip("grill:1", 1, big="Something strange", cues={"big": "something strange"}),
          hero(80, "eighty percent", at="About eighty", pick="restaurant:3", suffix="%", kicker="Of sales",
               sub="Hamburgers"),
-         words(["Not barbecue.", "*Just burgers.*"], at="Not barbecue.", cues=["Not barbecue", "Just burgers"],
-               size=150)]
-P[11] = [words(["Cooks quit.", "Waitresses left.", "*Dishes broke.*"], cues=["Cooks who quit", "Waitresses who left",
-                                                                         "Dishes that broke"], size=130)]
+         clip("grill:3", 1, at="Not barbecue.", big="Just burgers.", cues={"big": "Just burgers"})]
+P[11] = [clip("kitchen:0", 2, big="Cooks quit. Waitresses left.", cues={"big": "Waitresses who left"})]
 P[12] = [tl(YEARS, 1940, 1948, "1948", cues={"move": "nineteen forty eight"}),
          words(["They", "*closed it.*"], at="While the money", cues=["While the money", "closed the restaurant"],
                size=170, style="stamp")]
-P[13] = [words(["*3 months.*"], cues=["three months"], size=200)]
+P[13] = [real("downey:0", big="Closed for 3 months", cues={"big": "three months"})]
 P[14] = [{"cols": [{"big": "Burger"}, {"big": "Fries"}, {"big": "Shake", "highlight": True}],
           "title": "A tiny menu", "cues": {"c0": "Hamburger.", "c1": "Fries.", "c2": "Shakes."}},
-         words(["No plates.", "*No forks.*"], at="No plates,", cues=["No plates", "no forks"], size=150)]
+         clip("burger:0", 4, at="No plates,", big="No plates. No forks.", cues={"big": "no forks"})]
 P[15] = [real("fordline:0", label="Henry Ford's assembly line", move="push"),
          clip("fries:0", 1, at="One man on", big="Every movement planned", cues={"big": "Every movement planned"})]
 P[16] = [real("speedee:0", label="Speedee · the first mascot", move="push"),
