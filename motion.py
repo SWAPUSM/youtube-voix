@@ -1893,8 +1893,19 @@ def main():
             cover = None
             if ref:
                 cand = resolve(pools, ref)
-                pic = finder.fetch(cand) if cand else None
+                if ref.startswith("clips:") and cand:
+                    f = work / "clips" / (hashlib.md5(cand["url"].encode()).hexdigest()
+                                          + Path(urllib.parse.urlparse(cand["url"]).path).suffix)
+                    f.parent.mkdir(parents=True, exist_ok=True)
+                    pic = {"file": str(f)} if (f.exists() or R.download(cand["url"], f)) else None
+                else:
+                    pic = finder.fetch(cand) if cand else None
                 cover = str(Path(pic["file"]).resolve()) if pic else None
+                if cover and Path(cover).suffix.lower() in (".mp4", ".mov", ".webm", ".mkv"):
+                    still = work / f"cover_still_{x['key']}.jpg"
+                    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1.5", "-i", cover, "-frames:v", "1",
+                                    "-q:v", "2", str(still)], check=False)
+                    cover = str(still.resolve()) if still.exists() else None
             (work / f"vshort_{x['key']}.json").write_text(json.dumps({"t0": shots[idx[0]]["t0"], "cover": cover}))
             print(f"Short vertical {x['key']} : {len(idx)} plans")
         return

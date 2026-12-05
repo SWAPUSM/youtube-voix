@@ -122,6 +122,58 @@ def make_cover(photo, title, accent, out):
     return out
 
 
+def find_start(words, para, phrase):
+    """Debut du Short a une phrase precise du paragraphe (pour sauter un titre de chapitre)."""
+    import re
+    norm = lambda w: re.sub(r"[^a-z0-9']", "", w.lower())
+    target = [norm(x) for x in phrase.split() if norm(x)]
+    ws = [w for w in words if para["start"] - 0.05 <= w["s"] <= para["end"] + 0.05]
+    toks = [norm(w["w"]) for w in ws]
+    for i in range(len(toks)):
+        if toks[i:i + len(target)] == target:
+            return ws[i]["s"] - 0.12
+    print("phrase de depart introuvable :", phrase)
+    return para["start"] - 0.15
+
+
+def make_hook(sh, work, cover_img, theme):
+    """Accroche des 3 premieres secondes : une phrase choc dite par la meme voix, sur une image forte."""
+    import numpy as np
+    import wave
+    import make_voice as MV
+    import audio_fx as FX
+    import render_hf
+    voice = sh.get("voice", "am_fenrir")
+    pipe = MV.get_pipeline(voice)
+    chunks, ws, t = MV.run_pipeline(pipe, MV.apply_pronunciations(sh["hook"]), 0.25, voice, sh.get("hook_speed", 1.0))
+    sr = MV.SAMPLE_RATE
+    voice_audio = np.concatenate([np.zeros(int(0.25 * sr), np.float32)] + chunks)
+    dur = len(voice_audio) / sr + 0.35
+    n = int(dur * sr)
+    mix = np.zeros(n, np.float32)
+    mix[:len(voice_audio)] += voice_audio * 0.95
+    # bruitages : un impact au debut, une montee qui mene a la suite
+    fx = np.zeros(int(dur * FX.SR) + 1)
+    FX.add(fx, 0.02, FX.impact(1.0) * 0.5)
+    FX.add(fx, max(0, dur - 1.4), FX.riser(1.4) * 0.6)
+    fxr = np.interp(np.arange(n) / sr, np.arange(len(fx)) / FX.SR, fx)
+    mix = np.clip(mix + fxr * 0.14, -1, 1)
+    wav = work / f"hook_{sh['key']}.wav"
+    with wave.open(str(wav), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes((mix * 32767).astype(np.int16).tobytes())
+    silent = work / f"hook_{sh['key']}_v.mp4"
+    render_hf.render("hook", silent, dur, 1080, 1920, {"img": str(cover_img) if cover_img else "", "line": sh.get("hook_line", "")},
+                     {}, {"accent": theme.get("accent", [232, 36, 66]), "gold": theme.get("gold", [255, 200, 60])})
+    out = work / f"hook_{sh['key']}.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(wav), "-c:v", "copy",
+                    "-af", "aresample=48000", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2",
+                    "-shortest", str(out)], check=True)
+    return out, ws, dur
+
+
 def main(name):
     vdir, work = Path("videos") / name, Path("work") / name
     scenes = json.loads((vdir / "scenes.json").read_text())
@@ -132,6 +184,8 @@ def main(name):
     made = []
     for sh in scenes.get("shorts", []):
         a = 0.0 if sh["from"] == 1 else paras[sh["from"]]["start"] - 0.15
+        if sh.get("start_at"):
+            a = find_start(timing["words"], paras[sh["from"]], sh["start_at"])
         b = paras[sh["to"]]["end"] - 0.5 + 2.2    # on coupe avant la transition suivante, + la carte de fin
         dur = b - a
         words = [w for w in timing["words"] if a <= w["s"] < b - 2.2]
@@ -150,7 +204,30 @@ def main(name):
                     cover = make_cover(info["cover"], sh["title"], accent, work / f"cover_{sh['key']}.jpg")
                 except Exception as err:
                     print("miniature impossible :", err)
-            if cover:   # fin = la miniature (2,7 s), que Buffer prend comme couverture
+            hook = None
+            if sh.get("hook") and cover:
+                try:
+                    hook = make_hook(sh, work, info.get("cover"), scenes.get("theme", {}))
+                except Exception as err:
+                    print("accroche impossible :", err)
+            if cover and hook:   # accroche + histoire + miniature
+                hk, hwords, hd = hook
+                tail = 2.7
+                dur = hd + body + tail
+                allw = [dict(w) for w in hwords] + [dict(w, s=w["s"] - a + hd, e=w["e"] - a + hd) for w in words]
+                build_ass(ass, sh["title"], allw, 0.0, dur, channel, tail=tail, cover=True)
+                vf = (f"[0:v]trim={off:.3f}:{off + body:.3f},setpts=PTS-STARTPTS,format=yuv420p,setsar=1[m];"
+                      f"[2:v]loop=loop=-1:size=1:start=0,trim=0:{tail},fps=30,scale=1080:1920,setsar=1,"
+                      f"format=yuv420p,setpts=PTS-STARTPTS[c];"
+                      f"[3:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p,setpts=PTS-STARTPTS[h];"
+                      f"[h][m][c]concat=n=3:v=1:a=0,ass={ass}:fontsdir={FONT_DIR}[out];"
+                      f"[3:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{hd:.3f},apad=whole_dur={hd:.3f}[ha];"
+                      f"[1:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{body:.2f},asetpts=PTS-STARTPTS[ba];"
+                      f"[ha][ba]concat=n=2:v=0:a=1,apad=pad_dur={tail}[aud]")
+                (work / f"short_{sh['key']}.json").write_text(json.dumps({"thumb_ms": int((hd + body + 0.3) * 1000),
+                                                                           "dur": round(dur, 2)}))
+                extra = ["-i", str(cover), "-i", str(hk)]
+            elif cover:   # fin = la miniature (2,7 s), que Buffer prend comme couverture
                 tail = 2.7
                 dur = body + tail
                 build_ass(ass, sh["title"], words, a, dur, channel, tail=tail, cover=True)
@@ -167,7 +244,7 @@ def main(name):
                       f"tpad=stop_mode=clone:stop_duration=2.2,ass={ass}:fontsdir={FONT_DIR}[out];"
                       f"[1:a]atrim=0:{body:.2f},asetpts=PTS-STARTPTS,apad=pad_dur=2.2[aud]")
                 extra = []
-            cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(vs), "-ss", f"{a:.2f}", "-t", f"{dur:.2f}",
+            cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(vs), "-ss", f"{a:.2f}", "-t", f"{body + 3:.2f}",
                    "-i", str(src)] + extra + ["-filter_complex", vf, "-map", "[out]", "-map", "[aud]", "-t", f"{dur:.2f}",
                    "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac",
                    "-b:a", "160k", "-movflags", "+faststart", str(out)]

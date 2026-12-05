@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.line { position: absolute; left: 6%; right: 6%; text-align: center; font-family: Anton; text-transform: uppercase; line-height: .98;
+  font-size: calc(200 * var(--u)); text-shadow: 0 calc(14 * var(--u)) calc(50 * var(--u)) rgba(0,0,0,.75); }
+.line .w { display: inline-block; white-space: pre; }
+.line .hl { color: var(--gold); }
+.flash { position: absolute; inset: 0; background: #fff; }
+.vig { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 35%, rgba(0,0,0,.75) 100%); }
+.bar { position: absolute; left: 50%; height: calc(10 * var(--u)); background: var(--acc); transform: translateX(-50%); box-shadow: 0 0 calc(30 * var(--u)) var(--acc); }
+</style></head>
+<body>
+<div class="stage" id="st">
+  <div class="bgimg" id="bg"></div>
+  <div class="vig"></div>
+  <div class="line" id="line"></div>
+  <div class="bar" id="bar"></div>
+  <div class="flash" id="flash"></div>
+  <div class="grain"></div>
+</div>
+<script src="lib.js"></script>
+<script>
+// data : img, line ("*$14M* in one night" : les mots entre * en jaune)
+if (D.img) $("#bg").style.backgroundImage = `url("${img(D.img)}")`;
+const L = $("#line");
+const toks = (D.line || "").split(" ");
+const ws = toks.map((w, i) => { const hl = /^\*.*\*$/.test(w); const s = el("span", "w" + (hl ? " hl" : ""), L, w.replace(/\*/g, ""));
+  if (i < toks.length - 1) el("span", "", L, " "); return s; });
+const u = Math.min(W, H) / 1080;
+function render(t) {
+  // photo : arrive vite (zoom arriere) puis avance lentement
+  const z = 1.35 - 0.2 * eExpo(prog(t, 0, 0.6)) + 0.05 * (t / DUR);
+  $("#bg").style.transform = `scale(${z})`;
+  $("#bg").style.filter = `brightness(${0.55 + 0.1 * eOut(prog(t, 0, .8))}) saturate(1.1) contrast(1.1)`;
+  $("#flash").style.opacity = 0.85 * (1 - eOut(prog(t, 0, 0.35)));
+  L.style.top = (V ? H * 0.36 : H * 0.3) + "px";
+  ws.forEach((s, i) => {
+    const p = prog(t, 0.12 + 0.11 * i, 0.32);
+    s.style.opacity = p > 0 ? 1 : 0;
+    s.style.transform = `scale(${lerp(1.9, 1, eOut(p))})`;
+    s.style.filter = `blur(${(1 - eOut(p)) * 10}px)`;
+  });
+  const pb = eOut(prog(t, 0.12 + 0.11 * ws.length, 0.4));
+  const b = $("#bar"); b.style.width = (W * 0.45 * pb) + "px"; b.style.top = (L.getBoundingClientRect().bottom + 30 * u) + "px";
+  const sh = prog(t, 0.05, 0.4), amp = sh < 1 ? (1 - sh) * 16 * u : 0;
+  $("#st").style.transform = `translate(${Math.sin(t * 90) * amp}px, ${Math.cos(t * 75) * amp}px)`;
+}
+window.__render = render; render(0); window.__ready = true;
+</script></body></html>

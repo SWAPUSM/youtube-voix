@@ -1,7 +1,7 @@
 #voice: am_fenrir
 #speed: 1.0
 #human: on
-In February twenty twenty three, more than a hundred million Americans sat down to watch the Super Bowl. And in the middle of the game, they saw an ad for an app most of them had never heard of.
+In February twenty twenty three, more than a hundred million Americans sat down to watch the Super Bowl. And in the middle of the game, an app most of them had never heard of bought one of the most expensive ads on television.
 
 The app was five months old.
 
@@ -11,7 +11,7 @@ Its slogan was simple. Shop like a billionaire.
 
 Within a year, it was the most downloaded free app on the iPhone in America. People were buying phone cases for two dollars, dresses for six, drones for twenty.
 
-And here's the strange part. According to one estimate, on a typical order, the company was losing about thirty dollars.
+And here's the strange part. According to one estimate, on a typical order, the company was losing about thirty dollars. Not by mistake. On purpose.
 
 So who was paying for all of this? Who's the quiet man behind it, who became the richest person in China? And how did one small customs rule, almost nobody had ever heard of, cut its American users in half?
 
@@ -75,7 +75,7 @@ The short answer is, at first, you don't.
 
 In twenty twenty three, the magazine Wired looked at the numbers. Its estimate? Temu was losing around thirty dollars on the average order. That's free shipping on a small parcel from Guangzhou, plus the discounts, plus the ads. Add it all up, and that could mean hundreds of millions of dollars a year.
 
-Other analysts doubted that exact number. Temu doesn't publish its own results. But almost everyone agreed on one thing. Temu was spending money like crazy. Not by accident. On purpose.
+Other analysts doubted that exact number. Temu doesn't publish its own results. But almost everyone agreed on one thing. Temu was spending money like crazy. Not by accident. On purpose. Because the real prize was never your first order. It was every order after that.
 
 {speed=0.95 before=0.3} The plan was simple. Get you to open the app. Then get you to come back. Again. And again. Until shopping on Temu became a habit.
 
@@ -141,4 +141,4 @@ And then, one small customs rule changed. And half of the American users were go
 
 {speed=0.95 before=0.4} Shop like a billionaire, the ad said. And for a few years, the billionaires were the ones paying.
 
-Which hidden empire should we open next? Tell me in the comments. And if you want more stories like this, subscribe. The next one might surprise you even more.
+Which hidden empire should we open next? Tell me in the comments. I read every single one. And if you want more stories like this, subscribe. The next one might surprise you even more.

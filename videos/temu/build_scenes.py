@@ -222,7 +222,9 @@ P[37] = [hero(30, "thirty dollars", pick="parcels:6", prefix="-$", neg=True, kic
           "at": "That's free", "cues": {"c0": "free shipping", "c1": "the discounts", "c2": "the ads"}},
          clip("warehouse:1", 4, at="Add it all", big="Hundreds of millions a year", cues={"big": "hundreds of millions"})]
 P[38] = [words(["Temu's own results:", "*not published.*"], cues=["doubted", "own results"], size=120),
-         clip("money_burn:3", 6, at="But almost", big="On purpose.", cues={"big": "On purpose"})]
+         clip("money_burn:3", 6, at="But almost", big="On purpose.", cues={"big": "On purpose"}),
+         words(["Not your first order.", "*Every order after.*"], at="Because the real", cues=["first order", "after that"],
+               size=130)]
 P[39] = [clip("phone_shop:1", 1, big="Open the app", cues={"big": "open the app"}),
          clip("phone_shop:4", 1, at="Then get you", big="Again. And again.", cues={"big": "Again"}),
          words(["A", "*habit.*"], at="Until shopping", cues=["Until shopping", "habit"], size=200)]
@@ -337,10 +339,21 @@ MUSIC = [{"p": 1, "mood": "calm"}, {"p": 5, "mood": "tense"}, {"p": 9, "mood": "
          {"p": 62, "mood": "calm"}, {"p": 66, "mood": "build"}]
 
 SHORTS = [
-    {"key": "superbowl", "title": "A 5-month-old app\\Nat the Super Bowl", "from": 31, "to": 38},
-    {"key": "huang", "title": "The quiet man\\Nbehind Temu", "from": 9, "to": 18},
-    {"key": "rule", "title": "The rule that\\Nbroke Temu", "from": 53, "to": 61},
-    {"key": "games", "title": "Why Temu\\Nfeels like a game", "from": 39, "to": 47},
+    {"key": "superbowl", "title": "A 5-month-old app\\Nat the Super Bowl", "from": 31, "to": 38,
+     "start_at": "Temu wasn't just", "cover": "real:superbowl:0", "hook_line": "*$14M* in one night",
+     "hook": "In twenty twenty three, a five month old app spent about fourteen million dollars on Super Bowl ads. "
+             "In one night."},
+    {"key": "huang", "title": "The quiet man\\Nbehind Temu", "from": 10, "to": 18, "cover": "real:hangzhou:2",
+     "hook_line": "China's *richest* man",
+     "hook": "He left Google, spent a year at home thinking, and came back with an idea that would make him "
+             "the richest man in China."},
+    {"key": "rule", "title": "The rule that\\Nbroke Temu", "from": 54, "to": 61, "cover": "real:customs:0",
+     "hook_line": "The *$800* rule",
+     "hook": "For years, any package under eight hundred dollars could enter America almost tax free. "
+             "Temu built an empire on that rule. Then it disappeared."},
+    {"key": "games", "title": "Why Temu\\Nfeels like a game", "from": 39, "to": 47, "cover": "clips:phone_shop:4",
+     "hook_line": "Not an *accident*",
+     "hook": "Ever noticed how Temu feels like a casino? That's not an accident."},
 ]
 
 
