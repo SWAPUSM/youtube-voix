@@ -48,7 +48,7 @@ WrapStyle: 0
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,Anton,104,&H0040D6FF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,7,3,2,60,60,430,1
 Style: Title,Anton,88,&H00FFFFFF,&H00FFFFFF,&H004224E8,&H004224E8,0,0,0,0,100,100,1,0,3,16,0,8,70,70,170,1
-Style: End,Anton,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB4000000,0,0,0,0,100,100,1,0,3,24,0,{end_al},80,80,{end_mv},1
+Style: End,Anton,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB4000000,0,0,0,0,100,100,1,0,3,24,0,{{end_al}},80,80,{{end_mv}},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
