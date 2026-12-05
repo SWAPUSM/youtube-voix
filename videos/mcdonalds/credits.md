@@ -19,10 +19,12 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "McDonald's golden arches neon sign" by Carol M Highsmith (CC0), rawpixel: https://www.rawpixel.com/image/3093301/free-photo-image-advertising-signs-america-american-sign-museum
 - "'55 Cadillac Coupe (Orange Julep '10).jpg" by Bull-Doser (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%2755_Cadillac_Coupe_(Orange_Julep_%2710).jpg
 - "McDonald’s - Crawfordville, FL - Crawfordville Hwy.jpg" by Winnebaggo (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:McDonald%E2%80%99s_-_Crawfordville,_FL_-_Crawfordville_Hwy.jpg
+- "burger, meat, grill, barbecue, food, fire, grilling, hamburger" by srb_films (Pixabay License), Pixabay: https://pixabay.com/videos/id-124821/
+- "food, flame, cook, alcohol, wine, asian, fire, hot, kitchen, grill, barbecue, bu" by Engin_Akyurt (Pixabay License), Pixabay: https://pixabay.com/videos/id-24999/
+- "Historic Downey McDonalds and Museum.jpg" by Northwalker (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Historic_Downey_McDonalds_and_Museum.jpg
 - "Ford assembly line - 1913.jpg" by Unknown authorUnknown author (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg
 - "potato, fries, french fries, frying, food, nutrition, kitchen, restaurant, calor" by Engin_Akyurt (Pixabay License), Pixabay: https://pixabay.com/videos/id-72025/
 - "20210819 25 Muncie, Indiana.jpg" by David Wilson (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:20210819_25_Muncie,_Indiana.jpg
-- "Historic Downey McDonalds and Museum.jpg" by Northwalker (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Historic_Downey_McDonalds_and_Museum.jpg
 - "airport, slide, slider, passengers, plane, gate, waiting, sitting, glass, reflec" by Activedia (Pixabay License), Pixabay: https://pixabay.com/videos/id-1383/
 - "Downey McDonalds in 2014.jpg" by Northwalker (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Downey_McDonalds_in_2014.jpg
 - "Historic Downey McDonalds and Museum" by Northwalker (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=30512113
