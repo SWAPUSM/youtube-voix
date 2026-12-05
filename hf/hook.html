@@ -21,6 +21,10 @@
 <script src="lib.js"></script>
 <script>
 // data : img, line ("*$14M* in one night" : les mots entre * en jaune)
+const TR = !!D.transparent;
+if (TR) { document.documentElement.style.background = "transparent"; document.body.style.background = "transparent";
+  $("#st").style.background = "transparent"; $("#bg").style.display = "none"; $(".grain").style.display = "none";
+  $(".vig").style.background = "radial-gradient(ellipse at 50% 42%, rgba(0,0,0,.35) 20%, rgba(0,0,0,.7) 100%)"; }
 if (D.img) $("#bg").style.backgroundImage = `url("${img(D.img)}")`;
 const L = $("#line");
 const toks = (D.line || "").split(" ");
@@ -32,7 +36,7 @@ function render(t) {
   const z = 1.35 - 0.2 * eExpo(prog(t, 0, 0.6)) + 0.05 * (t / DUR);
   $("#bg").style.transform = `scale(${z})`;
   $("#bg").style.filter = `brightness(${0.55 + 0.1 * eOut(prog(t, 0, .8))}) saturate(1.1) contrast(1.1)`;
-  $("#flash").style.opacity = 0.85 * (1 - eOut(prog(t, 0, 0.35)));
+  $("#flash").style.opacity = TR ? 0 : 0.85 * (1 - eOut(prog(t, 0, 0.35)));
   L.style.top = (V ? H * 0.36 : H * 0.3) + "px";
   ws.forEach((s, i) => {
     const p = prog(t, 0.12 + 0.11 * i, 0.32);

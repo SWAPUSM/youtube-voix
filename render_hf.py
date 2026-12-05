@@ -25,16 +25,20 @@ def chrome_path():
     return None
 
 
-def render(template, out, dur, w, h, data=None, cues=None, theme=None, fps=FPS):
+def render(template, out, dur, w, h, data=None, cues=None, theme=None, fps=FPS, alpha=False):
     from playwright.sync_api import sync_playwright
     params = {"w": w, "h": h, "dur": dur, "data": data or {}, "cues": cues or {}, "theme": theme or {}}
     url = (ROOT / "hf" / f"{template}.html").as_uri() + "#" + urllib.parse.quote(json.dumps(params))
     n = max(1, int(round(dur * fps)))
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(fps),
-                           "-c:v", "mjpeg", "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "16",
-                           "-pix_fmt", "yuv420p", "-r", str(fps), str(out)], stdin=subprocess.PIPE)
+    if alpha:   # images PNG transparentes -> video avec canal alpha (qtrle)
+        enc = ["-f", "image2pipe", "-framerate", str(fps), "-c:v", "png", "-i", "-", "-c:v", "qtrle",
+               "-pix_fmt", "argb", "-r", str(fps), str(out)]
+    else:
+        enc = ["-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-", "-c:v", "libx264",
+               "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", "-r", str(fps), str(out)]
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error"] + enc, stdin=subprocess.PIPE)
     with sync_playwright() as pw:
         kw = {"args": ["--allow-file-access-from-files", "--disable-web-security", "--font-render-hinting=none",
                        "--force-color-profile=srgb"]}
@@ -49,7 +53,8 @@ def render(template, out, dur, w, h, data=None, cues=None, theme=None, fps=FPS):
         page.wait_for_timeout(150)
         for i in range(n):
             page.evaluate(f"window.__render({i / fps:.4f})")
-            ff.stdin.write(page.screenshot(type="jpeg", quality=94))
+            ff.stdin.write(page.screenshot(type="png", omit_background=True) if alpha
+                           else page.screenshot(type="jpeg", quality=94))
         browser.close()
     ff.stdin.close()
     ff.wait()
