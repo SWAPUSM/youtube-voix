@@ -33,7 +33,10 @@ def due(monday, offset_days):
 
 
 def main(week):
-    key = os.environ.get("BUFFER_API_KEY_BIKE")
+    key = (os.environ.get("BUFFER_API_KEY_BIKE") or "").strip()
+    if key and not key.isascii():
+        print("La cle BUFFER_API_KEY_BIKE contient des caracteres bizarres (accents, espaces speciaux, texte traduit ?) : il faut la recopier.")
+        sys.exit(1)
     if not key:
         print("Pas encore de cle BUFFER_API_KEY_BIKE : posts fabriques mais pas programmes.")
         return
