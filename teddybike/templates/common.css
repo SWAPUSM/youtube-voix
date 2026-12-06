@@ -1,0 +1,14 @@
+@font-face{font-family:'Playfair Display';src:url(../assets/fonts/playfair-display-latin.e0c764a8.woff2) format('woff2');font-weight:400 900;font-style:normal}
+@font-face{font-family:'Outfit';src:url(../assets/fonts/outfit-latin.6c18d579.woff2) format('woff2');font-weight:100 900}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Outfit,sans-serif;color:#1C3350;-webkit-font-smoothing:antialiased;overflow:hidden}
+.serif{font-family:'Playfair Display',serif}
+.it{font-style:italic;font-weight:700}
+.abs{position:absolute}
+.c{left:0;right:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+.eyebrow{font-size:24px;font-weight:600;letter-spacing:.42em;text-transform:uppercase}
+.nv{background:radial-gradient(1200px 1000px at 50% 38%,#26476E 0%,#1C3350 48%,#101F30 100%);color:#fff}
+.cr{background:radial-gradient(1000px 900px at 50% 45%,#FFFFFF 0%,#F1F3F0 55%,#E3E9E4 100%);color:#1C3350}
+.chip{display:inline-flex;align-items:center;gap:14px;padding:16px 32px;border-radius:999px;font-size:34px;font-weight:600}
+.mask{overflow:hidden;display:block;padding:0 24px}.mask>span{display:block}
+.ico{fill:none;stroke-linecap:round;stroke-linejoin:round}

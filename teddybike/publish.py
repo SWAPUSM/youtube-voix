@@ -1,0 +1,85 @@
+"""Programme dans Buffer les 3 posts d'une semaine Teddy Bike (Instagram + Facebook).
+
+python teddybike/publish.py 2026-12-07
+Les fichiers doivent deja etre sur la branche teddybike-media (le robot GitHub s'en charge).
+"""
+import datetime as dt, json, os, sys, urllib.request
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+API = "https://api.buffer.com"
+REPO = os.environ.get("GITHUB_REPOSITORY", "SWAPUSM/youtube-voix")
+HOUR_UTC = 11  # 18:00 a Koh Samui
+
+
+def gql(key, query, variables=None):
+    body = json.dumps({"query": query, "variables": variables or {}}).encode()
+    req = urllib.request.Request(API, body, {"Content-Type": "application/json", "Authorization": "Bearer " + key,
+                                             "User-Agent": "teddy-bike-samui/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            out = json.load(r)
+    except urllib.error.HTTPError as e:
+        print("HTTP", e.code, e.read().decode()[:1500]); raise
+    if out.get("errors"):
+        print("ERREURS:", json.dumps(out["errors"])[:1500])
+    return out.get("data") or {}
+
+
+def due(monday, offset_days):
+    d = dt.datetime.fromisoformat(monday).replace(tzinfo=dt.timezone.utc) + dt.timedelta(days=offset_days, hours=HOUR_UTC)
+    now = dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=20)
+    return max(d, now).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+
+
+def main(week):
+    key = os.environ.get("BUFFER_API_KEY_BIKE")
+    if not key:
+        print("Pas encore de cle BUFFER_API_KEY_BIKE : posts fabriques mais pas programmes.")
+        return
+    P = json.load(open(HERE / "work" / week / "posts.json"))
+    base = f"https://raw.githubusercontent.com/{REPO}/teddybike-media/{week}/"
+    orgs = gql(key, "query { account { organizations { id name } } }")["account"]["organizations"]
+    chans = gql(key, "query($o: OrganizationId!) { channels(input:{organizationId:$o}) { id name displayName service } }",
+                {"o": orgs[0]["id"]}).get("channels", [])
+    by = {c["service"].lower(): c for c in chans}
+    print("comptes Buffer:", {k: v.get("displayName") or v.get("name") for k, v in by.items()})
+    mut = """mutation($i: CreatePostInput!) { createPost(input:$i) {
+      ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }"""
+    posts = [
+        ("reel", due(P["monday"], 0), P["reel"]["caption"],
+         [{"video": {"url": base + P["reel"]["file"], "thumbnailUrl": base + P["reel"]["cover"], "metadata": {"thumbnailOffset": 2600}}}],
+         {"instagram": {"type": "reel", "shouldShareToFeed": True}, "facebook": {"type": "reel"}}),
+        ("carousel", due(P["monday"], 2), P["carousel"]["caption"],
+         [{"image": {"url": base + f}} for f in P["carousel"]["files"]],
+         {"instagram": {"type": "post", "shouldShareToFeed": True}, "facebook": {"type": "post"}}),
+        ("friday", due(P["monday"], 4), P["friday"]["caption"],
+         [{"image": {"url": base + P["friday"]["file"]}}],
+         {"instagram": {"type": "post", "shouldShareToFeed": True}, "facebook": {"type": "post"}}),
+    ]
+    done, ok = {}, 0
+    for name, when, text, assets, meta in posts:
+        for svc in ("instagram", "facebook"):
+            c = by.get(svc)
+            if not c:
+                print("pas de compte", svc); continue
+            inp = {"text": text, "channelId": c["id"], "schedulingType": "automatic", "mode": "customScheduled",
+                   "dueAt": when, "needsApproval": False, "assets": assets, "metadata": {svc: meta[svc]}}
+            r = gql(key, mut, {"i": inp}).get("createPost") or {}
+            if "post" not in r:  # deuxieme essai sans reglages particuliers
+                print(svc, name, "1er essai:", r)
+                inp.pop("metadata")
+                r = gql(key, mut, {"i": inp}).get("createPost") or {}
+            print(svc, name, when, "->", r)
+            if "post" in r:
+                ok += 1; done[f"{name}-{svc}"] = r["post"]["id"]
+    out = HERE / "published" / f"{week}.json"
+    out.parent.mkdir(exist_ok=True)
+    json.dump({"week": week, "buffer_ids": done, "media": base}, open(out, "w"), indent=1)
+    print("Programmes:", ok)
+    if ok == 0:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

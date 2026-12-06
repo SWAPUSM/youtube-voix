@@ -1,0 +1,46 @@
+{
+ "monday": "2026-12-07",
+ "theme": "First-timers: riding rules, which vehicle, delivery",
+ "reel": {
+  "voice": "am_fenrir",
+  "speed": 1.05,
+  "scenes": [
+   {"type": "hook", "photo": "site:motocross-tour", "line1": "FIRST TIME", "line2": "riding in Samui?", "badge_big": "3", "badge_small": "RULES", "tag": "that locals follow",
+    "say": ["First time riding in **Samui?**", "Here are **three rules** locals follow."]},
+   {"type": "icon", "num": "01", "icon": "helmet", "title1": "Helmet on.", "title2": "Every ride.", "vehicle": "honda-pcx-150", "badge": ["HELMETS", "FREE", "with every scooter"],
+    "say": ["Rule one: **helmet on**, every ride.", "Police checks are common, and helmets are **free** with every scooter."]},
+   {"type": "card", "chip": "RULE 02", "title1": "Carry your", "title2": "licence.", "card_title": "INTERNATIONAL DRIVING PERMIT", "stamp": "MOTORBIKE OK", "note": "+ your home licence",
+    "say": ["Rule two: **carry your licence.**", "You need an international permit with the **motorbike category**."]},
+   {"type": "map", "chip": "RULE 03", "title1": "Fill up before", "title2": "the hills.", "legend1": "Petrol on the ring road", "legend2": "Few stations",
+    "say": ["Rule three: **fill up** before the hills.", "Petrol stations get **rare** once you leave the ring road."]},
+   {"type": "cta", "title1": "Delivered to", "title2": "your villa.", "vehicle": "yamaha-xmax-300", "price_value": 250, "price_label": "scooters / day",
+    "say": ["Scooter or car, we **deliver it to your villa.**", "Book in two minutes on **WhatsApp**."]}
+  ],
+  "caption": "First ride in Samui? Watch this before you go 🛵\n1. Helmet on, every time\n2. International permit with the motorbike category\n3. Fill up before the hills\n\nHelmets and phone holder come free with every scooter. Book on WhatsApp: +66 62 418 3134\n\n#kohsamui #samuitips #scooterrental #thailandtravel #kohsamuilife"
+ },
+ "carousel": {
+  "eyebrow": "Teddy Bike Samui guide",
+  "title1": "Which ride",
+  "title2": "fits your trip?",
+  "subtitle": "5 options, from 250 ฿ a day",
+  "vehicles": ["honda-click-125", "toyota-fortuner", "yamaha-xmax-300"],
+  "slides": [
+   {"kind": "vehicle", "vehicle": "honda-click-125", "name": "Click 125", "best": ["Your first time on a scooter", "Light and easy to park"], "rates": [["City", 5], ["Hills", 2], ["Two people", 2]]},
+   {"kind": "vehicle", "vehicle": "honda-pcx-150", "name": "PCX 150", "best": ["Longer rides around the island", "Big seat, smooth ride"], "rates": [["City", 4], ["Hills", 3], ["Two people", 4]]},
+   {"kind": "vehicle", "vehicle": "yamaha-xmax-300", "name": "XMAX 300", "best": ["The hills and long days out", "Power and big storage"], "rates": [["City", 3], ["Hills", 5], ["Two people", 5]]},
+   {"kind": "vehicle", "vehicle": "suzuki-swift", "name": "Suzuki Swift", "best": ["Rainy days with air-con", "Easy to drive and park"], "rates": [["City", 5], ["Rainy days", 5], ["Big group", 2]]},
+   {"kind": "vehicle", "vehicle": "toyota-fortuner", "name": "Fortuner", "category": "SUV · 7 seats", "best": ["Groups of up to 7", "Families with luggage"], "rates": [["City", 2], ["Rainy days", 5], ["Big group", 5]]}
+  ],
+  "cta": {"eyebrow": "Still not sure?", "title1": "Tell us your plans.", "title2": "We pick for you.", "text": "Send your dates and where you stay. We deliver the right ride to your villa."},
+  "caption": "Which ride fits your Samui trip? Swipe to compare 👉\nFrom the Click 125 for your first ride to the Fortuner for the whole family.\n\nNot sure? Send us your dates on WhatsApp and we pick for you: +66 62 418 3134\n\n#kohsamui #scooterrental #carrental #samui #thailandtravel"
+ },
+ "friday": {
+  "kind": "pub",
+  "vehicle": "yamaha-xmax-300",
+  "eyebrow": "Koh Samui · Thailand",
+  "title1": "Ride Samui",
+  "title2": "your way.",
+  "second_price": {"label": "Cars from", "value": 900},
+  "caption": "Weekend coming? Get your wheels sorted 🛵🚗\nScooters from 250 ฿ and cars from 900 ฿ a day. Free delivery to your villa from 3 days for scooters, 4 days for cars. English & French spoken.\n\nBook in 2 minutes on WhatsApp: +66 62 418 3134\n\n#kohsamui #scooterrental #carrental #samui"
+ }
+}

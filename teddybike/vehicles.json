@@ -1,0 +1,142 @@
+{
+ "honda-click-125": {
+  "name": "Click 125",
+  "category": "Scooter \u00b7 125cc",
+  "price": 250,
+  "type": "scooter",
+  "size": [
+   1400,
+   1179
+  ]
+ },
+ "honda-pcx-150": {
+  "name": "PCX 150",
+  "category": "Scooter \u00b7 150cc",
+  "price": 400,
+  "type": "scooter",
+  "size": [
+   1400,
+   937
+  ]
+ },
+ "yamaha-nmax-155": {
+  "name": "NMAX 155",
+  "category": "Scooter \u00b7 155cc",
+  "price": 400,
+  "type": "scooter",
+  "size": [
+   1063,
+   884
+  ]
+ },
+ "honda-adv-160": {
+  "name": "ADV 160",
+  "category": "Adventure scooter \u00b7 160cc",
+  "price": 500,
+  "type": "scooter",
+  "size": [
+   1063,
+   895
+  ]
+ },
+ "yamaha-xmax-300": {
+  "name": "XMAX 300",
+  "category": "Maxi scooter \u00b7 300cc",
+  "price": 900,
+  "type": "scooter",
+  "size": [
+   1242,
+   1400
+  ]
+ },
+ "honda-adv-350": {
+  "name": "ADV 350",
+  "category": "Adventure scooter \u00b7 350cc",
+  "price": 1000,
+  "type": "scooter",
+  "size": [
+   1058,
+   971
+  ]
+ },
+ "honda-x-adv-750": {
+  "name": "X-ADV 750",
+  "category": "Premium scooter \u00b7 750cc",
+  "price": 2100,
+  "type": "scooter",
+  "size": [
+   1065,
+   855
+  ]
+ },
+ "yamaha-tmax-560": {
+  "name": "TMAX 560",
+  "category": "Premium scooter \u00b7 560cc",
+  "price": 2100,
+  "type": "scooter",
+  "size": [
+   1063,
+   881
+  ]
+ },
+ "suzuki-swift": {
+  "name": "Suzuki Swift",
+  "category": "Car \u00b7 city",
+  "price": 900,
+  "type": "car",
+  "size": [
+   1040,
+   610
+  ]
+ },
+ "toyota-yaris": {
+  "name": "Toyota Yaris",
+  "category": "Car \u00b7 city",
+  "price": 1100,
+  "type": "car",
+  "size": [
+   1076,
+   461
+  ]
+ },
+ "toyota-ativ": {
+  "name": "Toyota Ativ",
+  "category": "Car \u00b7 sedan",
+  "price": 1200,
+  "type": "car",
+  "size": [
+   1086,
+   528
+  ]
+ },
+ "mazda-2": {
+  "name": "Mazda 2",
+  "category": "Car \u00b7 city",
+  "price": 1300,
+  "type": "car",
+  "size": [
+   1097,
+   533
+  ]
+ },
+ "toyota-hilux-revo": {
+  "name": "Hilux Revo",
+  "category": "Pick-up 4x4",
+  "price": 1700,
+  "type": "car",
+  "size": [
+   1056,
+   581
+  ]
+ },
+ "toyota-fortuner": {
+  "name": "Toyota Fortuner",
+  "category": "SUV \u00b7 7 seats",
+  "price": 2200,
+  "type": "car",
+  "size": [
+   1090,
+   598
+  ]
+ }
+}

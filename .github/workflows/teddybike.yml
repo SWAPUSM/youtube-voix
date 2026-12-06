@@ -1,0 +1,101 @@
+name: Teddy Bike - fabriquer et publier
+
+# Robot des posts Instagram/Facebook de Teddy Bike Samui.
+# Separe des robots YouTube : il ne touche qu'au dossier teddybike/ et a la branche teddybike-media.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "teddybike/weeks/*.json"
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "Semaine a refaire (ex. 2026-12-07)"
+        required: true
+      publish:
+        description: "Programmer dans Buffer (oui/non)"
+        default: "oui"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: teddybike
+  cancel-in-progress: false
+
+jobs:
+  week:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 2
+
+      - name: Quelle semaine
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.week }}" ]; then
+            weeks="${{ github.event.inputs.week }}"
+          else
+            weeks=$(git diff --name-only HEAD~1 HEAD | grep -E '^teddybike/weeks/[^/]+\.json$' | xargs -n1 basename | sed 's/\.json$//' | tr '\n' ' ')
+          fi
+          echo "weeks=$weeks" >> "$GITHUB_OUTPUT"
+          echo "Semaines : $weeks"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Installer les outils
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak-ng ffmpeg fonts-noto-color-emoji
+          pip install -q -r requirements.txt pillow playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Fabriquer les posts
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          for w in ${{ steps.pick.outputs.weeks }}; do
+            python teddybike/build.py "teddybike/weeks/$w.json"
+          done
+
+      - name: Mettre les fichiers en ligne (branche teddybike-media)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          url="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads "$url" teddybike-media >/dev/null; then
+            git clone -q --depth 1 -b teddybike-media "$url" /tmp/media
+          else
+            mkdir /tmp/media && cd /tmp/media && git init -q && git checkout -q -b teddybike-media && git remote add origin "$url" && cd -
+          fi
+          for w in ${{ steps.pick.outputs.weeks }}; do
+            mkdir -p "/tmp/media/$w"
+            cp teddybike/work/$w/reel.mp4 teddybike/work/$w/reel_cover.jpg teddybike/work/$w/carousel_*.png teddybike/work/$w/friday.png teddybike/work/$w/posts.json "/tmp/media/$w/"
+          done
+          cd /tmp/media
+          git config user.name "teddybike-bot"; git config user.email "teddybike-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "Posts ${{ steps.pick.outputs.weeks }}" && git push -q origin teddybike-media
+
+      - name: Programmer dans Buffer
+        if: ${{ github.event.inputs.publish != 'non' }}
+        env:
+          BUFFER_API_KEY_BIKE: ${{ secrets.BUFFER_API_KEY_BIKE }}
+        run: |
+          for w in ${{ steps.pick.outputs.weeks }}; do
+            python teddybike/publish.py "$w"
+          done
+
+      - name: Garder la trace (photos deja utilisees, IDs Buffer)
+        run: |
+          git config user.name "teddybike-bot"; git config user.email "teddybike-bot@users.noreply.github.com"
+          git add teddybike/used_photos.json teddybike/published/ 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Teddy Bike : suivi ${{ steps.pick.outputs.weeks }}"
+            git pull -q --rebase origin main && git push -q origin HEAD:main
+          fi

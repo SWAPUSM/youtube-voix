@@ -1,0 +1,255 @@
+"""Teddy Bike Samui - fabrique les posts d'une semaine.
+
+python teddybike/build.py teddybike/weeks/2026-12-07.json [--no-voice]
+
+Sortie : teddybike/work/<semaine>/ (reel.mp4, reel_cover.jpg, carousel_1.png..., friday.png, posts.json)
+"""
+import asyncio, json, os, re, shutil, subprocess, sys, urllib.parse, urllib.request, wave
+from pathlib import Path
+
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+TPL = HERE / "templates"
+A_REL = "../assets/"
+V = json.load(open(HERE / "vehicles.json"))
+sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(ROOT))
+import stills  # noqa: E402
+
+FPS = 30
+SR = 44100
+
+
+# ---------------------------------------------------------------- photos
+def resolve_photos(week, work):
+    keys = set()
+    def walk(o):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k == "photo" and isinstance(v, str):
+                    keys.add(v)
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    walk(week)
+    used = set(json.load(open(HERE / "used_photos.json"))) if (HERE / "used_photos.json").exists() else set()
+    out = {}
+    (work / "photos").mkdir(parents=True, exist_ok=True)
+    for key in sorted(keys):
+        if key.startswith("site:"):
+            out[key] = (HERE / "assets" / "photos" / (key[5:] + ".jpg")).as_uri()
+            continue
+        q = key.split(":", 1)[1] if ":" in key else key
+        api = os.environ.get("PIXABAY_API_KEY")
+        path = work / "photos" / (re.sub(r"[^a-z0-9]+", "-", q.lower()).strip("-") + ".jpg")
+        if api:
+            url = ("https://pixabay.com/api/?" + urllib.parse.urlencode(
+                {"key": api, "q": q, "image_type": "photo", "min_width": 1600, "safesearch": "true",
+                 "per_page": 30, "order": "popular"}))
+            try:
+                hits = json.load(urllib.request.urlopen(url, timeout=60)).get("hits", [])
+            except Exception as err:
+                print("pixabay erreur", q, err); hits = []
+            hits = [h for h in hits if str(h["id"]) not in used] or hits
+            if hits:
+                h = hits[0]
+                used.add(str(h["id"]))
+                src = h.get("largeImageURL") or h["webformatURL"]
+                urllib.request.urlretrieve(src, path)
+                print("photo", q, "->", h["id"])
+        if not path.exists():  # secours : une photo du site
+            shutil.copy(HERE / "assets" / "photos" / "private-car-island-tour.jpg", path)
+            print("photo de secours pour", q)
+        out[key] = path.as_uri()
+    json.dump(sorted(used), open(HERE / "used_photos.json", "w"))
+    return out
+
+
+# ---------------------------------------------------------------- voix
+def make_voice(reel, work, no_voice=False):
+    """Fabrique la voix (Kokoro, voix Fenrir) puis enleve les silences trop longs.
+    Renvoie (chemin wav, [[debut_ms, fin_ms, texte_html, scene_index]...], duree_s)."""
+    lines = []
+    for i, s in enumerate(reel["scenes"]):
+        for line in s["say"]:
+            lines.append((i, line))
+    plain = [re.sub(r"\*\*(.+?)\*\*", r"\1", l) for _, l in lines]
+    if no_voice:  # test sans Kokoro : 0,075 s par caractere
+        caps, t = [], 0.35
+        for (i, l), p in zip(lines, plain):
+            d = 0.6 + 0.062 * len(p)
+            caps.append([int(t * 1000), int((t + d) * 1000), l, i]); t += d + (0.38 if True else 0)
+        silence = np.zeros(int(SR * (t + 1)))
+        wav = work / "voice.wav"; _write_wav(wav, silence, 1)
+        return wav, caps, t
+    import make_voice as MV  # le fabricant de voix du depot (non modifie)
+    MV.AUDIO = work
+    script = work / "voice.txt"
+    script.write_text(f"#voice: {reel.get('voice', 'am_fenrir')}\n#speed: {reel.get('speed', 1.05)}\n" + "\n\n".join(plain) + "\n", encoding="utf-8")
+    MV.make_audio(None, script)
+    meta = json.load(open(work / "voice.json"))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(work / "voice.mp3"), "-ar", str(SR), "-ac", "1", str(work / "voice_raw.wav")], check=True)
+    a = _read_wav(work / "voice_raw.wav")
+    words, paras = meta["words"], meta["paragraphs"]
+    out, caps, t = [np.zeros(int(SR * 0.35))], [], 0.35
+    for k, (p, (i, l)) in enumerate(zip(paras, lines)):
+        ws = [x for x in words if x["s"] >= p["start"] - 0.01 and x["e"] <= p["end"] + 0.01]
+        s0 = max(p["start"], (ws[0]["s"] - 0.06) if ws else p["start"])
+        e0 = min(p["end"], (ws[-1]["e"] + 0.18) if ws else p["end"])
+        seg = a[int(s0 * SR):int(e0 * SR)]
+        loud = np.flatnonzero(np.abs(seg) > 0.012)
+        if len(loud):
+            seg = seg[max(0, loud[0] - int(.03 * SR)):loud[-1] + int(.08 * SR)]
+        d = len(seg) / SR
+        caps.append([round(t * 1000), round((t + d) * 1000), l, i])
+        out.append(seg); t += d
+        nxt = lines[k + 1][0] if k + 1 < len(lines) else None
+        gap = 0.38 if nxt is not None and nxt != i else 0.18
+        out.append(np.zeros(int(SR * gap))); t += gap
+    v = np.concatenate(out)
+    wav = work / "voice.wav"; _write_wav(wav, v, 1)
+    return wav, caps, t
+
+
+def _read_wav(p):
+    w = wave.open(str(p)); a = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(np.float32) / 32768
+    if w.getnchannels() == 2: a = a.reshape(-1, 2).mean(1)
+    return a
+
+
+def _write_wav(p, a, ch):
+    w = wave.open(str(p), "wb"); w.setnchannels(ch); w.setsampwidth(2); w.setframerate(SR)
+    w.writeframes((np.clip(a, -1, 1) * 32767).astype("<i2").tobytes()); w.close()
+
+
+# ---------------------------------------------------------------- musique + effets
+def soundtrack(voice_wav, starts, end_s, extra_pops, out):
+    n = int(SR * end_s); t = np.arange(n) / SR
+    rng = np.random.default_rng(len(starts) * 7 + int(end_s))
+    mus, sfx = np.zeros(n), np.zeros(n)
+    def add(buf, sig, at, g=1.0):
+        i = int(at * SR); j = min(n, i + len(sig))
+        if i < n: buf[i:j] += sig[:j - i] * g
+    banks = [[[220, 277.18, 329.63, 415.3], [185, 233.08, 277.18, 369.99], [196, 246.94, 293.66, 369.99], [164.81, 207.65, 246.94, 329.63]],
+             [[196, 246.94, 293.66, 369.99], [164.81, 196, 246.94, 293.66], [174.61, 220, 261.63, 329.63], [146.83, 185, 220, 277.18]],
+             [[233.08, 293.66, 349.23, 440], [196, 233.08, 293.66, 349.23], [207.65, 261.63, 311.13, 392], [174.61, 220, 261.63, 311.13]]]
+    chords = banks[int(rng.integers(0, len(banks)))]
+    seg = end_s / 5
+    for k in range(5):
+        ch = chords[[0, 1, 2, 3, 0][k]]; a0 = int(k * seg * SR); b0 = min(n, int((k + 1) * seg * SR)); tt = t[a0:b0] - t[a0]
+        env = np.minimum(1, tt / 1.0) * np.minimum(1, (seg - tt) / 1.0)
+        mus[a0:b0] += 0.16 * env * sum(np.sin(2*np.pi*f*tt) + .25*np.sin(4*np.pi*f*tt + 1) + .5*np.sin(np.pi*f*tt) for f in ch) / 4
+    bpm = float(rng.choice([96, 100, 104, 108])); beat = 60 / bpm
+    x, i = 0.0, 0
+    while x < end_s - .5:
+        ch = chords[[0, 1, 2, 3, 0][min(4, int(x / seg))]]; f = ch[i % 4] * 2; tt = np.arange(int(SR * .35)) / SR
+        add(mus, np.sin(2*np.pi*f*tt) * np.exp(-tt*9) * .09, x); x += beat / 2; i += 1
+    def kick():
+        tt = np.arange(int(SR*.3))/SR; f = 48 + 80*np.exp(-tt*32); return np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-tt*10)
+    def hat():
+        tt = np.arange(int(SR*.05))/SR; z = np.diff(np.r_[0, rng.standard_normal(len(tt))]); return z*np.exp(-tt*80)
+    x = 0.9
+    while x < end_s - .8:
+        add(mus, kick(), x, .3); add(mus, hat(), x + beat/2, .05); x += beat
+    def whoosh(d=.6):
+        m = int(SR*d); z = rng.standard_normal(m); y = np.zeros(m); acc = 0.0
+        a_ = .01 + .3*np.sin(np.pi*np.arange(m)/m)**2
+        for k in range(m):
+            acc += a_[k]*(z[k]-acc); y[k] = acc
+        return y*np.sin(np.pi*np.arange(m)/m)**2*2
+    def pop():
+        tt = np.arange(int(SR*.08))/SR; f = 420 + 580*np.exp(-tt*45); return np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-tt*40)
+    w = whoosh()
+    for s in starts[1:]: add(sfx, w, s/1000 - .45, .35)
+    for p in extra_pops: add(sfx, pop(), p, .22)
+    voice = np.zeros(n); v = _read_wav(voice_wav); voice[:min(n, len(v))] = v[:n]
+    env = np.convolve(np.abs(voice), np.ones(int(SR*.25))/int(SR*.25), "same")
+    duck = np.convolve(np.where(env > .01, .45, 1.0), np.ones(int(SR*.15))/int(SR*.15), "same")
+    mix = mus/max(1e-6, np.abs(mus).max())*.32*duck + sfx/max(1e-6, np.abs(sfx).max())*.30
+    if np.abs(voice).max() > 0: mix += voice/np.abs(voice).max()*.92
+    fo = np.ones(n); m = int(SR*1.2); fo[-m:] = np.linspace(1, 0, m); mix *= fo*np.minimum(1, t/.3)
+    mix /= max(1, np.abs(mix).max()/.97)
+    _write_wav(out, np.repeat(mix, 2).reshape(-1, 2).reshape(-1), 2)
+
+
+def pops_for(scenes, starts):
+    out = [.45, 1.85]
+    for i, s in enumerate(scenes):
+        t = starts[i] / 1000 + .15
+        out += {"icon": [t + .2, t + 2.1], "card": [t + .1, t + 2.7], "map": [t + .1] + [t + 1.5 + k*.18 for k in range(4)],
+                "list": [t + .1] + [t + .8 + k*.45 for k in range(3)], "stats": [t + .1] + [t + 1.2 + k*.15 for k in range(3)],
+                "cta": [t + 1.1, t + 1.25, t + 1.4, t + 2.0]}.get(s["type"], [])
+    return out
+
+
+# ---------------------------------------------------------------- rendu
+async def render(jobs_png, reel_job):
+    from playwright.async_api import async_playwright
+    async with async_playwright() as p:
+        exe = os.environ.get("CHROME_PATH")
+        br = await p.chromium.launch(executable_path=exe, args=["--allow-file-access-from-files"]) if exe else await p.chromium.launch(args=["--allow-file-access-from-files"])
+        for html_path, png, w, h in jobs_png:
+            pg = await br.new_page(viewport={"width": w, "height": h})
+            await pg.goto(html_path.as_uri()); await pg.wait_for_timeout(500)
+            await pg.screenshot(path=str(png)); await pg.close()
+        if reel_job:
+            html_path, frames_dir, end_ms, cover_ms, cover = reel_job
+            pg = await br.new_page(viewport={"width": 1080, "height": 1920})
+            errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
+            await pg.goto(html_path.as_uri()); await pg.wait_for_timeout(1000)
+            if errs: raise RuntimeError("erreur page reel: " + errs[0])
+            for k in range(int(end_ms * FPS / 1000)):
+                await pg.evaluate(f"seek({round(k*1000/FPS)})")
+                await pg.screenshot(path=str(frames_dir / f"f{k:05d}.jpg"), type="jpeg", quality=92)
+            await pg.evaluate(f"seek({cover_ms})"); await pg.screenshot(path=str(cover), type="jpeg", quality=92)
+        await br.close()
+
+
+def build(week_path, no_voice=False):
+    week = json.load(open(week_path))
+    name = Path(week_path).stem
+    work = HERE / "work" / name
+    work.mkdir(parents=True, exist_ok=True)
+    photos = resolve_photos(week, work)
+    reel = week["reel"]
+    wav, caps, dur = make_voice(reel, work, no_voice)
+    starts = []
+    for i in range(len(reel["scenes"])):
+        first = next(c for c in caps if c[3] == i)[0]
+        starts.append(0 if i == 0 else max(first - 170, starts[-1] + 2600))
+    end_ms = int(dur * 1000) + 1300
+    for s, t in zip(reel["scenes"], starts):
+        s["start"] = t
+        if s.get("photo"): s["photo"] = photos[s["photo"]]
+    caps_html = [[a, b + 250, re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", stills.e(l).replace("&amp;", "&"))] for a, b, l, _ in caps]
+    (TPL / "data.js").write_text("window.DATA=" + json.dumps({"assets": A_REL, "scenes": reel["scenes"], "caps": caps_html, "end": end_ms}) + ";", encoding="utf-8")
+    jobs = []
+    car = stills.carousel(week["carousel"], A_REL, V, photos)
+    for k, h in enumerate(car, 1):
+        p = TPL / f"_carousel_{k}.html"; p.write_text(h, encoding="utf-8"); jobs.append((p, work / f"carousel_{k}.png", 1080, 1350))
+    p = TPL / "_friday.html"; p.write_text(stills.friday(week["friday"], A_REL, V, photos), encoding="utf-8"); jobs.append((p, work / "friday.png", 1080, 1350))
+    frames = work / "frames"
+    if frames.exists(): shutil.rmtree(frames)
+    frames.mkdir()
+    asyncio.run(render(jobs, (TPL / "reel.html", frames, end_ms, 2600, work / "reel_cover.jpg")))
+    soundtrack(wav, starts, end_ms / 1000, pops_for(reel["scenes"], starts), work / "mix.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "f%05d.jpg"), "-i", str(work / "mix.wav"),
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+                    "-af", "loudnorm=I=-14:TP=-1.5", "-shortest", "-movflags", "+faststart", str(work / "reel.mp4")], check=True)
+    shutil.rmtree(frames)
+    for f in list(TPL.glob("_*.html")) + [TPL / "data.js"]:
+        f.unlink(missing_ok=True)
+    json.dump({"week": name, "monday": week["monday"],
+               "reel": {"file": "reel.mp4", "cover": "reel_cover.jpg", "caption": reel["caption"]},
+               "carousel": {"files": [f"carousel_{k}.png" for k in range(1, len(car) + 1)], "caption": week["carousel"]["caption"]},
+               "friday": {"file": "friday.png", "caption": week["friday"]["caption"]}},
+              open(work / "posts.json", "w"), indent=1, ensure_ascii=False)
+    print("OK", work)
+    return work
+
+
+if __name__ == "__main__":
+    build(sys.argv[1], "--no-voice" in sys.argv)
