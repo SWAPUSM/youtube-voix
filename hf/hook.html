@@ -46,6 +46,11 @@ function render(t) {
   });
   const pb = eOut(prog(t, 0.12 + 0.11 * ws.length, 0.4));
   const b = $("#bar"); b.style.width = (W * 0.45 * pb) + "px"; b.style.top = (L.getBoundingClientRect().bottom + 30 * u) + "px";
+  // le grand titre ne reste que 2,6 s, puis s'envole : le montage continue seul avec les sous-titres
+  const po = eOut(prog(t, D.out || 2.6, 0.35));
+  L.style.opacity = 1 - po; b.style.opacity = 1 - po;
+  L.style.transform = `translateY(${-po * 140 * u}px) scale(${1 + po * 0.15})`;
+  if (TR) $(".vig").style.opacity = 1 - po * 0.6;
   const sh = prog(t, 0.05, 0.4), amp = sh < 1 ? (1 - sh) * 16 * u : 0;
   $("#st").style.transform = `translate(${Math.sin(t * 90) * amp}px, ${Math.cos(t * 75) * amp}px)`;
 }
