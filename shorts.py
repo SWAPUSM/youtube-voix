@@ -153,16 +153,27 @@ def hook_montage(sh, work, dur, src, shots, specs, paras):
             continue
         mid = x["t0"] + x["dur"] / 2
         dist = 0 if lo <= mid <= hi else min(abs(mid - lo), abs(mid - hi))
-        cands.append((dist - (5 if x["kind"] == "clip" else 0), x))
+        cands.append((dist - (5 if x["kind"] == "clip" else 0), dict(x, _lim=lim)))
     if len(cands) < 3:
         return None
-    n = min(len(cands), max(4, int(dur / 0.65 + 0.999)))
-    seg = dur / n + 0.05
-    picks = [c[1] for c in sorted(cands, key=lambda c: c[0])[:n]]
-    picks.sort(key=lambda x: x["t0"])
+    # 4 coupes rapides pendant le grand titre (2,6 s), puis des plans plus longs (~2,2 s) pour la suite
+    best = [c[1] for c in sorted(cands, key=lambda c: c[0])]
+    fast = best[:4]
+    rest = max(0.0, dur - 2.6)
+    n2 = max(1, round(rest / 2.2)) if rest > 0.5 else 0
+    seg2 = rest / n2 + 0.05 if n2 else 0
+    slow = [x for x in best[4:] if x["_lim"] - 0.25 >= seg2][:n2]
+    if len(slow) < n2:        # pas assez de longs plans : on etire ceux qu'on a
+        n2 = max(1, len(slow)) if slow else 0
+        seg2 = rest / n2 + 0.05 if n2 else 0
+        slow = slow[:n2] or best[:1]
+    fast.sort(key=lambda x: x["t0"]); slow.sort(key=lambda x: x["t0"])
+    picks = fast + slow
+    segs = [2.6 / len(fast) + 0.02] * len(fast) + [seg2 or rest + 0.05] * len(slow)
+    n = len(picks)
     inputs, parts = [], []
     for i, x in enumerate(picks):   # une entree par morceau (lecture rapide, peu de memoire)
-        inputs += ["-ss", f"{x['t0'] + 0.25:.3f}", "-t", f"{seg:.3f}", "-i", str(src)]
+        inputs += ["-ss", f"{x['t0'] + 0.25:.3f}", "-t", f"{segs[i]:.3f}", "-i", str(src)]
         parts.append(f"[{i}:v]fps=30,scale=-2:2300,crop=1080:1920:(iw-1080)/2:360,setsar=1,setpts=PTS-STARTPTS[s{i}]")
     vf = ";".join(parts) + ";" + "".join(f"[s{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[v]"
     out = work / f"hook_{sh['key']}_bg.mp4"
