@@ -20,6 +20,9 @@ on:
       only:
         description: "Seulement ces posts (reel, carousel, friday) ; vide = les 3"
         default: ""
+      reset:
+        description: "Supprimer d'abord les posts deja programmes de cette semaine (oui/non)"
+        default: "non"
 
 permissions:
   contents: write
@@ -120,6 +123,7 @@ jobs:
         env:
           BUFFER_API_KEY_BIKE: ${{ secrets.BUFFER_API_KEY_BIKE_2 || secrets.BUFFER_API_KEY_BIKE }}
           ONLY: ${{ github.event.inputs.only }}
+          RESET: ${{ github.event.inputs.reset }}
         run: |
           for w in ${{ steps.pick.outputs.weeks }}; do
             python teddybike/publish.py "$w"

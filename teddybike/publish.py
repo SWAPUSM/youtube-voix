@@ -1,4 +1,4 @@
-"""Programme dans Buffer les 3 posts d'une semaine Teddy Bike (Instagram + Facebook ; le Reel aussi sur TikTok).
+"""Programme dans Buffer les 3 posts d'une semaine Teddy Bike (Instagram, Facebook et TikTok).
 
 python teddybike/publish.py 2026-12-07
 Les fichiers doivent deja etre sur la branche teddybike-media (le robot GitHub s'en charge).
@@ -9,7 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 API = "https://api.buffer.com"
 REPO = os.environ.get("GITHUB_REPOSITORY", "SWAPUSM/youtube-voix")
-HOUR_UTC = 11  # 18:00 a Koh Samui
+HOUR_UTC = 10  # 17:00 a Koh Samui
 
 
 def gql(key, query, variables=None):
@@ -55,19 +55,24 @@ def main(week):
          {"instagram": {"type": "reel", "shouldShareToFeed": True}, "facebook": {"type": "reel"}, "tiktok": {"title": "Teddy Bike Samui"}}),
         ("carousel", due(P["monday"], 2), P["carousel"]["caption"],
          [{"image": {"url": base + f}} for f in P["carousel"]["files"]],
-         {"instagram": {"type": "post", "shouldShareToFeed": True}, "facebook": {"type": "post"}}),
+         {"instagram": {"type": "post", "shouldShareToFeed": True}, "facebook": {"type": "post"}, "tiktok": {"title": "Teddy Bike Samui"}}),
         ("friday", due(P["monday"], 4), P["friday"]["caption"],
          [{"image": {"url": base + P["friday"]["file"]}}],
-         {"instagram": {"type": "post", "shouldShareToFeed": True}, "facebook": {"type": "post"}}),
+         {"instagram": {"type": "post", "shouldShareToFeed": True}, "facebook": {"type": "post"}, "tiktok": {"title": "Teddy Bike Samui"}}),
     ]
     only = [x for x in os.environ.get("ONLY", "").replace(",", " ").split() if x]
     out = HERE / "published" / f"{week}.json"
     done = json.load(open(out)).get("buffer_ids", {}) if out.exists() else {}
+    if os.environ.get("RESET") == "oui" and done:  # on enleve d'abord les posts deja programmes
+        for k, pid in list(done.items()):
+            r = gql(key, """mutation($i: DeletePostInput!) { deletePost(input:$i) { __typename ... on MutationError { message } } }""", {"i": {"id": pid}})
+            print("supprime", k, pid, r)
+            done.pop(k)
     ok = 0
     for name, when, text, assets, meta in posts:
         if only and name not in only:
             continue
-        for svc in (("instagram", "facebook", "tiktok") if name == "reel" else ("instagram", "facebook")):
+        for svc in ("instagram", "facebook", "tiktok"):
             c = by.get(svc)
             if not c:
                 print("pas de compte", svc); continue

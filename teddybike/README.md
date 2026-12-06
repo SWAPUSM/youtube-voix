@@ -8,7 +8,7 @@ Dossier séparé des vidéos YouTube : rien ici ne touche aux robots, scripts ou
 2. Le robot GitHub « Teddy Bike - fabriquer et publier » démarre tout seul :
    voix Fenrir (Kokoro) → photos (site + Pixabay) → Reel animé, carrousel, post du vendredi.
 3. Les fichiers vont sur la branche `teddybike-media`, puis sont programmés dans Buffer
-   (clé `BUFFER_API_KEY_BIKE`) : Reel le lundi, carrousel le mercredi, post le vendredi, à 18 h (Koh Samui).
+   (clé `BUFFER_API_KEY_BIKE_2`) sur Instagram, Facebook et TikTok : Reel le lundi, carrousel le mercredi, post le vendredi, à 17 h (Koh Samui).
 
 ## Format d'une semaine (`weeks/*.json`)
 
