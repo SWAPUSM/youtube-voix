@@ -108,7 +108,9 @@ jobs:
           done
           cd /tmp/media
           git config user.name "teddybike-bot"; git config user.email "teddybike-bot@users.noreply.github.com"
-          git add -A && git commit -q -m "Posts ${{ steps.pick.outputs.weeks }}" && git push -q origin teddybike-media
+          git add -A
+          git commit -q -m "Posts ${{ steps.pick.outputs.weeks }}" || echo "rien de nouveau"
+          git push -q origin teddybike-media
 
       - name: Programmer dans Buffer
         if: ${{ github.event.inputs.publish != 'non' }}
