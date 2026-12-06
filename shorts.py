@@ -163,7 +163,7 @@ def hook_montage(sh, work, dur, src, shots, specs, paras):
     inputs, parts = [], []
     for i, x in enumerate(picks):   # une entree par morceau (lecture rapide, peu de memoire)
         inputs += ["-ss", f"{x['t0'] + 0.25:.3f}", "-t", f"{seg:.3f}", "-i", str(src)]
-        parts.append(f"[{i}:v]fps=30,scale=-2:2200,crop=1080:1920:(iw-1080)/2:280,setsar=1,setpts=PTS-STARTPTS[s{i}]")
+        parts.append(f"[{i}:v]fps=30,scale=-2:2300,crop=1080:1920:(iw-1080)/2:360,setsar=1,setpts=PTS-STARTPTS[s{i}]")
     vf = ";".join(parts) + ";" + "".join(f"[s{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[v]"
     out = work / f"hook_{sh['key']}_bg.mp4"
     try:
@@ -234,6 +234,11 @@ def main(name):
     made = []
     shots = json.loads((vdir / "shots.json").read_text()) if (vdir / "shots.json").exists() else []
     specs = {f"{sc['p']}.{k}": sp for sc in scenes["scenes"] for k, sp in enumerate(sc["shots"])}
+    extra = vdir / "shorts_extra.json"   # reglages de Shorts ajoutes apres coup (sans relancer la video longue)
+    if extra.exists():
+        ex = json.loads(extra.read_text(encoding="utf-8"))
+        for sh in scenes.get("shorts", []):
+            sh.update(ex.get(sh["key"], {}))
     for sh in scenes.get("shorts", []):
         a = 0.0 if sh["from"] == 1 else paras[sh["from"]]["start"] - 0.15
         if sh.get("start_at"):
