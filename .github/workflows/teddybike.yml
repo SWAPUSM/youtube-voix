@@ -17,6 +17,9 @@ on:
       publish:
         description: "Programmer dans Buffer (oui/non)"
         default: "oui"
+      only:
+        description: "Seulement ces posts (reel, carousel, friday) ; vide = les 3"
+        default: ""
 
 permissions:
   contents: write
@@ -116,6 +119,7 @@ jobs:
         if: ${{ github.event.inputs.publish != 'non' }}
         env:
           BUFFER_API_KEY_BIKE: ${{ secrets.BUFFER_API_KEY_BIKE_2 || secrets.BUFFER_API_KEY_BIKE }}
+          ONLY: ${{ github.event.inputs.only }}
         run: |
           for w in ${{ steps.pick.outputs.weeks }}; do
             python teddybike/publish.py "$w"

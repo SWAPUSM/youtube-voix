@@ -51,7 +51,7 @@ def main(week):
       ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }"""
     posts = [
         ("reel", due(P["monday"], 0), P["reel"]["caption"],
-         [{"video": {"url": base + P["reel"]["file"], "thumbnailUrl": base + P["reel"]["cover"], "metadata": {"thumbnailOffset": 2600}}}],
+         [{"video": {"url": base + P["reel"]["file"], "metadata": {"thumbnailOffset": 2600}}}],
          {"instagram": {"type": "reel", "shouldShareToFeed": True}, "facebook": {"type": "reel"}, "tiktok": {"title": "Teddy Bike Samui"}}),
         ("carousel", due(P["monday"], 2), P["carousel"]["caption"],
          [{"image": {"url": base + f}} for f in P["carousel"]["files"]],
@@ -60,8 +60,13 @@ def main(week):
          [{"image": {"url": base + P["friday"]["file"]}}],
          {"instagram": {"type": "post", "shouldShareToFeed": True}, "facebook": {"type": "post"}}),
     ]
-    done, ok = {}, 0
+    only = [x for x in os.environ.get("ONLY", "").replace(",", " ").split() if x]
+    out = HERE / "published" / f"{week}.json"
+    done = json.load(open(out)).get("buffer_ids", {}) if out.exists() else {}
+    ok = 0
     for name, when, text, assets, meta in posts:
+        if only and name not in only:
+            continue
         for svc in (("instagram", "facebook", "tiktok") if name == "reel" else ("instagram", "facebook")):
             c = by.get(svc)
             if not c:
@@ -69,14 +74,13 @@ def main(week):
             inp = {"text": text, "channelId": c["id"], "schedulingType": "automatic", "mode": "customScheduled",
                    "dueAt": when, "needsApproval": False, "assets": assets, "metadata": {svc: meta[svc]}}
             r = gql(key, mut, {"i": inp}).get("createPost") or {}
-            if "post" not in r:  # deuxieme essai sans reglages particuliers
+            if "post" not in r and len(meta[svc]) > 1:  # deuxieme essai : seulement le type
                 print(svc, name, "1er essai:", r)
-                inp.pop("metadata")
+                inp["metadata"] = {svc: {k: v for k, v in meta[svc].items() if k == "type"} or meta[svc]}
                 r = gql(key, mut, {"i": inp}).get("createPost") or {}
             print(svc, name, when, "->", r)
             if "post" in r:
                 ok += 1; done[f"{name}-{svc}"] = r["post"]["id"]
-    out = HERE / "published" / f"{week}.json"
     out.parent.mkdir(exist_ok=True)
     json.dump({"week": week, "buffer_ids": done, "media": base}, open(out, "w"), indent=1)
     print("Programmes:", ok)
