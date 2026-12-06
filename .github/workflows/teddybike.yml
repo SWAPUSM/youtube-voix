@@ -7,6 +7,8 @@ on:
     branches: [main]
     paths:
       - "teddybike/weeks/*.json"
+  schedule:
+    - cron: "17 4 * * *"   # chaque jour : programme les semaines pretes mais pas encore dans Buffer
   workflow_dispatch:
     inputs:
       week:
@@ -24,7 +26,33 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  catchup:
+    if: ${{ github.event_name == 'schedule' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Programmer les semaines en attente
+        env:
+          BUFFER_API_KEY_BIKE: ${{ secrets.BUFFER_API_KEY_BIKE }}
+        run: |
+          if [ -z "$BUFFER_API_KEY_BIKE" ]; then echo "Pas encore de cle Buffer."; exit 0; fi
+          git clone -q --depth 1 -b teddybike-media "https://github.com/${{ github.repository }}.git" /tmp/media || exit 0
+          today=$(date -u -d "-1 day" +%Y-%m-%d)
+          for d in /tmp/media/*/; do
+            w=$(basename "$d")
+            [ -f "teddybike/published/$w.json" ] && continue
+            [[ "$w" < "$today" ]] && continue
+            mkdir -p "teddybike/work/$w" && cp "$d/posts.json" "teddybike/work/$w/"
+            python teddybike/publish.py "$w" || true
+          done
+          git config user.name "teddybike-bot"; git config user.email "teddybike-bot@users.noreply.github.com"
+          git add teddybike/published/ 2>/dev/null || true
+          if ! git diff --cached --quiet; then git commit -q -m "Teddy Bike : posts programmes"; git pull -q --rebase origin main && git push -q origin HEAD:main; fi
+
   week:
+    if: ${{ github.event_name != 'schedule' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
