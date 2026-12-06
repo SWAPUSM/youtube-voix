@@ -35,7 +35,7 @@ jobs:
           ref: main
       - name: Programmer les semaines en attente
         env:
-          BUFFER_API_KEY_BIKE: ${{ secrets.BUFFER_API_KEY_BIKE }}
+          BUFFER_API_KEY_BIKE: ${{ secrets.BUFFER_API_KEY_BIKE_2 || secrets.BUFFER_API_KEY_BIKE }}
         run: |
           if [ -z "$BUFFER_API_KEY_BIKE" ]; then echo "Pas encore de cle Buffer."; exit 0; fi
           git clone -q --depth 1 -b teddybike-media "https://github.com/${{ github.repository }}.git" /tmp/media || exit 0
@@ -115,7 +115,7 @@ jobs:
       - name: Programmer dans Buffer
         if: ${{ github.event.inputs.publish != 'non' }}
         env:
-          BUFFER_API_KEY_BIKE: ${{ secrets.BUFFER_API_KEY_BIKE }}
+          BUFFER_API_KEY_BIKE: ${{ secrets.BUFFER_API_KEY_BIKE_2 || secrets.BUFFER_API_KEY_BIKE }}
         run: |
           for w in ${{ steps.pick.outputs.weeks }}; do
             python teddybike/publish.py "$w"
