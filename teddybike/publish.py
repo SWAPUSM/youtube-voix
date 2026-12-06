@@ -1,4 +1,4 @@
-"""Programme dans Buffer les 3 posts d'une semaine Teddy Bike (Instagram + Facebook).
+"""Programme dans Buffer les 3 posts d'une semaine Teddy Bike (Instagram + Facebook ; le Reel aussi sur TikTok).
 
 python teddybike/publish.py 2026-12-07
 Les fichiers doivent deja etre sur la branche teddybike-media (le robot GitHub s'en charge).
@@ -49,7 +49,7 @@ def main(week):
     posts = [
         ("reel", due(P["monday"], 0), P["reel"]["caption"],
          [{"video": {"url": base + P["reel"]["file"], "thumbnailUrl": base + P["reel"]["cover"], "metadata": {"thumbnailOffset": 2600}}}],
-         {"instagram": {"type": "reel", "shouldShareToFeed": True}, "facebook": {"type": "reel"}}),
+         {"instagram": {"type": "reel", "shouldShareToFeed": True}, "facebook": {"type": "reel"}, "tiktok": {"title": "Teddy Bike Samui"}}),
         ("carousel", due(P["monday"], 2), P["carousel"]["caption"],
          [{"image": {"url": base + f}} for f in P["carousel"]["files"]],
          {"instagram": {"type": "post", "shouldShareToFeed": True}, "facebook": {"type": "post"}}),
@@ -59,7 +59,7 @@ def main(week):
     ]
     done, ok = {}, 0
     for name, when, text, assets, meta in posts:
-        for svc in ("instagram", "facebook"):
+        for svc in (("instagram", "facebook", "tiktok") if name == "reel" else ("instagram", "facebook")):
             c = by.get(svc)
             if not c:
                 print("pas de compte", svc); continue
