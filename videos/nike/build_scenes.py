@@ -156,7 +156,7 @@ P[15] = [clip("waffle:5", 1, big="Liquid rubber", cues={"big": "liquid rubber"})
 P[16] = [real("waffle2:0", label="Waffle sole · Nike", move="push"),
          clip("running:4", 1, at="And it became", big="A best seller", cues={"big": "best selling"})]
 P[17] = [clip("contract:0", 1, big="It ended in court", cues={"big": "ended in court"}),
-         words(["Their own brand.", "*Fast.*"], at="Knight and Bowerman", cues=["their own brand", "Fast"], size=150)]
+         clip("sneakers:4", 1, at="Knight and Bowerman", big="Their own brand. Fast.", cues={"big": "their own brand"})]
 P[18] = [words(["Born in", "*a dream.*"], cues=["Jeff Johnson", "in a dream"], size=150),
          real("nikegoddess:0", at="Nike. The Greek", label="Nike · Greek goddess of victory · Louvre", move="push")]
 P[19] = [real("psu:7", label="Portland State University", move="left"),
@@ -167,8 +167,7 @@ P[20] = [clip("drawing:2", 1, big="A swoosh", cues={"big": "A swoosh"}),
 P[21] = [quote("I don't love it, but it will grow on me.", "Phil Knight · on the swoosh (reported)",
                cue="I don't love it")]
 P[22] = [real("nikestore:6", label="The swoosh · one of the world's best-known logos", move="push"),
-         words(["A gold ring.", "*500 shares.*"], at="Years later", cues=["gold swoosh ring", "five hundred shares"],
-               size=140)]
+         clip("money:5", 1, at="Years later", big="A gold ring. 500 shares.", cues={"big": "gold swoosh ring"})]
 P[23] = [words(["The swoosh was", "*the product.*"], cues=["not just a logo", "It was the product"], size=150,
                style="stamp")]
 P[24] = [hf("model_flow", {"title": "What Nike really sells", "labels": ["Factory", "Shoe", "Swoosh"],
@@ -185,7 +184,7 @@ P[27] = [words(["It needed", "*a miracle.*"], cues=["needed a", "miracle"], size
 P[28] = [real("unc:2", label="University of North Carolina", move="left"),
          profile("jordan2:0", "Michael Jordan", ["21 years old", "North Carolina", "Basketball"], kicker="1984",
                  at="His name was", cues=["His name was", "Michael Jordan", ""])]
-P[29] = [words(["Jordan did not", "*want Nike.*"], cues=["Jordan did not", "want Nike"], size=150),
+P[29] = [clip("basketball:0", 1, big="He did not want Nike", cues={"big": "did not want Nike"}),
          {"cols": [{"big": "Adidas", "sub": "loved"}, {"big": "Converse", "sub": "in college"},
                    {"big": "Nike", "sub": "running only", "highlight": True}],
           "at": "He loved Adidas", "cues": {"c0": "loved Adidas", "c1": "wore Converse", "c2": "running company"}}]
@@ -206,11 +205,10 @@ P[36] = [hero(126, "one hundred and twenty six million", pick="airjordan2:4", pr
 P[37] = [clip("basketball:3", 1, big="Billions every year", cues={"big": "billions of dollars every year"}),
          hero(1.3, "one point three billion", at="And according to", pick="jordan2:6", prefix="$", suffix="B", dec=1,
               kicker="Jordan's earnings from Nike", sub="Forbes estimate")]
-P[38] = [words(["A logo. A hero.", "*A voice.*"], cues=["had a logo", "A voice"], size=140)]
-# ------------------------------------------------------------------ chapitre 4
+P[38] = [real("airjordan2:1", big="A logo. A hero. A voice.", cues={"big": "A voice"}, label="Air Jordan 1 · 1985", move="push")]
 P[39] = [chapter("Three words", "Chapter 4", pick="goldengate:1"),
-         tl(YEARS, 1984, 1988, "1988", at="In nineteen eighty", cues={"move": "nineteen eighty eight"})]
-P[40] = [words(["The strangest", "*place imaginable.*"], cues=["the strangest", "place imaginable"], size=140),
+         clip("office:3", 1, at="In nineteen eighty", big="1988 · Dan Wieden", cues={"big": "Dan Wieden"})]
+P[40] = [real("goldengate:6", big="The strangest place", cues={"big": "the strangest"}, label="Alcatraz, San Francisco Bay"),
          words(["\"Let's", "*do it.\"*"], at="Gilmore said", cues=["Gilmore said", "let's do it"], size=190,
                style="stamp")]
 P[41] = [words(["Just", "*do it.*"], cues=["changed one word", "Just do it"], size=220, style="stamp")]
@@ -218,15 +216,14 @@ P[42] = [clip("bridge:2", 1, big="Walt Stack, 80", cues={"big": "Walt Stack"}),
          real("goldengate:3", at="running across", label="Golden Gate Bridge · San Francisco", move="push")]
 P[43] = [clip("sunrise_run:2", 1, big="It was about you", cues={"big": "It was about you"})]
 P[44] = [hf("race", {"kicker": "North America", "title": "Nike's share of sports shoes",
-                     "items": [{"name": "1988", "value": 18}, {"name": "1998", "value": 43, "hl": True}],
+                     "items": [{"name": "1988", "value": 18, "prefix": "", "suffix": "%"}, {"name": "1998", "value": 43, "hl": True, "prefix": "", "suffix": "%"}],
                      "flash": "18% → 43%", "source": "Market share, 1988–1998"},
             cues={"b0": "eighteen percent", "b1": "forty three percent", "flash": "forty three percent"},
             sfx=[["impact", "flash", 0.7]])]
 P[45] = [{"cols": [{"big": "$35", "sub": "a logo"}, {"big": "1", "sub": "basketball player"},
                    {"big": "3", "sub": "words", "highlight": True}],
           "cues": {"c0": "thirty five dollar logo", "c1": "A basketball player", "c2": "Three words"}},
-         words(["All of it was", "*emotion.*"], at="All of it", cues=["All of it", "was emotion"], size=160,
-               style="stamp")]
+         clip("crowd:1", 1, at="All of it", big="All of it: emotion", cues={"big": "was emotion"})]
 P[46] = [clip("shopping:2", 1, big="One simple question", cues={"big": "a simple question"})]
 # ------------------------------------------------------------------ chapitre 5
 P[47] = [chapter("Who makes the shoes?", "Chapter 5", pick="indonesia:1")]
@@ -261,7 +258,7 @@ P[60] = [clip("factory:4", 2, big="It did not fix everything", cues={"big": "did
          clip("running:0", 1, at="And slowly", big="The brand recovered", cues={"big": "the brand recovered"})]
 # ------------------------------------------------------------------ chapitre 6
 P[61] = [chapter("Nike today", "Chapter 6", pick="beaverton:0")]
-P[62] = [screen("sec_10k", mark="independent contractors"),
+P[62] = [clip("workshop:4", 4, big="Independent contractors", cues={"big": "independent contractors"}),
          hero(97, "Almost one hundred", at="Almost one hundred", pick="vietnam2:5", kicker="Shoe factories",
               sub="11 countries · ~15 manufacturers · Nike 10-K 2025")]
 P[63] = [{"map": {"from": [90, -12, 140, 40], "to": [100, 5, 112, 24], "highlight": ["Vietnam"], "move_time": 1.2},
@@ -283,22 +280,21 @@ P[70] = [screen("bw_fy25", mark="fell by ten percent"),
          hero(44, "forty four percent", at="Its profit", pick="nikestore:6", prefix="-", suffix="%",
               kicker="Profit · FY2025", sub="Nike results")]
 P[71] = [real("swoosh2:7", label="Nike headquarters · Beaverton, Oregon", move="left"),
-         words(["Elliott Hill.", "*From intern to CEO.*"], at="Elliott Hill", cues=["Elliott Hill", "chief executive"],
-               size=130)]
+         clip("office:3", 3, at="Elliott Hill", big="Elliott Hill: intern to CEO", cues={"big": "chief executive"})]
 P[72] = [{"cols": [{"big": "Sport", "sub": "back to"}, {"big": "Athletes", "sub": "back to"},
                    {"big": "Stores", "sub": "back to", "highlight": True}],
           "cues": {"c0": "Go back to sport", "c1": "Go back to athletes", "c2": "back to the stores"}},
-         words(["Selling", "*the story.*"], at="In other words", cues=["In other words", "selling the story"], size=160)]
-P[73] = [screen("nike_fy26", mark="has stopped falling"),
+         clip("track:0", 1, at="In other words", big="Selling the story", cues={"big": "selling the story"})]
+P[73] = [clip("stock:0", 1, big="Stopped falling", cues={"big": "stopped falling"}),
          hero(46.4, "forty six billion", at="Sales for the", pick="nikestore:4", prefix="$", suffix="B", dec=1,
               kicker="Sales · year to May 2026", sub="Flat · Nike results"),
          screen("morningstar", at="Sales in China", mark="still under pressure")]
 # ------------------------------------------------------------------ fin
-P[74] = [words(["Is the magic", "*still working?*"], cues=["magic", "still working"], size=150)]
+P[74] = [clip("sunrise_run:2", 5, big="Is the magic still working?", cues={"big": "still working"})]
 P[75] = [real("valiant:1", label="Where it began · a car trunk", move="push"),
          words(["300 pairs.", "*Someone else's shoes.*"], at="A young man", cues=["three hundred pairs",
                                                                                   "someone else's shoes"], size=130)]
-P[76] = [tl(YEARS, 1964, 2026, "60 years later", cues={"move": "Sixty years later"}),
+P[76] = [real("swoosh2:7", big="60 years later", cues={"big": "Sixty years later"}, label="Nike headquarters · Beaverton"),
          words(["It never", "*really did.*"], at="It never", cues=["It never", "really did"], size=170, style="stamp")]
 P[77] = [clip("sneakers:0", 1, big="The feeling", cues={"big": "the feeling"}),
          clip("sunrise_run:5", 1, at="A little faster", big="Faster. Stronger.", cues={"big": "A little stronger"}),

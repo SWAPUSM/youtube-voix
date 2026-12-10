@@ -763,14 +763,11 @@
      }
     },
     {
-     "words": [
-      "Their own brand.",
-      "*Fast.*"
-     ],
-     "size": 150,
+     "clip": "clips:sneakers:4",
+     "start": 1,
+     "big": "Their own brand. Fast.",
      "cues": {
-      "w0": "their own brand",
-      "w1": "Fast"
+      "big": "their own brand"
      },
      "at": "Knight and Bowerman"
     }
@@ -875,14 +872,11 @@
      "move": "push"
     },
     {
-     "words": [
-      "A gold ring.",
-      "*500 shares.*"
-     ],
-     "size": 140,
+     "clip": "clips:money:5",
+     "start": 1,
+     "big": "A gold ring. 500 shares.",
      "cues": {
-      "w0": "gold swoosh ring",
-      "w1": "five hundred shares"
+      "big": "gold swoosh ring"
      },
      "at": "Years later"
     }
@@ -1060,14 +1054,11 @@
    "p": 29,
    "shots": [
     {
-     "words": [
-      "Jordan did not",
-      "*want Nike.*"
-     ],
-     "size": 150,
+     "clip": "clips:basketball:0",
+     "start": 1,
+     "big": "He did not want Nike",
      "cues": {
-      "w0": "Jordan did not",
-      "w1": "want Nike"
+      "big": "did not want Nike"
      }
     },
     {
@@ -1299,15 +1290,14 @@
    "p": 38,
    "shots": [
     {
-     "words": [
-      "A logo. A hero.",
-      "*A voice.*"
-     ],
-     "size": 140,
+     "img": true,
+     "pick": "real:airjordan2:1",
+     "big": "A logo. A hero. A voice.",
      "cues": {
-      "w0": "had a logo",
-      "w1": "A voice"
-     }
+      "big": "A voice"
+     },
+     "label": "Air Jordan 1 · 1985",
+     "move": "push"
     }
    ]
   },
@@ -1335,23 +1325,11 @@
      ]
     },
     {
-     "timeline": {
-      "years": [
-       1962,
-       1964,
-       1971,
-       1984,
-       1988,
-       1996,
-       1998,
-       2026
-      ],
-      "from": 1984,
-      "focus": 1988,
-      "caption": "1988"
-     },
+     "clip": "clips:office:3",
+     "start": 1,
+     "big": "1988 · Dan Wieden",
      "cues": {
-      "move": "nineteen eighty eight"
+      "big": "Dan Wieden"
      },
      "at": "In nineteen eighty"
     }
@@ -1361,15 +1339,13 @@
    "p": 40,
    "shots": [
     {
-     "words": [
-      "The strangest",
-      "*place imaginable.*"
-     ],
-     "size": 140,
+     "img": true,
+     "pick": "real:goldengate:6",
+     "big": "The strangest place",
      "cues": {
-      "w0": "the strangest",
-      "w1": "place imaginable"
-     }
+      "big": "the strangest"
+     },
+     "label": "Alcatraz, San Francisco Bay"
     },
     {
      "words": [
@@ -1447,12 +1423,16 @@
       "items": [
        {
         "name": "1988",
-        "value": 18
+        "value": 18,
+        "prefix": "",
+        "suffix": "%"
        },
        {
         "name": "1998",
         "value": 43,
-        "hl": true
+        "hl": true,
+        "prefix": "",
+        "suffix": "%"
        }
       ],
       "flash": "18% → 43%",
@@ -1499,15 +1479,11 @@
      }
     },
     {
-     "words": [
-      "All of it was",
-      "*emotion.*"
-     ],
-     "size": 160,
-     "style": "stamp",
+     "clip": "clips:crowd:1",
+     "start": 1,
+     "big": "All of it: emotion",
      "cues": {
-      "w0": "All of it",
-      "w1": "was emotion"
+      "big": "was emotion"
      },
      "at": "All of it"
     }
@@ -1889,9 +1865,11 @@
    "p": 62,
    "shots": [
     {
-     "screen": "sec_10k",
+     "clip": "clips:workshop:4",
+     "start": 4,
+     "big": "Independent contractors",
      "cues": {
-      "mark": "independent contractors"
+      "big": "independent contractors"
      }
     },
     {
@@ -2131,14 +2109,11 @@
      "move": "left"
     },
     {
-     "words": [
-      "Elliott Hill.",
-      "*From intern to CEO.*"
-     ],
-     "size": 130,
+     "clip": "clips:office:3",
+     "start": 3,
+     "big": "Elliott Hill: intern to CEO",
      "cues": {
-      "w0": "Elliott Hill",
-      "w1": "chief executive"
+      "big": "chief executive"
      },
      "at": "Elliott Hill"
     }
@@ -2170,14 +2145,11 @@
      }
     },
     {
-     "words": [
-      "Selling",
-      "*the story.*"
-     ],
-     "size": 160,
+     "clip": "clips:track:0",
+     "start": 1,
+     "big": "Selling the story",
      "cues": {
-      "w0": "In other words",
-      "w1": "selling the story"
+      "big": "selling the story"
      },
      "at": "In other words"
     }
@@ -2187,9 +2159,11 @@
    "p": 73,
    "shots": [
     {
-     "screen": "nike_fy26",
+     "clip": "clips:stock:0",
+     "start": 1,
+     "big": "Stopped falling",
      "cues": {
-      "mark": "has stopped falling"
+      "big": "stopped falling"
      }
     },
     {
@@ -2228,14 +2202,11 @@
    "p": 74,
    "shots": [
     {
-     "words": [
-      "Is the magic",
-      "*still working?*"
-     ],
-     "size": 150,
+     "clip": "clips:sunrise_run:2",
+     "start": 5,
+     "big": "Is the magic still working?",
      "cues": {
-      "w0": "magic",
-      "w1": "still working"
+      "big": "still working"
      }
     }
    ]
@@ -2267,24 +2238,13 @@
    "p": 76,
    "shots": [
     {
-     "timeline": {
-      "years": [
-       1962,
-       1964,
-       1971,
-       1984,
-       1988,
-       1996,
-       1998,
-       2026
-      ],
-      "from": 1964,
-      "focus": 2026,
-      "caption": "60 years later"
-     },
+     "img": true,
+     "pick": "real:swoosh2:7",
+     "big": "60 years later",
      "cues": {
-      "move": "Sixty years later"
-     }
+      "big": "Sixty years later"
+     },
+     "label": "Nike headquarters · Beaverton"
     },
     {
      "words": [
