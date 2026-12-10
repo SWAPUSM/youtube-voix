@@ -280,7 +280,7 @@ P[70] = [screen("bw_fy25", mark="fell by ten percent"),
          hero(44, "forty four percent", at="Its profit", pick="nikestore:6", prefix="-", suffix="%",
               kicker="Profit · FY2025", sub="Nike results")]
 P[71] = [real("swoosh2:7", label="Nike headquarters · Beaverton, Oregon", move="left"),
-         clip("office:3", 3, at="Elliott Hill", big="Elliott Hill: intern to CEO", cues={"big": "chief executive"})]
+         clip("office:3", 3, at="Elliott Hill", big="Elliott Hill: intern to CEO", cues={"big": "Elliott Hill"})]
 P[72] = [{"cols": [{"big": "Sport", "sub": "back to"}, {"big": "Athletes", "sub": "back to"},
                    {"big": "Stores", "sub": "back to", "highlight": True}],
           "cues": {"c0": "Go back to sport", "c1": "Go back to athletes", "c2": "back to the stores"}},

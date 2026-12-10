@@ -50,7 +50,7 @@ function render(t) {
     const v = lerp(it.start || 0, it.value, p);
     const wpx = Math.max(8, full * (V ? 0.8 : 0.62) * v / vmax);
     bar.style.width = wpx + "px";
-    val.textContent = (it.prefix || "$") + fmt(v, 0) + (it.suffix || "B");
+    val.textContent = (it.prefix ?? "$") + fmt(v, 0) + (it.suffix ?? "B");
     const inside = wpx > full * 0.62;
     val.style.left = inside ? "auto" : (wpx + 24) + "px"; val.style.right = inside ? "24px" : "auto";
     r.style.opacity = eOut(prog(t, st - 0.2, 0.4));

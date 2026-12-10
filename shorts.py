@@ -154,6 +154,25 @@ def hook_montage(sh, work, dur, src, shots, specs, paras):
         mid = x["t0"] + x["dur"] / 2
         dist = 0 if lo <= mid <= hi else min(abs(mid - lo), abs(mid - hi))
         cands.append((dist - (5 if x["kind"] == "clip" else 0), dict(x, _lim=lim)))
+    if sh.get("hook_shots"):   # plans choisis a la main (dans l'ordre) : 4 rapides puis les lents
+        byk = {x["key"]: x for x in shots}
+        allc = {c[1]["key"]: c[1] for c in cands}
+        chosen = []
+        for ref in sh["hook_shots"]:            # "cle" ou "cle@decalage" (en secondes dans le plan)
+            k, _, off = ref.partition("@")
+            if k not in byk:
+                continue
+            x = dict(allc.get(k) or dict(byk[k], _lim=byk[k]["dur"] - 0.15))
+            if off:
+                x["t0"] += float(off); x["_lim"] -= float(off)
+            chosen.append(x)
+        fast, slow = chosen[:4], chosen[4:]
+        rest = max(0.0, dur - 2.6)
+        seg2 = rest / len(slow) + 0.05 if slow else 0
+        for x in slow:
+            if x["_lim"] - 0.25 < seg2:
+                print(f"accroche {sh['key']}: plan {x['key']} trop court ({x['_lim']:.1f}s < {seg2:.1f}s)")
+        return _hook_render(sh, work, dur, src, fast, slow, seg2, rest)
     if len(cands) < 3:
         return None
     # 4 coupes rapides pendant le grand titre (2,6 s), puis des plans plus longs (~2,2 s) pour la suite
@@ -168,6 +187,10 @@ def hook_montage(sh, work, dur, src, shots, specs, paras):
         seg2 = rest / n2 + 0.05 if n2 else 0
         slow = slow[:n2] or best[:1]
     fast.sort(key=lambda x: x["t0"]); slow.sort(key=lambda x: x["t0"])
+    return _hook_render(sh, work, dur, src, fast, slow, seg2, rest)
+
+
+def _hook_render(sh, work, dur, src, fast, slow, seg2, rest):
     picks = fast + slow
     segs = [2.6 / len(fast) + 0.02] * len(fast) + [seg2 or rest + 0.05] * len(slow)
     n = len(picks)
