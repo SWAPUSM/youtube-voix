@@ -31,17 +31,20 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "NIKE WAFFLE RACER VINTAGE (11022928805).jpg" by Kazuhiro Keino (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:NIKE_WAFFLE_RACER_VINTAGE_(11022928805).jpg
 - "road-race, runner, running, athlete, sports-event, group, race-bib, endurance, f" by Matthias_Groeneveld (Pixabay License), Pixabay: https://pixabay.com/videos/id-120683/
 - "attorney, law, judge, legal, entrepreneur, sign, warning, contract, agreement, f" by Roque_dg (Pixabay License), Pixabay: https://pixabay.com/videos/id-198901/
+- "pedestrian, walking, leg, foot, footwear, street, city, urban, crowd, commuting," by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-7713/
 - "Nike of Samothrace, Louvre.jpg" by Wilfredo Rodríguez (Wilfredor) (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nike_of_Samothrace,_Louvre.jpg
 - "Lincoln Hall in snow 20081214 - Portland State University - Portland Oregon" by Chris from Portland, Oregon, USA (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=8893145
 - "pencil, drawing, hand, notebook, paper, ruler, colored-pencil, sketch, geometry," by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-10824/
 - "architecture, drawing, sketch, architect, design, plan, hand, pen, paper, notebo" by Marhaba (Pixabay License), Pixabay: https://pixabay.com/videos/id-11453/
 - "Air max 90.JPG" by Mr._Carter4 (talk) (Uploads) (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Air_max_90.JPG
 - "Nike Store, 67 Avenue des Champs-Élysées, 75008 Paris, October 2014" by Mauro Parra-Miranda (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=36377292
+- "money, cash, US dollar, banknote, currency, counting, hand, manicure, budget, fi" by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-59139/
 - "football, stadium, spectator, fan, crowd, grandstand, banner, flag, cheering, sp" by kropkakp (Pixabay License), Pixabay: https://pixabay.com/videos/id-165713/
 - "Michael Jordan (51915995444).jpg" by Erik Drost (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Michael_Jordan_(51915995444).jpg
 - "man, rope, workout, fitness, exercise, gym, health, training, body, strength, po" by MULTIPLECONTENTHERE (Pixabay License), Pixabay: https://pixabay.com/videos/id-200657/
 - "finance, money, currency, growth, investment, success, financial, banking, accou" by MuhammadAhmad10 (Pixabay License), Pixabay: https://pixabay.com/videos/id-349091/
 - "UNC chapel hill kenan football stadium aerial.jpg" by CramBetter.com (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:UNC_chapel_hill_kenan_football_stadium_aerial.jpg
+- "basketball, hoop, net, urban, street, outdoors, sports, city" by JoshuaWoroniecki (Pixabay License), Pixabay: https://pixabay.com/videos/id-208442/
 - "classic-car, sedan, luxury-car, vintage-car, automobile, road, driving, coastal-" by KaiMiano (Pixabay License), Pixabay: https://pixabay.com/videos/id-13596/
 - "Michael Jordan (51915669756).jpg" by Erik Drost (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Michael_Jordan_(51915669756).jpg
 - "money, cash, US dollar, banknote, hundred-dollar bill, counting, hand, wooden ta" by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-50628/
@@ -53,9 +56,12 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "basketball, man, player, dribbling, basketball-hoop, backboard, basketball-court" by mootlak (Pixabay License), Pixabay: https://pixabay.com/videos/id-43594/
 - "Michael Jordan (51915673126).jpg" by Erik Drost (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Michael_Jordan_(51915673126).jpg
 - "GoldenGateBridge-001.jpg" by Rich Niewiroski Jr. (CC BY 2.5), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:GoldenGateBridge-001.jpg
+- "business, office, computer, man, laptop, company, corporate, meeting, work, mark" by isuruzampa (Pixabay License), Pixabay: https://pixabay.com/videos/id-268230/
+- "Alcatraz - Golden Gate Bridge (4409209727)" by Daniel Ramirez from Honolulu, USA (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=25326133
 - "Golden Gate Bridge, San Francisco, suspension bridge, landmark, architecture, en" by Liemedia (Pixabay License), Pixabay: https://pixabay.com/videos/id-17962/
 - "Golden Gate Bridge architecture 04" by Tewy (CC BY 2.5), wikimedia: https://commons.wikimedia.org/w/index.php?curid=1382903
 - "beach, sand, ocean, shoreline, sunrise, runner, man, running, jogging, silhouett" by Matthias_Groeneveld (Pixabay License), Pixabay: https://pixabay.com/videos/id-139365/
+- "concert, music festival, audience, crowd, fan, live music, singing, dancing, cla" by AldoRafa (Pixabay License), Pixabay: https://pixabay.com/videos/id-15804/
 - "shopping mall, crowd, shopper, escalator, shopping, retail, store, mall interior" by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-57128/
 - "Woman seated at a table, working in a shoe factory, Lynn, Mass. LCCN2006681290.jpg" by Johnston, Frances Benjamin, 1864-1952, photographer (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Woman_seated_at_a_table,_working_in_a_shoe_factory,_Lynn,_Mass._LCCN2006681290.jpg
 - "Nike Campus, Beaverton - DPLA - ffa63f1bbaf5cd21aeada3d3978db2b0.jpg" by Gary Halvorson, Oregon State Archives (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nike_Campus,_Beaverton_-_DPLA_-_ffa63f1bbaf5cd21aeada3d3978db2b0.jpg
@@ -70,7 +76,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "National Press Club Luncheon (52994218901).jpg" by Maryland GovPics (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:National_Press_Club_Luncheon_(52994218901).jpg
 - "stanford.edu" by stanford.edu (screenshot (commentary)), Screenshot: https://web.stanford.edu/class/e297c/trade_environment/wheeling/hnike.html
 - "runner, running, road-race, jogging, athlete, group, sport, race, outdoor, fitne" by Matthias_Groeneveld (Pixabay License), Pixabay: https://pixabay.com/videos/id-120679/
-- "sec.gov" by sec.gov (screenshot (commentary)), Screenshot: https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm
 - "Workers Vietnam" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/5923878/workers-vietnam-free-public-domain-cc0-image
 - "theasset.com" by theasset.com (screenshot (commentary)), Screenshot: https://www.theasset.com/index.php/article/56836/theasset.com
 - "cash, banknote, US dollar, hundred-dollar-bill, money, hand, counting, flipping," by 34168960 (Pixabay License), Pixabay: https://pixabay.com/videos/id-153460/
@@ -78,7 +83,8 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "phone, smartphone, mobile, portable, screen, digital, communication, texting, bu" by Natures_Embrace (Pixabay License), Pixabay: https://pixabay.com/videos/id-202987/
 - "Shoe Reference -58 (51996289449).jpg" by Art Prof from Salt Lake City, UT (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Shoe_Reference_-58_(51996289449).jpg
 - "businesswire.com" by businesswire.com (screenshot (commentary)), Screenshot: https://www.businesswire.com/news/home/20250626256960/en/nike-inc.-reports-fiscal-2025-fourth-quarter-and-full-year-results
-- "about.nike.com" by about.nike.com (screenshot (commentary)), Screenshot: https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2026-fourth-quarter-and-full-year-results
+- "woman, athlete, run, jog, race, sport, athletics" by VanzetPictures (Pixabay License), Pixabay: https://pixabay.com/videos/id-215946/
+- "investment, finance, laptop, spreadsheet, financial-chart, stock-market, data-an" by Domka_1611 (Pixabay License), Pixabay: https://pixabay.com/videos/id-148596/
 - "morningstar.com" by morningstar.com (screenshot (commentary)), Screenshot: https://www.morningstar.com/stocks/nike-earnings-china-weakness-tariffs-overshadow-progress
 - "walking, sneaker, footwear, foot, leg, person, path, forest, woodland, leaf, gra" by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-3171/
 - "beach, shore, sea, ocean, wave, sand, rock, runner, jogging, running, silhouette" by Matthias_Groeneveld (Pixabay License), Pixabay: https://pixabay.com/videos/id-139356/
