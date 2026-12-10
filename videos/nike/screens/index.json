@@ -1,0 +1,117 @@
+{
+ "cnn1998": {
+  "file": "cnn1998.png",
+  "url": "https://money.cnn.com/1998/05/12/companies/nike/",
+  "domain": "money.cnn.com",
+  "h1": null,
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "nike_fy26": {
+  "file": "nike_fy26.png",
+  "url": "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2026-fourth-quarter-and-full-year-results",
+  "domain": "about.nike.com",
+  "h1": [
+   498.65625,
+   136,
+   1399.984375,
+   307
+  ],
+  "mark": [
+   [
+    517.65625,
+    1557,
+    873.390625,
+    1583
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "asset_vietnam": {
+  "file": "asset_vietnam.png",
+  "url": "https://www.theasset.com/index.php/article/56836/theasset.com",
+  "domain": "theasset.com",
+  "h1": null,
+  "mark": [
+   [
+    240,
+    797,
+    785.984375,
+    869
+   ],
+   [
+    240,
+    869,
+    330.5,
+    941
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "sec_10k": {
+  "file": "sec_10k.png",
+  "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm",
+  "domain": "sec.gov",
+  "h1": null,
+  "mark": [
+   [
+    483.421875,
+    4303.03125,
+    664.796875,
+    4315.03125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "retail_fy25": {
+  "file": "retail_fy25.png",
+  "url": "https://www.retail-insight-network.com/news/nike-q4-2025/",
+  "domain": "retail-insight-network.com",
+  "h1": [
+   8,
+   29.4375,
+   1432,
+   66.4375
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "morningstar": {
+  "file": "morningstar.png",
+  "url": "https://www.morningstar.com/stocks/nike-earnings-china-weakness-tariffs-overshadow-progress",
+  "domain": "morningstar.com",
+  "h1": [
+   391.5,
+   104.515625,
+   1016.5,
+   190.421875
+  ],
+  "mark": [
+   [
+    397.625,
+    934.3125,
+    459.546875,
+    958.3125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ }
+}
