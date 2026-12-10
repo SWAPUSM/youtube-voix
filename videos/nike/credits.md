@@ -1,0 +1,85 @@
+# Credits images
+
+Images sous licence libre (domaine public, CC0 ou CC BY).
+
+Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette video.
+
+- "runner, running, road-race, marathon, athlete, jogging, sports-event, race-bib, " by Matthias_Groeneveld (Pixabay License), Pixabay: https://pixabay.com/videos/id-120448/
+- "The Gateway Nike Store 202103" by Wpcpey (CC BY 4.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=102415648
+- "garment factory, sewing machine, sewing, textile, fabric, garment, clothing, pro" by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115791/
+- "sneaker, shoelace, tying, hand, foot, person, athletic-shoe, black, close-up, ru" by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-8257/
+- "1964 Plymouth Valiant V200 Signet Convertible (37416447681).jpg" by Sicnag (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:1964_Plymouth_Valiant_V200_Signet_Convertible_(37416447681).jpg
+- "protest, demonstration, rally, crowd, Khabarovsk, Russia, placard, flag, public " by 16977974 (Pixabay License), Pixabay: https://pixabay.com/videos/id-78445/
+- "Nike Store Lincoln Road Mall South Beach (32950901990)" by Phillip Pessar (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=128253038
+- "Portland Oregon Aerial, June 2024.jpg" by Spicypepper999 (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Portland_Oregon_Aerial,_June_2024.jpg
+- "Track runners 1958 - Phil Knight second from right.jpg" by University of Oregon (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Track_runners_1958_-_Phil_Knight_second_from_right.jpg
+- "Stanford University Main Quad - 7 June 2009.jpg" by Steve Jurvetson from Menlo Park, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Stanford_University_Main_Quad_-_7_June_2009.jpg
+- "running, marathon, runner, race, sport, competition, running shoe, road, asphalt" by anncapictures (Pixabay License), Pixabay: https://pixabay.com/videos/id-15748/
+- "Nunobiki Road Kobe postcard.jpg" by Kusakabe Kimbei (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nunobiki_Road_Kobe_postcard.jpg
+- "AcTiger (5087991267).jpg" by israelavila (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:AcTiger_(5087991267).jpg
+- "container ship, cargo, shipping container, seaport, port, cargo ship, logistics," by bellergy (Pixabay License), Pixabay: https://pixabay.com/videos/id-23215/
+- "handshake, business, hello, agreement, partnership, cooperation, negotiation, bu" by huchideng0769 (Pixabay License), Pixabay: https://pixabay.com/videos/id-46284/
+- "1957 Oregon Ducks freshmen track.jpg" by University of Oregon (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:1957_Oregon_Ducks_freshmen_track.jpg
+- "1965 Plymouth Valiant & 1964 Plymouth Valiant Barracuda (28418584911).jpg" by Greg Gjerdingen from Willmar, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:1965_Plymouth_Valiant_%26_1964_Plymouth_Valiant_Barracuda_(28418584911).jpg
+- "Oregon National Guard Civil Support Team support World Track and Field Championships (52234972038).jpg" by Oregon National Guard (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Oregon_National_Guard_Civil_Support_Team_support_World_Track_and_Field_Championships_(52234972038).jpg
+- "Entrance to Hayward Field in November 2007.jpg" by RickObst (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Entrance_to_Hayward_Field_in_November_2007.jpg
+- "espadrille, hand sewing, jute sole, handmade shoes, artisan, woman, sewing threa" by BrunoBaly (Pixabay License), Pixabay: https://pixabay.com/videos/id-388111/
+- "Nike Cortez.jpg" by LeDroider (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nike_Cortez.jpg
+- "Waffle iron (3281062502).jpg" by Jeremy Hall (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Waffle_iron_(3281062502).jpg
+- "waffle, Belgian-waffle, chocolate, chocolate-sauce, pouring, dessert, street-foo" by tiburi (Pixabay License), Pixabay: https://pixabay.com/videos/id-3952/
+- "Nike "Moon Shoe".jpg" by Davide Costanzo (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nike_%22Moon_Shoe%22.jpg
+- "NIKE WAFFLE RACER VINTAGE (11022928805).jpg" by Kazuhiro Keino (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:NIKE_WAFFLE_RACER_VINTAGE_(11022928805).jpg
+- "road-race, runner, running, athlete, sports-event, group, race-bib, endurance, f" by Matthias_Groeneveld (Pixabay License), Pixabay: https://pixabay.com/videos/id-120683/
+- "attorney, law, judge, legal, entrepreneur, sign, warning, contract, agreement, f" by Roque_dg (Pixabay License), Pixabay: https://pixabay.com/videos/id-198901/
+- "Nike of Samothrace, Louvre.jpg" by Wilfredo Rodríguez (Wilfredor) (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nike_of_Samothrace,_Louvre.jpg
+- "Lincoln Hall in snow 20081214 - Portland State University - Portland Oregon" by Chris from Portland, Oregon, USA (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=8893145
+- "pencil, drawing, hand, notebook, paper, ruler, colored-pencil, sketch, geometry," by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-10824/
+- "architecture, drawing, sketch, architect, design, plan, hand, pen, paper, notebo" by Marhaba (Pixabay License), Pixabay: https://pixabay.com/videos/id-11453/
+- "Air max 90.JPG" by Mr._Carter4 (talk) (Uploads) (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Air_max_90.JPG
+- "Nike Store, 67 Avenue des Champs-Élysées, 75008 Paris, October 2014" by Mauro Parra-Miranda (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=36377292
+- "football, stadium, spectator, fan, crowd, grandstand, banner, flag, cheering, sp" by kropkakp (Pixabay License), Pixabay: https://pixabay.com/videos/id-165713/
+- "Michael Jordan (51915995444).jpg" by Erik Drost (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Michael_Jordan_(51915995444).jpg
+- "man, rope, workout, fitness, exercise, gym, health, training, body, strength, po" by MULTIPLECONTENTHERE (Pixabay License), Pixabay: https://pixabay.com/videos/id-200657/
+- "finance, money, currency, growth, investment, success, financial, banking, accou" by MuhammadAhmad10 (Pixabay License), Pixabay: https://pixabay.com/videos/id-349091/
+- "UNC chapel hill kenan football stadium aerial.jpg" by CramBetter.com (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:UNC_chapel_hill_kenan_football_stadium_aerial.jpg
+- "classic-car, sedan, luxury-car, vintage-car, automobile, road, driving, coastal-" by KaiMiano (Pixabay License), Pixabay: https://pixabay.com/videos/id-13596/
+- "Michael Jordan (51915669756).jpg" by Erik Drost (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Michael_Jordan_(51915669756).jpg
+- "money, cash, US dollar, banknote, hundred-dollar bill, counting, hand, wooden ta" by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-50628/
+- "gymnasium, school, indoor, sports-hall, basketball, basketball-hoop, handball, h" by LadislavBur (Pixabay License), Pixabay: https://pixabay.com/videos/id-43731/
+- "Pair red black Air Jordan" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/8846989/photo-image-art-vintage-public-domain
+- "basketball, player, man, basketball hoop, shooting, outdoor court, sport, traini" by mootlak (Pixabay License), Pixabay: https://pixabay.com/videos/id-43593/
+- "1985 Air Jordan 1s.jpg" by Smithsonian Institute (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:1985_Air_Jordan_1s.jpg
+- "Jordan colection (Unsplash).jpg" by Hermes Rivera hermez777 (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Jordan_colection_(Unsplash).jpg
+- "basketball, man, player, dribbling, basketball-hoop, backboard, basketball-court" by mootlak (Pixabay License), Pixabay: https://pixabay.com/videos/id-43594/
+- "Michael Jordan (51915673126).jpg" by Erik Drost (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Michael_Jordan_(51915673126).jpg
+- "GoldenGateBridge-001.jpg" by Rich Niewiroski Jr. (CC BY 2.5), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:GoldenGateBridge-001.jpg
+- "Golden Gate Bridge, San Francisco, suspension bridge, landmark, architecture, en" by Liemedia (Pixabay License), Pixabay: https://pixabay.com/videos/id-17962/
+- "Golden Gate Bridge architecture 04" by Tewy (CC BY 2.5), wikimedia: https://commons.wikimedia.org/w/index.php?curid=1382903
+- "beach, sand, ocean, shoreline, sunrise, runner, man, running, jogging, silhouett" by Matthias_Groeneveld (Pixabay License), Pixabay: https://pixabay.com/videos/id-139365/
+- "shopping mall, crowd, shopper, escalator, shopping, retail, store, mall interior" by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-57128/
+- "Woman seated at a table, working in a shoe factory, Lynn, Mass. LCCN2006681290.jpg" by Johnston, Frances Benjamin, 1864-1952, photographer (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Woman_seated_at_a_table,_working_in_a_shoe_factory,_Lynn,_Mass._LCCN2006681290.jpg
+- "Nike Campus, Beaverton - DPLA - ffa63f1bbaf5cd21aeada3d3978db2b0.jpg" by Gary Halvorson, Oregon State Archives (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nike_Campus,_Beaverton_-_DPLA_-_ffa63f1bbaf5cd21aeada3d3978db2b0.jpg
+- "container, port, cargo, crane, container ship, harbor, shipping, logistics, frei" by bellergy (Pixabay License), Pixabay: https://pixabay.com/videos/id-23008/
+- "money, cash, dollar, banknote, currency, counting, counting money, hand, woman, " by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-50622/
+- "sewing machine, sewing, seamstress, tailor, workshop, garment, fabric, textile, " by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115790/
+- "soccer, soccer ball, sport, player, foot, leg, sneaker, artificial turf, field, " by u_sajylqtz0q (Pixabay License), Pixabay: https://pixabay.com/videos/id-147704/
+- "protest, demonstration, rally, crowd, people, Khabarovsk, Russia, megaphone, fla" by 16977974 (Pixabay License), Pixabay: https://pixabay.com/videos/id-78448/
+- "lithub.com" by lithub.com (screenshot (commentary)), Screenshot: https://lithub.com/the-student-movements-that-went-toe-to-toe-with-nike/
+- "protest, demonstration, activism, protest sign, placard, humanity, humility, fac" by Joyvideo123 (Pixabay License), Pixabay: https://pixabay.com/videos/id-41516/
+- "shopping, mall, people, crowd, centre, stockport, town" by LeeMurfittDesigns (Pixabay License), Pixabay: https://pixabay.com/videos/id-74628/
+- "National Press Club Luncheon (52994218901).jpg" by Maryland GovPics (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:National_Press_Club_Luncheon_(52994218901).jpg
+- "stanford.edu" by stanford.edu (screenshot (commentary)), Screenshot: https://web.stanford.edu/class/e297c/trade_environment/wheeling/hnike.html
+- "runner, running, road-race, jogging, athlete, group, sport, race, outdoor, fitne" by Matthias_Groeneveld (Pixabay License), Pixabay: https://pixabay.com/videos/id-120679/
+- "sec.gov" by sec.gov (screenshot (commentary)), Screenshot: https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm
+- "Workers Vietnam" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/5923878/workers-vietnam-free-public-domain-cc0-image
+- "theasset.com" by theasset.com (screenshot (commentary)), Screenshot: https://www.theasset.com/index.php/article/56836/theasset.com
+- "cash, banknote, US dollar, hundred-dollar-bill, money, hand, counting, flipping," by 34168960 (Pixabay License), Pixabay: https://pixabay.com/videos/id-153460/
+- "stadium, indoor stadium, sports event, running event, runner, crowd, spectator, " by glorydays2012pro (Pixabay License), Pixabay: https://pixabay.com/videos/id-8140/
+- "phone, smartphone, mobile, portable, screen, digital, communication, texting, bu" by Natures_Embrace (Pixabay License), Pixabay: https://pixabay.com/videos/id-202987/
+- "Shoe Reference -58 (51996289449).jpg" by Art Prof from Salt Lake City, UT (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Shoe_Reference_-58_(51996289449).jpg
+- "businesswire.com" by businesswire.com (screenshot (commentary)), Screenshot: https://www.businesswire.com/news/home/20250626256960/en/nike-inc.-reports-fiscal-2025-fourth-quarter-and-full-year-results
+- "about.nike.com" by about.nike.com (screenshot (commentary)), Screenshot: https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2026-fourth-quarter-and-full-year-results
+- "morningstar.com" by morningstar.com (screenshot (commentary)), Screenshot: https://www.morningstar.com/stocks/nike-earnings-china-weakness-tariffs-overshadow-progress
+- "walking, sneaker, footwear, foot, leg, person, path, forest, woodland, leaf, gra" by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-3171/
+- "beach, shore, sea, ocean, wave, sand, rock, runner, jogging, running, silhouette" by Matthias_Groeneveld (Pixabay License), Pixabay: https://pixabay.com/videos/id-139356/
+- "Seoul, South Korea, night, city, traffic, car, street, road, aerial, light-trail" by RafterJr72 (Pixabay License), Pixabay: https://pixabay.com/videos/id-21118/
