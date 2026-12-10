@@ -1,0 +1,2412 @@
+{
+ "engine": "motion",
+ "ready": true,
+ "crf": 22,
+ "music": [
+  {
+   "p": 1,
+   "mood": "calm"
+  },
+  {
+   "p": 3,
+   "mood": "tense"
+  },
+  {
+   "p": 5,
+   "mood": "calm"
+  },
+  {
+   "p": 12,
+   "mood": "build"
+  },
+  {
+   "p": 19,
+   "mood": "build"
+  },
+  {
+   "p": 23,
+   "mood": "tense"
+  },
+  {
+   "p": 26,
+   "mood": "build"
+  },
+  {
+   "p": 33,
+   "mood": "peak"
+  },
+  {
+   "p": 39,
+   "mood": "build"
+  },
+  {
+   "p": 44,
+   "mood": "peak"
+  },
+  {
+   "p": 47,
+   "mood": "dark"
+  },
+  {
+   "p": 56,
+   "mood": "tense"
+  },
+  {
+   "p": 61,
+   "mood": "build"
+  },
+  {
+   "p": 66,
+   "mood": "peak"
+  },
+  {
+   "p": 68,
+   "mood": "tense"
+  },
+  {
+   "p": 74,
+   "mood": "calm"
+  }
+ ],
+ "palette": [
+  [
+   1,
+   [
+    255,
+    106,
+    0
+   ]
+  ],
+  [
+   5,
+   [
+    200,
+    140,
+    60
+   ]
+  ],
+  [
+   12,
+   [
+    255,
+    212,
+    0
+   ]
+  ],
+  [
+   17,
+   [
+    255,
+    106,
+    0
+   ]
+  ],
+  [
+   26,
+   [
+    200,
+    40,
+    40
+   ]
+  ],
+  [
+   39,
+   [
+    255,
+    212,
+    0
+   ]
+  ],
+  [
+   47,
+   [
+    120,
+    90,
+    70
+   ]
+  ],
+  [
+   61,
+   [
+    255,
+    106,
+    0
+   ]
+  ],
+  [
+   74,
+   [
+    255,
+    212,
+    0
+   ]
+  ]
+ ],
+ "shorts": [
+  {
+   "key": "swoosh",
+   "title": "The $35 logo",
+   "from": 19,
+   "to": 24,
+   "cover": "real:nikestore:7",
+   "hook_line": "A *$35* logo",
+   "hook": "The Nike swoosh is one of the most famous logos on Earth. It was drawn by a student. And it cost thirty five dollars."
+  },
+  {
+   "key": "jordan",
+   "title": "Jordan didn't\\Nwant Nike",
+   "from": 28,
+   "to": 37,
+   "cover": "real:jordan2:0",
+   "hook_line": "He *didn't* want Nike",
+   "hook": "In nineteen eighty four, Michael Jordan did not want to sign with Nike. He loved Adidas. That deal became the most famous in sports."
+  },
+  {
+   "key": "justdoit",
+   "title": "Just Do It's\\Ndark origin",
+   "from": 39,
+   "to": 45,
+   "cover": "real:goldengate:1",
+   "hook_line": "A *dark* origin",
+   "hook": "Just do it. Three of the most famous words in advertising. And they came from the last words of a convicted murderer."
+  },
+  {
+   "key": "waffle",
+   "title": "The waffle iron\\Nthat built Nike",
+   "from": 12,
+   "to": 16,
+   "cover": "real:waffleiron:1",
+   "hook_line": "A *waffle* iron",
+   "hook": "One of Nike's first big hits was born at breakfast. Its co-founder ruined his wife's waffle iron. And changed running shoes forever."
+  }
+ ],
+ "outro": 16,
+ "channel": "Hidden Empires",
+ "parallax": true,
+ "theme": {
+  "accent": [
+   255,
+   106,
+   0
+  ],
+  "gold": [
+   255,
+   212,
+   0
+  ],
+  "bg": [
+   10,
+   8,
+   6
+  ],
+  "glows": [
+   [
+    95,
+    45,
+    10
+   ],
+   [
+    80,
+    66,
+    12
+   ],
+   [
+    40,
+    24,
+    10
+   ]
+  ]
+ },
+ "title": "Nike Doesn't Make Shoes",
+ "titles": [
+  "Nike Doesn't Make Shoes",
+  "The Hidden Story of Nike: An Empire Without Factories",
+  "The $35 Logo That Built a $46 Billion Empire"
+ ],
+ "description": "Nike sells more than $46 billion a year. Yet nearly every pair with a swoosh comes out of a factory Nike does not own.\n\nThe hidden story of Nike: Phil Knight selling Onitsuka Tiger shoes from the trunk of his car, Bill Bowerman's waffle iron, the $35 swoosh, Michael Jordan and the Air Jordan, 'Just Do It', the sweatshop scandal of the 1990s, and how Nike works today.\n\nFigures: Nike annual reports (10-K fiscal 2025 and 2026) and Nike results. Jordan's earnings are a Forbes estimate; Knight's swoosh quote is as reported.",
+ "tags": [
+  "Nike",
+  "Phil Knight",
+  "Bill Bowerman",
+  "Michael Jordan",
+  "Air Jordan",
+  "Just Do It",
+  "swoosh",
+  "Shoe Dog",
+  "sweatshops",
+  "business documentary",
+  "brand history"
+ ],
+ "thumbnails": [],
+ "scenes": [
+  {
+   "p": 1,
+   "shots": [
+    {
+     "clip": "clips:running:2",
+     "start": 1,
+     "big": "$46 billion a year",
+     "cues": {
+      "big": "forty six billion dollars"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:nikestore:4",
+     "label": "Nike · the world's biggest sportswear company",
+     "move": "push",
+     "at": "It is the"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "shots": [
+    {
+     "words": [
+      "Nike does not",
+      "*make shoes.*"
+     ],
+     "size": 150,
+     "style": "stamp",
+     "cues": {
+      "w0": "Nike does not",
+      "w1": "make shoes"
+     }
+    },
+    {
+     "clip": "clips:factory:4",
+     "start": 1,
+     "big": "Not Nike's factory",
+     "cues": {
+      "big": "Nike does not own"
+     },
+     "at": "Nearly every pair"
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "shots": [
+    {
+     "clip": "clips:sneakers:2",
+     "start": 1,
+     "big": "So what is Nike selling?",
+     "cues": {
+      "big": "what exactly is Nike selling"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:valiant:6",
+     "big": "A car full of sneakers",
+     "cues": {
+      "big": "car full of Japanese sneakers"
+     },
+     "style": "lower",
+     "at": "How did a"
+    },
+    {
+     "clip": "clips:protest:1",
+     "start": 1,
+     "big": "Almost destroyed",
+     "cues": {
+      "big": "almost destroy itself"
+     },
+     "at": "And why did"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "Nike",
+      "kicker": "The hidden story of"
+     },
+     "pick": "real:nikestore:7",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The car trunk",
+      "kicker": "Chapter 1"
+     },
+     "pick": "real:oregon:0",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    },
+    {
+     "profile": {
+      "name": "Phil Knight",
+      "facts": [
+       "Runner from Oregon",
+       "Coached by Bill Bowerman",
+       "Stanford business school"
+      ],
+      "kicker": "Co-founder"
+     },
+     "img": true,
+     "pick": "real:knight:0",
+     "cues": {
+      "f0": "run track",
+      "f1": "Bill Bowerman",
+      "f2": "Stanford"
+     },
+     "at": "He had run"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:stanford:0",
+     "label": "Stanford University",
+     "move": "push"
+    },
+    {
+     "words": [
+      "Made in Japan:",
+      "*cheap and good.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "Cheap, good quality",
+      "w1": "made in Japan"
+     },
+     "at": "Cheap, good quality"
+    },
+    {
+     "clip": "clips:running:1",
+     "start": 1,
+     "big": "Next: running shoes",
+     "cues": {
+      "big": "running shoes"
+     },
+     "at": "Knight believed"
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1962,
+       1964,
+       1971,
+       1984,
+       1988,
+       1996,
+       1998,
+       2026
+      ],
+      "from": 1962,
+      "focus": 1962,
+      "caption": "Japan"
+     },
+     "cues": {
+      "move": "flew to Japan"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:kobe:1",
+     "label": "Kobe, Japan · home of Onitsuka",
+     "move": "left",
+     "at": "He walked into"
+    },
+    {
+     "img": true,
+     "pick": "real:tiger:0",
+     "big": "Blue Ribbon Sports",
+     "cues": {
+      "big": "Blue Ribbon Sports"
+     },
+     "at": "And when they"
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "shots": [
+    {
+     "words": [
+      "There was no",
+      "*Blue Ribbon Sports.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "There was no",
+      "w1": "Not yet"
+     }
+    },
+    {
+     "clip": "clips:container:1",
+     "start": 1,
+     "big": "Samples on the way",
+     "cues": {
+      "big": "send him samples"
+     },
+     "at": "But Onitsuka"
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1962,
+       1964,
+       1971,
+       1984,
+       1988,
+       1996,
+       1998,
+       2026
+      ],
+      "from": 1962,
+      "focus": 1964,
+      "caption": "January 1964"
+     },
+     "cues": {
+      "move": "January nineteen sixty four"
+     }
+    },
+    {
+     "clip": "clips:handshake:0",
+     "start": 1,
+     "big": "A handshake",
+     "cues": {
+      "big": "shook hands"
+     },
+     "at": "Knight and his"
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 500,
+      "prefix": "$",
+      "kicker": "Each partner put in",
+      "sub": "1964"
+     },
+     "cues": {
+      "count": "five hundred dollars"
+     },
+     "pick": "real:knight:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "Each put in"
+    },
+    {
+     "img": true,
+     "pick": "real:tiger:0",
+     "big": "300 pairs",
+     "cues": {
+      "big": "three hundred pairs"
+     },
+     "style": "lower",
+     "at": "Their first order"
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:valiant:1",
+     "label": "A Plymouth Valiant · Knight's first 'store'",
+     "move": "left"
+    },
+    {
+     "img": true,
+     "pick": "real:hayward:4",
+     "big": "Track meet to track meet",
+     "cues": {
+      "big": "track meet to track meet"
+     },
+     "at": "He drove from"
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 254,
+      "prefix": "$",
+      "kicker": "Profit · first year",
+      "sub": "Phil Knight, 1998 speech"
+     },
+     "cues": {
+      "count": "two hundred and fifty four dollars"
+     },
+     "pick": "real:valiant:6",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "That first year"
+    }
+   ]
+  },
+  {
+   "p": 11,
+   "shots": [
+    {
+     "words": [
+      "They did not",
+      "*make shoes.*"
+     ],
+     "size": 150,
+     "style": "stamp",
+     "cues": {
+      "w0": "did not make shoes",
+      "w1": "with a story"
+     },
+     "at": "Because from day"
+    }
+   ]
+  },
+  {
+   "p": 12,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The waffle iron",
+      "kicker": "Chapter 2"
+     },
+     "pick": "real:hayward:3",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 13,
+   "shots": [
+    {
+     "clip": "clips:workshop:0",
+     "start": 1,
+     "big": "Cut. Glue. Rebuild.",
+     "cues": {
+      "big": "cut them, glued them"
+     }
+    },
+    {
+     "clip": "clips:track:5",
+     "start": 1,
+     "big": "Lighter. Softer. Better.",
+     "cues": {
+      "big": "lighter, softer, better"
+     },
+     "at": "He wanted them"
+    },
+    {
+     "img": true,
+     "pick": "real:cortez2:0",
+     "label": "The Nike Cortez",
+     "move": "push",
+     "at": "His ideas helped"
+    }
+   ]
+  },
+  {
+   "p": 14,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1962,
+       1964,
+       1971,
+       1984,
+       1988,
+       1996,
+       1998,
+       2026
+      ],
+      "from": 1964,
+      "focus": 1971,
+      "caption": "1971"
+     },
+     "cues": {
+      "move": "nineteen seventy one"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:waffleiron:1",
+     "big": "His wife's waffle iron",
+     "cues": {
+      "big": "waffle iron"
+     },
+     "at": "He looked at"
+    }
+   ]
+  },
+  {
+   "p": 15,
+   "shots": [
+    {
+     "clip": "clips:waffle:5",
+     "start": 1,
+     "big": "Liquid rubber",
+     "cues": {
+      "big": "liquid rubber"
+     }
+    },
+    {
+     "words": [
+      "A ruined",
+      "*wedding gift.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "was ruined",
+      "w1": "wedding gift"
+     },
+     "at": "The waffle iron"
+    },
+    {
+     "img": true,
+     "pick": "real:bowerman:0",
+     "big": "The waffle sole",
+     "cues": {
+      "big": "waffle sole"
+     },
+     "style": "lower",
+     "at": "But the pattern"
+    }
+   ]
+  },
+  {
+   "p": 16,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:waffle2:0",
+     "label": "Waffle sole · Nike",
+     "move": "push"
+    },
+    {
+     "clip": "clips:running:4",
+     "start": 1,
+     "big": "A best seller",
+     "cues": {
+      "big": "best selling"
+     },
+     "at": "And it became"
+    }
+   ]
+  },
+  {
+   "p": 17,
+   "shots": [
+    {
+     "clip": "clips:contract:0",
+     "start": 1,
+     "big": "It ended in court",
+     "cues": {
+      "big": "ended in court"
+     }
+    },
+    {
+     "words": [
+      "Their own brand.",
+      "*Fast.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "their own brand",
+      "w1": "Fast"
+     },
+     "at": "Knight and Bowerman"
+    }
+   ]
+  },
+  {
+   "p": 18,
+   "shots": [
+    {
+     "words": [
+      "Born in",
+      "*a dream.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Jeff Johnson",
+      "w1": "in a dream"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:nikegoddess:0",
+     "label": "Nike · Greek goddess of victory · Louvre",
+     "move": "push",
+     "at": "Nike. The Greek"
+    }
+   ]
+  },
+  {
+   "p": 19,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:psu:7",
+     "label": "Portland State University",
+     "move": "left"
+    },
+    {
+     "clip": "clips:drawing:1",
+     "start": 1,
+     "big": "Carolyn Davidson",
+     "cues": {
+      "big": "Carolyn Davidson"
+     },
+     "at": "called Carolyn"
+    }
+   ]
+  },
+  {
+   "p": 20,
+   "shots": [
+    {
+     "clip": "clips:drawing:2",
+     "start": 1,
+     "big": "A swoosh",
+     "cues": {
+      "big": "A swoosh"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 35,
+      "prefix": "$",
+      "kicker": "Price of the swoosh",
+      "sub": "1971"
+     },
+     "cues": {
+      "count": "Thirty five dollars"
+     },
+     "pick": "real:nikestore:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "She sent"
+    }
+   ]
+  },
+  {
+   "p": 21,
+   "shots": [
+    {
+     "quote": "I don't love it, but it will grow on me.",
+     "by": "Phil Knight · on the swoosh (reported)",
+     "cues": {
+      "w0": "I don't love it"
+     }
+    }
+   ]
+  },
+  {
+   "p": 22,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:nikestore:6",
+     "label": "The swoosh · one of the world's best-known logos",
+     "move": "push"
+    },
+    {
+     "words": [
+      "A gold ring.",
+      "*500 shares.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "gold swoosh ring",
+      "w1": "five hundred shares"
+     },
+     "at": "Years later"
+    }
+   ]
+  },
+  {
+   "p": 23,
+   "shots": [
+    {
+     "words": [
+      "The swoosh was",
+      "*the product.*"
+     ],
+     "size": 150,
+     "style": "stamp",
+     "cues": {
+      "w0": "not just a logo",
+      "w1": "It was the product"
+     }
+    }
+   ]
+  },
+  {
+   "p": 24,
+   "shots": [
+    {
+     "hf": "model_flow",
+     "data": {
+      "title": "What Nike really sells",
+      "labels": [
+       "Factory",
+       "Shoe",
+       "Swoosh"
+      ],
+      "icons": [
+       "store",
+       "key",
+       "money"
+      ],
+      "chips": [
+       "Rubber, foam, fabric",
+       "Anyone can make",
+       "Only Nike"
+      ]
+     },
+     "cues": {
+      "top": "think about it",
+      "k0": "rubber, foam",
+      "k1": "Anyone with a factory",
+      "k2": "Only Nike"
+     },
+     "sfx": [
+      [
+       "pop",
+       "k0",
+       0.8
+      ],
+      [
+       "pop",
+       "k1",
+       0.9
+      ],
+      [
+       "pop",
+       "k2",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 25,
+   "shots": [
+    {
+     "clip": "clips:crowd:0",
+     "start": 1,
+     "big": "It needed heroes",
+     "cues": {
+      "big": "It needed heroes"
+     }
+    }
+   ]
+  },
+  {
+   "p": 26,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The hero",
+      "kicker": "Chapter 3"
+     },
+     "pick": "real:jordan2:0",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    },
+    {
+     "clip": "clips:gym:1",
+     "start": 1,
+     "big": "Reebok and aerobics",
+     "cues": {
+      "big": "aerobics shoes"
+     },
+     "at": "A rival called"
+    },
+    {
+     "clip": "clips:stock:2",
+     "start": 1,
+     "big": "First quarterly loss",
+     "cues": {
+      "big": "first quarterly loss"
+     },
+     "at": "And in nineteen"
+    }
+   ]
+  },
+  {
+   "p": 27,
+   "shots": [
+    {
+     "words": [
+      "It needed",
+      "*a miracle.*"
+     ],
+     "size": 170,
+     "style": "stamp",
+     "cues": {
+      "w0": "needed a",
+      "w1": "miracle"
+     }
+    }
+   ]
+  },
+  {
+   "p": 28,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:unc:2",
+     "label": "University of North Carolina",
+     "move": "left"
+    },
+    {
+     "profile": {
+      "name": "Michael Jordan",
+      "facts": [
+       "21 years old",
+       "North Carolina",
+       "Basketball"
+      ],
+      "kicker": "1984"
+     },
+     "img": true,
+     "pick": "real:jordan2:0",
+     "cues": {
+      "f0": "His name was",
+      "f1": "Michael Jordan"
+     },
+     "at": "His name was"
+    }
+   ]
+  },
+  {
+   "p": 29,
+   "shots": [
+    {
+     "words": [
+      "Jordan did not",
+      "*want Nike.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Jordan did not",
+      "w1": "want Nike"
+     }
+    },
+    {
+     "cols": [
+      {
+       "big": "Adidas",
+       "sub": "loved"
+      },
+      {
+       "big": "Converse",
+       "sub": "in college"
+      },
+      {
+       "big": "Nike",
+       "sub": "running only",
+       "highlight": true
+      }
+     ],
+     "at": "He loved Adidas",
+     "cues": {
+      "c0": "loved Adidas",
+      "c1": "wore Converse",
+      "c2": "running company"
+     }
+    }
+   ]
+  },
+  {
+   "p": 30,
+   "shots": [
+    {
+     "clip": "clips:car_road:0",
+     "start": 1,
+     "big": "His mother pushed him",
+     "cues": {
+      "big": "his mother"
+     }
+    }
+   ]
+  },
+  {
+   "p": 31,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 500000,
+      "prefix": "$",
+      "kicker": "Per year · 5 years",
+      "sub": "Jordan's first Nike deal, 1984"
+     },
+     "cues": {
+      "count": "five hundred thousand dollars"
+     },
+     "pick": "real:jordan2:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "clip": "clips:money:1",
+     "start": 1,
+     "big": "A cut of every shoe",
+     "cues": {
+      "big": "a cut of every shoe"
+     },
+     "at": "But the real"
+    }
+   ]
+  },
+  {
+   "p": 32,
+   "shots": [
+    {
+     "words": [
+      "Not paying him.",
+      "*Building a brand.*"
+     ],
+     "size": 140,
+     "style": "stamp",
+     "cues": {
+      "w0": "wear shoes",
+      "w1": "building a brand"
+     }
+    }
+   ]
+  },
+  {
+   "p": 33,
+   "shots": [
+    {
+     "clip": "clips:basketball:2",
+     "start": 1,
+     "big": "The NBA stepped in",
+     "cues": {
+      "big": "league stepped in"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:airjordan2:7",
+     "big": "Red and black",
+     "cues": {
+      "big": "red and black"
+     },
+     "style": "lower",
+     "at": "The NBA had"
+    }
+   ]
+  },
+  {
+   "p": 34,
+   "shots": [
+    {
+     "words": [
+      "Nike did",
+      "*the opposite.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "Nike did",
+      "w1": "the opposite"
+     }
+    },
+    {
+     "clip": "clips:basketball:5",
+     "start": 1,
+     "big": "Too bold for the league",
+     "cues": {
+      "big": "so bold"
+     },
+     "at": "These shoes are"
+    }
+   ]
+  },
+  {
+   "p": 35,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 3,
+      "prefix": "$",
+      "suffix": "M",
+      "kicker": "Air Jordan goal",
+      "sub": "First year"
+     },
+     "cues": {
+      "count": "three million dollars"
+     },
+     "pick": "real:airjordan2:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 36,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 126,
+      "prefix": "$",
+      "suffix": "M",
+      "kicker": "Air Jordan sales",
+      "sub": "First year"
+     },
+     "cues": {
+      "count": "one hundred and twenty six million"
+     },
+     "pick": "real:airjordan2:4",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 37,
+   "shots": [
+    {
+     "clip": "clips:basketball:3",
+     "start": 1,
+     "big": "Billions every year",
+     "cues": {
+      "big": "billions of dollars every year"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 1.3,
+      "prefix": "$",
+      "suffix": "B",
+      "dec": 1,
+      "kicker": "Jordan's earnings from Nike",
+      "sub": "Forbes estimate"
+     },
+     "cues": {
+      "count": "one point three billion"
+     },
+     "pick": "real:jordan2:6",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "And according to"
+    }
+   ]
+  },
+  {
+   "p": 38,
+   "shots": [
+    {
+     "words": [
+      "A logo. A hero.",
+      "*A voice.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "had a logo",
+      "w1": "A voice"
+     }
+    }
+   ]
+  },
+  {
+   "p": 39,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "Three words",
+      "kicker": "Chapter 4"
+     },
+     "pick": "real:goldengate:1",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    },
+    {
+     "timeline": {
+      "years": [
+       1962,
+       1964,
+       1971,
+       1984,
+       1988,
+       1996,
+       1998,
+       2026
+      ],
+      "from": 1984,
+      "focus": 1988,
+      "caption": "1988"
+     },
+     "cues": {
+      "move": "nineteen eighty eight"
+     },
+     "at": "In nineteen eighty"
+    }
+   ]
+  },
+  {
+   "p": 40,
+   "shots": [
+    {
+     "words": [
+      "The strangest",
+      "*place imaginable.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "the strangest",
+      "w1": "place imaginable"
+     }
+    },
+    {
+     "words": [
+      "\"Let's",
+      "*do it.\"*"
+     ],
+     "size": 190,
+     "style": "stamp",
+     "cues": {
+      "w0": "Gilmore said",
+      "w1": "let's do it"
+     },
+     "at": "Gilmore said"
+    }
+   ]
+  },
+  {
+   "p": 41,
+   "shots": [
+    {
+     "words": [
+      "Just",
+      "*do it.*"
+     ],
+     "size": 220,
+     "style": "stamp",
+     "cues": {
+      "w0": "changed one word",
+      "w1": "Just do it"
+     }
+    }
+   ]
+  },
+  {
+   "p": 42,
+   "shots": [
+    {
+     "clip": "clips:bridge:2",
+     "start": 1,
+     "big": "Walt Stack, 80",
+     "cues": {
+      "big": "Walt Stack"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:goldengate:3",
+     "label": "Golden Gate Bridge · San Francisco",
+     "move": "push",
+     "at": "running across"
+    }
+   ]
+  },
+  {
+   "p": 43,
+   "shots": [
+    {
+     "clip": "clips:sunrise_run:2",
+     "start": 1,
+     "big": "It was about you",
+     "cues": {
+      "big": "It was about you"
+     }
+    }
+   ]
+  },
+  {
+   "p": 44,
+   "shots": [
+    {
+     "hf": "race",
+     "data": {
+      "kicker": "North America",
+      "title": "Nike's share of sports shoes",
+      "items": [
+       {
+        "name": "1988",
+        "value": 18
+       },
+       {
+        "name": "1998",
+        "value": 43,
+        "hl": true
+       }
+      ],
+      "flash": "18% → 43%",
+      "source": "Market share, 1988–1998"
+     },
+     "cues": {
+      "b0": "eighteen percent",
+      "b1": "forty three percent",
+      "flash": "forty three percent"
+     },
+     "sfx": [
+      [
+       "impact",
+       "flash",
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 45,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "$35",
+       "sub": "a logo"
+      },
+      {
+       "big": "1",
+       "sub": "basketball player"
+      },
+      {
+       "big": "3",
+       "sub": "words",
+       "highlight": true
+      }
+     ],
+     "cues": {
+      "c0": "thirty five dollar logo",
+      "c1": "A basketball player",
+      "c2": "Three words"
+     }
+    },
+    {
+     "words": [
+      "All of it was",
+      "*emotion.*"
+     ],
+     "size": 160,
+     "style": "stamp",
+     "cues": {
+      "w0": "All of it",
+      "w1": "was emotion"
+     },
+     "at": "All of it"
+    }
+   ]
+  },
+  {
+   "p": 46,
+   "shots": [
+    {
+     "clip": "clips:shopping:2",
+     "start": 1,
+     "big": "One simple question",
+     "cues": {
+      "big": "a simple question"
+     }
+    }
+   ]
+  },
+  {
+   "p": 47,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "Who makes the shoes?",
+      "kicker": "Chapter 5"
+     },
+     "pick": "real:indonesia:1",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 48,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:beaverton:0",
+     "label": "Nike headquarters · Beaverton, Oregon",
+     "move": "left"
+    },
+    {
+     "clip": "clips:container:2",
+     "start": 1,
+     "big": "Made far away",
+     "cues": {
+      "big": "made far away"
+     },
+     "at": "to have them"
+    },
+    {
+     "map": {
+      "from": [
+       70,
+       -15,
+       150,
+       45
+      ],
+      "to": [
+       90,
+       -12,
+       140,
+       40
+      ],
+      "highlight": [
+       "Japan",
+       "South Korea",
+       "Taiwan",
+       "Indonesia",
+       "China",
+       "Vietnam"
+      ],
+      "move_time": 1.2
+     },
+     "label": "Japan → Korea → Taiwan → Indonesia, China, Vietnam",
+     "at": "First Japan",
+     "cues": {}
+    }
+   ]
+  },
+  {
+   "p": 49,
+   "shots": [
+    {
+     "words": [
+      "No factories.",
+      "*Just contracts.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "No factories",
+      "w1": "Just contracts"
+     }
+    },
+    {
+     "clip": "clips:money:0",
+     "start": 1,
+     "big": "Brilliant for profits",
+     "cues": {
+      "big": "No workers"
+     },
+     "at": "No workers"
+    }
+   ]
+  },
+  {
+   "p": 50,
+   "shots": [
+    {
+     "clip": "clips:workshop:4",
+     "start": 1,
+     "big": "Inside those factories?",
+     "cues": {
+      "big": "inside those factories"
+     }
+    }
+   ]
+  },
+  {
+   "p": 51,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1962,
+       1964,
+       1971,
+       1984,
+       1988,
+       1996,
+       1998,
+       2026
+      ],
+      "from": 1988,
+      "focus": 1996,
+      "caption": "1993 · Indonesia"
+     },
+     "cues": {
+      "move": "nineteen ninety three"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:indonesia:1",
+     "big": "Low pay. Long hours.",
+     "cues": {
+      "big": "Long hours"
+     },
+     "style": "lower",
+     "at": "Low pay."
+    }
+   ]
+  },
+  {
+   "p": 52,
+   "shots": [
+    {
+     "clip": "clips:sneakers:5",
+     "start": 1,
+     "big": "Life magazine · 1996",
+     "cues": {
+      "big": "Life magazine"
+     }
+    },
+    {
+     "words": [
+      "Children stitching",
+      "*soccer balls.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "children stitching",
+      "w1": "soccer balls"
+     },
+     "at": "with photos"
+    }
+   ]
+  },
+  {
+   "p": 53,
+   "shots": [
+    {
+     "clip": "clips:protest:3",
+     "start": 1,
+     "big": "Students protested",
+     "cues": {
+      "big": "Students protested"
+     }
+    },
+    {
+     "screen": "lithub",
+     "cues": {
+      "mark": "cut their deals"
+     },
+     "at": "They demanded"
+    },
+    {
+     "clip": "clips:protest:0",
+     "start": 1,
+     "big": "A coach quit",
+     "cues": {
+      "big": "quit his job"
+     },
+     "at": "A college soccer"
+    }
+   ]
+  },
+  {
+   "p": 54,
+   "shots": [
+    {
+     "words": [
+      "Dreams →",
+      "*nightmares.*"
+     ],
+     "size": 170,
+     "style": "stamp",
+     "cues": {
+      "w0": "sold dreams",
+      "w1": "nightmares"
+     }
+    }
+   ]
+  },
+  {
+   "p": 55,
+   "shots": [
+    {
+     "clip": "clips:shopping:4",
+     "start": 1,
+     "big": "Nothing to fall back on",
+     "cues": {
+      "big": "nothing else to fall back on"
+     }
+    }
+   ]
+  },
+  {
+   "p": 56,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1962,
+       1964,
+       1971,
+       1984,
+       1988,
+       1996,
+       1998,
+       2026
+      ],
+      "from": 1996,
+      "focus": 1998,
+      "caption": "May 1998"
+     },
+     "cues": {
+      "move": "May nineteen ninety eight"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:pressclub:5",
+     "label": "National Press Club · Washington",
+     "move": "push",
+     "at": "Phil Knight walked"
+    }
+   ]
+  },
+  {
+   "p": 57,
+   "shots": [
+    {
+     "quote": "The Nike product has become synonymous with slave wages, forced overtime, and arbitrary abuse.",
+     "by": "Phil Knight · Nike CEO · May 1998",
+     "cues": {
+      "w0": "The Nike product"
+     }
+    }
+   ]
+  },
+  {
+   "p": 58,
+   "shots": [
+    {
+     "screen": "stanford_1998",
+     "cues": {
+      "mark": "admitting they had a point"
+     }
+    }
+   ]
+  },
+  {
+   "p": 59,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "Age",
+       "sub": "higher minimum"
+      },
+      {
+       "big": "Inspectors",
+       "sub": "from outside"
+      },
+      {
+       "big": "Rules",
+       "sub": "for suppliers",
+       "highlight": true
+      }
+     ],
+     "cues": {
+      "c0": "higher minimum age",
+      "c1": "Outside inspectors",
+      "c2": "Better rules"
+     }
+    }
+   ]
+  },
+  {
+   "p": 60,
+   "shots": [
+    {
+     "clip": "clips:factory:4",
+     "start": 2,
+     "big": "It did not fix everything",
+     "cues": {
+      "big": "did not fix everything"
+     }
+    },
+    {
+     "clip": "clips:running:0",
+     "start": 1,
+     "big": "The brand recovered",
+     "cues": {
+      "big": "the brand recovered"
+     },
+     "at": "And slowly"
+    }
+   ]
+  },
+  {
+   "p": 61,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "Nike today",
+      "kicker": "Chapter 6"
+     },
+     "pick": "real:beaverton:0",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 62,
+   "shots": [
+    {
+     "screen": "sec_10k",
+     "cues": {
+      "mark": "independent contractors"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 97,
+      "kicker": "Shoe factories",
+      "sub": "11 countries · ~15 manufacturers · Nike 10-K 2025"
+     },
+     "cues": {
+      "count": "Almost one hundred"
+     },
+     "pick": "real:vietnam2:5",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "Almost one hundred"
+    }
+   ]
+  },
+  {
+   "p": 63,
+   "shots": [
+    {
+     "map": {
+      "from": [
+       90,
+       -12,
+       140,
+       40
+      ],
+      "to": [
+       100,
+       5,
+       112,
+       24
+      ],
+      "highlight": [
+       "Vietnam"
+      ],
+      "move_time": 1.2
+     },
+     "label": "Vietnam · over half of all Nike shoes",
+     "cues": {}
+    },
+    {
+     "screen": "asset_vietnam",
+     "cues": {
+      "mark": "most of the rest"
+     },
+     "at": "Indonesia and China"
+    }
+   ]
+  },
+  {
+   "p": 64,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "Design",
+       "sub": "Nike"
+      },
+      {
+       "big": "Market",
+       "sub": "Nike"
+      },
+      {
+       "big": "Build",
+       "sub": "someone else",
+       "highlight": true
+      }
+     ],
+     "cues": {
+      "c0": "designs the shoes",
+      "c1": "markets them",
+      "c2": "Someone else"
+     }
+    }
+   ]
+  },
+  {
+   "p": 65,
+   "shots": [
+    {
+     "clip": "clips:money:3",
+     "start": 1,
+     "big": "Where does the money go?",
+     "cues": {
+      "big": "where does the money go"
+     }
+    }
+   ]
+  },
+  {
+   "p": 66,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 4.7,
+      "prefix": "$",
+      "suffix": "B",
+      "dec": 1,
+      "kicker": "Demand creation · 1 year",
+      "sub": "Advertising, athletes, events · Nike FY2026"
+     },
+     "cues": {
+      "count": "four point seven billion"
+     },
+     "pick": "real:nikestore:4",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "clip": "clips:crowd:4",
+     "start": 1,
+     "big": "Ads. Athletes. Events.",
+     "cues": {
+      "big": "Big sporting events"
+     },
+     "at": "Advertising."
+    }
+   ]
+  },
+  {
+   "p": 67,
+   "shots": [
+    {
+     "words": [
+      "A machine",
+      "*for desire.*"
+     ],
+     "size": 160,
+     "style": "stamp",
+     "cues": {
+      "w0": "real factory",
+      "w1": "machine for desire"
+     }
+    }
+   ]
+  },
+  {
+   "p": 68,
+   "shots": [
+    {
+     "clip": "clips:stock:2",
+     "start": 1,
+     "big": "The machine broke down",
+     "cues": {
+      "big": "break down"
+     }
+    }
+   ]
+  },
+  {
+   "p": 69,
+   "shots": [
+    {
+     "clip": "clips:phone_shop:1",
+     "start": 1,
+     "big": "Its own app and website",
+     "cues": {
+      "big": "own app and website"
+     }
+    },
+    {
+     "clip": "clips:shopping:2",
+     "start": 1,
+     "big": "Fewer shops",
+     "cues": {
+      "big": "pulled back"
+     },
+     "at": "and pulled back"
+    },
+    {
+     "img": true,
+     "pick": "real:hoka:1",
+     "big": "On and Hoka",
+     "cues": {
+      "big": "On and Hoka"
+     },
+     "style": "lower",
+     "at": "Meanwhile, newer"
+    }
+   ]
+  },
+  {
+   "p": 70,
+   "shots": [
+    {
+     "screen": "bw_fy25",
+     "cues": {
+      "mark": "fell by ten percent"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 44,
+      "prefix": "-",
+      "suffix": "%",
+      "kicker": "Profit · FY2025",
+      "sub": "Nike results"
+     },
+     "cues": {
+      "count": "forty four percent"
+     },
+     "pick": "real:nikestore:6",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "Its profit"
+    }
+   ]
+  },
+  {
+   "p": 71,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:swoosh2:7",
+     "label": "Nike headquarters · Beaverton, Oregon",
+     "move": "left"
+    },
+    {
+     "words": [
+      "Elliott Hill.",
+      "*From intern to CEO.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "Elliott Hill",
+      "w1": "chief executive"
+     },
+     "at": "Elliott Hill"
+    }
+   ]
+  },
+  {
+   "p": 72,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "Sport",
+       "sub": "back to"
+      },
+      {
+       "big": "Athletes",
+       "sub": "back to"
+      },
+      {
+       "big": "Stores",
+       "sub": "back to",
+       "highlight": true
+      }
+     ],
+     "cues": {
+      "c0": "Go back to sport",
+      "c1": "Go back to athletes",
+      "c2": "back to the stores"
+     }
+    },
+    {
+     "words": [
+      "Selling",
+      "*the story.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "In other words",
+      "w1": "selling the story"
+     },
+     "at": "In other words"
+    }
+   ]
+  },
+  {
+   "p": 73,
+   "shots": [
+    {
+     "screen": "nike_fy26",
+     "cues": {
+      "mark": "has stopped falling"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 46.4,
+      "prefix": "$",
+      "suffix": "B",
+      "dec": 1,
+      "kicker": "Sales · year to May 2026",
+      "sub": "Flat · Nike results"
+     },
+     "cues": {
+      "count": "forty six billion"
+     },
+     "pick": "real:nikestore:4",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "Sales for the"
+    },
+    {
+     "screen": "morningstar",
+     "cues": {
+      "mark": "still under pressure"
+     },
+     "at": "Sales in China"
+    }
+   ]
+  },
+  {
+   "p": 74,
+   "shots": [
+    {
+     "words": [
+      "Is the magic",
+      "*still working?*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "magic",
+      "w1": "still working"
+     }
+    }
+   ]
+  },
+  {
+   "p": 75,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:valiant:1",
+     "label": "Where it began · a car trunk",
+     "move": "push"
+    },
+    {
+     "words": [
+      "300 pairs.",
+      "*Someone else's shoes.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "three hundred pairs",
+      "w1": "someone else's shoes"
+     },
+     "at": "A young man"
+    }
+   ]
+  },
+  {
+   "p": 76,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1962,
+       1964,
+       1971,
+       1984,
+       1988,
+       1996,
+       1998,
+       2026
+      ],
+      "from": 1964,
+      "focus": 2026,
+      "caption": "60 years later"
+     },
+     "cues": {
+      "move": "Sixty years later"
+     }
+    },
+    {
+     "words": [
+      "It never",
+      "*really did.*"
+     ],
+     "size": 170,
+     "style": "stamp",
+     "cues": {
+      "w0": "It never",
+      "w1": "really did"
+     },
+     "at": "It never"
+    }
+   ]
+  },
+  {
+   "p": 77,
+   "shots": [
+    {
+     "clip": "clips:sneakers:0",
+     "start": 1,
+     "big": "The feeling",
+     "cues": {
+      "big": "the feeling"
+     }
+    },
+    {
+     "clip": "clips:sunrise_run:5",
+     "start": 1,
+     "big": "Faster. Stronger.",
+     "cues": {
+      "big": "A little stronger"
+     },
+     "at": "A little faster"
+    },
+    {
+     "img": true,
+     "pick": "real:jordan2:1",
+     "big": "A little more like Jordan",
+     "cues": {
+      "big": "like Michael Jordan"
+     },
+     "style": "lower",
+     "at": "A little more"
+    }
+   ]
+  },
+  {
+   "p": 78,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "$35",
+       "sub": "a logo"
+      },
+      {
+       "big": "3",
+       "sub": "borrowed words"
+      },
+      {
+       "big": "1",
+       "sub": "reluctant star",
+       "highlight": true
+      }
+     ],
+     "cues": {
+      "c0": "thirty five dollar logo",
+      "c1": "Three words",
+      "c2": "basketball player"
+     }
+    }
+   ]
+  },
+  {
+   "p": 79,
+   "shots": [
+    {
+     "words": [
+      "Not shoes.",
+      "*A story.*"
+     ],
+     "size": 190,
+     "style": "stamp",
+     "cues": {
+      "w0": "Not shoes",
+      "w1": "A story"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:nikestore:7",
+     "big": "The world keeps buying",
+     "cues": {
+      "big": "keeps buying"
+     },
+     "at": "And the whole"
+    }
+   ]
+  },
+  {
+   "p": 80,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:nikestore:6",
+     "big": "Which empire next?",
+     "cues": {
+      "big": "comments"
+     }
+    },
+    {
+     "clip": "clips:city_night:1",
+     "start": 2,
+     "big": "Subscribe",
+     "cues": {
+      "big": "subscribe"
+     },
+     "at": "And if you"
+    }
+   ]
+  }
+ ]
+}
