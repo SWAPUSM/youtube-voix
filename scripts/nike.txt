@@ -1,0 +1,162 @@
+#voice: am_fenrir
+#speed: 1.0
+#human: on
+Nike sells more than forty six billion dollars of shoes and clothes every single year. It is the biggest sportswear company on the planet.
+
+And yet, Nike does not make shoes. Not really. Nearly every pair with a swoosh on it comes out of a factory that Nike does not own.
+
+{speed=0.95 before=0.3} So what exactly is Nike selling? How did a runner with a car full of Japanese sneakers build an empire without a single factory of his own? And why did that same empire almost destroy itself in the nineteen nineties?
+
+This is the hidden story of Nike.
+
+It starts in nineteen sixty two, with a young man from Oregon called Phil Knight. He had run track in college, under a coach named Bill Bowerman. Then he went to business school at Stanford.
+
+There, he wrote a paper with a strange idea. Japan had already taken on the Germans in cameras. Cheap, good quality, made in Japan. Knight believed the same thing could happen with running shoes.
+
+So after graduating, he flew to Japan. He walked into the offices of a shoe maker called Onitsuka, the company behind the Tiger brand. And when they asked which company he represented, as he tells it, he made one up on the spot. Blue Ribbon Sports.
+
+There was no Blue Ribbon Sports. Not yet. But Onitsuka agreed to send him samples.
+
+In January nineteen sixty four, Knight and his old coach Bowerman shook hands. Each put in five hundred dollars. Their first order was three hundred pairs of Tiger shoes.
+
+And Knight sold them from the trunk of his car. A Plymouth Valiant. He drove from track meet to track meet, selling shoes to runners. That first year, the profit was two hundred and fifty four dollars.
+
+Remember that detail. Because from day one, the people who started Nike did not make shoes. They bought them from someone else, and sold them with a story.
+
+{before=0.3} But Bill Bowerman was different. He was obsessed with making his runners faster.
+
+He took shoes apart in his workshop. He cut them, glued them, rebuilt them. He wanted them lighter, softer, better. His ideas helped shape one of the first big hits, a running shoe called the Cortez.
+
+Then, one morning in nineteen seventy one, Bowerman was sitting at breakfast. He looked at his wife's waffle iron. And he had an idea.
+
+He poured liquid rubber into it. The waffle iron was ruined. It had been a wedding gift. But the pattern it left was perfect for grip. That was the birth of the famous waffle sole.
+
+It became the Waffle Trainer. And it became one of the best selling training shoes in America.
+
+{before=0.3} Around the same time, things fell apart with Onitsuka. Both sides felt betrayed, and the partnership ended in court. Knight and Bowerman needed their own brand. Fast.
+
+The name came from their very first employee, Jeff Johnson. He said it came to him in a dream. Nike. The Greek goddess of victory.
+
+And the logo? Knight needed one quickly. He asked a graphic design student at Portland State University called Carolyn Davidson.
+
+She drew a simple curved check. A swoosh. She sent the bill. Thirty five dollars.
+
+Knight was not impressed. He reportedly said, I don't love it, but it will grow on me.
+
+That thirty five dollar drawing is now one of the most recognized symbols on Earth. Years later, Nike thanked Davidson with a gold swoosh ring and five hundred shares of stock.
+
+But here is the part most people miss. The swoosh was not just a logo. It was the product.
+
+{speed=0.95 before=0.4} Because think about it. A shoe is rubber, foam and fabric. Anyone with a factory can make one. But a swoosh? Only Nike can sell that.
+
+And to sell it, Nike needed something much bigger than a shoe. It needed heroes.
+
+By the early nineteen eighties, Nike was big in running. But the running boom was fading. A rival called Reebok was taking over with aerobics shoes. And in nineteen eighty four, Nike posted its first quarterly loss.
+
+The company needed a miracle.
+
+It found one in a twenty one year old basketball player from North Carolina. His name was Michael Jordan.
+
+There was just one problem. Jordan did not want Nike. He loved Adidas. He wore Converse in college. Nike was a running company. It barely existed in basketball.
+
+He did not even want to take the meeting. It was his mother who pushed him to get on the plane to Oregon.
+
+Nike went all in. They offered him five hundred thousand dollars a year for five years. A huge amount for a rookie back then. But the real secret was something else. Jordan would get a cut of every shoe sold with his name on it.
+
+No athlete had ever been treated like that. Nike was not paying him to wear shoes. Nike was building a brand around him.
+
+And then the league stepped in. The NBA had rules about shoe colors, and Nike's red and black design broke them.
+
+A normal company would have backed down. Nike did the opposite. It turned the rule into an advertisement. The message was simple. These shoes are so bold, the league does not want you to wear them.
+
+Nike's goal for the Air Jordan in the first year was three million dollars in sales.
+
+{before=0.4} It made one hundred and twenty six million.
+
+Today, the Jordan brand alone brings in billions of dollars every year. And according to Forbes, Michael Jordan has earned more than one point three billion dollars from Nike, far more than he ever earned playing basketball.
+
+So Nike had a logo. It had a hero. But it still needed one more thing. A voice.
+
+{before=0.3} In nineteen eighty eight, an advertising man called Dan Wieden was writing a new campaign for Nike. He needed a line to tie it all together.
+
+He found it in the strangest place imaginable. The last words of a convicted murderer named Gary Gilmore, before his execution in Utah in nineteen seventy seven. Gilmore said, let's do it.
+
+Wieden changed one word. Just do it.
+
+The first ad didn't star a superstar. It starred Walt Stack, an eighty year old man, running across the Golden Gate Bridge.
+
+The message was not about winning. It was about you. Whoever you are, however old you are, just do it.
+
+And it worked. Over the next ten years, Nike's share of the North American sports shoe market jumped from eighteen percent to forty three percent.
+
+Look at what Nike had built. A thirty five dollar logo. A basketball player. Three words. None of it was rubber or fabric. All of it was emotion.
+
+And while the world fell in love with that emotion, very few people asked a simple question.
+
+{speed=0.95 before=0.4} Who actually makes the shoes?
+
+From the very beginning, Nike's model was to design and market the shoes in America, and to have them made far away, by other companies, in other countries. First Japan. Then South Korea and Taiwan. Then Indonesia, China and Vietnam.
+
+It was brilliant for profits. No factories to build. No workers on the payroll. Just contracts.
+
+But it also meant Nike did not really control what happened inside those factories.
+
+{before=0.3} In nineteen ninety three, CBS aired a report about the conditions in factories making Nike shoes in Indonesia. Low pay. Long hours. Then journalists and activists started digging deeper.
+
+In nineteen ninety six, Life magazine published a story on child labor in Pakistan, with photos of children stitching soccer balls for big sports brands, including Nike.
+
+The reaction was massive. Students protested on university campuses across America. They demanded that their schools cut their deals with Nike. A college soccer coach even quit his job rather than wear the swoosh.
+
+The brand that sold dreams was suddenly linked to nightmares.
+
+And remember, Nike's whole business was emotion. If people stopped feeling good about the swoosh, there was nothing else to fall back on.
+
+In May nineteen ninety eight, Phil Knight walked up to a podium at the National Press Club in Washington. And he said something no chief executive likes to say out loud.
+
+{speed=0.92 before=0.4} The Nike product has become synonymous with slave wages, forced overtime, and arbitrary abuse.
+
+He was repeating what his critics said. But he was also admitting they had a point.
+
+He announced changes. A higher minimum age for factory workers. Outside inspectors allowed into the factories. Better rules for the companies Nike worked with.
+
+It did not fix everything. Problems in supply chains like this one have been reported again and again in the years since. But it changed how Nike talked about its factories. And slowly, the brand recovered.
+
+{before=0.3} So here is how Nike works today.
+
+According to its own annual report, nearly all of its products are made by independent contractors. Almost one hundred shoe factories, in eleven countries, run by about fifteen manufacturing companies.
+
+And just one country, Vietnam, now makes more than half of all Nike shoes. Indonesia and China make most of the rest.
+
+Nike designs the shoes. It markets them. It sells them. But the building part? Someone else does that.
+
+So where does the money go instead?
+
+In its last financial year, Nike spent around four point seven billion dollars on what it calls demand creation. Advertising. Athletes. Big sporting events. Nearly five billion dollars, every year, just to make people want the swoosh.
+
+That is the real factory of Nike. Not a building in Vietnam. A machine for desire, run from Oregon.
+
+{before=0.4} But even the best machine can break down.
+
+In the last few years, Nike started to lose its grip. It pushed hard to sell directly to customers through its own app and website, and pulled back from many of the shops that used to sell its shoes. It leaned on the same famous models again and again. Meanwhile, newer running brands like On and Hoka were stealing the cool factor.
+
+In the financial year that ended in May twenty twenty five, Nike's sales fell by ten percent. Its profit dropped by forty four percent.
+
+Nike called back an old insider to save it. Elliott Hill, who had started at the company as an intern back in the nineteen eighties, became chief executive.
+
+His plan sounds a lot like the Nike of the past. Go back to sport. Go back to athletes. Go back to the stores. In other words, go back to selling the story.
+
+And the latest numbers show a company that has stopped falling, but has not yet started flying. Sales for the year to May twenty twenty six were flat, at around forty six billion dollars. Sales in China are still under pressure. Tariffs are still a headache.
+
+{speed=0.95 before=0.4} So, is Nike's magic still working?
+
+Think back to where this began. A young man with three hundred pairs of someone else's shoes in the trunk of his car.
+
+Sixty years later, the formula has barely changed. Nike still does not make its own shoes. It never really did.
+
+What it makes is the feeling you get when you put them on. The idea that you could be a little faster. A little stronger. A little more like Michael Jordan.
+
+A thirty five dollar logo. Three words borrowed from a dead man. And a deal with a basketball player who didn't even want to show up.
+
+That is the hidden empire of Nike. Not shoes. A story. And the whole world keeps buying it.
+
+Which empire should we uncover next? Tell me in the comments. And if you want more stories like this, subscribe to Hidden Empires.
