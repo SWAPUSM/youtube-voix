@@ -41,15 +41,15 @@
   "mark": [
    [
     240,
-    813,
+    797,
     785.984375,
-    885
+    869
    ],
    [
     240,
-    885,
+    869,
     330.5,
-    957
+    941
    ]
   ],
   "size": [
@@ -107,6 +107,99 @@
     934.3125,
     459.546875,
     958.3125
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "stanford_1998": {
+  "file": "stanford_1998.png",
+  "url": "https://web.stanford.edu/class/e297c/trade_environment/wheeling/hnike.html",
+  "domain": "stanford.edu",
+  "h1": null,
+  "mark": [
+   [
+    1091.96875,
+    588,
+    1286.171875,
+    605
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "qz_knight": {
+  "file": "qz_knight.png",
+  "url": "https://qz.com/442042/more-than-anyone-else-it-was-phil-knight-who-built-nike-from-scratch-into-the-worlds-biggest-sports-brand",
+  "domain": "qz.com",
+  "h1": [
+   278,
+   260,
+   1162,
+   480.78125
+  ],
+  "mark": [
+   [
+    458.484375,
+    263,
+    778.40625,
+    329
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "bw_fy25": {
+  "file": "bw_fy25.png",
+  "url": "https://www.businesswire.com/news/home/20250626256960/en/nike-inc.-reports-fiscal-2025-fourth-quarter-and-full-year-results",
+  "domain": "businesswire.com",
+  "h1": [
+   100,
+   258.921875,
+   981,
+   342.921875
+  ],
+  "mark": [
+   [
+    370,
+    4115.921875,
+    675.21875,
+    4141.921875
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "lithub": {
+  "file": "lithub.png",
+  "url": "https://lithub.com/the-student-movements-that-went-toe-to-toe-with-nike/",
+  "domain": "lithub.com",
+  "h1": [
+   270,
+   260.296875,
+   1170,
+   392.296875
+  ],
+  "mark": [
+   [
+    1047.4375,
+    250.296875,
+    1148.40625,
+    335.296875
+   ],
+   [
+    529.84375,
+    316.296875,
+    910.15625,
+    401.296875
    ]
   ],
   "size": [
