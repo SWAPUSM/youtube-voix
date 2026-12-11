@@ -18,13 +18,54 @@
  },
  "posts": [
   {
+   "key": "jordan",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/nike/short_jordan_r.mp4",
+   "due": "2026-12-16T19:00:00.000Z",
+   "title": "Michael Jordan Didn't Want Nike",
+   "text": "In 1984, Michael Jordan didn't want to sign with Nike. He loved Adidas. That deal became the most famous in sports. Full story on YouTube: Hidden Empires.\n\n#nike #michaeljordan #airjordan #business #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ],
+   "thumb_ms": 95080
+  },
+  {
+   "key": "justdoit",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/nike/short_justdoit_r.mp4",
+   "due": "2026-12-17T19:00:00.000Z",
+   "title": "Just Do It's Dark Origin",
+   "text": "Just Do It: three of the most famous words in advertising. They came from the last words of a convicted murderer. Full story on YouTube: Hidden Empires.\n\n#nike #justdoit #marketing #business #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ],
+   "thumb_ms": 63890
+  },
+  {
+   "key": "swoosh",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/nike/short_swoosh_r.mp4",
+   "due": "2026-12-18T19:00:00.000Z",
+   "title": "The $35 Logo",
+   "text": "The Nike swoosh was drawn by a student. And it cost $35. Full story on YouTube: Hidden Empires.\n\n#nike #swoosh #logo #business #hiddenempires",
+   "services": [
+    "instagram",
+    "youtube",
+    "tiktok"
+   ],
+   "thumb_ms": 64000
+  },
+  {
    "key": "waffle",
    "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/nike/short_waffle_r.mp4",
    "due": "2026-12-19T19:00:00.000Z",
    "title": "The Waffle Iron That Built Nike",
    "text": "One of Nike's first big hits was born at breakfast, in a ruined waffle iron. Full story on YouTube: Hidden Empires.\n\n#nike #sneakers #running #business #hiddenempires",
    "services": [
-    "youtube"
+    "instagram",
+    "youtube",
+    "tiktok"
    ],
    "thumb_ms": 61410
   }
