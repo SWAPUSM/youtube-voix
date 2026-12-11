@@ -18,26 +18,26 @@
  },
  "posts": [
   {
-   "key": "moscow",
-   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/mcdonalds/short_moscow_r.mp4",
-   "due": "2026-12-20T19:00:00.000Z",
-   "title": "30,000 People for One Burger",
-   "text": "January 31, 1990. Around 30,000 people lined up in the freezing cold in Moscow for their first Big Mac. Full story on YouTube: Hidden Empires.\n\n#mcdonalds #moscow #history #hiddenempires",
-   "services": [
-    "youtube"
-   ],
-   "thumb_ms": 66140
-  },
-  {
    "key": "rule",
    "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/temu/short_rule_r.mp4",
-   "due": "2026-12-21T19:00:00.000Z",
+   "due": "2026-12-12T07:00:00.000Z",
    "title": "The Tiny Rule That Broke Temu",
    "text": "One customs rule let millions of small packages into America almost tax-free. When it ended, Temu's daily U.S. users fell by half. Full story on YouTube: Hidden Empires.\n\n#temu #deminimis #tariffs #business #hiddenempires",
    "services": [
     "youtube"
    ],
    "thumb_ms": 80615
+  },
+  {
+   "key": "moscow",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/mcdonalds/short_moscow_r.mp4",
+   "due": "2026-12-15T19:00:00.000Z",
+   "title": "30,000 People for One Burger",
+   "text": "January 31, 1990. Around 30,000 people lined up in the freezing cold in Moscow for their first Big Mac. Full story on YouTube: Hidden Empires.\n\n#mcdonalds #moscow #history #hiddenempires",
+   "services": [
+    "youtube"
+   ],
+   "thumb_ms": 66140
   }
  ]
 }
