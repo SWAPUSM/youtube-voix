@@ -9,6 +9,10 @@ from pathlib import Path
 
 import numpy as np
 
+# Pixabay refuse (403) le User-Agent par defaut de Python
+_op = urllib.request.build_opener(); _op.addheaders = [("User-Agent", "Mozilla/5.0 (TeddyBikeBot)")]
+urllib.request.install_opener(_op)
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 TPL = HERE / "templates"
