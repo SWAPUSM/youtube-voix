@@ -5,7 +5,7 @@
   "voice": "am_fenrir",
   "speed": 1.05,
   "scenes": [
-   {"type": "hook", "photo": "pixabay:tropical rain", "line1": "RAIN IN", "line2": "Samui today?", "badge_big": "3", "badge_small": "TIPS", "tag": "to ride safe",
+   {"type": "hook", "photo": "site:scooters", "line1": "RAIN IN", "line2": "Samui today?", "badge_big": "3", "badge_small": "TIPS", "tag": "to ride safe",
     "say": ["Rain in **Samui** today?", "Here are **three tips** to ride safe."]},
    {"type": "list", "chip": "TIP 01", "title1": "Slow down", "title2": "when it's wet.", "items": [{"icon": "rain", "text": "Roads get slippery fast"}, {"icon": "clock", "text": "Brake early and gently"}, {"icon": "warning", "text": "Watch for puddles and sand"}],
     "say": ["Tip one: **slow down** when it's wet.", "Brake early and **gently** on slippery roads."]},
@@ -26,10 +26,10 @@
   "vehicles": ["honda-pcx-150", "honda-adv-160", "honda-click-125"],
   "photo": "pixabay:koh samui",
   "slides": [
-   {"kind": "tip", "icon": "pin", "title": "Big Buddha", "text": "The golden Buddha of Wat Phra Yai, in the north-east. Cover your shoulders and knees."},
-   {"kind": "tip", "icon": "wave", "title": "Na Muang Waterfall", "text": "Two waterfalls in the south of the island. Bring good shoes, the rocks are slippery.", "photo": "pixabay:tropical waterfall"},
-   {"kind": "tip", "icon": "camera", "title": "Lad Koh Viewpoint", "text": "A free stop on the coast road between Chaweng and Lamai. Great sea views."},
-   {"kind": "tip", "icon": "palm", "title": "Hin Ta Hin Yai", "text": "The famous rock formations at the south end of Lamai beach. Go early or at sunset.", "photo": "pixabay:lamai beach"}
+   {"kind": "tip", "icon": "pin", "title": "Big Buddha", "text": "The golden Buddha of Wat Phra Yai, in the north-east. Cover your shoulders and knees.", "photo": "pixabay:koh samui big buddha"},
+   {"kind": "tip", "icon": "wave", "title": "Na Muang Waterfall", "text": "Two waterfalls in the south of the island. Bring good shoes, the rocks are slippery.", "photo": "pixabay:koh samui waterfall"},
+   {"kind": "tip", "icon": "camera", "title": "Lad Koh Viewpoint", "text": "A free stop on the coast road between Chaweng and Lamai. Great sea views.", "photo": "pixabay:koh samui viewpoint"},
+   {"kind": "tip", "icon": "palm", "title": "Hin Ta Hin Yai", "text": "The famous rock formations at the south end of Lamai beach. Go early or at sunset.", "photo": "pixabay:koh samui lamai"}
   ],
   "cta": {"eyebrow": "Ready to explore?", "title1": "Your scooter,", "title2": "at your villa.", "text": "Send us your dates and where you stay. We bring the bike and free helmets."},
   "caption": "4 spots to see by scooter on Koh Samui 🛵 Swipe 👉\nBig Buddha, Na Muang Waterfall, Lad Koh Viewpoint and Hin Ta Hin Yai.\nScooters from 250 ฿ a day, helmets included.\n\nBook on WhatsApp: +66 62 418 3134\n\n#kohsamui #samuitravel #thingstodoinsamui #scooterrental #thailandtravel"

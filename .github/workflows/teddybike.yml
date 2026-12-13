@@ -123,7 +123,8 @@ jobs:
         env:
           BUFFER_API_KEY_BIKE: ${{ secrets.BUFFER_API_KEY_BIKE_2 || secrets.BUFFER_API_KEY_BIKE }}
           ONLY: ${{ github.event.inputs.only }}
-          RESET: ${{ github.event.inputs.reset }}
+          # push d'une semaine deja programmee = on la refait (supprime d'abord, pas de doublons)
+          RESET: ${{ github.event.inputs.reset || 'oui' }}
         run: |
           for w in ${{ steps.pick.outputs.weeks }}; do
             python teddybike/publish.py "$w"

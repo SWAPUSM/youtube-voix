@@ -52,11 +52,21 @@ def resolve_photos(week, work):
         if api:
             url = ("https://pixabay.com/api/?" + urllib.parse.urlencode(
                 {"key": api, "q": q, "image_type": "photo", "min_width": 1600, "safesearch": "true",
-                 "per_page": 30, "order": "popular"}))
+                 "per_page": 200, "order": "popular"}))
             try:
                 hits = json.load(urllib.request.urlopen(url, timeout=60)).get("hits", [])
             except Exception as err:
                 print("pixabay erreur", q, err); hits = []
+            # Seulement des photos de Koh Samui : le tag "samui" est obligatoire,
+            # et on prefere celles dont les tags contiennent tous les mots cherches.
+            hits = [h for h in hits if "samui" in h.get("tags", "").lower()]
+            words = [w for w in q.lower().split() if w not in ("koh", "samui", "ko")]
+            hits.sort(key=lambda h: -sum(w in h.get("tags", "").lower() for w in words))
+            if words and hits:
+                best = sum(w in hits[0].get("tags", "").lower() for w in words)
+                hits = [h for h in hits if sum(w in h.get("tags", "").lower() for w in words) == best]
+                if best == 0:
+                    hits = []
             hits = [h for h in hits if str(h["id"]) not in used] or hits
             if hits:
                 h = hits[0]
@@ -66,6 +76,7 @@ def resolve_photos(week, work):
                 print("photo", q, "->", h["id"])
         if not path.exists():  # secours : une photo du site
             shutil.copy(HERE / "assets" / "photos" / "private-car-island-tour.jpg", path)
+            stills.FALLBACK.add(key)
             print("photo de secours pour", q)
         out[key] = path.as_uri()
     json.dump(sorted(used), open(HERE / "used_photos.json", "w"))

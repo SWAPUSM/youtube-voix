@@ -108,8 +108,11 @@ def vehicle_slide(s, k, n, A, V):
 <div class="foot"><span>{e(foot)}</span>{dots(k, n + 2)}<span>{ARROW.format(c="#1C3350")}</span></div></div>'''
 
 
+FALLBACK = set()  # photos Pixabay non trouvees a Samui : la slide montre l'icone
+
+
 def tip_slide(s, k, n, A, photos):
-    ph = photos.get(s.get('photo')) if s.get('photo') else None
+    ph = photos.get(s.get('photo')) if s.get('photo') and s.get('photo') not in FALLBACK else None
     top_area = (f'<div class="abs" style="left:70px;right:70px;top:190px;height:560px;border-radius:34px;overflow:hidden;box-shadow:0 30px 60px rgba(20,38,57,.25)"><img src="{ph}" style="width:100%;height:100%;object-fit:cover"></div>'
                 if ph else f'<div class="abs" style="left:70px;right:70px;top:190px;height:560px;border-radius:34px;background:#1C3350;display:flex;align-items:center;justify-content:center">{icon(s.get("icon","star"),300,"#C9A24D",1.6)}</div>')
     return f'''<div class="s cr">

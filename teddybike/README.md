@@ -37,6 +37,9 @@ Types de scènes : la 1re est toujours `hook`, la dernière toujours `cta`. Entr
 
 Photos : `"site:motocross-tour"`, `"site:private-car-island-tour"`, `"site:zipline"`, `"site:shooting-range"`, `"site:scooters"`, `"site:cars"`
 ou `"pixabay:mots clés en anglais"` (ex. `"pixabay:koh samui beach"`).
+**Toutes les photos doivent être prises à Koh Samui.** Les requêtes Pixabay commencent toujours par `koh samui` (ex. `"pixabay:koh samui waterfall"`) ;
+le robot ne garde que les photos dont les tags contiennent « samui » et tous les mots cherchés. Sinon il met une photo du site
+(ou l'icône pour une slide « tip »). Pas de photos génériques (« tropical rain », « beach »…).
 
 Icônes : helmet, licence, fuel, sun, rain, phone, pin, star, shield, clock, camera, palm, wave, check, truck, key, car, scooter, money, map, warning, people.
 
