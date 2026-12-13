@@ -1,3 +1,4 @@
 # Historique des semaines Teddy Bike
 
 - 2026-12-07 — Reel : 3 règles pour rouler à Samui (casque, permis, essence) · Carrousel : quel véhicule choisir (Click, PCX, XMAX, Swift, Fortuner) · Vendredi : pub XMAX « Ride Samui your way »
+- 2026-12-14 — Reel : 3 conseils pour rouler sous la pluie (ralentir, attendre l'averse, passer en voiture Swift) · Carrousel : 4 spots à voir en scooter (Big Buddha, cascade Na Muang, Lad Koh, Hin Ta Hin Yai) · Vendredi : paysage plage « Your weekend starts here »
