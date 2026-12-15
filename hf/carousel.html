@@ -27,6 +27,14 @@ html, body { width: 1080px; height: 1350px; }
   color: rgba(255,255,255,.7); background: rgba(0,0,0,.45); padding: 3px 8px; border-radius: 4px; max-width: 70%;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .credit.full { top: auto; bottom: 150px; }
+.cta { display:flex; align-items:center; gap:22px; margin-top:28px; padding:26px 34px; border-radius:22px;
+  font-family: Inter; font-weight: 800; font-size: 40px; line-height:1.15; }
+.cta small { display:block; font-weight:600; font-size:28px; opacity:.85; margin-top:4px; }
+.cta.yt { background:#ff0000; color:#fff; box-shadow:0 10px 40px rgba(255,0,0,.35); }
+.cta.fo { background:#fff; color:#07080c; }
+.cta .ic { flex:none; width:84px; height:84px; border-radius:18px; display:flex; align-items:center; justify-content:center; font-size:44px; }
+.cta.yt .ic { background:#fff; color:#ff0000; }
+.cta.fo .ic { background:#07080c; color:#fff; }
 .bar { width: 120px; height: 8px; background: var(--acc); margin-top: 30px; box-shadow: 0 0 24px var(--acc); }
 </style></head>
 <body>
@@ -58,11 +66,13 @@ if (S.kind === "cover") {
   if (S.body) el("div", "body", box, fmt(S.body));
   el("div", "swipe", st, "Swipe →");
 } else if (S.kind === "end") {
-  box.style.top = "430px";
-  const t = el("div", "title", box, fmt(S.title)); t.style.fontSize = (S.size || 120) + "px";
+  box.style.top = "420px";
+  const t = el("div", "title", box, fmt(S.title)); t.style.fontSize = (S.size || 96) + "px";
   el("div", "bar", box);
-  if (S.body) el("div", "body", box, fmt(S.body));
-  el("div", "handle", st, D.handle || "");
+  const y = el("div", "cta yt", box); el("div", "ic", y, "&#9654;");
+  el("div", "", y, (S.yt || "Watch the full story") + "<small>YouTube · Hidden Empires</small>");
+  const f = el("div", "cta fo", box); el("div", "ic", f, "+");
+  el("div", "", f, (S.follow || "Follow for the next one") + "<small>" + (D.handle || "") + "</small>");
 } else {
   box.style.top = S.photo ? "815px" : "260px";
   if (S.kicker) el("div", "kick", box, S.kicker);
