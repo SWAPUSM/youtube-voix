@@ -25,6 +25,9 @@ def resolve_photo(ref, real, work):
         _, key, idx = ref.split(":")
         item = real[key][int(idx)]
         url = item["url"]
+        if "wikimedia.org" in url and item.get("title"):   # vignette 1280 px : plus legere, moins de refus (429)
+            url = ("https://commons.wikimedia.org/wiki/Special:FilePath/"
+                   + urllib.parse.quote(item["title"].replace(" ", "_")) + "?width=1280")
         author = (item.get("author") or "").strip()
         lic = (item.get("license") or "").strip()
         credit = " · ".join(x for x in [author[:40], lic] if x)
@@ -34,9 +37,17 @@ def resolve_photo(ref, real, work):
         url = ref
     name = work / (str(abs(hash(url))) + ".jpg")
     if not name.exists():
-        r = requests.get(url, headers=UA, timeout=60)
+        import time
+        for attempt in range(6):
+            r = requests.get(url, headers=UA, timeout=60)
+            if r.status_code == 429:
+                time.sleep(10 * (attempt + 1))
+                continue
+            r.raise_for_status()
+            break
         r.raise_for_status()
         name.write_bytes(r.content)
+        time.sleep(1.5)
     return name, credit
 
 
