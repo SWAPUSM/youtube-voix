@@ -1,0 +1,78 @@
+"""Carrousels Instagram (1080x1350) a partir de videos/<nom>/carousels.json.
+
+python carousel.py <nom>            -> videos/<nom>/carousels/<cle>/01.jpg, 02.jpg...
+
+Chaque diapo : {"kind": "cover"|"fact"|"end", "photo": "real:cle:index" ou URL, "kicker", "title", "body", "n", "size", "pos"}
+Dans title/body : *mots* en jaune, _mots_ dans la couleur de la marque.
+"""
+import json
+import sys
+import urllib.parse
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).resolve().parent
+UA = {"User-Agent": "HiddenEmpiresBot/1.0 (carousels; contact via github SWAPUSM)"}
+
+
+def resolve_photo(ref, real, work):
+    """Renvoie (chemin local, credit) pour une photo."""
+    if not ref:
+        return None, ""
+    credit = ""
+    if ref.startswith("real:"):
+        _, key, idx = ref.split(":")
+        item = real[key][int(idx)]
+        url = item["url"]
+        author = (item.get("author") or "").strip()
+        lic = (item.get("license") or "").strip()
+        credit = " · ".join(x for x in [author[:40], lic] if x)
+    elif Path(ref).exists():
+        return Path(ref).resolve(), ""
+    else:
+        url = ref
+    name = work / (str(abs(hash(url))) + ".jpg")
+    if not name.exists():
+        r = requests.get(url, headers=UA, timeout=60)
+        r.raise_for_status()
+        name.write_bytes(r.content)
+    return name, credit
+
+
+def main(video):
+    vdir = ROOT / "videos" / video
+    cfg = json.loads((vdir / "carousels.json").read_text(encoding="utf-8"))
+    realf = vdir / "candidates" / "real.json"
+    real = json.loads(realf.read_text()) if realf.exists() else {}
+    work = ROOT / "work" / "carousels" / video
+    work.mkdir(parents=True, exist_ok=True)
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page(viewport={"width": 1080, "height": 1350})
+        for car in cfg["carousels"]:
+            out = vdir / "carousels" / car["key"]
+            out.mkdir(parents=True, exist_ok=True)
+            for f in out.glob("*.jpg"):
+                f.unlink()
+            for i, s in enumerate(car["slides"], 1):
+                s = dict(s)
+                path, credit = resolve_photo(s.get("photo"), real, work)
+                s["photo"] = path.as_uri() if path else ""
+                s.setdefault("credit", credit)
+                data = {"slide": s, "accent": cfg.get("accent", [232, 36, 66]), "gold": cfg.get("gold", [255, 200, 60]),
+                        "handle": cfg.get("handle", "@thehiddenempirestv"),
+                        "logo": (ROOT / "assets" / "logo.png").as_uri()}
+                url = (ROOT / "hf" / "carousel.html").as_uri() + f"?s={car['key']}{i}#" + urllib.parse.quote(json.dumps(data))
+                page.goto(url)
+                page.wait_for_load_state("networkidle")
+                page.evaluate("document.fonts.ready")
+                page.wait_for_timeout(300)
+                page.screenshot(path=str(out / f"{i:02d}.jpg"), type="jpeg", quality=90)
+                print(car["key"], i, "ok")
+        browser.close()
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

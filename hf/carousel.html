@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+:root { --W: 1080px; --H: 1350px; --u: 1px; }
+html, body { width: 1080px; height: 1350px; }
+.photo { position: absolute; left: 0; right: 0; top: 0; height: 60%; background-size: cover; background-position: center;
+  filter: saturate(1.05) contrast(1.06); }
+.photo.full { height: 100%; filter: brightness(.55) saturate(1.1) contrast(1.1); }
+.fade { position: absolute; left: 0; right: 0; top: 34%; height: 30%;
+  background: linear-gradient(to bottom, rgba(7,8,12,0), #07080c 92%); }
+.fadefull { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(7,8,12,.25) 0%, rgba(7,8,12,.15) 35%, rgba(7,8,12,.92) 72%, #07080c 100%); }
+.box { position: absolute; left: 72px; right: 72px; }
+.kick { font-family: Inter; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; font-size: 30px; color: var(--gold); }
+.title { font-family: Anton; text-transform: uppercase; line-height: 1.0; margin-top: 18px; text-shadow: 0 8px 30px rgba(0,0,0,.6); }
+.title .hl { color: var(--gold); }
+.title .ac { color: var(--acc); }
+.body { font-family: Inter; font-weight: 500; font-size: 40px; line-height: 1.32; color: rgba(255,255,255,.9); margin-top: 26px; }
+.body b { color: #fff; font-weight: 700; }
+.num { position: absolute; right: 72px; top: 64px; font-family: Anton; font-size: 44px; color: #fff;
+  background: var(--acc); padding: 6px 22px 4px; border-radius: 6px; }
+.logo { position: absolute; right: 60px; bottom: 54px; height: 70px; opacity: .9; }
+.handle { position: absolute; left: 72px; bottom: 66px; font-family: Inter; font-weight: 700; font-size: 28px;
+  letter-spacing: .06em; color: rgba(255,255,255,.75); }
+.swipe { position: absolute; left: 72px; bottom: 66px; font-family: Inter; font-weight: 700; font-size: 30px;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+.credit { position: absolute; right: 16px; top: calc(60% - 34px); font-family: Inter; font-weight: 500; font-size: 17px;
+  color: rgba(255,255,255,.7); background: rgba(0,0,0,.45); padding: 3px 8px; border-radius: 4px; max-width: 70%;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.credit.full { top: auto; bottom: 150px; }
+.bar { width: 120px; height: 8px; background: var(--acc); margin-top: 30px; box-shadow: 0 0 24px var(--acc); }
+</style></head>
+<body>
+<div class="stage" id="st"></div>
+<script>
+const D = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+const R = document.documentElement.style;
+R.setProperty("--acc", `rgb(${D.accent.join(",")})`);
+R.setProperty("--gold", `rgb(${D.gold.join(",")})`);
+const st = document.getElementById("st");
+function el(tag, cls, parent, html) { const e = document.createElement(tag); if (cls) e.className = cls;
+  if (html !== undefined) e.innerHTML = html; (parent || st).appendChild(e); return e; }
+function fmt(s) { return (s || "").replace(/\*(.+?)\*/g, '<span class="hl">$1</span>').replace(/_(.+?)_/g, '<span class="ac">$1</span>'); }
+const S = D.slide;
+const full = S.kind === "cover" || S.kind === "end";
+if (S.photo) {
+  const p = el("div", "photo" + (full ? " full" : ""));
+  p.style.backgroundImage = `url("${S.photo}")`;
+  if (S.pos) p.style.backgroundPosition = S.pos;
+  el("div", full ? "fadefull" : "fade");
+  if (S.credit) el("div", "credit" + (full ? " full" : ""), st, S.credit);
+}
+const box = el("div", "box");
+if (S.kind === "cover") {
+  box.style.bottom = "190px";
+  if (S.kicker) el("div", "kick", box, S.kicker);
+  const t = el("div", "title", box, fmt(S.title)); t.style.fontSize = (S.size || 150) + "px";
+  el("div", "bar", box);
+  if (S.body) el("div", "body", box, fmt(S.body));
+  el("div", "swipe", st, "Swipe →");
+} else if (S.kind === "end") {
+  box.style.top = "430px";
+  const t = el("div", "title", box, fmt(S.title)); t.style.fontSize = (S.size || 120) + "px";
+  el("div", "bar", box);
+  if (S.body) el("div", "body", box, fmt(S.body));
+  el("div", "handle", st, D.handle || "");
+} else {
+  box.style.top = S.photo ? "835px" : "260px";
+  if (S.kicker) el("div", "kick", box, S.kicker);
+  const t = el("div", "title", box, fmt(S.title)); t.style.fontSize = (S.size || 84) + "px";
+  if (S.body) el("div", "body", box, fmt(S.body));
+  if (S.n) el("div", "num", st, S.n);
+  el("div", "handle", st, D.handle || "");
+}
+if (D.logo) { const l = el("img", "logo"); l.src = D.logo; }
+</script>
+</body></html>
