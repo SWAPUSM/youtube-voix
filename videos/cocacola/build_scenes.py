@@ -142,8 +142,8 @@ P[12] = [words(["*Coca-Cola.*"], cues=["Coca-Cola"], size=210, style="stamp")]
 P[13] = [hero(9, "nine glasses a day", pick="sodafountain:0", kicker="Glasses sold per day", sub="first year")]
 P[14] = [real("pharmacy:4", big="Sick. Out of money.", cues={"big": "running out of money"}),
          clip("money:0", 1, at="So he sold", big="Sold piece by piece", cues={"big": "piece by piece"})]
-P[15] = [real("pemberton_pt:6", big="August 1888: he died poor", cues={"big": "Poor, and still addicted"})]
-P[16] = [profile("candler_pt:0", "Asa Candler", ["Atlanta pharmacist", "Owner by 1891", "Paid about *$2,300*"],
+P[15] = [real("pharmacy:3", big="August 1888: he died poor", cues={"big": "Poor, and still addicted"})]
+P[16] = [profile("candler_pt:0", "Asa Candler", ["Atlanta pharmacist", "Owner by 1891", "Paid about $2,300"],
                  kicker="The new owner", cues=["Atlanta pharmacist", "eighteen ninety one", "two thousand three hundred"])]
 # ------------------------------------------------------------------ chapitre 2
 P[17] = [chapter("The one dollar deal", "Chapter 2", pick="contour:1")]
@@ -153,7 +153,7 @@ P[18] = [card("ad_pt:0", big="A brilliant salesman", cues={"big": "brilliant sal
 P[19] = [real("sodafountain:2", label="A drugstore soda fountain", move="push"),
          clip("pour:2", 1, at="You walked into", big="Mixed at the counter", cues={"big": "mixed the syrup"})]
 P[20] = [words(["Bottles?", "*He did not trust them.*"], cues=["Bottles", "did not trust them"], size=130),
-         card("bottle_pt:2", at="Bottles could explode", big="Explode. Go bad.", cues={"big": "could explode"})]
+         card("bottle_pt:1", at="Bottles could explode", big="Explode. Go bad.", cues={"big": "could explode"})]
 P[21] = [real("biedenharn:1", label="Vicksburg, Mississippi · Coca-Cola first bottled here, 1894", move="push"),
          real("biedenharn:0", at="He sent Candler", big="Candler did nothing", cues={"big": "And did nothing"})]
 P[22] = [words(["The fountain.", "*Not the bottle.*"], cues=["the fountain", "Not the bottle"], size=150)]
@@ -166,7 +166,7 @@ P[24] = [clip("bottles:1", 1, big="Coke in bottles", cues={"big": "put Coca-Cola
                size=120)]
 P[25] = [clip("contract:1", 1, big="July 21, 1899", cues={"big": "July twenty first"}),
          hero(1, "one dollar", at="The price of", pick="bottle_pt:1", prefix="$", kicker="The bottling rights"),
-         screen("coke_dollar", at="And the story")]
+         screen("tn_encyclopedia", at="And the story")]
 P[26] = [words(["Hidden in the contract:", "*one line.*"], cues=["Hidden inside the contract", "a single line"], size=130)]
 P[27] = [words(["Fixed price.", "*No end date.*"], cues=["fixed price", "no end date"], size=160, style="stamp")]
 P[28] = [words(["*None.*"], cues=["None"], size=230, style="stamp")]
@@ -204,7 +204,7 @@ P[41] = [real("sugar1920:0", big="Sugar prices explode", cues={"big": "sugar exp
 P[42] = [real("sugar1920:3", big="Sugar: up and up", cues={"big": "more and more for sugar"}),
          words(["Syrup price:", "*frozen.*"], at="But they still", cues=["old fixed price"], size=150),
          clip("money:0", 1, at="Every new bottle", big="Losing money", cues={"big": "costing them money"})]
-P[43] = [words(["*Cancel* the contract."], cues=["cancel the contract"], size=150, style="stamp")]
+P[43] = [words(["*Cancel the contract.*"], cues=["cancel the contract"], size=150, style="stamp")]
 P[44] = [real("court:2", big="To court", cues={"big": "took them to court"}),
          words(["The contract was", "*perpetual.*"], at="The contract was", cues=["The contract was", "perpetual"], size=160,
                style="stamp")]
@@ -214,7 +214,7 @@ P[46] = [clip("contract:1", 1, big="1921: a new deal", cues={"big": "nineteen tw
 P[47] = [words(["The accident became", "*a secret weapon.*"], cues=["that accident", "secret weapon"], size=130)]
 # ------------------------------------------------------------------ chapitre 4
 P[48] = [chapter("Coca-Cola goes to war", "Chapter 4", pick="ww2_pt:0")]
-P[49] = [profile("rwoodruff_pt:6", "Robert Woodruff", ["Took over in 1923", "Just *33* years old", "Led Coca-Cola for decades"],
+P[49] = [profile("rwoodruff_pt:6", "Robert Woodruff", ["Took over in 1923", "Just 33 years old", "Led Coca-Cola for decades"],
                  kicker="The son", cues=["nineteen twenty three", "thirty three years old", "about sixty years"])]
 P[50] = [words(["Not the enemy.", "*An army.*"], cues=["were not the enemy", "an army"], size=160),
          clip("truck:1", 1, at="They were an", big="An army of bottlers", cues={"big": "an army"})]
@@ -261,7 +261,7 @@ P[68] = [clip("ship:0", 1, big="Concentrate: cheap to ship", cues={"big": "cheap
          real("timessq:1", at="And it spends", big="$5 billion+ on ads", cues={"big": "five billion dollars a year"})]
 P[69] = [hero(2.2, "two point two billion", pick="cans:0", suffix="B", dec=1, kicker="Servings every day")]
 P[70] = [clip("stock:2", 1, big="One last thing", cues={"big": "One last thing"})]
-P[71] = [profile("buffett:7", "Warren Buffett", ["Started buying in *1988*", "*400 million* shares", "Paid about $1.3 billion"],
+P[71] = [profile("buffett:7", "Warren Buffett", ["Started buying in 1988", "400 million shares", "Paid about $1.3 billion"],
                  kicker="The investor", cues=["nineteen eighty eight", "four hundred million", "one point three billion"])]
 P[72] = [screen("buffett_848", mark="never sold"),
          hero(850, "eight hundred and fifty million", at="Today, Coca-Cola", pick="omaha:5", prefix="$", suffix="M",

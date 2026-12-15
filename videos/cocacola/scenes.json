@@ -641,7 +641,7 @@
    "shots": [
     {
      "img": true,
-     "pick": "real:pemberton_pt:6",
+     "pick": "real:pharmacy:3",
      "big": "August 1888: he died poor",
      "cues": {
       "big": "Poor, and still addicted"
@@ -658,7 +658,7 @@
       "facts": [
        "Atlanta pharmacist",
        "Owner by 1891",
-       "Paid about *$2,300*"
+       "Paid about $2,300"
       ],
       "kicker": "The new owner"
      },
@@ -764,7 +764,7 @@
     {
      "img": true,
      "card": true,
-     "pick": "real:bottle_pt:2",
+     "pick": "real:bottle_pt:1",
      "big": "Explode. Go bad.",
      "cues": {
       "big": "could explode"
@@ -909,7 +909,7 @@
      "at": "The price of"
     },
     {
-     "screen": "coke_dollar",
+     "screen": "tn_encyclopedia",
      "at": "And the story"
     }
    ]
@@ -1368,7 +1368,7 @@
    "shots": [
     {
      "words": [
-      "*Cancel* the contract."
+      "*Cancel the contract.*"
      ],
      "size": 150,
      "style": "stamp",
@@ -1491,7 +1491,7 @@
       "name": "Robert Woodruff",
       "facts": [
        "Took over in 1923",
-       "Just *33* years old",
+       "Just 33 years old",
        "Led Coca-Cola for decades"
       ],
       "kicker": "The son"
@@ -2074,8 +2074,8 @@
      "profile": {
       "name": "Warren Buffett",
       "facts": [
-       "Started buying in *1988*",
-       "*400 million* shares",
+       "Started buying in 1988",
+       "400 million shares",
        "Paid about $1.3 billion"
       ],
       "kicker": "The investor"
