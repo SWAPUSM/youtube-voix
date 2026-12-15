@@ -1,0 +1,84 @@
+{
+ "huang_pt": [
+  {
+   "id": "openverse:00d58e65-bb09-4fa3-bb1f-19799f790a61",
+   "url": "https://live.staticflickr.com/4250/34072594183_f8c6341eef_b.jpg",
+   "title": "Nvidia CEO Jensen Huang",
+   "author": "pestoverde",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/30364433@N05/34072594183",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/00d58e65-bb09-4fa3-bb1f-19799f790a61/thumb/"
+  },
+  {
+   "id": "openverse:fd11c650-f8a2-42d1-a51d-a496d0b581a1",
+   "url": "https://live.staticflickr.com/65535/53552985083_bca9735731_b.jpg",
+   "title": "Nvidia CEO Jensen Huang",
+   "author": "Open Grid Scheduler / Grid Engine",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/29155878@N03/53552985083",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/fd11c650-f8a2-42d1-a51d-a496d0b581a1/thumb/"
+  },
+  {
+   "id": "openverse:7cf623f4-3027-4b2d-ac2d-42409e572fe6",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Jensen_Huang_at_GTC_Japan_20161005.jpg",
+   "title": "Jensen Huang at GTC Japan 20161005",
+   "author": "Masaru Kamikura",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=59641029",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/7cf623f4-3027-4b2d-ac2d-42409e572fe6/thumb/"
+  },
+  {
+   "id": "openverse:c53809f8-f45a-42ce-99f6-a97863047fdd",
+   "url": "https://live.staticflickr.com/5082/5329363216_5f288fda14_b.jpg",
+   "title": "엔비디아 옵티머스2X",
+   "author": "LGEPR",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/32985045@N08/5329363216",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/c53809f8-f45a-42ce-99f6-a97863047fdd/thumb/"
+  },
+  {
+   "id": "openverse:0224de6f-e9df-4483-b11c-20784eed029f",
+   "url": "https://live.staticflickr.com/5042/5329363590_d0301420a5_b.jpg",
+   "title": "엔비디아 옵티머스2X",
+   "author": "LGEPR",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/32985045@N08/5329363590",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/0224de6f-e9df-4483-b11c-20784eed029f/thumb/"
+  },
+  {
+   "id": "openverse:740e542e-7755-421b-aa15-ba41826b7d68",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Jensen-1906-0424_6a965531-c88e-4313-a69d-a22f491e1f55-prv-1.png",
+   "title": "Jensen-1906-0424 6a965531-c88e-4313-a69d-a22f491e1f55-prv-1",
+   "author": "Article : https://www.britannica.com/money/Jensen-Huang",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=177701963",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/740e542e-7755-421b-aa15-ba41826b7d68/thumb/"
+  },
+  {
+   "id": "openverse:5f982cb1-dd38-49b2-88ed-9c9c96145967",
+   "url": "https://live.staticflickr.com/4653/24824202357_4f164a2743_b.jpg",
+   "title": "CES2018_NvidiaKeynote2_Herbert Diess_JensenHuang_RochelleWinters",
+   "author": "ETC-USC",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/92587836@N04/24824202357",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/5f982cb1-dd38-49b2-88ed-9c9c96145967/thumb/"
+  },
+  {
+   "id": "openverse:cb7c2afa-bde7-4895-a49e-a80f3699e536",
+   "url": "https://live.staticflickr.com/4677/39661601272_2e9295c7fe_b.jpg",
+   "title": "CES2018_NvidiaKeynote_JensenHuang_RochelleWinters",
+   "author": "ETC-USC",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/92587836@N04/39661601272",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/cb7c2afa-bde7-4895-a49e-a80f3699e536/thumb/"
+  }
+ ]
+}
