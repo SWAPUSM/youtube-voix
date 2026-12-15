@@ -40,7 +40,8 @@ def resolve_photo(ref, real, work):
 def fetch(url, work):
     import re
     import time
-    name = work / (str(abs(hash(url))) + ".jpg")
+    import hashlib
+    name = work / (hashlib.md5(url.encode()).hexdigest()[:16] + ".jpg")
     if name.exists():
         return name
     tries = [url]
