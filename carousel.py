@@ -24,31 +24,42 @@ def resolve_photo(ref, real, work):
     if ref.startswith("real:"):
         _, key, idx = ref.split(":")
         item = real[key][int(idx)]
-        url = item["url"]
-        if "wikimedia.org" in url and item.get("title"):   # vignette 1280 px : plus legere, moins de refus (429)
-            url = ("https://commons.wikimedia.org/wiki/Special:FilePath/"
-                   + urllib.parse.quote(item["title"].replace(" ", "_")) + "?width=1280")
+        url = item["url"].split("?")[0]
         author = (item.get("author") or "").strip()
         lic = (item.get("license") or "").strip()
         credit = " · ".join(x for x in [author[:40], lic] if x)
-    elif Path(ref).exists():
-        return Path(ref).resolve(), ""
     else:
+        url = None
+    if url is None and Path(ref).exists():
+        return Path(ref).resolve(), ""
+    if url is None:
         url = ref
+    return fetch(url, work), credit
+
+
+def fetch(url, work):
+    import re
+    import time
     name = work / (str(abs(hash(url))) + ".jpg")
-    if not name.exists():
-        import time
+    if name.exists():
+        return name
+    tries = [url]
+    m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons/)([0-9a-f]/[0-9a-f]{2})/([^/]+)$", url)
+    if m:   # vignette 1280 px d'abord : plus legere, moins de refus (429)
+        f = m.group(3)
+        tries.insert(0, f"{m.group(1)}thumb/{m.group(2)}/{f}/1280px-{f}")
+    for u in tries:
         for attempt in range(6):
-            r = requests.get(url, headers=UA, timeout=60)
+            r = requests.get(u, headers=UA, timeout=60)
             if r.status_code == 429:
                 time.sleep(10 * (attempt + 1))
                 continue
-            r.raise_for_status()
             break
-        r.raise_for_status()
-        name.write_bytes(r.content)
-        time.sleep(1.5)
-    return name, credit
+        if r.ok:
+            name.write_bytes(r.content)
+            time.sleep(1.5)
+            return name
+    r.raise_for_status()
 
 
 def main(video):
