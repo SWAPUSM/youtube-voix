@@ -26,6 +26,9 @@ def resolve_photo(ref, real, work):
         item = real[key][int(idx)]
         url = item["url"]
         author = (item.get("author") or "").strip()
+        h = len(author) // 2
+        if author and len(author) % 2 == 0 and author[:h] == author[h:]:
+            author = author[:h]
         lic = (item.get("license") or "").strip()
         credit = " · ".join(x for x in [author[:40], lic] if x)
     else:
