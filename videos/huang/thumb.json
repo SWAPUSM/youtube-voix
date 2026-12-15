@@ -1,0 +1,27 @@
+{
+ "photo": "real:huang_pt:0",
+ "pos": "center 20%",
+ "glow": "rgba(118,185,0,.45)",
+ "lines": [
+  [
+   "HE WASHED",
+   "#ffffff",
+   120
+  ],
+  [
+   "DISHES",
+   "#FFE100",
+   190
+  ]
+ ],
+ "brand": {
+  "text": "NVIDIA",
+  "font": "sans",
+  "size": 72,
+  "x": 800,
+  "y": 580,
+  "bg": "#76B900",
+  "color": "#000",
+  "rot": -3
+ }
+}

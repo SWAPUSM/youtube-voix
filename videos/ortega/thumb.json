@@ -1,0 +1,27 @@
+{
+ "photo": "real:zara:2",
+ "pos": "center 40%",
+ "width": "70%",
+ "mystery": true,
+ "glow": "rgba(200,30,40,.5)",
+ "lines": [
+  [
+   "NOBODY KNOWS",
+   "#ffffff",
+   112
+  ],
+  [
+   "HIS FACE",
+   "#FFE100",
+   178
+  ]
+ ],
+ "brand": {
+  "text": "ZARA",
+  "font": "serif",
+  "size": 78,
+  "x": 760,
+  "y": 560,
+  "rot": -3
+ }
+}
