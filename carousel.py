@@ -13,7 +13,7 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parent
-UA = {"User-Agent": "HiddenEmpiresBot/1.0 (carousels; contact via github SWAPUSM)"}
+UA = {"User-Agent": "youtube-voix-bot/1.0 (https://github.com/SWAPUSM/youtube-voix)"}   # meme UA que render.py
 
 
 def resolve_photo(ref, real, work):
@@ -25,6 +25,8 @@ def resolve_photo(ref, real, work):
         _, key, idx = ref.split(":")
         item = real[key][int(idx)]
         url = item["url"].split("?")[0]
+        if item.get("thumb"):
+            url = item["thumb"]
         author = (item.get("author") or "").strip()
         lic = (item.get("license") or "").strip()
         credit = " · ".join(x for x in [author[:40], lic] if x)
