@@ -146,5 +146,67 @@
  "fridge": [
   "Coca-Cola fridge store",
   "Coca-Cola cooler"
+ ],
+ "pemberton_pt": [
+  "John Stith Pemberton",
+  "John Pemberton"
+ ],
+ "candler_pt": [
+  "Asa Griggs Candler",
+  "Asa G. Candler"
+ ],
+ "ewoodruff_pt": [
+  "Ernest Woodruff"
+ ],
+ "rwoodruff_pt": [
+  "Robert W. Woodruff",
+  "Robert Winship Woodruff"
+ ],
+ "thomas_pt": [
+  "Benjamin Franklin Thomas Chattanooga",
+  "Benjamin F. Thomas Coca-Cola"
+ ],
+ "keith_pt": [
+  "Max Keith Coca-Cola"
+ ],
+ "buffett_pt": [
+  "Warren Buffett"
+ ],
+ "ad_pt": [
+  "Coca-Cola advertisement 1890s",
+  "Coca-Cola advertisement 1905",
+  "Hilda Clark Coca-Cola"
+ ],
+ "bottle_pt": [
+  "Coca-Cola Hutchinson bottle",
+  "Coca-Cola bottle 1915",
+  "Coca-Cola contour bottle"
+ ],
+ "ww2_pt": [
+  "Coca-Cola World War II",
+  "Coca-Cola soldiers 1944",
+  "Coca-Cola 1943"
+ ],
+ "fanta_pt": [
+  "Fanta 1940s",
+  "Fanta Klassik bottle"
+ ],
+ "plant2": [
+  "Coca-Cola plant",
+  "Coca-Cola bottling company building",
+  "Coca-Cola Bottling Company"
+ ],
+ "atlanta1900": [
+  "Atlanta 1890s",
+  "Atlanta Georgia 1900 street",
+  "Five Points Atlanta historic"
+ ],
+ "bankny": [
+  "Guaranty Trust Company New York",
+  "Wall Street 1920s"
+ ],
+ "sugar1920": [
+  "sugar 1920",
+  "sugar plantation Cuba 1920"
  ]
 }

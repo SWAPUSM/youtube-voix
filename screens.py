@@ -127,13 +127,21 @@ def real_photos(name):
     if not qfile.exists():
         return
     queries = json.loads(qfile.read_text())
+    cdir0 = vdir / "candidates" / "real.json"
+    old = json.loads(cdir0.read_text()) if cdir0.exists() else {}
     table = {}
+    fresh = []
     for key, qs in queries.items():
+        # on garde les resultats deja trouves (les numeros choisis ne bougent pas) ; on ne cherche que le nouveau
+        if old.get(key):
+            table[key] = old[key]
+            continue
+        fresh.append(key)
         seen, res = set(), []
         for q in qs:
             for engine in (render.search_commons, render.search_openverse):
                 try:
-                    for r in engine(q):
+                    for r in engine(q, relaxed=key.endswith("_pt")):
                         if r["id"] not in seen and render.license_ok(r.get("license", "")):
                             seen.add(r["id"])
                             res.append(r)
@@ -146,7 +154,8 @@ def real_photos(name):
     cdir.mkdir(parents=True, exist_ok=True)
     (cdir / "real.json").write_text(json.dumps(table, ensure_ascii=False, indent=1))
     TW, TH = 300, 169
-    keys = list(table)
+    keys = fresh if old else list(table)
+    prefix = "real_n" if old else "real_"
     for s0 in range(0, len(keys), 4):
         sheet = Image.new("RGB", (8 * (TW + 6) + 6, 4 * (TH + 30) + 6), (20, 20, 24))
         d = ImageDraw.Draw(sheet)
@@ -175,7 +184,7 @@ def real_photos(name):
                     d.rectangle((x, y, x + TW, y + TH), outline=(90, 90, 90))
                     d.text((x + 8, y + 70), c.get("title", "")[:40], fill=(160, 160, 170))
                 d.text((x + 2, y + TH + 2), f"{key}:{col}  {c.get('title', '')[:30]}", fill=(255, 220, 80))
-        sheet.save(cdir / f"real_{s0 // 4:02d}.jpg", quality=85)
+        sheet.save(cdir / f"{prefix}{s0 // 4:02d}.jpg", quality=85)
 
 
 if __name__ == "__main__":

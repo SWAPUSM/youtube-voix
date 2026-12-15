@@ -129,7 +129,7 @@ def license_ok(lic):
     return bool(re.match(r"^(cc0|public domain|pd|cc by \d|cc-by-\d|cc by$|cc-by$)", low))
 
 
-def search_commons(query):
+def search_commons(query, relaxed=False):
     params = {
         "action": "query", "format": "json", "generator": "search",
         "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": "6", "gsrlimit": "30",
@@ -146,10 +146,16 @@ def search_commons(query):
         w, h = info.get("width", 0), info.get("height", 0)
         if info.get("mime") not in ("image/jpeg", "image/png"):
             continue
-        if not license_ok(lic) or w < 1500 or h == 0 or not (1.25 <= w / h <= 2.4):
-            continue
-        if any(b in title.lower() for b in BAD_WORDS):
-            continue
+        if relaxed:   # portraits, affiches : verticales et plus petites acceptees
+            if not license_ok(lic) or w < 450 or h == 0 or not (0.55 <= w / h <= 2.4):
+                continue
+            if any(b in title.lower() for b in BAD_WORDS if b != "portrait"):
+                continue
+        else:
+            if not license_ok(lic) or w < 1500 or h == 0 or not (1.25 <= w / h <= 2.4):
+                continue
+            if any(b in title.lower() for b in BAD_WORDS):
+                continue
         out.append({
             "id": "commons:" + title,
             "url": info.get("thumburl") or info.get("url"),
@@ -162,14 +168,19 @@ def search_commons(query):
     return out
 
 
-def search_openverse(query):
+def search_openverse(query, relaxed=False):
     params = {"q": query, "license": "by,cc0,pdm", "aspect_ratio": "wide",
               "size": "large", "page_size": "20", "mature": "false"}
+    if relaxed:
+        params.pop("aspect_ratio")
+        params["size"] = "medium"
     data = get_json("https://api.openverse.org/v1/images/?" + urllib.parse.urlencode(params))
     out = []
     for r in data.get("results", []):
         w, h = r.get("width") or 0, r.get("height") or 0
-        if w and (w < 1500 or not (1.25 <= w / max(h, 1) <= 2.4)):
+        if w and not relaxed and (w < 1500 or not (1.25 <= w / max(h, 1) <= 2.4)):
+            continue
+        if w and relaxed and (w < 450 or not (0.55 <= w / max(h, 1) <= 2.4)):
             continue
         if any(b in (r.get("title") or "").lower() for b in BAD_WORDS):
             continue
