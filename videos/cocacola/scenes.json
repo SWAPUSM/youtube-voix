@@ -1,0 +1,2247 @@
+{
+ "engine": "motion",
+ "ready": true,
+ "crf": 22,
+ "music": [
+  {
+   "p": 1,
+   "mood": "calm"
+  },
+  {
+   "p": 4,
+   "mood": "tense"
+  },
+  {
+   "p": 6,
+   "mood": "dark"
+  },
+  {
+   "p": 11,
+   "mood": "build"
+  },
+  {
+   "p": 17,
+   "mood": "build"
+  },
+  {
+   "p": 23,
+   "mood": "tense"
+  },
+  {
+   "p": 26,
+   "mood": "build"
+  },
+  {
+   "p": 29,
+   "mood": "peak"
+  },
+  {
+   "p": 36,
+   "mood": "dark"
+  },
+  {
+   "p": 44,
+   "mood": "peak"
+  },
+  {
+   "p": 48,
+   "mood": "build"
+  },
+  {
+   "p": 56,
+   "mood": "tense"
+  },
+  {
+   "p": 61,
+   "mood": "build"
+  },
+  {
+   "p": 67,
+   "mood": "peak"
+  },
+  {
+   "p": 70,
+   "mood": "tense"
+  },
+  {
+   "p": 74,
+   "mood": "calm"
+  }
+ ],
+ "palette": [
+  [
+   1,
+   [
+    232,
+    30,
+    40
+   ]
+  ],
+  [
+   6,
+   [
+    200,
+    140,
+    60
+   ]
+  ],
+  [
+   17,
+   [
+    232,
+    30,
+    40
+   ]
+  ],
+  [
+   26,
+   [
+    255,
+    212,
+    0
+   ]
+  ],
+  [
+   36,
+   [
+    200,
+    40,
+    40
+   ]
+  ],
+  [
+   48,
+   [
+    120,
+    110,
+    80
+   ]
+  ],
+  [
+   61,
+   [
+    232,
+    30,
+    40
+   ]
+  ],
+  [
+   74,
+   [
+    255,
+    212,
+    0
+   ]
+  ]
+ ],
+ "shorts": [
+  {
+   "key": "pemberton",
+   "title": "A wounded soldier\\Ncreated Coca-Cola",
+   "from": 7,
+   "to": 16,
+   "cover": "real:pemberton_pt:0",
+   "hook_line": "A *wounded* soldier",
+   "hook": "Coca-Cola was created by a wounded soldier, addicted to morphine. He sold it piece by piece. And died poor."
+  },
+  {
+   "key": "dollar",
+   "title": "Sold for $1",
+   "from": 18,
+   "to": 29,
+   "cover": "real:contour:1",
+   "hook_line": "Sold for *$1*",
+   "hook": "In eighteen ninety nine, the owner of Coca-Cola sold the right to bottle his drink for one dollar. And the story goes, he never even collected it."
+  },
+  {
+   "key": "fanta",
+   "title": "Fanta was born\\Nin wartime Germany",
+   "from": 56,
+   "to": 60,
+   "cover": "real:fanta_pt:0",
+   "hook_line": "Born in *wartime*",
+   "hook": "Fanta was not invented in America. It was created in wartime Germany, when Coca-Cola could not get its syrup anymore."
+  },
+  {
+   "key": "buffett",
+   "title": "$1.3 billion\\Nthat pays $850M a year",
+   "from": 70,
+   "to": 73,
+   "cover": "real:buffett:7",
+   "hook_line": "*$850M* a year",
+   "hook": "Warren Buffett paid about one point three billion dollars for his Coca-Cola shares. Now they pay him around eight hundred and fifty million dollars. Every year."
+  }
+ ],
+ "outro": 16,
+ "channel": "Hidden Empires",
+ "parallax": true,
+ "theme": {
+  "accent": [
+   232,
+   30,
+   40
+  ],
+  "gold": [
+   255,
+   212,
+   0
+  ],
+  "bg": [
+   10,
+   6,
+   6
+  ],
+  "glows": [
+   [
+    110,
+    20,
+    20
+   ],
+   [
+    80,
+    66,
+    12
+   ],
+   [
+    50,
+    14,
+    14
+   ]
+  ]
+ },
+ "title": "Coca-Cola Sold Its Biggest Business for $1",
+ "titles": [
+  "Coca-Cola Sold Its Biggest Business for $1",
+  "The $1 Deal Behind Coca-Cola's Empire",
+  "Coca-Cola Doesn't Bottle Its Own Coke"
+ ],
+ "description": "In 1899, the owner of Coca-Cola sold the right to bottle his drink across almost the entire United States, for one dollar. That bad contract became the secret of the empire: even today, Coca-Cola does not bottle most of its own drink.\n\nThe hidden story of Coca-Cola: John Pemberton, the wounded soldier who created it and died poor, Asa Candler and the $1 bottling deal, the court fight over a 'perpetual' contract, the secret formula pawned to a bank, Robert Woodruff's promise to every soldier in World War II, the birth of Fanta in wartime Germany, and how Coca-Cola and its bottlers work today.\n\nFigures: Coca-Cola 2025 results and 10-K, Coca-Cola history pages, Berkshire Hathaway. That Candler never collected the dollar is how the story is usually told.",
+ "tags": [
+  "Coca-Cola",
+  "Coke",
+  "John Pemberton",
+  "Asa Candler",
+  "bottling",
+  "secret formula",
+  "Robert Woodruff",
+  "Fanta",
+  "Warren Buffett",
+  "business documentary",
+  "brand history"
+ ],
+ "thumbnails": [],
+ "scenes": [
+  {
+   "p": 1,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1865,
+       1886,
+       1899,
+       1919,
+       1941,
+       2010,
+       2026
+      ],
+      "from": 1886,
+      "focus": 1899,
+      "caption": "1899"
+     },
+     "cues": {
+      "move": "eighteen ninety nine"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:bottle_pt:3",
+     "card": true,
+     "big": "The right to bottle Coke",
+     "cues": {
+      "big": "put his drink in bottles"
+     },
+     "style": "lower",
+     "at": "sold the right"
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 1,
+      "prefix": "$",
+      "kicker": "Price of the bottling rights",
+      "sub": "almost the entire United States"
+     },
+     "cues": {
+      "count": "For one dollar"
+     },
+     "pick": "real:contour:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "Across almost"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "shots": [
+    {
+     "clip": "clips:money:5",
+     "start": 1,
+     "big": "He never collected it",
+     "cues": {
+      "big": "never even collected"
+     }
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 48,
+      "prefix": "$",
+      "suffix": "B",
+      "kicker": "Coca-Cola's sales per year"
+     },
+     "cues": {
+      "count": "forty eight billion dollars"
+     },
+     "pick": "real:cans:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "words": [
+      "Coca-Cola doesn't bottle",
+      "*most of its Coke.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "does not put",
+      "w1": "own drink in bottles"
+     },
+     "at": "The company still"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "shots": [
+    {
+     "clip": "clips:bottles:0",
+     "start": 1,
+     "big": "So who does?",
+     "cues": {
+      "big": "So who does"
+     }
+    },
+    {
+     "clip": "clips:money:3",
+     "start": 1,
+     "big": "Given away for $1",
+     "cues": {
+      "big": "single dollar"
+     },
+     "at": "Why would anyone"
+    },
+    {
+     "clip": "clips:contract:0",
+     "start": 1,
+     "big": "One bad contract",
+     "cues": {
+      "big": "one bad contract"
+     },
+     "at": "And how did"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "Coca-Cola",
+      "kicker": "The hidden story of"
+     },
+     "pick": "real:worldofcoke:3",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The wounded soldier",
+      "kicker": "Chapter 1"
+     },
+     "pick": "real:pharmacy:2",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1865,
+       1886,
+       1899,
+       1919,
+       1941,
+       2010,
+       2026
+      ],
+      "from": 1865,
+      "focus": 1865,
+      "caption": "April 1865"
+     },
+     "cues": {
+      "move": "April eighteen sixty five"
+     }
+    },
+    {
+     "profile": {
+      "name": "John Pemberton",
+      "facts": [
+       "Confederate officer",
+       "Slashed by a saber",
+       "Columbus, Georgia"
+      ],
+      "kicker": "The man who created Coca-Cola"
+     },
+     "img": true,
+     "pick": "real:pemberton_pt:0",
+     "cues": {
+      "f0": "Confederate officer",
+      "f1": "slashed across the chest",
+      "f2": "battle of Columbus"
+     },
+     "at": "a Confederate officer"
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:morphine:2",
+     "big": "Morphine",
+     "cues": {
+      "big": "given morphine"
+     }
+    },
+    {
+     "words": [
+      "He could not",
+      "*stop.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "could not",
+      "w1": "stop taking it"
+     },
+     "at": "Then he could"
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:pharmacy:1",
+     "label": "A 19th-century pharmacy",
+     "move": "push"
+    },
+    {
+     "img": true,
+     "pick": "real:morphine:0",
+     "big": "Tonics. Syrups. Cures.",
+     "cues": {
+      "big": "Tonics, syrups"
+     },
+     "at": "Tonics, syrups"
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "shots": [
+    {
+     "img": true,
+     "card": true,
+     "pick": "real:pemberton_pt:1",
+     "big": "A wine with coca",
+     "cues": {
+      "big": "coca leaves"
+     }
+    },
+    {
+     "words": [
+      "Atlanta bans",
+      "*alcohol.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "his city voted",
+      "w1": "ban alcohol"
+     },
+     "at": "When his city"
+    }
+   ]
+  },
+  {
+   "p": 11,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1865,
+       1886,
+       1899,
+       1919,
+       1941,
+       2010,
+       2026
+      ],
+      "from": 1865,
+      "focus": 1886,
+      "caption": "May 8, 1886"
+     },
+     "cues": {
+      "move": "May eighth"
+     }
+    },
+    {
+     "clip": "clips:pour:1",
+     "start": 1,
+     "big": "5 cents a glass",
+     "cues": {
+      "big": "five cents a glass"
+     },
+     "at": "Mixed with soda"
+    },
+    {
+     "img": true,
+     "card": true,
+     "pick": "real:pemberton_pt:2",
+     "big": "Named by Frank Robinson",
+     "cues": {
+      "big": "Frank Robinson"
+     },
+     "at": "His bookkeeper"
+    }
+   ]
+  },
+  {
+   "p": 12,
+   "shots": [
+    {
+     "words": [
+      "*Coca-Cola.*"
+     ],
+     "size": 210,
+     "style": "stamp",
+     "cues": {
+      "w0": "Coca-Cola"
+     }
+    }
+   ]
+  },
+  {
+   "p": 13,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 9,
+      "kicker": "Glasses sold per day",
+      "sub": "first year"
+     },
+     "cues": {
+      "count": "nine glasses a day"
+     },
+     "pick": "real:sodafountain:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 14,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:pharmacy:4",
+     "big": "Sick. Out of money.",
+     "cues": {
+      "big": "running out of money"
+     }
+    },
+    {
+     "clip": "clips:money:0",
+     "start": 1,
+     "big": "Sold piece by piece",
+     "cues": {
+      "big": "piece by piece"
+     },
+     "at": "So he sold"
+    }
+   ]
+  },
+  {
+   "p": 15,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:pemberton_pt:6",
+     "big": "August 1888: he died poor",
+     "cues": {
+      "big": "Poor, and still addicted"
+     }
+    }
+   ]
+  },
+  {
+   "p": 16,
+   "shots": [
+    {
+     "profile": {
+      "name": "Asa Candler",
+      "facts": [
+       "Atlanta pharmacist",
+       "Owner by 1891",
+       "Paid about *$2,300*"
+      ],
+      "kicker": "The new owner"
+     },
+     "img": true,
+     "pick": "real:candler_pt:0",
+     "cues": {
+      "f0": "Atlanta pharmacist",
+      "f1": "eighteen ninety one",
+      "f2": "two thousand three hundred"
+     }
+    }
+   ]
+  },
+  {
+   "p": 17,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The one dollar deal",
+      "kicker": "Chapter 2"
+     },
+     "pick": "real:contour:1",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 18,
+   "shots": [
+    {
+     "img": true,
+     "card": true,
+     "pick": "real:ad_pt:0",
+     "big": "A brilliant salesman",
+     "cues": {
+      "big": "brilliant salesman"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:cokesign:5",
+     "label": "The logo, everywhere",
+     "move": "push",
+     "at": "He put the"
+    },
+    {
+     "img": true,
+     "pick": "real:cokesign:6",
+     "big": "Sold in every state",
+     "cues": {
+      "big": "every state in America"
+     },
+     "at": "By eighteen ninety"
+    }
+   ]
+  },
+  {
+   "p": 19,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:sodafountain:2",
+     "label": "A drugstore soda fountain",
+     "move": "push"
+    },
+    {
+     "clip": "clips:pour:2",
+     "start": 1,
+     "big": "Mixed at the counter",
+     "cues": {
+      "big": "mixed the syrup"
+     },
+     "at": "You walked into"
+    }
+   ]
+  },
+  {
+   "p": 20,
+   "shots": [
+    {
+     "words": [
+      "Bottles?",
+      "*He did not trust them.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "Bottles",
+      "w1": "did not trust them"
+     }
+    },
+    {
+     "img": true,
+     "card": true,
+     "pick": "real:bottle_pt:2",
+     "big": "Explode. Go bad.",
+     "cues": {
+      "big": "could explode"
+     },
+     "at": "Bottles could explode"
+    }
+   ]
+  },
+  {
+   "p": 21,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:biedenharn:1",
+     "label": "Vicksburg, Mississippi · Coca-Cola first bottled here, 1894",
+     "move": "push"
+    },
+    {
+     "img": true,
+     "pick": "real:biedenharn:0",
+     "big": "Candler did nothing",
+     "cues": {
+      "big": "And did nothing"
+     },
+     "at": "He sent Candler"
+    }
+   ]
+  },
+  {
+   "p": 22,
+   "shots": [
+    {
+     "words": [
+      "The fountain.",
+      "*Not the bottle.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "the fountain",
+      "w1": "Not the bottle"
+     }
+    }
+   ]
+  },
+  {
+   "p": 23,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1865,
+       1886,
+       1899,
+       1919,
+       1941,
+       2010,
+       2026
+      ],
+      "from": 1886,
+      "focus": 1899,
+      "caption": "Summer 1899"
+     },
+     "cues": {
+      "move": "summer of eighteen ninety nine"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:chattanooga:6",
+     "label": "Chattanooga, Tennessee",
+     "move": "left",
+     "at": "They came from"
+    },
+    {
+     "words": [
+      "Benjamin Thomas",
+      "& *Joseph Whitehead*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "Benjamin Thomas",
+      "w1": "Joseph Whitehead"
+     },
+     "at": "Benjamin Thomas"
+    }
+   ]
+  },
+  {
+   "p": 24,
+   "shots": [
+    {
+     "clip": "clips:bottles:1",
+     "start": 1,
+     "big": "Coke in bottles",
+     "cues": {
+      "big": "put Coca-Cola in bottles"
+     }
+    },
+    {
+     "words": [
+      "Rights for",
+      "*almost all of America.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "they wanted the rights",
+      "w1": "almost the entire country"
+     },
+     "at": "And they wanted"
+    }
+   ]
+  },
+  {
+   "p": 25,
+   "shots": [
+    {
+     "clip": "clips:contract:1",
+     "start": 1,
+     "big": "July 21, 1899",
+     "cues": {
+      "big": "July twenty first"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 1,
+      "prefix": "$",
+      "kicker": "The bottling rights"
+     },
+     "cues": {
+      "count": "one dollar"
+     },
+     "pick": "real:bottle_pt:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "The price of"
+    },
+    {
+     "screen": "coke_dollar",
+     "at": "And the story"
+    }
+   ]
+  },
+  {
+   "p": 26,
+   "shots": [
+    {
+     "words": [
+      "Hidden in the contract:",
+      "*one line.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "Hidden inside the contract",
+      "w1": "a single line"
+     }
+    }
+   ]
+  },
+  {
+   "p": 27,
+   "shots": [
+    {
+     "words": [
+      "Fixed price.",
+      "*No end date.*"
+     ],
+     "size": 160,
+     "style": "stamp",
+     "cues": {
+      "w0": "fixed price",
+      "w1": "no end date"
+     }
+    }
+   ]
+  },
+  {
+   "p": 28,
+   "shots": [
+    {
+     "words": [
+      "*None.*"
+     ],
+     "size": 230,
+     "style": "stamp",
+     "cues": {
+      "w0": "None"
+     }
+    }
+   ]
+  },
+  {
+   "p": 29,
+   "shots": [
+    {
+     "clip": "clips:pour:3",
+     "start": 1,
+     "big": "Same price. Forever.",
+     "cues": {
+      "big": "Forever"
+     }
+    }
+   ]
+  },
+  {
+   "p": 30,
+   "shots": [
+    {
+     "clip": "clips:truck:2",
+     "start": 1,
+     "big": "Too big for two men",
+     "cues": {
+      "big": "whole country by themselves"
+     }
+    },
+    {
+     "hf": "model_flow",
+     "data": {
+      "title": "How the bottling system worked",
+      "labels": [
+       "Coca-Cola",
+       "Parent bottlers",
+       "Local bottlers"
+      ],
+      "icons": [
+       "key",
+       "store",
+       "store"
+      ],
+      "chips": [
+       "Sells the syrup",
+       "Hold the rights",
+       "Build the plants"
+      ]
+     },
+     "cues": {
+      "top": "something clever",
+      "k0": "So they did",
+      "k1": "cut America into territories",
+      "k2": "local businessmen"
+     },
+     "sfx": [
+      [
+       "pop",
+       "k0",
+       0.8
+      ],
+      [
+       "pop",
+       "k1",
+       0.9
+      ],
+      [
+       "pop",
+       "k2",
+       1.0
+      ]
+     ],
+     "at": "So they did"
+    }
+   ]
+  },
+  {
+   "p": 31,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:bottling:0",
+     "label": "A local Coca-Cola bottling plant",
+     "move": "push"
+    },
+    {
+     "img": true,
+     "pick": "real:truck:0",
+     "big": "Their trucks. Their drivers.",
+     "cues": {
+      "big": "hired the drivers"
+     },
+     "at": "bought the trucks"
+    },
+    {
+     "words": [
+      "Syrup at the",
+      "*fixed price.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "bought syrup",
+      "w1": "fixed price"
+     },
+     "at": "And each one"
+    }
+   ]
+  },
+  {
+   "p": 32,
+   "shots": [
+    {
+     "words": [
+      "1st plant: Chattanooga.",
+      "*2nd: Atlanta.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "first plant opened in Chattanooga",
+      "w1": "second one in Atlanta"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 1000,
+      "kicker": "Bottling plants",
+      "sub": "within 30 years"
+     },
+     "cues": {
+      "count": "one thousand"
+     },
+     "pick": "real:plant2:5",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "Within thirty years"
+    }
+   ]
+  },
+  {
+   "p": 33,
+   "shots": [
+    {
+     "clip": "clips:money:3",
+     "start": 1,
+     "big": "Huge fortunes",
+     "cues": {
+      "big": "huge fortunes"
+     }
+    },
+    {
+     "words": [
+      "Coca-Cola:",
+      "*same old price.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "owned the recipe",
+      "w1": "same old price"
+     },
+     "at": "And the company"
+    }
+   ]
+  },
+  {
+   "p": 34,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:nickel:0",
+     "big": "5 cents",
+     "cues": {
+      "big": "five cents"
+     }
+    },
+    {
+     "words": [
+      "1886 → 1959",
+      "*still 5 cents.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "Not for ten years",
+      "w1": "nineteen fifty nine"
+     },
+     "at": "Not for a"
+    }
+   ]
+  },
+  {
+   "p": 35,
+   "shots": [
+    {
+     "clip": "clips:city:2",
+     "start": 1,
+     "big": "It gets darker",
+     "cues": {
+      "big": "gets darker"
+     }
+    }
+   ]
+  },
+  {
+   "p": 36,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The war over a contract",
+      "kicker": "Chapter 3"
+     },
+     "pick": "real:court:2",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 37,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1865,
+       1886,
+       1899,
+       1919,
+       1941,
+       2010,
+       2026
+      ],
+      "from": 1899,
+      "focus": 1919,
+      "caption": "1919"
+     },
+     "cues": {
+      "move": "nineteen nineteen"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 25,
+      "prefix": "$",
+      "suffix": "M",
+      "kicker": "Coca-Cola sold",
+      "sub": "1919"
+     },
+     "cues": {
+      "count": "twenty five million dollars"
+     },
+     "pick": "real:bankny:5",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "img": true,
+     "pick": "real:bankny:6",
+     "big": "A group of investors",
+     "cues": {
+      "big": "group of investors"
+     },
+     "style": "lower",
+     "at": "The buyer was"
+    }
+   ]
+  },
+  {
+   "p": 38,
+   "shots": [
+    {
+     "clip": "clips:contract:0",
+     "start": 1,
+     "big": "A loan",
+     "cues": {
+      "big": "borrowed money"
+     }
+    },
+    {
+     "clip": "clips:money:5",
+     "start": 1,
+     "big": "A guarantee",
+     "cues": {
+      "big": "a guarantee"
+     },
+     "at": "And he needed"
+    }
+   ]
+  },
+  {
+   "p": 39,
+   "shots": [
+    {
+     "words": [
+      "Write the",
+      "*secret formula*",
+      "on paper."
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "Candler's son",
+      "w1": "the secret formula",
+      "w2": "on paper"
+     }
+    }
+   ]
+  },
+  {
+   "p": 40,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:vaultdoor:0",
+     "label": "A bank vault in New York",
+     "move": "push"
+    },
+    {
+     "words": [
+      "The recipe,",
+      "*pawned to a bank.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "most famous recipe",
+      "w1": "pawned to a bank"
+     },
+     "at": "The most famous"
+    }
+   ]
+  },
+  {
+   "p": 41,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:sugar1920:0",
+     "big": "Sugar prices explode",
+     "cues": {
+      "big": "sugar exploded"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:sugar1920:2",
+     "big": "Coke is mostly sugar",
+     "cues": {
+      "big": "mostly made of"
+     },
+     "style": "lower",
+     "at": "And sugar is"
+    }
+   ]
+  },
+  {
+   "p": 42,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:sugar1920:3",
+     "big": "Sugar: up and up",
+     "cues": {
+      "big": "more and more for sugar"
+     }
+    },
+    {
+     "words": [
+      "Syrup price:",
+      "*frozen.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "old fixed price"
+     },
+     "at": "But they still"
+    },
+    {
+     "clip": "clips:money:0",
+     "start": 1,
+     "big": "Losing money",
+     "cues": {
+      "big": "costing them money"
+     },
+     "at": "Every new bottle"
+    }
+   ]
+  },
+  {
+   "p": 43,
+   "shots": [
+    {
+     "words": [
+      "*Cancel* the contract."
+     ],
+     "size": 150,
+     "style": "stamp",
+     "cues": {
+      "w0": "cancel the contract"
+     }
+    }
+   ]
+  },
+  {
+   "p": 44,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:court:2",
+     "big": "To court",
+     "cues": {
+      "big": "took them to court"
+     }
+    },
+    {
+     "words": [
+      "The contract was",
+      "*perpetual.*"
+     ],
+     "size": 160,
+     "style": "stamp",
+     "cues": {
+      "w0": "The contract was",
+      "w1": "perpetual"
+     },
+     "at": "The contract was"
+    }
+   ]
+  },
+  {
+   "p": 45,
+   "shots": [
+    {
+     "words": [
+      "A $1 deal,",
+      "*stronger than the company.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "one dollar",
+      "w1": "stronger than the company"
+     }
+    }
+   ]
+  },
+  {
+   "p": 46,
+   "shots": [
+    {
+     "clip": "clips:contract:1",
+     "start": 1,
+     "big": "1921: a new deal",
+     "cues": {
+      "big": "nineteen twenty one"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:bottle_pt:3",
+     "big": "Bottlers keep their land",
+     "cues": {
+      "big": "kept their territories"
+     },
+     "at": "But the bottlers"
+    }
+   ]
+  },
+  {
+   "p": 47,
+   "shots": [
+    {
+     "words": [
+      "The accident became",
+      "*a secret weapon.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "that accident",
+      "w1": "secret weapon"
+     }
+    }
+   ]
+  },
+  {
+   "p": 48,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "Coca-Cola goes to war",
+      "kicker": "Chapter 4"
+     },
+     "pick": "real:ww2_pt:0",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 49,
+   "shots": [
+    {
+     "profile": {
+      "name": "Robert Woodruff",
+      "facts": [
+       "Took over in 1923",
+       "Just *33* years old",
+       "Led Coca-Cola for decades"
+      ],
+      "kicker": "The son"
+     },
+     "img": true,
+     "pick": "real:rwoodruff_pt:6",
+     "cues": {
+      "f0": "nineteen twenty three",
+      "f1": "thirty three years old",
+      "f2": "about sixty years"
+     }
+    }
+   ]
+  },
+  {
+   "p": 50,
+   "shots": [
+    {
+     "words": [
+      "Not the enemy.",
+      "*An army.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "were not the enemy",
+      "w1": "an army"
+     }
+    },
+    {
+     "clip": "clips:truck:1",
+     "start": 1,
+     "big": "An army of bottlers",
+     "cues": {
+      "big": "an army"
+     },
+     "at": "They were an"
+    }
+   ]
+  },
+  {
+   "p": 51,
+   "shots": [
+    {
+     "hf": "model_flow",
+     "data": {
+      "title": "The Coca-Cola model",
+      "labels": [
+       "Coca-Cola",
+       "Concentrate",
+       "Local partners"
+      ],
+      "icons": [
+       "key",
+       "money",
+       "store"
+      ],
+      "chips": [
+       "Keeps the recipe",
+       "Cheap to ship",
+       "Do the heavy work"
+      ]
+     },
+     "cues": {
+      "top": "did not need",
+      "k0": "build factories",
+      "k1": "small amount of concentrate",
+      "k2": "local partners"
+     },
+     "sfx": [
+      [
+       "pop",
+       "k0",
+       0.8
+      ],
+      [
+       "pop",
+       "k1",
+       0.9
+      ],
+      [
+       "pop",
+       "k2",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 52,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1865,
+       1886,
+       1899,
+       1919,
+       1941,
+       2010,
+       2026
+      ],
+      "from": 1919,
+      "focus": 1941,
+      "caption": "1941"
+     },
+     "cues": {
+      "move": "nineteen forty one"
+     }
+    },
+    {
+     "screen": "woodruff_ww2",
+     "cues": {
+      "mark": "Every man in uniform"
+     },
+     "at": "Every man in"
+    }
+   ]
+  },
+  {
+   "p": 53,
+   "shots": [
+    {
+     "words": [
+      "Not a slogan.",
+      "*A business plan.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "sounds like a slogan",
+      "w1": "business plan"
+     }
+    }
+   ]
+  },
+  {
+   "p": 54,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 64,
+      "kicker": "Bottling plants shipped overseas",
+      "sub": "World War II"
+     },
+     "cues": {
+      "count": "sixty four"
+     },
+     "pick": "real:ww2_pt:2",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 5,
+      "suffix": "B",
+      "kicker": "Bottles for the troops"
+     },
+     "cues": {
+      "count": "five billion bottles"
+     },
+     "pick": "real:ww2_pt:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "More than five"
+    }
+   ]
+  },
+  {
+   "p": 55,
+   "shots": [
+    {
+     "clip": "clips:ship:1",
+     "start": 1,
+     "big": "Factories around the world",
+     "cues": {
+      "big": "other side of the world"
+     }
+    },
+    {
+     "img": true,
+     "card": true,
+     "pick": "real:ww2_pt:2",
+     "big": "They came home loving Coke",
+     "cues": {
+      "big": "loving the drink"
+     },
+     "at": "Millions of young"
+    }
+   ]
+  },
+  {
+   "p": 56,
+   "shots": [
+    {
+     "clip": "clips:city:4",
+     "start": 1,
+     "big": "One more twist",
+     "cues": {
+      "big": "one more twist"
+     }
+    }
+   ]
+  },
+  {
+   "p": 57,
+   "shots": [
+    {
+     "words": [
+      "Germany.",
+      "*No more syrup.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "In Germany",
+      "w1": "could not make Coke"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:fanta:3",
+     "big": "Max Keith's problem",
+     "cues": {
+      "big": "Max Keith"
+     },
+     "style": "lower",
+     "at": "When the war"
+    }
+   ]
+  },
+  {
+   "p": 58,
+   "shots": [
+    {
+     "words": [
+      "Use your",
+      "*imagination.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "use their imagination"
+     }
+    },
+    {
+     "words": [
+      "*Fantasie.*"
+     ],
+     "size": 200,
+     "style": "stamp",
+     "cues": {
+      "w0": "Fantasie"
+     },
+     "at": "In German"
+    }
+   ]
+  },
+  {
+   "p": 59,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:fanta_pt:0",
+     "big": "Fanta",
+     "cues": {
+      "big": "Fanta"
+     }
+    }
+   ]
+  },
+  {
+   "p": 60,
+   "shots": [
+    {
+     "screen": "fanta_local",
+     "cues": {
+      "mark": "wartime Germany"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:fanta:1",
+     "big": "Coca-Cola got it back",
+     "cues": {
+      "big": "Coca-Cola got them back"
+     },
+     "at": "But he kept"
+    }
+   ]
+  },
+  {
+   "p": 61,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The real business",
+      "kicker": "Chapter 5"
+     },
+     "pick": "real:truck:2",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 62,
+   "shots": [
+    {
+     "clip": "clips:city:5",
+     "start": 1,
+     "big": "Today",
+     "cues": {
+      "big": "come back to today"
+     }
+    }
+   ]
+  },
+  {
+   "p": 63,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:bangkok:0",
+     "label": "Bangkok",
+     "move": "left"
+    },
+    {
+     "img": true,
+     "pick": "real:mexico:0",
+     "label": "Mexico City",
+     "move": "push",
+     "at": "in Mexico City"
+    },
+    {
+     "clip": "clips:pour:0",
+     "start": 1,
+     "big": "Coca-Cola never touched it",
+     "cues": {
+      "big": "never touched that bottle"
+     },
+     "at": "there is a"
+    }
+   ]
+  },
+  {
+   "p": 64,
+   "shots": [
+    {
+     "hf": "model_flow",
+     "data": {
+      "title": "Who does what",
+      "labels": [
+       "Coca-Cola",
+       "200+ bottlers",
+       "950+ factories"
+      ],
+      "icons": [
+       "key",
+       "store",
+       "store"
+      ],
+      "chips": [
+       "The concentrate",
+       "Water, sugar, bottles",
+       "Trucks, fridges"
+      ]
+     },
+     "cues": {
+      "top": "makes the concentrate",
+      "k0": "The secret part",
+      "k1": "two hundred bottling partners",
+      "k2": "nine hundred and fifty factories"
+     },
+     "sfx": [
+      [
+       "pop",
+       "k0",
+       0.8
+      ],
+      [
+       "pop",
+       "k1",
+       0.9
+      ],
+      [
+       "pop",
+       "k2",
+       1.0
+      ]
+     ]
+    },
+    {
+     "img": true,
+     "pick": "real:fridge:0",
+     "big": "They do the heavy work",
+     "cues": {
+      "big": "stock the fridges"
+     },
+     "at": "They fill the"
+    }
+   ]
+  },
+  {
+   "p": 65,
+   "shots": [
+    {
+     "screen": "coke_system",
+     "cues": {
+      "mark": "does not own"
+     }
+    }
+   ]
+  },
+  {
+   "p": 66,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1865,
+       1886,
+       1899,
+       1919,
+       1941,
+       2010,
+       2026
+      ],
+      "from": 1941,
+      "focus": 2010,
+      "caption": "2010"
+     },
+     "cues": {
+      "move": "twenty ten"
+     }
+    },
+    {
+     "clip": "clips:bottles:4",
+     "start": 1,
+     "big": "Hard work, thin profits",
+     "cues": {
+      "big": "thin profits"
+     },
+     "at": "It soon realized"
+    },
+    {
+     "screen": "refranchise",
+     "cues": {
+      "mark": "Nearly seventy"
+     },
+     "at": "By twenty seventeen"
+    }
+   ]
+  },
+  {
+   "p": 67,
+   "shots": [
+    {
+     "screen": "coke_fy25",
+     "cues": {
+      "mark": "forty seven point nine billion"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 31,
+      "suffix": "¢",
+      "kicker": "Operating profit per $1 of sales",
+      "sub": "2025"
+     },
+     "cues": {
+      "count": "thirty one cents"
+     },
+     "pick": "real:cans:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "And after costs"
+    }
+   ]
+  },
+  {
+   "p": 68,
+   "shots": [
+    {
+     "clip": "clips:ship:0",
+     "start": 1,
+     "big": "Concentrate: cheap to ship",
+     "cues": {
+      "big": "cheap to ship"
+     }
+    },
+    {
+     "clip": "clips:bottles:1",
+     "start": 1,
+     "big": "Factories: expensive",
+     "cues": {
+      "big": "expensive to run"
+     },
+     "at": "Factories are expensive"
+    },
+    {
+     "img": true,
+     "pick": "real:timessq:1",
+     "big": "$5 billion+ on ads",
+     "cues": {
+      "big": "five billion dollars a year"
+     },
+     "at": "And it spends"
+    }
+   ]
+  },
+  {
+   "p": 69,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 2.2,
+      "suffix": "B",
+      "dec": 1,
+      "kicker": "Servings every day"
+     },
+     "cues": {
+      "count": "two point two billion"
+     },
+     "pick": "real:cans:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 70,
+   "shots": [
+    {
+     "clip": "clips:stock:2",
+     "start": 1,
+     "big": "One last thing",
+     "cues": {
+      "big": "One last thing"
+     }
+    }
+   ]
+  },
+  {
+   "p": 71,
+   "shots": [
+    {
+     "profile": {
+      "name": "Warren Buffett",
+      "facts": [
+       "Started buying in *1988*",
+       "*400 million* shares",
+       "Paid about $1.3 billion"
+      ],
+      "kicker": "The investor"
+     },
+     "img": true,
+     "pick": "real:buffett:7",
+     "cues": {
+      "f0": "nineteen eighty eight",
+      "f1": "four hundred million",
+      "f2": "one point three billion"
+     }
+    }
+   ]
+  },
+  {
+   "p": 72,
+   "shots": [
+    {
+     "screen": "buffett_848",
+     "cues": {
+      "mark": "never sold"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 850,
+      "prefix": "$",
+      "suffix": "M",
+      "kicker": "Coca-Cola dividends to Berkshire",
+      "sub": "every year"
+     },
+     "cues": {
+      "count": "eight hundred and fifty million"
+     },
+     "pick": "real:omaha:5",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "Today, Coca-Cola"
+    }
+   ]
+  },
+  {
+   "p": 73,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:vault:0",
+     "label": "The Vault of the Secret Formula · Atlanta",
+     "move": "push"
+    },
+    {
+     "screen": "formula_vault",
+     "cues": {
+      "mark": "giant steel vault"
+     },
+     "at": "In twenty eleven"
+    }
+   ]
+  },
+  {
+   "p": 74,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:worldofcoke:4",
+     "big": "The hidden empire",
+     "cues": {
+      "big": "hidden empire of Coca-Cola"
+     }
+    }
+   ]
+  },
+  {
+   "p": 75,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "$2,300",
+       "sub": "the whole drink"
+      },
+      {
+       "big": "$1",
+       "sub": "the bottling rights",
+       "highlight": true
+      },
+      {
+       "big": "Forever",
+       "sub": "a fixed price"
+      }
+     ],
+     "cues": {
+      "c0": "about two thousand dollars",
+      "c1": "gave away the bottles",
+      "c2": "sell syrup, not bottles"
+     }
+    }
+   ]
+  },
+  {
+   "p": 76,
+   "shots": [
+    {
+     "clip": "clips:bottles:0",
+     "start": 1,
+     "big": "The model that conquered the planet",
+     "cues": {
+      "big": "conquered the planet"
+     }
+    }
+   ]
+  },
+  {
+   "p": 77,
+   "shots": [
+    {
+     "words": [
+      "A secret.",
+      "A logo.",
+      "*A feeling.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "a secret",
+      "w1": "a logo",
+      "w2": "a feeling"
+     }
+    },
+    {
+     "clip": "clips:pour:0",
+     "start": 1,
+     "big": "Others do the heavy lifting",
+     "cues": {
+      "big": "heavy lifting"
+     },
+     "at": "And it lets"
+    }
+   ]
+  },
+  {
+   "p": 78,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:worldofcoke:7",
+     "big": "Which empire next?",
+     "cues": {
+      "big": "comments"
+     }
+    },
+    {
+     "clip": "clips:city:0",
+     "start": 2,
+     "big": "Subscribe",
+     "cues": {
+      "big": "subscribe"
+     },
+     "at": "And subscribe"
+    }
+   ]
+  }
+ ]
+}
