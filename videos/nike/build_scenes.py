@@ -334,6 +334,10 @@ SHORTS = [
      "cover": "real:waffleiron:1", "hook_line": "A *waffle* iron",
      "hook": "One of Nike's first big hits was born at breakfast. Its co-founder ruined his wife's waffle iron. "
              "And changed running shoes forever."},
+    {"key": "sweatshop", "title": "Nike's boss said it:\\N'slave wages'", "from": 51, "to": 59, "cover": "real:knight:0",
+     "hook_line": "*Slave* wages",
+     "hook": "In nineteen ninety eight, Nike's founder stood in front of reporters and said his own brand had become "
+             "synonymous with slave wages."},
 ]
 
 
