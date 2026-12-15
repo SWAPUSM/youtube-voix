@@ -46,7 +46,7 @@ def fetch(url, work):
     if name.exists():
         return name
     tries = [url] + ([url.split("?")[0]] if "?" in url else [])
-    m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons/)([0-9a-f]/[0-9a-f]{2})/([^/]+)$", url)
+    m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons/)([0-9a-f]/[0-9a-f]{2})/([^/]+)$", url.split("?")[0])
     if m:   # vignette 1280 px d'abord : plus legere, moins de refus (429)
         f = m.group(3)
         tries.insert(0, f"{m.group(1)}thumb/{m.group(2)}/{f}/1280px-{f}")
