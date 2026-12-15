@@ -34,7 +34,7 @@ jobs:
           if [ -n "${{ github.event.inputs.video }}" ]; then
             names="${{ github.event.inputs.video }}"
           else
-            names=$(git diff --name-only HEAD~1 HEAD | grep -E '^videos/[^/]+/carousels.json$' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+            names=$(git diff --name-only HEAD~1 HEAD | grep -E '^videos/[^/]+/thumb.json$' | cut -d/ -f2 | sort -u | tr '\n' ' ')
           fi
           echo "names=$names" >> "$GITHUB_OUTPUT"
 
