@@ -1,5 +1,24 @@
 {
- "pemberton": [],
+ "pemberton": [
+  {
+   "id": "commons:File:World-of-Coca-Cola-Atlanta.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/World-of-Coca-Cola-Atlanta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "World-of-Coca-Cola-Atlanta.jpg",
+   "author": "Rundvald",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:World-of-Coca-Cola-Atlanta.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:2013.01.26.104617 World of Coca Cola Atlanta Georgia.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/2013.01.26.104617_World_of_Coca_Cola_Atlanta_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "2013.01.26.104617 World of Coca Cola Atlanta Georgia.jpg",
+   "author": "Hermann Luyken",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:2013.01.26.104617_World_of_Coca_Cola_Atlanta_Georgia.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
  "pembstatue": [
   {
    "id": "commons:File:2013.01.26.104617 World of Coca Cola Atlanta Georgia.jpg",
@@ -394,7 +413,44 @@
    "thumb": "https://api.openverse.org/v1/images/f0e157b8-2124-4d93-b508-11ddf420b312/thumb/"
   }
  ],
- "candler": [],
+ "candler": [
+  {
+   "id": "commons:File:Mrs. Asa G. Candler, wife of Coca Cola King, at Union Station LCCN2016892490.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mrs._Asa_G._Candler%2C_wife_of_Coca_Cola_King%2C_at_Union_Station_LCCN2016892490.jpg/3840px-Mrs._Asa_G._Candler%2C_wife_of_Coca_Cola_King%2C_at_Union_Station_LCCN2016892490.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Mrs. Asa G. Candler, wife of Coca Cola King, at Union Station LCCN2016892490.jpg",
+   "author": "Harris & Ewing, photographer",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mrs._Asa_G._Candler,_wife_of_Coca_Cola_King,_at_Union_Station_LCCN2016892490.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Food Administration - Anti-Waste Campaign - Governor Dorsey of Georgia wins plowing contest - NARA - 31482086.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Food_Administration_-_Anti-Waste_Campaign_-_Governor_Dorsey_of_Georgia_wins_plowing_contest_-_NARA_-_31482086.jpg/3840px-Food_Administration_-_Anti-Waste_Campaign_-_Governor_Dorsey_of_Georgia_wins_plowing_contest_-_NARA_-_31482086.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Food Administration - Anti-Waste Campaign - Governor Dorsey of Georgia wins plowing contest - NARA - 31482086.jpg",
+   "author": "Unknown authorUnknown author or not provided",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Food_Administration_-_Anti-Waste_Campaign_-_Governor_Dorsey_of_Georgia_wins_plowing_contest_-_NARA_-_31482086.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Emory-university-candler-library.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Emory-university-candler-library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Emory-university-candler-library.jpg",
+   "author": "Pb1618",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Emory-university-candler-library.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:CandlerLibrary.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/CandlerLibrary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "CandlerLibrary.jpg",
+   "author": "Revesq",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:CandlerLibrary.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
  "candlerbldg": [
   {
    "id": "commons:File:The Candler Building Atlanta, GA (40508265053).jpg",
@@ -845,7 +901,80 @@
    "source": "Wikimedia Commons"
   }
  ],
- "ewoodruff": [],
+ "ewoodruff": [
+  {
+   "id": "commons:File:New York- BROOME County, Enumeration District 50, Sheet No. 6A - DPLA - 008c61094ce5bc86e6ab7405ea70e49d.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/New_York-_BROOME_County%2C_Enumeration_District_50%2C_Sheet_No._6A_-_DPLA_-_008c61094ce5bc86e6ab7405ea70e49d.jpg/3840px-New_York-_BROOME_County%2C_Enumeration_District_50%2C_Sheet_No._6A_-_DPLA_-_008c61094ce5bc86e6ab7405ea70e49d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "New York- BROOME County, Enumeration District 50, Sheet No. 6A - DPLA - 008c61094ce5bc86e6ab7405ea70e49d.jpg",
+   "author": "Department of Commerce. Bureau of the Census. 1913-1/1/1972",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York-_BROOME_County,_Enumeration_District_50,_Sheet_No._6A_-_DPLA_-_008c61094ce5bc86e6ab7405ea70e49d.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 26).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 26).jpg",
+   "author": "War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured Records Section. (1943 - 9/18/1947)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_(page_26).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 46).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_46%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 46).jpg",
+   "author": "War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured Records Section. (1943 - 9/18/1947)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_(page_46).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Pennsylvania- MCKEAN County, Enumeration District 127, Sheet No. 2A - DPLA - 835425e8af1842ccfa77fb4914ab0220.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Pennsylvania-_MCKEAN_County%2C_Enumeration_District_127%2C_Sheet_No._2A_-_DPLA_-_835425e8af1842ccfa77fb4914ab0220.jpg/3840px-Pennsylvania-_MCKEAN_County%2C_Enumeration_District_127%2C_Sheet_No._2A_-_DPLA_-_835425e8af1842ccfa77fb4914ab0220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Pennsylvania- MCKEAN County, Enumeration District 127, Sheet No. 2A - DPLA - 835425e8af1842ccfa77fb4914ab0220.jpg",
+   "author": "Department of Commerce and Labor. Bureau of the Census. 7/1/1903-1913",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pennsylvania-_MCKEAN_County,_Enumeration_District_127,_Sheet_No._2A_-_DPLA_-_835425e8af1842ccfa77fb4914ab0220.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 16).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_16%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 16).jpg",
+   "author": "War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured Records Section. (1943 - 9/18/1947)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_(page_16).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 9).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_9%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 9).jpg",
+   "author": "War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured Records Section. (1943 - 9/18/1947)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_(page_9).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 48).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_48%29.jpg/3840px-KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_48%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 48).jpg",
+   "author": "War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured Records Section. (1943 - 9/18/1947)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_(page_48).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 47).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_47%29.jpg/3840px-KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_47%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 47).jpg",
+   "author": "War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured Records Section. (1943 - 9/18/1947)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_(page_47).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
  "rwoodruff": [
   {
    "id": "commons:File:Robert W. Woodruff Library, Atlanta University Center.jpg",
@@ -1892,6 +2021,936 @@
    "page": "https://commons.wikimedia.org/w/index.php?curid=59895271",
    "source": "wikimedia",
    "thumb": "https://api.openverse.org/v1/images/e67ba751-84d2-41ce-b284-b20e83f22ee9/thumb/"
+  }
+ ],
+ "pemberton_pt": [
+  {
+   "id": "commons:File:John Pemberton.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/John_Pemberton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "John Pemberton.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Pemberton.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Pemberton's French Wine Coca advertisement.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Pemberton%27s_French_Wine_Coca_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Pemberton's French Wine Coca advertisement.jpg",
+   "author": "[Slider, Thomas P.]",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pemberton%27s_French_Wine_Coca_advertisement.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Coca Cola First Advertisements.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Coca_Cola_First_Advertisements.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Coca Cola First Advertisements.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Coca_Cola_First_Advertisements.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:World-of-Coca-Cola-Atlanta.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/World-of-Coca-Cola-Atlanta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "World-of-Coca-Cola-Atlanta.jpg",
+   "author": "Rundvald",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:World-of-Coca-Cola-Atlanta.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:2013.01.26.104617 World of Coca Cola Atlanta Georgia.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/2013.01.26.104617_World_of_Coca_Cola_Atlanta_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "2013.01.26.104617 World of Coca Cola Atlanta Georgia.jpg",
+   "author": "Hermann Luyken",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:2013.01.26.104617_World_of_Coca_Cola_Atlanta_Georgia.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:1886 Events Collage V 1.0.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/1886_Events_Collage_V_1.0.jpg/3840px-1886_Events_Collage_V_1.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "1886 Events Collage V 1.0.jpg",
+   "author": "From a variety of images credited above.",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:1886_Events_Collage_V_1.0.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "openverse:7a50ac58-1226-4687-99b7-68a8561b218e",
+   "url": "https://live.staticflickr.com/65535/49079016242_3f4994b222_b.jpg",
+   "title": "Statue of the inventor of Coca-Cola, John Stith Pemberton, in and around Centennial Olympic Park downtown",
+   "author": "amerune",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/72511054@N00/49079016242",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/7a50ac58-1226-4687-99b7-68a8561b218e/thumb/"
+  },
+  {
+   "id": "openverse:e2183846-1264-458c-94e7-714cbc7fe11d",
+   "url": "https://live.staticflickr.com/5013/5554667930_90e5db50f2_b.jpg",
+   "title": "the one to blame",
+   "author": "frankieleon",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/23307937@N04/5554667930",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/e2183846-1264-458c-94e7-714cbc7fe11d/thumb/"
+  }
+ ],
+ "candler_pt": [
+  {
+   "id": "commons:File:Asa Griggs Candler, 1922.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Asa_Griggs_Candler%2C_1922.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Asa Griggs Candler, 1922.png",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Asa_Griggs_Candler,_1922.png",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Asa Candler 2a.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Asa_Candler_2a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Asa Candler 2a.jpg",
+   "author": "Asa_Candler_2.jpg: Harris & Ewing, photographer\nderivative work: Kelly",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Asa_Candler_2a.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Asa Candler 2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Asa_Candler_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Asa Candler 2.jpg",
+   "author": "Harris & Ewing, photographer",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Asa_Candler_2.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Asa Candler.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Asa_Candler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Asa Candler.jpg",
+   "author": "Harris & Ewing, photographer",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Asa_Candler.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Asa G. C..jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Asa_G._C..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Asa G. C..jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Asa_G._C..jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Asa G. Candler Residence, Druid Hills.jpeg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Asa_G._Candler_Residence%2C_Druid_Hills.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Asa G. Candler Residence, Druid Hills.jpeg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Asa_G._Candler_Residence,_Druid_Hills.jpeg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Mrs. Asa G. Candler, wife of Coca Cola King, at Union Station LCCN2016892490.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mrs._Asa_G._Candler%2C_wife_of_Coca_Cola_King%2C_at_Union_Station_LCCN2016892490.jpg/3840px-Mrs._Asa_G._Candler%2C_wife_of_Coca_Cola_King%2C_at_Union_Station_LCCN2016892490.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Mrs. Asa G. Candler, wife of Coca Cola King, at Union Station LCCN2016892490.jpg",
+   "author": "Harris & Ewing, photographer",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mrs._Asa_G._Candler,_wife_of_Coca_Cola_King,_at_Union_Station_LCCN2016892490.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Food Administration - Anti-Waste Campaign - Governor Dorsey of Georgia wins plowing contest - NARA - 31482086.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Food_Administration_-_Anti-Waste_Campaign_-_Governor_Dorsey_of_Georgia_wins_plowing_contest_-_NARA_-_31482086.jpg/3840px-Food_Administration_-_Anti-Waste_Campaign_-_Governor_Dorsey_of_Georgia_wins_plowing_contest_-_NARA_-_31482086.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Food Administration - Anti-Waste Campaign - Governor Dorsey of Georgia wins plowing contest - NARA - 31482086.jpg",
+   "author": "Unknown authorUnknown author or not provided",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Food_Administration_-_Anti-Waste_Campaign_-_Governor_Dorsey_of_Georgia_wins_plowing_contest_-_NARA_-_31482086.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "ewoodruff_pt": [
+  {
+   "id": "commons:File:Inman Park houses 1895.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Inman_Park_houses_1895.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Inman Park houses 1895.jpg",
+   "author": "Margaret Severance",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Inman_Park_houses_1895.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:New York- BROOME County, Enumeration District 50, Sheet No. 6A - DPLA - 008c61094ce5bc86e6ab7405ea70e49d.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/New_York-_BROOME_County%2C_Enumeration_District_50%2C_Sheet_No._6A_-_DPLA_-_008c61094ce5bc86e6ab7405ea70e49d.jpg/3840px-New_York-_BROOME_County%2C_Enumeration_District_50%2C_Sheet_No._6A_-_DPLA_-_008c61094ce5bc86e6ab7405ea70e49d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "New York- BROOME County, Enumeration District 50, Sheet No. 6A - DPLA - 008c61094ce5bc86e6ab7405ea70e49d.jpg",
+   "author": "Department of Commerce. Bureau of the Census. 1913-1/1/1972",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York-_BROOME_County,_Enumeration_District_50,_Sheet_No._6A_-_DPLA_-_008c61094ce5bc86e6ab7405ea70e49d.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 3).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 3).jpg",
+   "author": "War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured Records Section. (1943 - 9/18/1947)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_(page_3).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 5).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_5%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 5).jpg",
+   "author": "War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured Records Section. (1943 - 9/18/1947)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_(page_5).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 26).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 26).jpg",
+   "author": "War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured Records Section. (1943 - 9/18/1947)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_(page_26).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 43).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_43%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 43).jpg",
+   "author": "War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured Records Section. (1943 - 9/18/1947)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_(page_43).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 46).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_46%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 46).jpg",
+   "author": "War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured Records Section. (1943 - 9/18/1947)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_(page_46).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 7).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_%28page_7%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "KU-3174 - DPLA - 95ad8498c5719c413822a0c4bb83e900 (page 7).jpg",
+   "author": "War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured Records Section. (1943 - 9/18/1947)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:KU-3174_-_DPLA_-_95ad8498c5719c413822a0c4bb83e900_(page_7).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "rwoodruff_pt": [
+  {
+   "id": "openverse:8c80c0b5-974d-4747-bd64-b14f86457d21",
+   "url": "https://live.staticflickr.com/7829/47474434911_a0d80538d6_b.jpg",
+   "title": "Robert W. Woodruff Volunteer Service Center, Atlanta, GA",
+   "author": "w_lemay",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/59081381@N03/47474434911",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/8c80c0b5-974d-4747-bd64-b14f86457d21/thumb/"
+  },
+  {
+   "id": "openverse:d0a035a5-8f99-4bc7-842e-4619b370ed53",
+   "url": "https://live.staticflickr.com/7925/33597845248_c09fb6dcca_b.jpg",
+   "title": "Robert W. Woodruff Volunteer Service Center, Atlanta, GA",
+   "author": "w_lemay",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/59081381@N03/33597845248",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/d0a035a5-8f99-4bc7-842e-4619b370ed53/thumb/"
+  },
+  {
+   "id": "openverse:e66b371f-e2d5-4d0a-bb42-091747731a5e",
+   "url": "https://live.staticflickr.com/7906/33597845418_62a65c2bab_b.jpg",
+   "title": "Robert W. Woodruff Volunteer Service Center, Atlanta, GA",
+   "author": "w_lemay",
+   "license": "CC0",
+   "page": "https://www.flickr.com/photos/59081381@N03/33597845418",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/e66b371f-e2d5-4d0a-bb42-091747731a5e/thumb/"
+  },
+  {
+   "id": "openverse:ea726d0a-bc24-4a2e-968e-1bdbd3955857",
+   "url": "https://live.staticflickr.com/5796/23129207830_fa7d36b12f_b.jpg",
+   "title": "Robert Rivers Presented Silver Star, 1969",
+   "author": "Archives Branch, USMC History Division",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/60868061@N04/23129207830",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/ea726d0a-bc24-4a2e-968e-1bdbd3955857/thumb/"
+  },
+  {
+   "id": "openverse:b6edcec1-8800-427d-96d8-510d07110e12",
+   "url": "https://live.staticflickr.com/97/233990840_b275499f81_b.jpg",
+   "title": "DSC03926",
+   "author": "Matt Phillips",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/76165079@N00/233990840",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/b6edcec1-8800-427d-96d8-510d07110e12/thumb/"
+  },
+  {
+   "id": "openverse:d95e46c8-bc5a-4862-acb6-2bad6c3132ec",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Robert_Rivers_Presented_Silver_Star%2C_1969.jpg",
+   "title": "Robert Rivers Presented Silver Star, 1969",
+   "author": "Archives Branch, USMC History Division",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=109870489",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/d95e46c8-bc5a-4862-acb6-2bad6c3132ec/thumb/"
+  },
+  {
+   "id": "commons:File:Robert Winship Woodruff, President of the Coca-Cola Company.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Robert_Winship_Woodruff%2C_President_of_the_Coca-Cola_Company.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Robert Winship Woodruff, President of the Coca-Cola Company.jpg",
+   "author": "Florida Memory",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Winship_Woodruff,_President_of_the_Coca-Cola_Company.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Robert Winship Woodruff, President of the Coca-Cola Company (cropped).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Robert_Winship_Woodruff%2C_President_of_the_Coca-Cola_Company_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Robert Winship Woodruff, President of the Coca-Cola Company (cropped).jpg",
+   "author": "Florida Memory",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Winship_Woodruff,_President_of_the_Coca-Cola_Company_(cropped).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "thomas_pt": [],
+ "keith_pt": [],
+ "buffett_pt": [
+  {
+   "id": "openverse:4d51bf0c-d20c-4aa2-bb4b-14eb1df85725",
+   "url": "https://live.staticflickr.com/4067/4395157720_c2e918da1c_b.jpg",
+   "title": "Warren Buffett with Fisher College of Business Student",
+   "author": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/9887729@N03/4395157720",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/4d51bf0c-d20c-4aa2-bb4b-14eb1df85725/thumb/"
+  },
+  {
+   "id": "openverse:16b23dde-f697-40b1-bb7b-e321d1d95d99",
+   "url": "https://live.staticflickr.com/4009/4395160188_409d404a47_b.jpg",
+   "title": "Warren Buffett with Fisher College of Business Student",
+   "author": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/9887729@N03/4395160188",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/16b23dde-f697-40b1-bb7b-e321d1d95d99/thumb/"
+  },
+  {
+   "id": "openverse:17e5b8c1-ae7e-4840-a6ab-4341ffe4034f",
+   "url": "https://live.staticflickr.com/2793/4395166906_34830b736a_b.jpg",
+   "title": "Warren Buffett with Fisher College of Business Student",
+   "author": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/9887729@N03/4395166906",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/17e5b8c1-ae7e-4840-a6ab-4341ffe4034f/thumb/"
+  },
+  {
+   "id": "openverse:cdb6940c-9c9b-48c8-804e-95772a3b2c1e",
+   "url": "https://live.staticflickr.com/4026/4395163522_031851978a_b.jpg",
+   "title": "Warren Buffett with Fisher College of Business Student",
+   "author": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/9887729@N03/4395163522",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/cdb6940c-9c9b-48c8-804e-95772a3b2c1e/thumb/"
+  },
+  {
+   "id": "openverse:68efb7c3-b1b7-4a77-ac32-7faa260ca436",
+   "url": "https://live.staticflickr.com/4021/4395161160_d390866800_b.jpg",
+   "title": "Warren Buffett with Fisher College of Business Student",
+   "author": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/9887729@N03/4395161160",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/68efb7c3-b1b7-4a77-ac32-7faa260ca436/thumb/"
+  },
+  {
+   "id": "openverse:c63fc782-6853-4da3-b5c7-b6823b73a38e",
+   "url": "https://live.staticflickr.com/4003/4394394481_d56bf9b9c3_b.jpg",
+   "title": "Warren Buffett with Fisher College of Business Student",
+   "author": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/9887729@N03/4394394481",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/c63fc782-6853-4da3-b5c7-b6823b73a38e/thumb/"
+  },
+  {
+   "id": "openverse:fef913cb-a666-4daf-bfb2-9a6c4f380aeb",
+   "url": "https://live.staticflickr.com/4053/4394391213_4865520ac5_b.jpg",
+   "title": "Warren Buffett with Fisher College of Business Student",
+   "author": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/9887729@N03/4394391213",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/fef913cb-a666-4daf-bfb2-9a6c4f380aeb/thumb/"
+  },
+  {
+   "id": "openverse:e73c0d65-e950-4668-b5fd-1e9a18cd223d",
+   "url": "https://live.staticflickr.com/4013/4394399991_f9bcd2514f_b.jpg",
+   "title": "Warren Buffett with Fisher College of Business Student",
+   "author": "Aaron Friedman",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/9887729@N03/4394399991",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/e73c0d65-e950-4668-b5fd-1e9a18cd223d/thumb/"
+  }
+ ],
+ "ad_pt": [
+  {
+   "id": "commons:File:Cocacola-5cents-1900 edit1.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cocacola-5cents-1900_edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Cocacola-5cents-1900 edit1.jpg",
+   "author": "Artist not credited.\n\nderivative work (restoration): Victorrocha (talk)\nCocacola-5cents-1900.jpg: '",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Cocacola-5cents-1900_edit1.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:The Boston Cooking School magazine of culinary science and domestic economics (1913) (14591984858).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/The_Boston_Cooking_School_magazine_of_culinary_science_and_domestic_economics_%281913%29_%2814591984858%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "The Boston Cooking School magazine of culinary science and domestic economics (1913) (14591984858).jpg",
+   "author": "Hill, Janet McKenzie, 1852-1933, ed;\n\nBoston Cooking School (Boston, Mass.)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Boston_Cooking_School_magazine_of_culinary_science_and_domestic_economics_(1913)_(14591984858).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Cocacola-5cents-1900.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Cocacola-5cents-1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Cocacola-5cents-1900.jpg",
+   "author": "Unknown authorUnknown author (illustrator)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Cocacola-5cents-1900.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Cocacola-5cents-1900 edit2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Cocacola-5cents-1900_edit2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Cocacola-5cents-1900 edit2.jpg",
+   "author": "Unknown authorUnknown author (illustrator)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Cocacola-5cents-1900_edit2.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:D.C. Art. practice gunnery LOC hec.07258.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/D.C._Art._practice_gunnery_LOC_hec.07258.jpg/3840px-D.C._Art._practice_gunnery_LOC_hec.07258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "D.C. Art. practice gunnery LOC hec.07258.jpg",
+   "author": "Harris & Ewing Collection",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:D.C._Art._practice_gunnery_LOC_hec.07258.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Hilda Clark - DPLA - d2018853087285c2807590d436875015 (page 1).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Hilda_Clark_-_DPLA_-_d2018853087285c2807590d436875015_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Hilda Clark - DPLA - d2018853087285c2807590d436875015 (page 1).jpg",
+   "author": "Hale, Philip, 1854-1934; Morrison, W. M. (William McKenzie), 1857-1927",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Hilda_Clark_-_DPLA_-_d2018853087285c2807590d436875015_(page_1).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Hilda Clark - DPLA - d2018853087285c2807590d436875015 (page 2).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Hilda_Clark_-_DPLA_-_d2018853087285c2807590d436875015_%28page_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Hilda Clark - DPLA - d2018853087285c2807590d436875015 (page 2).jpg",
+   "author": "Hale, Philip, 1854-1934; Morrison, W. M. (William McKenzie), 1857-1927",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Hilda_Clark_-_DPLA_-_d2018853087285c2807590d436875015_(page_2).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "bottle_pt": [
+  {
+   "id": "openverse:40815d6f-4835-40fd-bb8f-72826b72c8c5",
+   "url": "https://live.staticflickr.com/2616/3716622792_aa31823b7c_b.jpg",
+   "title": "Hats off to Coca-Cola",
+   "author": "smlp.co.uk",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/28552335@N00/3716622792",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/40815d6f-4835-40fd-bb8f-72826b72c8c5/thumb/"
+  },
+  {
+   "id": "commons:File:Coca-Cola 1915 Contour bottle.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Coca-Cola_1915_Contour_bottle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Coca-Cola 1915 Contour bottle.jpg",
+   "author": "nagualdesign",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coca-Cola_1915_Contour_bottle.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Coke bottle patent.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Coke_bottle_patent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Coke bottle patent.png",
+   "author": "ALEXANDER SAMUELSON",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Coke_bottle_patent.png",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Dixie Bottling Works - Bristol TN VA.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Dixie_Bottling_Works_-_Bristol_TN_VA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Dixie Bottling Works - Bristol TN VA.jpg",
+   "author": "Various",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Dixie_Bottling_Works_-_Bristol_TN_VA.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Autocar XXI (1915).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Autocar_XXI_%281915%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Autocar XXI (1915).jpg",
+   "author": "Coca-Cola bottler v. 7 (1915-16)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Autocar_XXI_(1915).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Autocar XXI (1916).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Autocar_XXI_%281916%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Autocar XXI (1916).jpg",
+   "author": "Coca-Cola bottler v. 7 (1915-16)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Autocar_XXI_(1916).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Federal truck No. 423.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Federal_truck_No._423.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Federal truck No. 423.jpg",
+   "author": "Coca-Cola bottler v. 7 (1915-16)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Federal_truck_No._423.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Yesler Way from 2nd Ave, Seattle, ca 1905 (CURTIS 2085).jpeg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Yesler_Way_from_2nd_Ave%2C_Seattle%2C_ca_1905_%28CURTIS_2085%29.jpeg/3840px-Yesler_Way_from_2nd_Ave%2C_Seattle%2C_ca_1905_%28CURTIS_2085%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Yesler Way from 2nd Ave, Seattle, ca 1905 (CURTIS 2085).jpeg",
+   "author": "Asahel Curtis",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Yesler_Way_from_2nd_Ave,_Seattle,_ca_1905_(CURTIS_2085).jpeg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "ww2_pt": [
+  {
+   "id": "openverse:c91760d2-dee0-46e7-91fd-c0fc4fe3bf4c",
+   "url": "https://live.staticflickr.com/5495/11841204884_dd00f77bb8_b.jpg",
+   "title": "Dean Cornwell, Have a 'Coke' = Kia Ora, c.1943-1945",
+   "author": "Archives New Zealand",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/35759981@N08/11841204884",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/c91760d2-dee0-46e7-91fd-c0fc4fe3bf4c/thumb/"
+  },
+  {
+   "id": "openverse:ff98054b-d4f8-4e85-8719-4f580e0fd2bc",
+   "url": "https://live.staticflickr.com/8068/8198545450_971eb2962b_b.jpg",
+   "title": "JUNE 1944 NATIONAL GEOGRAPHIC MAGAZINE, COCA COLA AD",
+   "author": "roberthuffstutter",
+   "license": "CC BY 2.0",
+   "page": "https://www.flickr.com/photos/29528454@N04/8198545450",
+   "source": "flickr",
+   "thumb": "https://api.openverse.org/v1/images/ff98054b-d4f8-4e85-8719-4f580e0fd2bc/thumb/"
+  },
+  {
+   "id": "commons:File:Coca Cola ad ca. 1943 IMG 3744.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Coca_Cola_ad_ca._1943_IMG_3744.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Coca Cola ad ca. 1943 IMG 3744.JPG",
+   "author": "Billy Hathorn",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Coca_Cola_ad_ca._1943_IMG_3744.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Opdracht Coca Cola, Bestanddeelnr 905-2340.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Opdracht_Coca_Cola%2C_Bestanddeelnr_905-2340.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Opdracht Coca Cola, Bestanddeelnr 905-2340.jpg",
+   "author": "Nationaal Archief",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Opdracht_Coca_Cola,_Bestanddeelnr_905-2340.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Coca Cola ontvangst Helsinki, Bestanddeelnr 905-2072.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Coca_Cola_ontvangst_Helsinki%2C_Bestanddeelnr_905-2072.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Coca Cola ontvangst Helsinki, Bestanddeelnr 905-2072.jpg",
+   "author": "Nationaal Archief",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coca_Cola_ontvangst_Helsinki,_Bestanddeelnr_905-2072.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Coca Cola ontvangst Helsinki, Bestanddeelnr 905-2076.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Coca_Cola_ontvangst_Helsinki%2C_Bestanddeelnr_905-2076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Coca Cola ontvangst Helsinki, Bestanddeelnr 905-2076.jpg",
+   "author": "Nationaal Archief",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coca_Cola_ontvangst_Helsinki,_Bestanddeelnr_905-2076.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Coca Cola ontvangst Helsinki, Bestanddeelnr 905-2066.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Coca_Cola_ontvangst_Helsinki%2C_Bestanddeelnr_905-2066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Coca Cola ontvangst Helsinki, Bestanddeelnr 905-2066.jpg",
+   "author": "Nationaal Archief",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coca_Cola_ontvangst_Helsinki,_Bestanddeelnr_905-2066.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Coca Cola ontvangst Helsinki, Bestanddeelnr 905-2073.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Coca_Cola_ontvangst_Helsinki%2C_Bestanddeelnr_905-2073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Coca Cola ontvangst Helsinki, Bestanddeelnr 905-2073.jpg",
+   "author": "Nationaal Archief",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coca_Cola_ontvangst_Helsinki,_Bestanddeelnr_905-2073.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "fanta_pt": [
+  {
+   "id": "commons:File:Fanta Klassik 2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Fanta_Klassik_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Fanta Klassik 2.jpg",
+   "author": "SKopp",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fanta_Klassik_2.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Fanta Klassik 1.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Fanta_Klassik_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Fanta Klassik 1.jpg",
+   "author": "SKopp",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fanta_Klassik_1.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Fanta Klassik 3.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Fanta_Klassik_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Fanta Klassik 3.jpg",
+   "author": "SKopp",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fanta_Klassik_3.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "plant2": [
+  {
+   "id": "commons:File:Tallulah Coca-Cola Bottling Plant 06.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Tallulah_Coca-Cola_Bottling_Plant_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Tallulah Coca-Cola Bottling Plant 06.jpg",
+   "author": "Donna Fricker",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Tallulah_Coca-Cola_Bottling_Plant_06.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Tallulah Coca-Cola Bottling Plant 16.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Tallulah_Coca-Cola_Bottling_Plant_16.jpg/3840px-Tallulah_Coca-Cola_Bottling_Plant_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Tallulah Coca-Cola Bottling Plant 16.jpg",
+   "author": "Ktkvtsh",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tallulah_Coca-Cola_Bottling_Plant_16.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Tallulah Coca-Cola Bottling Plant 14.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tallulah_Coca-Cola_Bottling_Plant_14.jpg/3840px-Tallulah_Coca-Cola_Bottling_Plant_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Tallulah Coca-Cola Bottling Plant 14.jpg",
+   "author": "Ktkvtsh",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tallulah_Coca-Cola_Bottling_Plant_14.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Tallulah Coca-Cola Bottling Plant 15.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Tallulah_Coca-Cola_Bottling_Plant_15.jpg/3840px-Tallulah_Coca-Cola_Bottling_Plant_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Tallulah Coca-Cola Bottling Plant 15.jpg",
+   "author": "Ktkvtsh",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tallulah_Coca-Cola_Bottling_Plant_15.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Tallulah Coca-Cola Bottling Plant 17.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Tallulah_Coca-Cola_Bottling_Plant_17.jpg/3840px-Tallulah_Coca-Cola_Bottling_Plant_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Tallulah Coca-Cola Bottling Plant 17.jpg",
+   "author": "Ktkvtsh",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tallulah_Coca-Cola_Bottling_Plant_17.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Tallulah Coca-Cola Bottling Plant 04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Tallulah_Coca-Cola_Bottling_Plant_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Tallulah Coca-Cola Bottling Plant 04.jpg",
+   "author": "Donna Fricker",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Tallulah_Coca-Cola_Bottling_Plant_04.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Tallulah Coca-Cola Bottling Plant 22.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tallulah_Coca-Cola_Bottling_Plant_22.jpg/3840px-Tallulah_Coca-Cola_Bottling_Plant_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Tallulah Coca-Cola Bottling Plant 22.jpg",
+   "author": "Ktkvtsh",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tallulah_Coca-Cola_Bottling_Plant_22.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Tallulah Coca-Cola Bottling Plant 41.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tallulah_Coca-Cola_Bottling_Plant_41.jpg/3840px-Tallulah_Coca-Cola_Bottling_Plant_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Tallulah Coca-Cola Bottling Plant 41.jpg",
+   "author": "Ktkvtsh",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tallulah_Coca-Cola_Bottling_Plant_41.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "atlanta1900": [
+  {
+   "id": "commons:File:Atlanta Koch map 1892.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Atlanta_Koch_map_1892.jpg/3840px-Atlanta_Koch_map_1892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Atlanta Koch map 1892.jpg",
+   "author": "Augustus Koch",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Atlanta_Koch_map_1892.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Atlanta 24-27 Feb 2010 (4399677164).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Atlanta_24-27_Feb_2010_%284399677164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Atlanta 24-27 Feb 2010 (4399677164).jpg",
+   "author": "David from Colorado Springs, United States",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Atlanta_24-27_Feb_2010_(4399677164).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Daniel Ridgway Knight - An idle moment (1890s).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Daniel_Ridgway_Knight_-_An_idle_moment_%281890s%29.jpg/3840px-Daniel_Ridgway_Knight_-_An_idle_moment_%281890s%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Daniel Ridgway Knight - An idle moment (1890s).jpg",
+   "author": "Daniel Ridgway Knight",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Ridgway_Knight_-_An_idle_moment_(1890s).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Kimball-house-1890.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Kimball-house-1890.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Kimball-house-1890.JPG",
+   "author": "Unknown",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Kimball-house-1890.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:US 1894 Merchants Bank Atlanta to AL Cover.jpeg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/US_1894_Merchants_Bank_Atlanta_to_AL_Cover.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "US 1894 Merchants Bank Atlanta to AL Cover.jpeg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:US_1894_Merchants_Bank_Atlanta_to_AL_Cover.jpeg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:LelandUniversityNOLAChamberlainHall.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/LelandUniversityNOLAChamberlainHall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "LelandUniversityNOLAChamberlainHall.jpg",
+   "author": "Photographer not credited.",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:LelandUniversityNOLAChamberlainHall.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:LelandUniversityNOLA1899p11.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/LelandUniversityNOLA1899p11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "LelandUniversityNOLA1899p11.jpg",
+   "author": "Photographer not credited.",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:LelandUniversityNOLA1899p11.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "openverse:c0393764-6138-4ee4-8708-34fba6cdbcc8",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Atlanta_24-27_Feb_2010_%284399677164%29.jpg",
+   "title": "Atlanta 24-27 Feb 2010 (4399677164)",
+   "author": "David from Colorado Springs, United States",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=89224767",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/c0393764-6138-4ee4-8708-34fba6cdbcc8/thumb/"
+  }
+ ],
+ "bankny": [
+  {
+   "id": "commons:File:Océanie. \"For the conquest of the seas\", Guaranty Trust Company of New York, 11 septembre 1918, avec traduction française jointe - btv1b108720356 (02 of 10).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Oc%C3%A9anie._%22For_the_conquest_of_the_seas%22%2C_Guaranty_Trust_Company_of_New_York%2C_11_septembre_1918%2C_avec_traduction_fran%C3%A7aise_jointe_-_btv1b108720356_%2802_of_10%29.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Océanie. \"For the conquest of the seas\", Guaranty Trust Company of New York, 11 septembre 1918, avec traduction française jointe - btv1b108720356 (02 of 10).jpg",
+   "author": "Unknown",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Oc%C3%A9anie._%22For_the_conquest_of_the_seas%22,_Guaranty_Trust_Company_of_New_York,_11_septembre_1918,_avec_traduction_fran%C3%A7aise_jointe_-_btv1b108720356_(02_of_10).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Affiche de l'emprunt national de 1920, Guaranty trust company of New-York - A20176S.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Affiche_de_l%27emprunt_national_de_1920%2C_Guaranty_trust_company_of_New-York_-_A20176S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Affiche de l'emprunt national de 1920, Guaranty trust company of New-York - A20176S.jpg",
+   "author": "Léon Auguste",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Affiche_de_l%27emprunt_national_de_1920,_Guaranty_trust_company_of_New-York_-_A20176S.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Affiche de l'emprunt national de 1920, Guaranty trust company of New-York - A20177S.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Affiche_de_l%27emprunt_national_de_1920%2C_Guaranty_trust_company_of_New-York_-_A20177S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Affiche de l'emprunt national de 1920, Guaranty trust company of New-York - A20177S.jpg",
+   "author": "Léon Auguste",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Affiche_de_l%27emprunt_national_de_1920,_Guaranty_trust_company_of_New-York_-_A20177S.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:New York's Liberty loan committee LOC 22362442234.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/New_York%27s_Liberty_loan_committee_LOC_22362442234.jpg/3840px-New_York%27s_Liberty_loan_committee_LOC_22362442234.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "New York's Liberty loan committee LOC 22362442234.jpg",
+   "author": "Bain News Service, publisher",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York%27s_Liberty_loan_committee_LOC_22362442234.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Wolf of wall street 1929 film herald.jpeg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Wolf_of_wall_street_1929_film_herald.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Wolf of wall street 1929 film herald.jpeg",
+   "author": "Paramount Pictures",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Wolf_of_wall_street_1929_film_herald.jpeg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:New York, korsningen av Broadway och Wall Street 1927 SLSA 1232-3 foto 5.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/New_York%2C_korsningen_av_Broadway_och_Wall_Street_1927_SLSA_1232-3_foto_5.jpg/3840px-New_York%2C_korsningen_av_Broadway_och_Wall_Street_1927_SLSA_1232-3_foto_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "New York, korsningen av Broadway och Wall Street 1927 SLSA 1232-3 foto 5.jpg",
+   "author": "Eduard Paulig",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York,_korsningen_av_Broadway_och_Wall_Street_1927_SLSA_1232-3_foto_5.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Curb brokers in Wall Street, New York City LCCN92519195.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Curb_brokers_in_Wall_Street%2C_New_York_City_LCCN92519195.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Curb brokers in Wall Street, New York City LCCN92519195.jpg",
+   "author": "George Grantham Bain Collection",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Curb_brokers_in_Wall_Street,_New_York_City_LCCN92519195.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Wall St. explosion LCCN2014711360.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Wall_St._explosion_LCCN2014711360.jpg/3840px-Wall_St._explosion_LCCN2014711360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Wall St. explosion LCCN2014711360.jpg",
+   "author": "Bain News Service, publisher",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Wall_St._explosion_LCCN2014711360.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "sugar1920": [
+  {
+   "id": "commons:File:Cuba - Sugar mill, 1920s.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Cuba_-_Sugar_mill%2C_1920s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Cuba - Sugar mill, 1920s.jpg",
+   "author": "Harris Brothers, Havana",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_-_Sugar_mill,_1920s.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Maple sugar orchard, by Webster, J. N. (Joseph N.), 1838-1920.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Maple_sugar_orchard%2C_by_Webster%2C_J._N._%28Joseph_N.%29%2C_1838-1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Maple sugar orchard, by Webster, J. N. (Joseph N.), 1838-1920.jpg",
+   "author": "Webster, J. N. (Joseph N.), 1838-1920 -- Photographer",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Maple_sugar_orchard,_by_Webster,_J._N._(Joseph_N.),_1838-1920.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Filling sugar sacks, Hawaii.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Filling_sugar_sacks%2C_Hawaii.jpg/3840px-Filling_sugar_sacks%2C_Hawaii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Filling sugar sacks, Hawaii.jpg",
+   "author": "National Photo Company",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Filling_sugar_sacks,_Hawaii.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Cuba - Interior of a sugar mill.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Cuba_-_Interior_of_a_sugar_mill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Cuba - Interior of a sugar mill.jpg",
+   "author": "American Photo Studios",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuba_-_Interior_of_a_sugar_mill.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Maple sugar orchard, by Webster, J. N. (Joseph N.), 1838-1920.png",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Maple_sugar_orchard%2C_by_Webster%2C_J._N._%28Joseph_N.%29%2C_1838-1920.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Maple sugar orchard, by Webster, J. N. (Joseph N.), 1838-1920.png",
+   "author": "Webster, J. N. (Joseph N.), 1838-1920 -- Photographer",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Maple_sugar_orchard,_by_Webster,_J._N._(Joseph_N.),_1838-1920.png",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Mitchell, Nebraska sugar factory.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Mitchell%2C_Nebraska_sugar_factory.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Mitchell, Nebraska sugar factory.JPG",
+   "author": "Ammodramus",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mitchell,_Nebraska_sugar_factory.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Hostmaster Sugar Top.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Hostmaster_Sugar_Top.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Hostmaster Sugar Top.JPG",
+   "author": "Photo: Nomoreforme (talk) Work: New Martinsville Glass- specfic designer undetermined",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Hostmaster_Sugar_Top.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Hostmaster Sugar Bottom.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Hostmaster_Sugar_Bottom.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Hostmaster Sugar Bottom.JPG",
+   "author": "Photo: Nomoreforme (talk) Work: New Martinsville Glass- specfic designer undetermined",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Hostmaster_Sugar_Bottom.JPG",
+   "source": "Wikimedia Commons"
   }
  ]
 }
