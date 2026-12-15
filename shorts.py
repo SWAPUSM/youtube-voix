@@ -257,6 +257,29 @@ def make_hook(sh, work, cover_img, theme, src=None, shots=None, specs=None, para
                     "-shortest", str(out)], check=True)
     return out, ws, dur
 
+OUTRO = "Follow Hidden Empires, so you don't miss the next one."
+
+
+def make_outro(sh, work):
+    """Phrase de fin dite par la meme voix, sur la miniature : invite a s'abonner."""
+    import numpy as np
+    import wave
+    import make_voice as MV
+    voice = sh.get("voice", "am_fenrir")
+    pipe = MV.get_pipeline(voice)
+    chunks, ws, t = MV.run_pipeline(pipe, MV.apply_pronunciations(sh.get("outro", OUTRO)), 0.15, voice, 1.0)
+    sr = MV.SAMPLE_RATE
+    audio = np.concatenate([np.zeros(int(0.15 * sr), np.float32)] + chunks) * 0.95
+    dur = len(audio) / sr + 0.45
+    audio = np.concatenate([audio, np.zeros(int(0.45 * sr), np.float32)])
+    wav = work / f"outro_{sh['key']}.wav"
+    with wave.open(str(wav), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes((np.clip(audio, -1, 1) * 32767).astype(np.int16).tobytes())
+    return wav, ws, dur
+
 
 def main(name):
     vdir, work = Path("videos") / name, Path("work") / name
@@ -301,11 +324,19 @@ def main(name):
                     hook = make_hook(sh, work, info.get("cover"), scenes.get("theme", {}), src, shots, specs, paras)
                 except Exception as err:
                     print("accroche impossible :", err)
-            if cover and hook:   # accroche + histoire + miniature
+            outro = None
+            if cover and hook and sh.get("outro", OUTRO):
+                try:
+                    outro = make_outro(sh, work)
+                except Exception as err:
+                    print("fin parlee impossible :", err)
+            if cover and hook:   # accroche + histoire + miniature (+ phrase d'abonnement)
                 hk, hwords, hd = hook
-                tail = 2.7
+                tail = max(2.7, outro[2]) if outro else 2.7
                 dur = hd + body + tail
                 allw = [dict(w) for w in hwords] + [dict(w, s=w["s"] - a + hd, e=w["e"] - a + hd) for w in words]
+                if outro:
+                    allw += [dict(w, s=w["s"] + hd + body, e=w["e"] + hd + body) for w in outro[1]]
                 build_ass(ass, sh["title"], allw, 0.0, dur, channel, tail=tail, cover=True)
                 vf = (f"[0:v]trim={off:.3f}:{off + body:.3f},setpts=PTS-STARTPTS,format=yuv420p,setsar=1[m];"
                       f"[2:v]loop=loop=-1:size=1:start=0,trim=0:{tail},fps=30,scale=1080:1920,setsar=1,"
@@ -314,10 +345,12 @@ def main(name):
                       f"[h][m][c]concat=n=3:v=1:a=0,ass={ass}:fontsdir={FONT_DIR}[out];"
                       f"[3:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{hd:.3f},apad=whole_dur={hd:.3f}[ha];"
                       f"[1:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{body:.2f},asetpts=PTS-STARTPTS[ba];"
-                      f"[ha][ba]concat=n=2:v=0:a=1,apad=pad_dur={tail}[aud]")
+                      + (f"[4:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur={tail:.3f}[oa];"
+                         f"[ha][ba][oa]concat=n=3:v=0:a=1[aud]" if outro else
+                         f"[ha][ba]concat=n=2:v=0:a=1,apad=pad_dur={tail}[aud]"))
                 (work / f"short_{sh['key']}.json").write_text(json.dumps({"thumb_ms": int((hd + body + 0.3) * 1000),
                                                                            "dur": round(dur, 2)}))
-                extra = ["-i", str(cover), "-i", str(hk)]
+                extra = ["-i", str(cover), "-i", str(hk)] + (["-i", str(outro[0])] if outro else [])
             elif cover:   # fin = la miniature (2,7 s), que Buffer prend comme couverture
                 tail = 2.7
                 dur = body + tail
