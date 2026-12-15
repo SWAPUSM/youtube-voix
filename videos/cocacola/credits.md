@@ -23,6 +23,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Soda Fountain Counter Oak Ridge 1947 (10977389803).jpg" by doe-oakridge (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Soda_Fountain_Counter_Oak_Ridge_1947_(10977389803).jpg
 - "<div class='fn'> Late 19th century Chemist's shop</div>" by Unknown (CC BY 4.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=36378073
 - "money, cash, dollar, banknote, currency, counting, counting money, hand, woman, " by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-50622/
+- "<div class='fn'> Late 19th century Chemist's shop.</div>" by Unknown (CC BY 4.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=36378080
 - "Asa Griggs Candler, 1922.png" by Unknown authorUnknown author (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Asa_Griggs_Candler,_1922.png
 - "Cocacola-5cents-1900 edit1.jpg" by Artist not credited.
 
@@ -32,14 +33,13 @@ Cocacola-5cents-1900.jpg: ' (Public domain), Wikimedia Commons: https://commons.
 - "combination welcome sign vintage Coca-Cola" by Carol M Highsmith (CC0), rawpixel: https://www.rawpixel.com/image/8061567/photo-image-face-person-vintage
 - "Interior of People's Drug Store, 7th and M Streets, Washington, D.C., with employee behind the counter of soda fountain LCCN2001701731.jpg" by National Photo Company Collection (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Interior_of_People%27s_Drug_Store,_7th_and_M_Streets,_Washington,_D.C.,_with_employee_behind_the_counter_of_soda_fountain_LCCN2001701731.jpg
 - "cola, soft drink, beverage, pouring, ice cube, glass, carbonated, fizzy, foam, b" by TPMotion (Pixabay License), Pixabay: https://pixabay.com/videos/id-82601/
-- "Coke bottle patent.png" by ALEXANDER SAMUELSON (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Coke_bottle_patent.png
+- "Coca-Cola 1915 Contour bottle.jpg" by nagualdesign (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Coca-Cola_1915_Contour_bottle.jpg
 - "Biedenharn Coca-Cola Museum, Washington Street, Vicksburg - 53206576440" by www.mgaylard.co.uk and thanks for looking (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=144939586
 - "The First Coca-Cola Bottling Site (140554799)" by NatalieMaynor from Jackson, Mississippi, USA (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=69216568
 - "Chattanooga Choo-Choo Sign at Terminal Station - March 2005" by Brent Moore (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=157626188
 - "factory, automation, conveyor belt, production line, packaging machine, bottle, " by PHNguyen (Pixabay License), Pixabay: https://pixabay.com/videos/id-31325/
 - "attorney, law, judge, legal, entrepreneur, sign, warning, contract, agreement, f" by Roque_dg (Pixabay License), Pixabay: https://pixabay.com/videos/id-198901/
-- "Coca-Cola 1915 Contour bottle.jpg" by nagualdesign (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Coca-Cola_1915_Contour_bottle.jpg
-- "coca-colacompany.com" by coca-colacompany.com (screenshot (commentary)), Screenshot: https://www.coca-colacompany.com/history
+- "tennesseeencyclopedia.net" by tennesseeencyclopedia.net (screenshot (commentary)), Screenshot: https://tennesseeencyclopedia.net/entries/coca-cola-bottling-company/
 - "cola, soft drink, carbonated drink, ice cube, glass, beverage, refreshment, bubb" by TPMotion (Pixabay License), Pixabay: https://pixabay.com/videos/id-80136/
 - "truck, highway, road, freight, logistics, delivery, transportation, drone, aeria" by Oleg_Pikhalenok (Pixabay License), Pixabay: https://pixabay.com/videos/id-180618/
 - "Bogalusa Coca Cola Bottling Plant.jpg" by Ktkvtsh (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bogalusa_Coca_Cola_Bottling_Plant.jpg
@@ -54,7 +54,6 @@ Cocacola-5cents-1900.jpg: ' (Public domain), Wikimedia Commons: https://commons.
 - "Cuba - Sugar mill, 1920s.jpg" by Harris Brothers, Havana (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Cuba_-_Sugar_mill,_1920s.jpg
 - "Filling sugar sacks, Hawaii.jpg" by National Photo Company (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Filling_sugar_sacks,_Hawaii.jpg
 - "Cuba - Interior of a sugar mill.jpg" by American Photo Studios (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Cuba_-_Interior_of_a_sugar_mill.jpg
-- "Dean Cornwell, Have a 'Coke' = Kia Ora, c.1943-1945" by Archives New Zealand (CC BY 2.0), flickr: https://www.flickr.com/photos/35759981@N08/11841204884
 - "Robert Winship Woodruff, President of the Coca-Cola Company.jpg" by Florida Memory (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Robert_Winship_Woodruff,_President_of_the_Coca-Cola_Company.jpg
 - "motorway, truck, lorry, freight, transport, logistics, road, highway, traffic, v" by antoinedes (Pixabay License), Pixabay: https://pixabay.com/videos/id-37379/
 - "coca-colacompany.com" by coca-colacompany.com (screenshot (commentary)), Screenshot: https://www.coca-colacompany.com/about-us/history/the-chronicle-of-coca-cola-a-symbol-of-friendship
