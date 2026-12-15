@@ -24,9 +24,7 @@ def resolve_photo(ref, real, work):
     if ref.startswith("real:"):
         _, key, idx = ref.split(":")
         item = real[key][int(idx)]
-        url = item["url"].split("?")[0]
-        if item.get("thumb"):
-            url = item["thumb"]
+        url = item["url"]
         author = (item.get("author") or "").strip()
         lic = (item.get("license") or "").strip()
         credit = " · ".join(x for x in [author[:40], lic] if x)
@@ -36,7 +34,8 @@ def resolve_photo(ref, real, work):
         return Path(ref).resolve(), ""
     if url is None:
         url = ref
-    return fetch(url, work), credit
+    got = fetch(url, work)
+    return (got, credit) if got else (None, "")
 
 
 def fetch(url, work):
@@ -46,7 +45,7 @@ def fetch(url, work):
     name = work / (hashlib.md5(url.encode()).hexdigest()[:16] + ".jpg")
     if name.exists():
         return name
-    tries = [url]
+    tries = [url] + ([url.split("?")[0]] if "?" in url else [])
     m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons/)([0-9a-f]/[0-9a-f]{2})/([^/]+)$", url)
     if m:   # vignette 1280 px d'abord : plus legere, moins de refus (429)
         f = m.group(3)
@@ -62,7 +61,8 @@ def fetch(url, work):
             name.write_bytes(r.content)
             time.sleep(1.5)
             return name
-    r.raise_for_status()
+    print("ATTENTION photo impossible :", url, r.status_code)
+    return None
 
 
 def main(video):
