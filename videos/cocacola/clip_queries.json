@@ -1,0 +1,69 @@
+{
+ "pour": [
+  "cola pouring glass",
+  "soda pouring ice",
+  "cola glass bubbles"
+ ],
+ "bottles": [
+  "bottling line factory",
+  "bottles conveyor",
+  "glass bottles factory"
+ ],
+ "ice": [
+  "ice cubes drink",
+  "cold drink condensation"
+ ],
+ "truck": [
+  "delivery truck road",
+  "truck highway"
+ ],
+ "sugar": [
+  "sugar spoon",
+  "sugar cubes",
+  "sugar cane field"
+ ],
+ "money": [
+  "counting money dollars",
+  "dollar bills"
+ ],
+ "contract": [
+  "signing contract",
+  "signing documents pen"
+ ],
+ "vault": [
+  "bank vault door",
+  "safe vault"
+ ],
+ "oldcity": [
+  "old town street",
+  "vintage street"
+ ],
+ "pharmacy": [
+  "pharmacy bottles shelf",
+  "apothecary bottles"
+ ],
+ "war": [
+  "old soldiers marching",
+  "military history"
+ ],
+ "city": [
+  "city night traffic",
+  "city street crowd"
+ ],
+ "warehouse": [
+  "warehouse logistics",
+  "forklift warehouse"
+ ],
+ "ship": [
+  "cargo ship sea",
+  "container ship port"
+ ],
+ "stock": [
+  "stock market chart",
+  "stock exchange screen"
+ ],
+ "drink": [
+  "friends drinking soda",
+  "drinking cold drink"
+ ]
+}
