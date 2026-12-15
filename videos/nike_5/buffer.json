@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "youtube": {
+   "title": "{title}",
+   "type": "short",
+   "privacy": "public",
+   "categoryId": "27",
+   "madeForKids": false,
+   "notifySubscribers": true
+  },
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "sweatshop",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/nike/short_sweatshop_a.mp4",
+   "due": "2026-12-20T19:00:00.000Z",
+   "title": "Nike's Boss Said It Out Loud: \"Slave Wages\"",
+   "text": "In 1998, Nike's founder admitted his brand had become synonymous with slave wages. Full story on YouTube: Hidden Empires.\n\n#nike #philknight #business #history #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 90033
+  }
+ ]
+}
