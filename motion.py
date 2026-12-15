@@ -1744,6 +1744,11 @@ def main():
     (work / "shots2").mkdir(parents=True, exist_ok=True)
     (work / "shots_v").mkdir(parents=True, exist_ok=True)
     scenes = json.loads((vdir / "scenes.json").read_text(encoding="utf-8"))
+    exf = vdir / "shorts_extra.json"   # reglages de Shorts ajoutes apres coup (from/to...)
+    if exf.exists():
+        ex = json.loads(exf.read_text(encoding="utf-8"))
+        for x in scenes.get("shorts", []):
+            x.update({k: v for k, v in ex.get(x["key"], {}).items() if k in ("from", "to", "cover")})
     timing = json.loads((ROOT / "audio" / f"{name}.json").read_text(encoding="utf-8"))
     shots, missing = plan_shots(scenes, timing)
     outro = scenes.get("outro", 0)
@@ -1881,10 +1886,7 @@ def main():
     if only is not None:
         return
     if VERT:   # un fichier muet par Short, cale sur les memes plans que la video longue
-        exf = ROOT / "videos" / name / "shorts_extra.json"   # reglages ajoutes apres coup (from/to...)
-        ex = json.loads(exf.read_text(encoding="utf-8")) if exf.exists() else {}
         for x in scenes.get("shorts", []):
-            x.update({k: v for k, v in ex.get(x["key"], {}).items() if k in ("from", "to", "cover")})
             idx = [i for i, sh in enumerate(shots) if sh["key"] != "end" and x["from"] <= sh["p"] <= x["to"]]
             lst = work / f"list_v_{x['key']}.txt"
             lst.write_text("".join(f"file '{(work / 'shots_v' / f'{i:04d}.mp4').resolve()}'\n" for i in idx))
