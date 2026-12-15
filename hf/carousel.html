@@ -14,7 +14,7 @@ html, body { width: 1080px; height: 1350px; }
 .title { font-family: Anton; text-transform: uppercase; line-height: 1.0; margin-top: 18px; text-shadow: 0 8px 30px rgba(0,0,0,.6); }
 .title .hl { color: var(--gold); }
 .title .ac { color: var(--acc); }
-.body { font-family: Inter; font-weight: 500; font-size: 40px; line-height: 1.32; color: rgba(255,255,255,.9); margin-top: 26px; }
+.body { font-family: Inter; font-weight: 500; font-size: 38px; line-height: 1.3; color: rgba(255,255,255,.9); margin-top: 26px; }
 .body b { color: #fff; font-weight: 700; }
 .num { position: absolute; right: 72px; top: 64px; font-family: Anton; font-size: 44px; color: #fff;
   background: var(--acc); padding: 6px 22px 4px; border-radius: 6px; }
@@ -64,7 +64,7 @@ if (S.kind === "cover") {
   if (S.body) el("div", "body", box, fmt(S.body));
   el("div", "handle", st, D.handle || "");
 } else {
-  box.style.top = S.photo ? "835px" : "260px";
+  box.style.top = S.photo ? "815px" : "260px";
   if (S.kicker) el("div", "kick", box, S.kicker);
   const t = el("div", "title", box, fmt(S.title)); t.style.fontSize = (S.size || 84) + "px";
   if (S.body) el("div", "body", box, fmt(S.body));

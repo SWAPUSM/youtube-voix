@@ -67,7 +67,7 @@ def post(video):
     fname = os.environ.get("BUFFER_FILE", "buffer.json")
     cfg = json.load(open(f"videos/{video}/{fname}"))
     for p in cfg["posts"]:
-        if p["url"] == "__VIDEO_URL__":
+        if p.get("url") == "__VIDEO_URL__":
             p["url"] = os.environ["VIDEO_URL"]
     org, ch = org_and_channels()
     by = {c["service"].lower(): c for c in ch}
@@ -82,10 +82,11 @@ def post(video):
                 print("pas de compte", svc); continue
             inp = {"text": p["text"], "channelId": c["id"], "schedulingType": "automatic",
                    "mode": "customScheduled", "dueAt": p["due"], "needsApproval": False,
-                   "assets": [{"video": {"url": p["url"], "metadata": {"thumbnailOffset": p.get("thumb_ms", 1500)}}}]}
-            if p.get("thumbnail"):
+                   "assets": ([{"image": {"url": u}} for u in p["images"]] if p.get("images") else
+                              [{"video": {"url": p["url"], "metadata": {"thumbnailOffset": p.get("thumb_ms", 1500)}}}])}
+            if p.get("thumbnail") and not p.get("images"):
                 inp["assets"][0]["video"]["thumbnailUrl"] = p["thumbnail"]
-            meta = cfg.get("metadata", {}).get(svc)
+            meta = p.get("metadata", {}).get(svc) or cfg.get("metadata", {}).get(svc)
             if meta:
                 meta = json.loads(json.dumps(meta).replace("{title}", p["title"]))
                 inp["metadata"] = {svc: meta}
