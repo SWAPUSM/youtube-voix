@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+html, body { width: 1280px; height: 720px; margin: 0; overflow: hidden; background: #0a0606; }
+.bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 72% 45%, var(--glow) 0%, rgba(10,6,6,0) 60%), #0a0606; }
+.photo { position: absolute; top: 0; bottom: 0; right: 0; width: 62%; background-size: cover; background-position: center 25%;
+  filter: contrast(1.12) saturate(1.1) brightness(1.05);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 32%); mask-image: linear-gradient(to right, transparent 0%, #000 32%); }
+.vign { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.55), rgba(0,0,0,0) 35%); }
+.txt { position: absolute; left: 44px; top: 50%; transform: translateY(-50%); width: 760px; }
+.l { font-family: Anton; text-transform: uppercase; line-height: .98; letter-spacing: .005em;
+  -webkit-text-stroke: 10px #000; paint-order: stroke fill; text-shadow: 0 10px 30px rgba(0,0,0,.8); }
+.brand { position: absolute; padding: 10px 26px 12px; background: #fff; color: #000; box-shadow: 0 12px 40px rgba(0,0,0,.6); }
+.brand.serif { font-family: "Didot", "Bodoni 72", "Playfair Display", Crimson, serif; font-weight: 700; letter-spacing: .12em; }
+.brand.sans { font-family: Anton; letter-spacing: .04em; }
+.logo { position: absolute; right: 28px; bottom: 22px; height: 52px; opacity: .9; }
+</style></head>
+<body>
+<div class="bg" id="bg"></div>
+<div class="photo" id="ph"></div>
+<div class="vign"></div>
+<div class="txt" id="tx"></div>
+<script>
+const D = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+document.documentElement.style.setProperty("--glow", D.glow || "rgba(200,30,40,.55)");
+const ph = document.getElementById("ph");
+if (D.photo) ph.style.backgroundImage = `url("${D.photo}")`;
+if (D.pos) ph.style.backgroundPosition = D.pos;
+if (D.width) ph.style.width = D.width;
+const tx = document.getElementById("tx");
+for (const [text, color, size] of D.lines) {
+  const d = document.createElement("div"); d.className = "l"; d.textContent = text;
+  d.style.color = color; d.style.fontSize = size + "px"; tx.appendChild(d);
+}
+if (D.brand) {
+  const b = document.createElement("div"); b.className = "brand " + (D.brand.font || "serif");
+  b.textContent = D.brand.text; b.style.fontSize = (D.brand.size || 64) + "px";
+  if (D.brand.bg) b.style.background = D.brand.bg; if (D.brand.color) b.style.color = D.brand.color;
+  b.style.left = (D.brand.x ?? 820) + "px"; b.style.top = (D.brand.y ?? 560) + "px";
+  if (D.brand.rot) b.style.transform = `rotate(${D.brand.rot}deg)`;
+  document.body.appendChild(b);
+}
+if (D.logo) { const l = document.createElement("img"); l.className = "logo"; l.src = D.logo; document.body.appendChild(l); }
+</script>
+</body></html>
