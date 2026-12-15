@@ -1,0 +1,13 @@
+{"accent":[232,30,40],"gold":[255,212,0],"handle":"@thehiddenempirestv","carousels":[{"key":"coke_dollar",
+"due":"2026-12-24T15:00:00.000Z",
+"caption":"Coca-Cola once sold the right to bottle Coke in almost all of America. For $1. Swipe to see how that mistake built the empire 🥤\n\nSend this to someone who drinks Coke every day.\nFull story on YouTube: Hidden Empires.\n\n#cocacola #coke #fanta #warrenbuffett #business #brandhistory #history #hiddenempires",
+"slides":[
+{"kind":"cover","photo":"real:contour:1","kicker":"The hidden empire of Coca-Cola","title":"Coca-Cola sold its biggest business for *$1*","size":140},
+{"kind":"fact","photo":"real:pemberton_pt:0","pos":"center 25%","n":"1","kicker":"1886","title":"Created by a *wounded soldier*","body":"Pharmacist John Pemberton, hooked on morphine after the Civil War, created the syrup in Atlanta. He <b>died poor</b> in 1888."},
+{"kind":"fact","photo":"real:bottle_pt:3","n":"2","kicker":"1899","title":"Bottling rights: *$1*","body":"Two lawyers got the right to bottle Coke in almost all of the US. The story goes the dollar was <b>never collected</b>."},
+{"kind":"fact","photo":"real:sugar1920:0","n":"3","kicker":"1920","title":"A fixed price. *Forever.*","body":"The contract fixed the syrup price with no end date. When sugar exploded, a judge called it <b>perpetual</b>."},
+{"kind":"fact","photo":"real:ww2_pt:2","pos":"center 30%","n":"4","kicker":"1941","title":"A Coke for every soldier","body":"Coca-Cola promised every man in uniform a Coke for 5 cents. <b>64 bottling plants</b> went overseas."},
+{"kind":"fact","photo":"real:fanta_pt:0","n":"5","kicker":"1940s","title":"Fanta was born in *wartime Germany*","body":"Cut off from the American syrup, Coca-Cola's German branch <b>created a new drink</b>."},
+{"kind":"fact","photo":"real:bangkok:0","n":"6","kicker":"Today","title":"Coke still doesn't bottle *most Coke*","body":"It sells concentrate to <b>200+ bottling partners</b>. They make the 2.2 billion servings a day."},
+{"kind":"end","photo":"real:worldofcoke:4","title":"It sells a secret. *And a feeling.*"}
+]}]}
