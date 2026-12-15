@@ -52,7 +52,7 @@ def fetch(url, work):
         for attempt in range(6):
             r = requests.get(u, headers=UA, timeout=60)
             if r.status_code == 429:
-                time.sleep(10 * (attempt + 1))
+                time.sleep(20 * (attempt + 1))
                 continue
             break
         if r.ok:
@@ -67,7 +67,7 @@ def main(video):
     cfg = json.loads((vdir / "carousels.json").read_text(encoding="utf-8"))
     realf = vdir / "candidates" / "real.json"
     real = json.loads(realf.read_text()) if realf.exists() else {}
-    work = ROOT / "work" / "carousels" / video
+    work = vdir / "carousels" / "_photos"   # garde les photos dans le depot : pas de nouveau telechargement
     work.mkdir(parents=True, exist_ok=True)
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
