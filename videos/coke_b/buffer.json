@@ -1,0 +1,45 @@
+{
+ "metadata": {
+  "youtube": {
+   "title": "{title}",
+   "type": "short",
+   "privacy": "public",
+   "categoryId": "27",
+   "madeForKids": false,
+   "notifySubscribers": true
+  },
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "fanta",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/cocacola/short_fanta_a.mp4",
+   "due": "2026-12-24T19:00:00.000Z",
+   "title": "Fanta Was Born in Wartime Germany",
+   "text": "Fanta was not invented in America. It was created in wartime Germany, when Coca-Cola could not get its syrup anymore. Full story on YouTube: Hidden Empires.\n\n#fanta #cocacola #history #ww2 #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 65300
+  },
+  {
+   "key": "buffett",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/cocacola/short_buffett_b.mp4",
+   "due": "2026-12-25T19:00:00.000Z",
+   "title": "Buffett Paid $1.3B. Coke Pays Him $850M a Year.",
+   "text": "Warren Buffett paid about $1.3 billion for his Coca-Cola shares. Now they pay around $850 million a year in dividends. Full story on YouTube: Hidden Empires.\n\n#warrenbuffett #cocacola #investing #business #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 75100
+  }
+ ]
+}
