@@ -65,6 +65,7 @@ def main(week):
     now = dt.datetime.now(dt.timezone.utc)
     start = dt.datetime.fromisoformat(P["monday"]).replace(tzinfo=dt.timezone.utc) + dt.timedelta(hours=HOUR_UTC)
     past = {n for n, off in (("reel", 0), ("carousel", 2), ("friday", 4)) if start + dt.timedelta(days=off) <= now}
+    past -= set(only)  # un post passe n'est refait que si on le demande expres avec "only" (il part alors tout de suite)
     if past:
         print("deja publies, on n'y touche pas :", sorted(past))
     out = HERE / "published" / f"{week}.json"
