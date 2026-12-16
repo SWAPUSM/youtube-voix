@@ -61,18 +61,24 @@ def main(week):
          {"instagram": {"type": "post", "shouldShareToFeed": True}, "facebook": {"type": "post"}, "tiktok": {"title": "Teddy Bike Samui"}}),
     ]
     only = [x for x in os.environ.get("ONLY", "").replace(",", " ").split() if x]
+    # Securite : un post dont l'heure est deja passee (deja publie) n'est jamais supprime ni refait.
+    now = dt.datetime.now(dt.timezone.utc)
+    start = dt.datetime.fromisoformat(P["monday"]).replace(tzinfo=dt.timezone.utc) + dt.timedelta(hours=HOUR_UTC)
+    past = {n for n, off in (("reel", 0), ("carousel", 2), ("friday", 4)) if start + dt.timedelta(days=off) <= now}
+    if past:
+        print("deja publies, on n'y touche pas :", sorted(past))
     out = HERE / "published" / f"{week}.json"
     done = json.load(open(out)).get("buffer_ids", {}) if out.exists() else {}
     if os.environ.get("RESET") == "oui" and done:  # on enleve d'abord les posts deja programmes
         for k, pid in list(done.items()):
-            if only and k.split("-")[0] not in only:  # on ne touche pas aux posts qu'on ne refait pas
+            if (only and k.split("-")[0] not in only) or k.split("-")[0] in past:  # on ne touche pas aux posts qu'on ne refait pas
                 continue
             r = gql(key, """mutation($i: DeletePostInput!) { deletePost(input:$i) { __typename ... on MutationError { message } } }""", {"i": {"id": pid}})
             print("supprime", k, pid, r)
             done.pop(k)
     ok = 0
     for name, when, text, assets, meta in posts:
-        if only and name not in only:
+        if (only and name not in only) or name in past:
             continue
         for svc in ("instagram", "facebook", "tiktok"):
             c = by.get(svc)
@@ -91,7 +97,7 @@ def main(week):
     out.parent.mkdir(exist_ok=True)
     json.dump({"week": week, "buffer_ids": done, "media": base}, open(out, "w"), indent=1)
     print("Programmes:", ok)
-    if ok == 0:
+    if ok == 0 and not past:
         sys.exit(1)
 
 

@@ -1,0 +1,58 @@
+{
+ "big-buddha": {
+  "place": "big-buddha",
+  "source": "https://commons.wikimedia.org/wiki/File:Budda_kuju.jpg",
+  "title": "File:Budda kuju.jpg",
+  "author": "Abrget47j",
+  "license": "CC BY-SA 3.0"
+ },
+ "big-buddha-sea": {
+  "place": "big-buddha",
+  "source": "https://commons.wikimedia.org/wiki/File:Wat_Phra_Yai_01.jpg",
+  "title": "File:Wat Phra Yai 01.jpg",
+  "author": "Christophe95",
+  "license": "CC BY-SA 4.0"
+ },
+ "na-muang-waterfall": {
+  "place": "na-muang-waterfall",
+  "source": "https://commons.wikimedia.org/wiki/File:Namuang_Waterfall.jpg",
+  "title": "File:Namuang Waterfall.jpg",
+  "author": "Maksim Sundukov",
+  "license": "CC BY-SA 3.0"
+ },
+ "silver-beach": {
+  "place": "silver-beach",
+  "source": "https://commons.wikimedia.org/wiki/File:Thong_Ta_Kian_Beach,_Koh_Samui_(48107244261).jpg",
+  "title": "File:Thong Ta Kian Beach, Koh Samui (48107244261).jpg",
+  "author": "Fabio Achilli from Milano, Italy",
+  "license": "CC BY 2.0"
+ },
+ "silver-beach-view": {
+  "place": "silver-beach",
+  "source": "https://commons.wikimedia.org/wiki/File:Ko_Samui_Crystal_Bay_-_panoramio.jpg",
+  "title": "File:Ko Samui Crystal Bay - panoramio.jpg",
+  "author": "FullofTravel",
+  "license": "CC BY-SA 3.0"
+ },
+ "hin-ta-hin-yai": {
+  "place": "hin-ta-hin-yai",
+  "source": "https://commons.wikimedia.org/wiki/File:Hin_ta_hin_ja_lamai_koh_samui_-_panoramio.jpg",
+  "title": "File:Hin ta hin ja lamai koh samui - panoramio.jpg",
+  "author": "Dirk Enthoven",
+  "license": "CC BY 3.0"
+ },
+ "bophut-boats": {
+  "place": "bophut-fishermans-village",
+  "source": "https://commons.wikimedia.org/wiki/File:Bo_Phut_Beach.jpg",
+  "title": "File:Bo Phut Beach.jpg",
+  "author": "Per Meistrup",
+  "license": "CC BY-SA 3.0"
+ },
+ "lamai-beach": {
+  "place": "lamai-beach",
+  "source": "https://commons.wikimedia.org/wiki/File:Lamai_Beach_1.jpg",
+  "title": "File:Lamai Beach 1.jpg",
+  "author": "Christophe95",
+  "license": "CC BY-SA 4.0"
+ }
+}

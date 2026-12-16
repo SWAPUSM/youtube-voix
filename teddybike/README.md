@@ -37,9 +37,14 @@ Types de scènes : la 1re est toujours `hook`, la dernière toujours `cta`. Entr
 
 Photos : `"site:motocross-tour"`, `"site:private-car-island-tour"`, `"site:zipline"`, `"site:shooting-range"`, `"site:scooters"`, `"site:cars"`
 ou `"pixabay:mots clés en anglais"` (ex. `"pixabay:koh samui beach"`).
-**Toutes les photos doivent être prises à Koh Samui.** Les requêtes Pixabay commencent toujours par `koh samui` (ex. `"pixabay:koh samui waterfall"`) ;
-le robot ne garde que les photos dont les tags contiennent « samui » et tous les mots cherchés. Sinon il met une photo du site
-(ou l'icône pour une slide « tip »). Pas de photos génériques (« tropical rain », « beach »…).
+**Toutes les photos doivent montrer le VRAI lieu de Koh Samui, vérifié à l'œil.** Plus de Pixabay pour les lieux.
+- Photothèque vérifiée : `assets/photos/samui/<lieu>.jpg` → `"site:samui/<lieu>"` (auteurs et licences dans `photo_credits.json`).
+  Actuellement : big-buddha, big-buddha-sea, na-muang-waterfall, silver-beach, silver-beach-view, hin-ta-hin-yai, bophut-boats, lamai-beach.
+- Nouveau lieu : l'ajouter à `places.json`, lancer le robot avec `week=places` (et `only=<lieux>`), regarder les photos candidates
+  (branche `teddybike-candidates`), ne garder QUE celles qui montrent vraiment le lieu, les copier dans `assets/photos/samui/` + `photo_credits.json`.
+- Crédit obligatoire (licences CC) : `"footnote": "Photo: Auteur, CC BY-SA 3.0"` sur les slides tip, et « 📷 Auteur (licence, Wikimedia Commons) » dans la légende pour la couverture et le vendredi.
+- Si aucune vraie photo du lieu : ne pas parler de ce lieu (choisir un autre spot), plutôt qu'une icône ou une photo approchante.
+- Un post déjà publié n'est jamais supprimé ni refait par le robot (sécurité dans `publish.py`).
 
 Icônes : helmet, licence, fuel, sun, rain, phone, pin, star, shield, clock, camera, palm, wave, check, truck, key, car, scooter, money, map, warning, people.
 

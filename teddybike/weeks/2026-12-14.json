@@ -5,16 +5,81 @@
   "voice": "am_fenrir",
   "speed": 1.05,
   "scenes": [
-   {"type": "hook", "photo": "site:scooters", "line1": "RAIN IN", "line2": "Samui today?", "badge_big": "3", "badge_small": "TIPS", "tag": "to ride safe",
-    "say": ["Rain in **Samui** today?", "Here are **three tips** to ride safe."]},
-   {"type": "list", "chip": "TIP 01", "title1": "Slow down", "title2": "when it's wet.", "items": [{"icon": "rain", "text": "Roads get slippery fast"}, {"icon": "clock", "text": "Brake early and gently"}, {"icon": "warning", "text": "Watch for puddles and sand"}],
-    "say": ["Tip one: **slow down** when it's wet.", "Brake early and **gently** on slippery roads."]},
-   {"type": "icon", "num": "02", "icon": "clock", "title1": "Heavy rain?", "title2": "Stop and wait.", "vehicle": "honda-pcx-150",
-    "say": ["Tip two: heavy rain? **Stop and wait.**", "Grab a coffee, most showers **pass quickly.**"]},
-   {"type": "card", "chip": "TIP 03", "title1": "Or switch", "title2": "to a car.", "card_title": "RAINY DAY PLAN", "stamp": "AIR-CON ON", "note": "Suzuki Swift from 900 ฿", "icon": "car",
-    "say": ["Tip three: on rainy days, **switch to a car.**", "A Suzuki Swift is just **900 baht** a day."]},
-   {"type": "cta", "title1": "Rain or shine,", "title2": "we deliver.", "vehicle": "suzuki-swift", "price_value": 900, "price_label": "cars / day",
-    "say": ["Rain or shine, we **deliver to your villa.**", "Book in two minutes on **WhatsApp.**"]}
+   {
+    "type": "hook",
+    "photo": "site:scooters",
+    "line1": "RAIN IN",
+    "line2": "Samui today?",
+    "badge_big": "3",
+    "badge_small": "TIPS",
+    "tag": "to ride safe",
+    "say": [
+     "Rain in **Samui** today?",
+     "Here are **three tips** to ride safe."
+    ]
+   },
+   {
+    "type": "list",
+    "chip": "TIP 01",
+    "title1": "Slow down",
+    "title2": "when it's wet.",
+    "items": [
+     {
+      "icon": "rain",
+      "text": "Roads get slippery fast"
+     },
+     {
+      "icon": "clock",
+      "text": "Brake early and gently"
+     },
+     {
+      "icon": "warning",
+      "text": "Watch for puddles and sand"
+     }
+    ],
+    "say": [
+     "Tip one: **slow down** when it's wet.",
+     "Brake early and **gently** on slippery roads."
+    ]
+   },
+   {
+    "type": "icon",
+    "num": "02",
+    "icon": "clock",
+    "title1": "Heavy rain?",
+    "title2": "Stop and wait.",
+    "vehicle": "honda-pcx-150",
+    "say": [
+     "Tip two: heavy rain? **Stop and wait.**",
+     "Grab a coffee, most showers **pass quickly.**"
+    ]
+   },
+   {
+    "type": "card",
+    "chip": "TIP 03",
+    "title1": "Or switch",
+    "title2": "to a car.",
+    "card_title": "RAINY DAY PLAN",
+    "stamp": "AIR-CON ON",
+    "note": "Suzuki Swift from 900 ฿",
+    "icon": "car",
+    "say": [
+     "Tip three: on rainy days, **switch to a car.**",
+     "A Suzuki Swift is just **900 baht** a day."
+    ]
+   },
+   {
+    "type": "cta",
+    "title1": "Rain or shine,",
+    "title2": "we deliver.",
+    "vehicle": "suzuki-swift",
+    "price_value": 900,
+    "price_label": "cars / day",
+    "say": [
+     "Rain or shine, we **deliver to your villa.**",
+     "Book in two minutes on **WhatsApp.**"
+    ]
+   }
   ],
   "caption": "Rain in Samui today? 🌧️ 3 tips to ride safe:\n1. Slow down and brake gently on wet roads\n2. Heavy shower? Stop for a coffee and wait\n3. Or switch to a car: Suzuki Swift from 900 ฿ a day\n\nWe deliver to your villa. WhatsApp: +66 62 418 3134\n\n#kohsamui #samuitips #rainyseason #scooterrental #carrental"
  },
@@ -23,25 +88,65 @@
   "title1": "4 spots to see",
   "title2": "by scooter",
   "subtitle": "Easy rides from anywhere on the island",
-  "vehicles": ["honda-pcx-150", "honda-adv-160", "honda-click-125"],
-  "photo": "pixabay:koh samui",
-  "slides": [
-   {"kind": "tip", "icon": "pin", "title": "Big Buddha", "text": "The golden Buddha of Wat Phra Yai, in the north-east. Cover your shoulders and knees."},
-   {"kind": "tip", "icon": "wave", "title": "Na Muang Waterfall", "text": "Two waterfalls in the south of the island. Bring good shoes, the rocks are slippery.", "photo": "pixabay:koh samui waterfall"},
-   {"kind": "tip", "icon": "camera", "title": "Lad Koh Viewpoint", "text": "A free stop on the coast road between Chaweng and Lamai. Great sea views.", "photo": "pixabay:koh samui viewpoint"},
-   {"kind": "tip", "icon": "palm", "title": "Hin Ta Hin Yai", "text": "The famous rock formations at the south end of Lamai beach. Go early or at sunset.", "photo": "pixabay:koh samui lamai"}
+  "vehicles": [
+   "honda-pcx-150",
+   "honda-adv-160",
+   "honda-click-125"
   ],
-  "cta": {"eyebrow": "Ready to explore?", "title1": "Your scooter,", "title2": "at your villa.", "text": "Send us your dates and where you stay. We bring the bike and free helmets."},
-  "caption": "4 spots to see by scooter on Koh Samui 🛵 Swipe 👉\nBig Buddha, Na Muang Waterfall, Lad Koh Viewpoint and Hin Ta Hin Yai.\nScooters from 250 ฿ a day, helmets included.\n\nBook on WhatsApp: +66 62 418 3134\n\n#kohsamui #samuitravel #thingstodoinsamui #scooterrental #thailandtravel"
+  "photo": "site:samui/big-buddha-sea",
+  "slides": [
+   {
+    "kind": "tip",
+    "icon": "pin",
+    "title": "Big Buddha",
+    "text": "The golden Buddha of Wat Phra Yai, in the north-east. Cover your shoulders and knees.",
+    "photo": "site:samui/big-buddha",
+    "footnote": "Photo: Abrget47j, CC BY-SA 3.0"
+   },
+   {
+    "kind": "tip",
+    "icon": "wave",
+    "title": "Na Muang Waterfall",
+    "text": "Two waterfalls in the south of the island. Bring good shoes, the rocks are slippery.",
+    "photo": "site:samui/na-muang-waterfall",
+    "footnote": "Photo: Maksim Sundukov, CC BY-SA 3.0"
+   },
+   {
+    "kind": "tip",
+    "icon": "camera",
+    "title": "Silver Beach",
+    "text": "A small bay between Chaweng and Lamai, with clear water and big rocks. Great for a swim.",
+    "photo": "site:samui/silver-beach",
+    "footnote": "Photo: Fabio Achilli, CC BY 2.0"
+   },
+   {
+    "kind": "tip",
+    "icon": "palm",
+    "title": "Hin Ta Hin Yai",
+    "text": "The famous rock formations at the south end of Lamai beach. Go early or at sunset.",
+    "photo": "site:samui/hin-ta-hin-yai",
+    "footnote": "Photo: Dirk Enthoven, CC BY 3.0"
+   }
+  ],
+  "cta": {
+   "eyebrow": "Ready to explore?",
+   "title1": "Your scooter,",
+   "title2": "at your villa.",
+   "text": "Send us your dates and where you stay. We bring the bike and free helmets."
+  },
+  "caption": "4 spots to see by scooter on Koh Samui 🛵 Swipe 👉\nBig Buddha, Na Muang Waterfall, Silver Beach and Hin Ta Hin Yai.\nScooters from 250 ฿ a day, helmets included. Book on WhatsApp: +66 62 418 3134\n\n📷 Wikimedia Commons: Christophe95, Abrget47j, M. Sundukov, F. Achilli, D. Enthoven (CC BY / BY-SA)\n#kohsamui #samuitravel #thingstodoinsamui #scooterrental #thailandtravel"
  },
  "friday": {
   "kind": "paysage",
-  "photo": "pixabay:koh samui beach",
+  "photo": "site:samui/bophut-boats",
   "eyebrow": "Koh Samui · Thailand",
   "title1": "Your weekend",
   "title2": "starts here.",
   "text": "Beaches, viewpoints and waterfalls, all a short ride away.",
-  "offers": ["Scooters from 250 ฿", "Cars from 900 ฿"],
-  "caption": "Your Samui weekend starts here 🌴\nBeaches, viewpoints and waterfalls, all a short ride away.\nScooters from 250 ฿ and cars from 900 ฿ a day, free delivery to your villa (3+ days scooters, 4+ days cars).\n\nWhatsApp: +66 62 418 3134\n\n#kohsamui #samui #thailand #islandlife #scooterrental"
+  "offers": [
+   "Scooters from 250 ฿",
+   "Cars from 900 ฿"
+  ],
+  "caption": "Your Samui weekend starts here 🌴 (Bophut, north coast)\nBeaches, viewpoints and waterfalls, all a short ride away.\nScooters from 250 ฿ and cars from 900 ฿ a day, free delivery to your villa (3+ days scooters, 4+ days cars).\n\nWhatsApp: +66 62 418 3134\n📷 Per Meistrup, CC BY-SA 3.0 (Wikimedia Commons)\n#kohsamui #samui #bophut #islandlife #scooterrental"
  }
 }
