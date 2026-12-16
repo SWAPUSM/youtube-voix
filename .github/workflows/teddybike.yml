@@ -57,8 +57,27 @@ jobs:
           git add teddybike/published/ 2>/dev/null || true
           if ! git diff --cached --quiet; then git commit -q -m "Teddy Bike : posts programmes"; git pull -q --rebase origin main && git push -q origin HEAD:main; fi
 
+  places:
+    # Lancer avec week=places (et only=<lieux> pour en limiter la liste) : photos candidates des vrais lieux
+    if: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.week == 'places' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Chercher les photos sur Wikimedia Commons
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python teddybike/fetch_places.py /tmp/cand ${{ github.event.inputs.only }}
+          cd /tmp/cand
+          git init -q && git checkout -q -b teddybike-candidates
+          git config user.name "teddybike-bot"; git config user.email "teddybike-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "Photos candidates"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" teddybike-candidates
+
   week:
-    if: ${{ github.event_name != 'schedule' }}
+    if: ${{ github.event_name != 'schedule' && github.event.inputs.week != 'places' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
