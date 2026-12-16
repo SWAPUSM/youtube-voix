@@ -4,7 +4,7 @@ Les candidates vont dans candidates/<lieu>/ (branche teddybike-candidates) : Cla
 ne garde que celles qui montrent vraiment le lieu, et les copie dans assets/photos/samui/<lieu>.jpg
 (credits dans photo_credits.json). Les semaines utilisent ensuite "site:samui/<lieu>".
 """
-import json, re, sys, urllib.parse, urllib.request
+import json, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -31,10 +31,17 @@ for slug, p in places.items():
         q = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
              "gsrsearch": f"{term} filetype:bitmap", "gsrlimit": 30, "prop": "imageinfo",
              "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1400}
-        try:
-            pages = json.loads(get(API + urllib.parse.urlencode(q))).get("query", {}).get("pages", {})
-        except Exception as err:
-            print("erreur", slug, term, err); continue
+        pages = {}
+        for essai in range(4):  # Commons limite parfois la recherche : on reessaie
+            try:
+                r = json.loads(get(API + urllib.parse.urlencode(q)))
+            except Exception as err:
+                print("erreur", slug, term, err); r = {}
+            pages = r.get("query", {}).get("pages", {})
+            if pages or not (r.get("error") or r.get("warnings")):
+                break
+            print("reessai", slug, term, str(r.get("error") or r.get("warnings"))[:200]); time.sleep(10 * (essai + 1))
+        print(" ", term, "->", len(pages)); time.sleep(2)
         for pg in sorted(pages.values(), key=lambda x: x.get("index", 99)):
             ii = (pg.get("imageinfo") or [{}])[0]
             if pg["title"] in seen or ii.get("mime") != "image/jpeg" or ii.get("width", 0) < 1000:

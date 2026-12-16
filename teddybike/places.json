@@ -1,19 +1,124 @@
 {
- "big-buddha": {"name": "Big Buddha (Wat Phra Yai)", "search": ["Wat Phra Yai Samui", "Big Buddha Samui"]},
- "wat-plai-laem": {"name": "Wat Plai Laem", "search": ["Wat Plai Laem"]},
- "na-muang-waterfall": {"name": "Na Muang Waterfall", "search": ["Na Muang waterfall", "Namuang waterfall Samui"]},
- "hin-lad-waterfall": {"name": "Hin Lad Waterfall", "search": ["Hin Lad waterfall Samui"]},
- "lad-koh-viewpoint": {"name": "Lad Koh Viewpoint", "search": ["Lad Koh viewpoint", "Lad Ko viewpoint Samui", "Chaweng Noi viewpoint"]},
- "hin-ta-hin-yai": {"name": "Hin Ta Hin Yai", "search": ["Hin Ta Hin Yai", "Grandfather Grandmother rocks Samui"]},
- "chaweng-beach": {"name": "Chaweng Beach", "search": ["Chaweng beach"]},
- "lamai-beach": {"name": "Lamai Beach", "search": ["Lamai beach Samui"]},
- "bophut-fishermans-village": {"name": "Fisherman's Village, Bophut", "search": ["Bophut Fisherman's Village", "Bo Phut Samui"]},
- "secret-buddha-garden": {"name": "Secret Buddha Garden", "search": ["Secret Buddha Garden Samui", "Magic garden Samui"]},
- "silver-beach": {"name": "Silver Beach (Crystal Bay)", "search": ["Crystal Bay Samui", "Silver beach Samui"]},
- "wat-khunaram": {"name": "Wat Khunaram", "search": ["Wat Khunaram"]},
- "nathon": {"name": "Nathon", "search": ["Nathon Samui", "Na Thon Ko Samui"]},
- "maenam-beach": {"name": "Maenam Beach", "search": ["Maenam beach Samui", "Mae Nam Samui"]},
- "bang-po-beach": {"name": "Bang Po Beach", "search": ["Bang Po beach Samui"]},
- "choeng-mon": {"name": "Choeng Mon", "search": ["Choeng Mon Samui"]},
- "ko-samui-aerial": {"name": "Koh Samui coast", "search": ["Ko Samui aerial", "Ko Samui coast"]}
+ "big-buddha": {
+  "name": "Big Buddha (Wat Phra Yai)",
+  "search": [
+   "Wat Phra Yai Samui",
+   "Big Buddha Samui",
+   "Big Buddha Ko Samui",
+   "Wat Phra Yai"
+  ]
+ },
+ "wat-plai-laem": {
+  "name": "Wat Plai Laem",
+  "search": [
+   "Wat Plai Laem"
+  ]
+ },
+ "na-muang-waterfall": {
+  "name": "Na Muang Waterfall",
+  "search": [
+   "Na Muang waterfall",
+   "Namuang waterfall",
+   "Na Muang Samui",
+   "Namuang"
+  ]
+ },
+ "hin-lad-waterfall": {
+  "name": "Hin Lad Waterfall",
+  "search": [
+   "Hin Lad waterfall Samui"
+  ]
+ },
+ "lad-koh-viewpoint": {
+  "name": "Lad Koh Viewpoint",
+  "search": [
+   "Lad Koh",
+   "Lad Ko Samui",
+   "Chaweng Noi viewpoint",
+   "Lad Koh viewpoint"
+  ]
+ },
+ "hin-ta-hin-yai": {
+  "name": "Hin Ta Hin Yai",
+  "search": [
+   "Hin Ta Hin Yai",
+   "Grandfather Grandmother rocks Samui"
+  ]
+ },
+ "chaweng-beach": {
+  "name": "Chaweng Beach",
+  "search": [
+   "Chaweng beach",
+   "Chaweng Samui",
+   "Chaweng"
+  ]
+ },
+ "lamai-beach": {
+  "name": "Lamai Beach",
+  "search": [
+   "Lamai beach",
+   "Lamai Samui",
+   "Lamai"
+  ]
+ },
+ "bophut-fishermans-village": {
+  "name": "Fisherman's Village, Bophut",
+  "search": [
+   "Bophut Fisherman's Village",
+   "Bo Phut Samui"
+  ]
+ },
+ "secret-buddha-garden": {
+  "name": "Secret Buddha Garden",
+  "search": [
+   "Secret Buddha Garden Samui",
+   "Magic garden Samui"
+  ]
+ },
+ "silver-beach": {
+  "name": "Silver Beach (Crystal Bay)",
+  "search": [
+   "Crystal Bay Samui",
+   "Silver beach Samui"
+  ]
+ },
+ "wat-khunaram": {
+  "name": "Wat Khunaram",
+  "search": [
+   "Wat Khunaram"
+  ]
+ },
+ "nathon": {
+  "name": "Nathon",
+  "search": [
+   "Nathon Samui",
+   "Na Thon Ko Samui"
+  ]
+ },
+ "maenam-beach": {
+  "name": "Maenam Beach",
+  "search": [
+   "Maenam beach Samui",
+   "Mae Nam Samui"
+  ]
+ },
+ "bang-po-beach": {
+  "name": "Bang Po Beach",
+  "search": [
+   "Bang Po beach Samui"
+  ]
+ },
+ "choeng-mon": {
+  "name": "Choeng Mon",
+  "search": [
+   "Choeng Mon Samui"
+  ]
+ },
+ "ko-samui-aerial": {
+  "name": "Koh Samui coast",
+  "search": [
+   "Ko Samui aerial",
+   "Ko Samui coast"
+  ]
+ }
 }

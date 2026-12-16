@@ -65,6 +65,8 @@ def main(week):
     done = json.load(open(out)).get("buffer_ids", {}) if out.exists() else {}
     if os.environ.get("RESET") == "oui" and done:  # on enleve d'abord les posts deja programmes
         for k, pid in list(done.items()):
+            if only and k.split("-")[0] not in only:  # on ne touche pas aux posts qu'on ne refait pas
+                continue
             r = gql(key, """mutation($i: DeletePostInput!) { deletePost(input:$i) { __typename ... on MutationError { message } } }""", {"i": {"id": pid}})
             print("supprime", k, pid, r)
             done.pop(k)
