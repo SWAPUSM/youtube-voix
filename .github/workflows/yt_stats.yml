@@ -1,0 +1,16 @@
+name: Stats YouTube
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        default: bilan
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          CID: ${{ secrets.YT_CLIENT_ID }}
+          CSEC: ${{ secrets.YT_CLIENT_SECRET }}
+          RT: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 yt_stats.py ${{ inputs.action }}

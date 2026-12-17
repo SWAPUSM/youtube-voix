@@ -1,0 +1,64 @@
+import os, sys, json, csv, io, datetime, urllib.request, urllib.parse, urllib.error
+def token():
+    d = urllib.parse.urlencode({"client_id":os.environ["CID"].strip(),"client_secret":os.environ["CSEC"].strip(),"refresh_token":os.environ["RT"].strip(),"grant_type":"refresh_token"}).encode()
+    t = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", d))["access_token"]
+    print("::add-mask::"+t); return t
+TOK = token()
+def call(u, data=None, raw=False):
+    r = urllib.request.Request(u, data=json.dumps(data).encode() if data else None, headers={"Authorization":"Bearer "+TOK, "Content-Type":"application/json"})
+    try:
+        b = urllib.request.urlopen(r).read()
+        return b.decode() if raw else json.loads(b or b"{}")
+    except urllib.error.HTTPError as e:
+        return {"erreur": e.code, "detail": e.read().decode()[:400]}
+RP = "https://youtubereporting.googleapis.com/v1"
+def setup():
+    types = call(RP+"/reportTypes").get("reportTypes", [])
+    print("TYPES REACH:", [t["id"] for t in types if "reach" in t["id"]])
+    jobs = call(RP+"/jobs").get("jobs", [])
+    have = {j["reportTypeId"] for j in jobs}
+    for t in types:
+        if "reach" in t["id"] and t["id"] not in have:
+            print("JOB CREE:", call(RP+"/jobs", {"reportTypeId": t["id"], "name": "he_"+t["id"]}))
+    print("JOBS:", [(j["reportTypeId"], j["id"]) for j in call(RP+"/jobs").get("jobs", [])])
+def a(params):
+    return call("https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&"+urllib.parse.urlencode(params))
+def bilan():
+    today = datetime.date.today()
+    s7, p7 = today - datetime.timedelta(days=7), today - datetime.timedelta(days=14)
+    m = "views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost"
+    for lab, st, en in [("7 DERNIERS JOURS", s7, today), ("7 JOURS D'AVANT", p7, s7 - datetime.timedelta(days=1))]:
+        r = a({"startDate": st, "endDate": en, "metrics": m})
+        print(lab, dict(zip([h["name"] for h in r.get("columnHeaders", [])], (r.get("rows") or [[]])[0])))
+    ch = call("https://www.googleapis.com/youtube/v3/channels?part=statistics,contentDetails&mine=true")["items"][0]
+    print("CHAINE:", ch["statistics"])
+    up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    vids = call(f"https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails,snippet&maxResults=50&playlistId={up}").get("items", [])
+    ids = [v["contentDetails"]["videoId"] for v in vids]
+    info = {}
+    for v in call("https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics,contentDetails&id="+",".join(ids)).get("items", []):
+        info[v["id"]] = v
+    r = a({"startDate": s7, "endDate": today, "metrics": "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained", "dimensions": "video", "sort": "-views", "maxResults": 50})
+    print("\nPAR VIDEO (7 jours): id | titre | durée | vues7j | minutes | durée moy s | % vu | abonnés | vues totales | likes | commentaires")
+    for row in r.get("rows", []):
+        v = info.get(row[0], {}); sn = v.get("snippet", {}); stt = v.get("statistics", {})
+        print(row[0], "|", sn.get("title"), "|", v.get("contentDetails", {}).get("duration"), "|", *row[1:], "|", stt.get("viewCount"), stt.get("likeCount"), stt.get("commentCount"), sep=" ")
+    r = a({"startDate": s7, "endDate": today, "metrics": "views", "dimensions": "insightTrafficSourceType", "sort": "-views"})
+    print("\nSOURCES:", r.get("rows"))
+    r = a({"startDate": s7, "endDate": today, "metrics": "views", "dimensions": "country", "sort": "-views", "maxResults": 8})
+    print("PAYS:", r.get("rows"))
+    # CTR (rapports reach)
+    for j in call(RP+"/jobs").get("jobs", []):
+        reps = call(f"{RP}/jobs/{j['id']}/reports").get("reports", [])
+        print(f"\nREACH {j['reportTypeId']}: {len(reps)} rapports")
+        agg = {}
+        for rep in reps[:7]:
+            txt = call(rep["downloadUrl"], raw=True)
+            if not isinstance(txt, str): continue
+            for row in csv.DictReader(io.StringIO(txt)):
+                vid = row.get("video_id"); imp = float(row.get("video_thumbnail_impressions") or 0)
+                ctr = float(row.get("video_thumbnail_impressions_ctr") or 0)
+                g = agg.setdefault(vid, [0, 0]); g[0] += imp; g[1] += imp * ctr
+        for vid, (imp, clk) in sorted(agg.items(), key=lambda x: -x[1][0])[:30]:
+            print("CTR", vid, info.get(vid, {}).get("snippet", {}).get("title"), "| impressions:", int(imp), "| CTR:", round(100 * clk / imp, 2) if imp else 0, "%")
+{"setup": setup, "bilan": bilan}[sys.argv[1]]()
