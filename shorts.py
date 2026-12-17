@@ -257,7 +257,7 @@ def make_hook(sh, work, cover_img, theme, src=None, shots=None, specs=None, para
                     "-shortest", str(out)], check=True)
     return out, ws, dur
 
-OUTRO = "Follow Hidden Empires, so you don't miss the next one."
+OUTRO = "The full story is on our channel. Follow Hidden Empires."
 
 
 def make_outro(sh, work):
