@@ -1,0 +1,33 @@
+name: Test YouTube API
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lire la chaîne (lecture seule)
+        env:
+          CID: ${{ secrets.YT_CLIENT_ID }}
+          CSEC: ${{ secrets.YT_CLIENT_SECRET }}
+          RT: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse, datetime
+          d = urllib.parse.urlencode({"client_id":os.environ["CID"].strip(),"client_secret":os.environ["CSEC"].strip(),"refresh_token":os.environ["RT"].strip(),"grant_type":"refresh_token"}).encode()
+          try:
+              tok = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", d))["access_token"]
+          except urllib.error.HTTPError as e:
+              print("ECHEC JETON:", e.code, json.load(e).get("error")); raise SystemExit(1)
+          print("::add-mask::"+tok)
+          def get(u):
+              r = urllib.request.Request(u, headers={"Authorization":"Bearer "+tok})
+              try: return json.load(urllib.request.urlopen(r))
+              except urllib.error.HTTPError as e: return {"erreur": e.code, "detail": e.read().decode()[:300]}
+          ch = get("https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true")
+          for it in ch.get("items", []):
+              print("CHAINE:", it["snippet"]["title"], "| abonnés:", it["statistics"].get("subscriberCount"), "| vues:", it["statistics"].get("viewCount"), "| vidéos:", it["statistics"].get("videoCount"))
+          if "items" not in ch: print("CHAINE:", ch)
+          end = datetime.date.today(); start = end - datetime.timedelta(days=28)
+          a = get(f"https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate={start}&endDate={end}&metrics=views,estimatedMinutesWatched,averageViewDuration,subscribersGained")
+          print("ANALYTICS 28 JOURS:", a.get("columnHeaders") and [h["name"] for h in a["columnHeaders"]], a.get("rows", a))
+          PY
