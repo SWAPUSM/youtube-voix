@@ -61,4 +61,11 @@ def bilan():
                 g = agg.setdefault(vid, [0, 0]); g[0] += imp; g[1] += imp * ctr
         for vid, (imp, clk) in sorted(agg.items(), key=lambda x: -x[1][0])[:30]:
             print("CTR", vid, info.get(vid, {}).get("snippet", {}).get("title"), "| impressions:", int(imp), "| CTR:", round(100 * clk / imp, 2) if imp else 0, "%")
-{"setup": setup, "bilan": bilan}[sys.argv[1]]()
+def recent():
+    ch = call("https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true")["items"][0]
+    up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    items = call(f"https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=15&playlistId={up}").get("items", [])
+    ids = ",".join(i["contentDetails"]["videoId"] for i in items)
+    for v in call("https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id="+ids).get("items", []):
+        print("VID", v["snippet"]["publishedAt"], v["status"]["privacyStatus"], v["status"].get("publishAt"), v["status"].get("uploadStatus"), "|", v["snippet"]["title"])
+{"setup": setup, "bilan": bilan, "recent": recent}[sys.argv[1]]()
