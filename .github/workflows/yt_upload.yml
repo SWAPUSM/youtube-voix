@@ -1,0 +1,21 @@
+name: YouTube direct
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        required: true
+permissions:
+  contents: write
+jobs:
+  up:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          CID: ${{ secrets.YT_CLIENT_ID }}
+          CSEC: ${{ secrets.YT_CLIENT_SECRET }}
+          RT: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 yt_upload.py "${{ inputs.file }}"
+      - run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add videos; git commit -m "IDs YouTube [skip ci]" || true; git pull --rebase; git push
