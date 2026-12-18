@@ -13,4 +13,5 @@ jobs:
           CID: ${{ secrets.YT_CLIENT_ID }}
           CSEC: ${{ secrets.YT_CLIENT_SECRET }}
           RT: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python3 yt_stats.py ${{ inputs.action }}
+          ACTION: ${{ inputs.action }}
+        run: python3 yt_stats.py "$ACTION"
