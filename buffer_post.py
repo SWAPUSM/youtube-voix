@@ -104,6 +104,10 @@ if __name__ == "__main__":
             r = gql("""mutation($i: DeletePostInput!) { deletePost(input:$i) {
               __typename ... on MutationError { message } } }""", {"i": {"id": pid.strip()}})
             print("delete", pid, r)
+    elif sys.argv[1] == "status":
+        show_type("Post")
+        for pid in sys.argv[2].split(","):
+            print(pid, json.dumps(gql("query($i: PostId!){ post(input:{id:$i}){ id status dueAt sentAt error { message } } }", {"i": pid})))
     elif sys.argv[1] == "types":
         for n in sys.argv[2].split(","):
             show_type(n)
