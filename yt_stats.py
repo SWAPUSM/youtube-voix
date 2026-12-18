@@ -66,6 +66,6 @@ def recent():
     up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
     items = call(f"https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=15&playlistId={up}").get("items", [])
     ids = ",".join(i["contentDetails"]["videoId"] for i in items)
-    for v in call("https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id="+ids).get("items", []):
-        print("VID", v["snippet"]["publishedAt"], v["status"]["privacyStatus"], v["status"].get("publishAt"), v["status"].get("uploadStatus"), "|", v["snippet"]["title"])
+    for v in call("https://www.googleapis.com/youtube/v3/videos?part=snippet,status,statistics&id="+ids).get("items", []):
+        print("VID", v["id"], v.get("statistics",{}).get("viewCount"), v["snippet"]["publishedAt"], v["status"]["privacyStatus"], v["status"].get("publishAt"), v["status"].get("uploadStatus"), "|", v["snippet"]["title"])
 {"setup": setup, "bilan": bilan, "recent": recent}[sys.argv[1]]()
