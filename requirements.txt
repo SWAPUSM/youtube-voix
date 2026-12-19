@@ -1,3 +1,4 @@
 kokoro>=0.9.4
 soundfile
 numpy
+torch==2.8.0
