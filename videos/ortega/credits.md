@@ -49,8 +49,9 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "park, promenade, pedestrian, walking, cyclist, bicycle, people, autumn, foliage," by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-39836/
 - "Bilbao - Tienda de Zara en Gran Vía 23 (01).jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bilbao_-_Tienda_de_Zara_en_Gran_V%C3%ADa_23_(01).jpg
 - "walking, pedestrian, foot, shoe, street, sidewalk, cobblestone, pavement, city, " by SAHN_VIT (Pixabay License), Pixabay: https://pixabay.com/videos/id-21782/
+- "Plaza de María Pita (A Coruña) - panoramio.jpg" by MaRiA-89 (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Plaza_de_Mar%C3%ADa_Pita_(A_Coru%C3%B1a)_-_panoramio.jpg
 - "Bolsa de Madrid - panoramio.jpg" by Alejandro Polanco (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bolsa_de_Madrid_-_panoramio.jpg
-- "fortune.com" by fortune.com (screenshot (commentary)), Screenshot: https://fortune.com/2013/01/08/meet-amancio-ortega-the-third-richest-man-in-the-world/
+- "woman, camera, film camera, compact camera, photography, photographer, taking ph" by blackmarketmusic (Pixabay License), Pixabay: https://pixabay.com/videos/id-184133/
 - "camera, photographer, photography, lens, camera-setting, adjusting, focus, hand," by roldavidespin (Pixabay License), Pixabay: https://pixabay.com/videos/id-50176/
 - "® MADRID ARTECTURA BOLSA DE MADRID-HISTORIA - panoramio.jpg" by Concepcion AMAT ORTA… (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%C2%AE_MADRID_ARTECTURA_BOLSA_DE_MADRID-HISTORIA_-_panoramio.jpg
 - "skyscrapers, cityscape, urban, aerial, architecture, buildings, modern, city, sk" by KM007_ (Pixabay License), Pixabay: https://pixabay.com/videos/id-91744/
@@ -61,7 +62,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Madrid - AZCA. Torre Picasso 8.jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Madrid_-_AZCA._Torre_Picasso_8.jpg
 - "euro, banknote, five-euro, currency, cash, money, counting, hand, finance, payme" by rashed7671 (Pixabay License), Pixabay: https://pixabay.com/videos/id-172889/
 - "Bilbao - Tienda de Zara en Gran Vía 23 (09).jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bilbao_-_Tienda_de_Zara_en_Gran_V%C3%ADa_23_(09).jpg
-- "retail-insight-network.com" by retail-insight-network.com (screenshot (commentary)), Screenshot: https://www.retail-insight-network.com/news/inditex-reports-profit-growth-fy25/
 - "Burgos - Tienda Zara en la calle Vitoria.jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Burgos_-_Tienda_Zara_en_la_calle_Vitoria.jpg
 - "euro, banknote, cash, currency, money, finance, payment, savings, wealth, econom" by u_ekuve7yg4e (Pixabay License), Pixabay: https://pixabay.com/videos/id-139207/
 - "Euro coins and banknotes (cropped).jpg" by Avij (talk · contribs) (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg
@@ -71,12 +71,19 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Glass office tower seen from below, São Paulo.jpg" by Wilfredo Rodríguez (Wilfredor) (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Glass_office_tower_seen_from_below,_S%C3%A3o_Paulo.jpg
 - "County Fire Office Piccadilly Circus London 2020.jpg" by Julian Herzog (Website) (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:County_Fire_Office_Piccadilly_Circus_London_2020.jpg
 - "Downtown Miami Skyline photo Don Ramey Logan.jpg" by Don Ramey Logan (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Downtown_Miami_Skyline_photo_Don_Ramey_Logan.jpg
+- "Black Friday at the Apple Store on Fifth Avenue, New York City, 2011.jpg" by JoeInQueens from Queens, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Black_Friday_at_the_Apple_Store_on_Fifth_Avenue,_New_York_City,_2011.jpg
 - "Han River Seoul skyline Pixabay 1214950.jpg" by USAGI_POST (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Han_River_Seoul_skyline_Pixabay_1214950.jpg
 - "Canada place Vancouver (44673021812).jpg" by dronepicr (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Canada_place_Vancouver_(44673021812).jpg
 - "cityscape, urban, architecture, haze, smog, tall, density, sunlight, mountains, " by bellergy (Pixabay License), Pixabay: https://pixabay.com/videos/id-18241/
+- "aerial view, Sydney, Australia, cityscape, panorama, sunset, golden hour, skylin" by JosephSenior (Pixabay License), Pixabay: https://pixabay.com/videos/id-110736/
 - "therealdeal.com" by therealdeal.com (screenshot (commentary)), Screenshot: https://therealdeal.com/national/2026/04/13/zara-founder-tops-global-landlord-ranks-with-25b-empire
-- "idealista.com" by idealista.com (screenshot (commentary)), Screenshot: https://www.idealista.com/en/news/lifestyle-in-spain/2026/04/23/893862-how-zara-s-founder-became-the-world-s-property-king
+- "Downtown Miami and Brickell, 31 December 2023.jpg" by Phillip Pessar (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Downtown_Miami_and_Brickell,_31_December_2023.jpg
 - "Seoul View 2017.jpg" by Anthony Surace (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Seoul_View_2017.jpg
 - "shoes, walking, feet, legs, crowd, people, city, urban, movement, footwear, stre" by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-3627/
+- "London Night Time Office Buildings 5171579061.jpg" by CGP Grey (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:London_Night_Time_Office_Buildings_5171579061.jpg
 - "wave, rock, horizon, ocean, sun, beach, sea, shore, coast, coastline, stone, sea" by Mario_Krimer (Pixabay License), Pixabay: https://pixabay.com/videos/id-348904/
+- "Singer treadle sewing machine under a staircase on the Île d'Orléans.jpg" by Wilfredo Rodríguez (Wilfredor) (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Singer_treadle_sewing_machine_under_a_staircase_on_the_%C3%8Ele_d%27Orl%C3%A9ans.jpg
+- "Paris 75004 Rue de Rivoli no 88 door 201170423.jpg" by Guilhem Vellut from Paris, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Paris_75004_Rue_de_Rivoli_no_88_door_201170423.jpg
+- "Madrid - Massimo Dutti (Serrano 48) 2.jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Madrid_-_Massimo_Dutti_(Serrano_48)_2.jpg
 - "Downtown Miami wide photo Don Ramey Logan.jpg" by Don Ramey Logan (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Downtown_Miami_wide_photo_Don_Ramey_Logan.jpg
+- "wave, rock, splash, sunset, sea, shore, seascape, coastline, splashing, coast, b" by Mario_Krimer (Pixabay License), Pixabay: https://pixabay.com/videos/id-353078/
