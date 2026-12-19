@@ -13,7 +13,10 @@ done = open(ids_file).read() if os.path.exists(ids_file) else ""
 for p in data["posts"]:
     if f" {p['key']} " in f" {done} ":
         print("deja fait", p["key"]); continue
-    vid = urllib.request.urlopen(p["url"]).read()
+    try:
+        vid = urllib.request.urlopen(p["url"]).read()
+    except Exception as e:
+        print("video introuvable", p["key"], e); continue
     tags = re.findall(r"#(\w+)", p["text"])
     status = {"privacyStatus": "public", "selfDeclaredMadeForKids": False}
     if p.get("publishAt"):

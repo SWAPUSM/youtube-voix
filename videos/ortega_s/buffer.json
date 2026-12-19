@@ -18,7 +18,8 @@
    "services": [
     "instagram",
     "tiktok"
-   ]
+   ],
+   "thumb_ms": 95600
   },
   {
    "key": "bathrobe",
@@ -29,7 +30,8 @@
    "services": [
     "instagram",
     "tiktok"
-   ]
+   ],
+   "thumb_ms": 105300
   },
   {
    "key": "richest",
@@ -40,7 +42,8 @@
    "services": [
     "instagram",
     "tiktok"
-   ]
+   ],
+   "thumb_ms": 82900
   },
   {
    "key": "landlord",
@@ -51,7 +54,8 @@
    "services": [
     "instagram",
     "tiktok"
-   ]
+   ],
+   "thumb_ms": 103600
   }
  ]
 }
