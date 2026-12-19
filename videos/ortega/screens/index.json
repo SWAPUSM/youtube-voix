@@ -1,0 +1,139 @@
+{
+ "ara_face": {
+  "file": "ara_face.png",
+  "url": "https://en.ara.cat/business/fifty-years-of-zara-the-fashion-juggernaut_130_5578215.html",
+  "domain": "ara.cat",
+  "h1": [
+   50,
+   -205,
+   650,
+   -109
+  ],
+  "mark": [
+   [
+    259.5,
+    445,
+    779.375,
+    467
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "fortune_gates": {
+  "file": "fortune_gates.png",
+  "url": "https://fortune.com/2015/10/25/billionaire-richest-man-ortega/",
+  "domain": "fortune.com",
+  "h1": [
+   89,
+   260.59375,
+   181.015625,
+   280.59375
+  ],
+  "mark": [
+   [
+    312.59375,
+    1055.234375,
+    501.328125,
+    1075.234375
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "trd_landlord": {
+  "file": "trd_landlord.png",
+  "url": "https://therealdeal.com/national/2026/04/13/zara-founder-tops-global-landlord-ranks-with-25b-empire",
+  "domain": "therealdeal.com",
+  "h1": [
+   88,
+   260.796875,
+   1352,
+   356.796875
+  ],
+  "mark": [
+   [
+    948.078125,
+    596.59375,
+    983.5,
+    620.59375
+   ],
+   [
+    376,
+    626.59375,
+    585.640625,
+    650.59375
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "fu_profit": {
+  "file": "fu_profit.png",
+  "url": "https://fashionunited.com/news/business/inditex-posts-6-22-billion-euro-profit-in-2025-and-3-19-percent-sales-growth/2026031171084",
+  "domain": "fashionunited.com",
+  "h1": [
+   190,
+   150,
+   891.328125,
+   230
+  ],
+  "mark": [
+   [
+    1169.4375,
+    499,
+    1362.3125,
+    516
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "rg_dividend": {
+  "file": "rg_dividend.png",
+  "url": "https://www.retailgazette.co.uk/?p=200953",
+  "domain": "retailgazette.co.uk",
+  "h1": [
+   552.8125,
+   260.6875,
+   887.1875,
+   313.6875
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "fu_brick": {
+  "file": "fu_brick.png",
+  "url": "https://fashionunited.com/news/business/inditexs-money-turns-to-brick-and-mortar/2026070673328",
+  "domain": "fashionunited.com",
+  "h1": [
+   190,
+   150,
+   891.328125,
+   190
+  ],
+  "mark": [
+   [
+    613.640625,
+    703,
+    906.921875,
+    720
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ }
+}
