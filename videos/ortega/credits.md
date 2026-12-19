@@ -1,0 +1,82 @@
+# Credits images
+
+Images sous licence libre (domaine public, CC0 ou CC BY).
+
+Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette video.
+
+- "printing, newspaper, press, machines, factory, production, ink, paper, industria" by cozzene (Pixabay License), Pixabay: https://pixabay.com/videos/id-390572/
+- "clothing, hanger, wardrobe, shirt, jacket, trousers, closet, garment, fashion, f" by livesmart (Pixabay License), Pixabay: https://pixabay.com/videos/id-163117/
+- "Vitoria - Tienda de Zara en la calle General Álava.jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Vitoria_-_Tienda_de_Zara_en_la_calle_General_%C3%81lava.jpg
+- "stock market, smartphone, touchscreen, finger, scrolling, stock price, financial" by Peterroyce (Pixabay License), Pixabay: https://pixabay.com/videos/id-191304/
+- "Central Downtown Miami 20090513.jpg" by Averette (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Central_Downtown_Miami_20090513.jpg
+- "crosswalk, crowd, people, busy, city, street, pedestrians, urban, walking, traff" by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-3630/
+- "Busdongo estación.jpg" by José Antonio Gil Martínez (FreeCat). (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Busdongo_estaci%C3%B3n.jpg
+- "photographer, camera, flash, photography, portrait, man, beard, camera-lens, cam" by conte_public (Pixabay License), Pixabay: https://pixabay.com/videos/id-205468/
+- "London - Zara Soho Flagship Store.jpg" by Fred Romero from Paris, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:London_-_Zara_Soho_Flagship_Store.jpg
+- "Galerias coruñesas. A Coruña.jpg" by Jose Luis Cernadas Iglesias (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Galerias_coru%C3%B1esas._A_Coru%C3%B1a.jpg
+- "steam locomotive, steam train, railway station, train platform, railway track, a" by FelicioFato (Pixabay License), Pixabay: https://pixabay.com/videos/id-14953/
+- "Sineu station steam locomotive Mallorca 1920.jpg" by Unknown authorUnknown author (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Sineu_station_steam_locomotive_Mallorca_1920.jpg
+- "Dársena da Mariña (A Coruña) en 2008.jpg" by Pablo Herrero from LA CORUÑA, Spain (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:D%C3%A1rsena_da_Mari%C3%B1a_(A_Coru%C3%B1a)_en_2008.jpg
+- "Maria Pita (3638171489).jpg" by amaianos from Galicia (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Maria_Pita_(3638171489).jpg
+- "coat, jacket, leather-jacket, blazer, clothing, hanger, closet, wardrobe, clothi" by livesmart (Pixabay License), Pixabay: https://pixabay.com/videos/id-163116/
+- "man, tailor, fabric, textile, cutting-machine, fabric-cutter, cutting-table, cam" by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115788/
+- "Avenida de la Marina. La Coruña.jpg" by José Luis Filpo Cabana (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Avenida_de_la_Marina._La_Coru%C3%B1a.jpg
+- "Man rolling fabric, 1936. Photographer:" by U.S. National Archives (CC0), rawpixel: https://www.rawpixel.com/image/8769965/photo-image-vintage-person-car
+- "sewing machine, woman, sewing, fabric, textile, tailoring, seamstress, workshop," by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115792/
+- "Textile rolls" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/6038201/textile-rolls-free-public-domain-cc0-photo
+- "Textile rolls" by Unknown (CC0), rawpixel: https://www.rawpixel.com/image/6038451/textile-rolls-free-public-domain-cc0-photo
+- "fabric, textile, camouflage, fabric-cutting, cutting-machine, vertical-knife, ta" by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-115789/
+- "sewing, sewing machine, needle, presser foot, thread, fabric, textile, stitching" by olenailinska (Pixabay License), Pixabay: https://pixabay.com/videos/id-70508/
+- "Antique sewing machine (Unsplash).jpg" by Annie Spratt anniespratt (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Antique_sewing_machine_(Unsplash).jpg
+- "(Eaton's) View of tailor shop (I0012360).jpeg" by T. Eaton Company [photographer unknown] (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:(Eaton%27s)_View_of_tailor_shop_(I0012360).jpeg
+- "highway, aerial-view, drone, road, traffic, car, truck, vehicle, transport, coun" by edsoncowboy (Pixabay License), Pixabay: https://pixabay.com/videos/id-49474/
+- "snow, snowfall, winter, storefront, clothing-store, fashion, mannequin, window-d" by Joyvideo123 (Pixabay License), Pixabay: https://pixabay.com/videos/id-53442/
+- "Plaza de María Pita, La Coruña.jpg" by José Luis Filpo Cabana (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Plaza_de_Mar%C3%ADa_Pita,_La_Coru%C3%B1a.jpg
+- "Bilbao - Tienda de Zara en Gran Vía 23 (08).jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bilbao_-_Tienda_de_Zara_en_Gran_V%C3%ADa_23_(08).jpg
+- "fashion, clothing, retail, boutique, clothing-store, garment, blazer, jacket, sk" by iha31 (Pixabay License), Pixabay: https://pixabay.com/videos/id-30703/
+- "warehouse, aisle, storage, inventory, box, cardboard, pallet, shelving, rack, lo" by ListosParaRodar (Pixabay License), Pixabay: https://pixabay.com/videos/id-197209/
+- "woman, clothing, fashion, shopping, boutique, clothing-rack, hanger, dress, blou" by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-1006/
+- "sewing machine, sewing, needle, presser foot, red fabric, pink fabric, thread, s" by olenailinska (Pixabay License), Pixabay: https://pixabay.com/videos/id-70515/
+- "highway, traffic, road, car, truck, transportation, aerial-view, drone, countrys" by dlabiebrzy (Pixabay License), Pixabay: https://pixabay.com/videos/id-53582/
+- "factory, worker, woman, cardboard-box, package, conveyor-belt, automation, wareh" by EqualStock (Pixabay License), Pixabay: https://pixabay.com/videos/id-267358/
+- "Arteixo, A Coruña, Spain - panoramio.jpg" by marsares (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Arteixo,_A_Coru%C3%B1a,_Spain_-_panoramio.jpg
+- "Rua de Santa Catarina.jpg" by António M.L. Cabral (CC BY 2.5), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Rua_de_Santa_Catarina.jpg
+- "Manhattan skyline from Upper New York Bay, 20231001 1041 0889.jpg" by Jakub Hałun (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Manhattan_skyline_from_Upper_New_York_Bay,_20231001_1041_0889.jpg
+- "Boulevard Haussmann opposite Musée Jacquemart-André.jpg" by Gerda Arendt (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Boulevard_Haussmann_opposite_Mus%C3%A9e_Jacquemart-Andr%C3%A9.jpg
+- "Nice - Former headquarters of Banque Commerciale Italienne (48092472623).jpg" by Fred Romero from Paris, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nice_-_Former_headquarters_of_Banque_Commerciale_Italienne_(48092472623).jpg
+- "Plaza de María Pita (457836204).jpg" by José Antonio Gil Martínez from Vigo, Spain (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Plaza_de_Mar%C3%ADa_Pita_(457836204).jpg
+- "newspaper, newsstand, newspaper-rack, journalism, media, news, print, publicatio" by mrpixel000 (Pixabay License), Pixabay: https://pixabay.com/videos/id-99856/
+- "park, promenade, pedestrian, walking, cyclist, bicycle, people, autumn, foliage," by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-39836/
+- "Bilbao - Tienda de Zara en Gran Vía 23 (01).jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bilbao_-_Tienda_de_Zara_en_Gran_V%C3%ADa_23_(01).jpg
+- "walking, pedestrian, foot, shoe, street, sidewalk, cobblestone, pavement, city, " by SAHN_VIT (Pixabay License), Pixabay: https://pixabay.com/videos/id-21782/
+- "Bolsa de Madrid - panoramio.jpg" by Alejandro Polanco (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bolsa_de_Madrid_-_panoramio.jpg
+- "fortune.com" by fortune.com (screenshot (commentary)), Screenshot: https://fortune.com/2013/01/08/meet-amancio-ortega-the-third-richest-man-in-the-world/
+- "camera, photographer, photography, lens, camera-setting, adjusting, focus, hand," by roldavidespin (Pixabay License), Pixabay: https://pixabay.com/videos/id-50176/
+- "® MADRID ARTECTURA BOLSA DE MADRID-HISTORIA - panoramio.jpg" by Concepcion AMAT ORTA… (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%C2%AE_MADRID_ARTECTURA_BOLSA_DE_MADRID-HISTORIA_-_panoramio.jpg
+- "skyscrapers, cityscape, urban, aerial, architecture, buildings, modern, city, sk" by KM007_ (Pixabay License), Pixabay: https://pixabay.com/videos/id-91744/
+- "Madrid - Massimo Dutti (Serrano 48) 1.jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Madrid_-_Massimo_Dutti_(Serrano_48)_1.jpg
+- "Bershka-Tarragona.jpg" by FlyJacob (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bershka-Tarragona.jpg
+- "fortune.com" by fortune.com (screenshot (commentary)), Screenshot: https://fortune.com/2015/10/25/billionaire-richest-man-ortega/
+- "river, city, bridge, architecture, boat, drone, nature, belgrade, Belgrade, Serb" by antonlukin (Pixabay License), Pixabay: https://pixabay.com/videos/id-188057/
+- "Madrid - AZCA. Torre Picasso 8.jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Madrid_-_AZCA._Torre_Picasso_8.jpg
+- "euro, banknote, five-euro, currency, cash, money, counting, hand, finance, payme" by rashed7671 (Pixabay License), Pixabay: https://pixabay.com/videos/id-172889/
+- "Bilbao - Tienda de Zara en Gran Vía 23 (09).jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bilbao_-_Tienda_de_Zara_en_Gran_V%C3%ADa_23_(09).jpg
+- "retail-insight-network.com" by retail-insight-network.com (screenshot (commentary)), Screenshot: https://www.retail-insight-network.com/news/inditex-reports-profit-growth-fy25/
+- "Burgos - Tienda Zara en la calle Vitoria.jpg" by Zarateman (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Burgos_-_Tienda_Zara_en_la_calle_Vitoria.jpg
+- "euro, banknote, cash, currency, money, finance, payment, savings, wealth, econom" by u_ekuve7yg4e (Pixabay License), Pixabay: https://pixabay.com/videos/id-139207/
+- "Euro coins and banknotes (cropped).jpg" by Avij (talk · contribs) (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg
+- "nairametrics.com" by nairametrics.com (screenshot (commentary)), Screenshot: https://nairametrics.com/2026/03/12/zara-billionaire-amancio-ortega-to-receive-e3-2-billion-dividend-from-inditex
+- "Euro coins (09).jpg" by Lukasz Kobus - European Commission (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Euro_coins_(09).jpg
+- "cash, banknote, euro, currency, money-counting-machine, banknote-counter, cash-h" by AHAHase (Pixabay License), Pixabay: https://pixabay.com/videos/id-51721/
+- "Glass office tower seen from below, São Paulo.jpg" by Wilfredo Rodríguez (Wilfredor) (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Glass_office_tower_seen_from_below,_S%C3%A3o_Paulo.jpg
+- "County Fire Office Piccadilly Circus London 2020.jpg" by Julian Herzog (Website) (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:County_Fire_Office_Piccadilly_Circus_London_2020.jpg
+- "Downtown Miami Skyline photo Don Ramey Logan.jpg" by Don Ramey Logan (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Downtown_Miami_Skyline_photo_Don_Ramey_Logan.jpg
+- "Han River Seoul skyline Pixabay 1214950.jpg" by USAGI_POST (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Han_River_Seoul_skyline_Pixabay_1214950.jpg
+- "Canada place Vancouver (44673021812).jpg" by dronepicr (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Canada_place_Vancouver_(44673021812).jpg
+- "cityscape, urban, architecture, haze, smog, tall, density, sunlight, mountains, " by bellergy (Pixabay License), Pixabay: https://pixabay.com/videos/id-18241/
+- "therealdeal.com" by therealdeal.com (screenshot (commentary)), Screenshot: https://therealdeal.com/national/2026/04/13/zara-founder-tops-global-landlord-ranks-with-25b-empire
+- "idealista.com" by idealista.com (screenshot (commentary)), Screenshot: https://www.idealista.com/en/news/lifestyle-in-spain/2026/04/23/893862-how-zara-s-founder-became-the-world-s-property-king
+- "Seoul View 2017.jpg" by Anthony Surace (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Seoul_View_2017.jpg
+- "shoes, walking, feet, legs, crowd, people, city, urban, movement, footwear, stre" by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-3627/
+- "wave, rock, horizon, ocean, sun, beach, sea, shore, coast, coastline, stone, sea" by Mario_Krimer (Pixabay License), Pixabay: https://pixabay.com/videos/id-348904/
+- "Downtown Miami wide photo Don Ramey Logan.jpg" by Don Ramey Logan (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Downtown_Miami_wide_photo_Don_Ramey_Logan.jpg
