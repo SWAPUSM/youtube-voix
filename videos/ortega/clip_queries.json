@@ -1,0 +1,18 @@
+{
+ "sewing": ["sewing machine close up", "seamstress sewing", "sewing fabric"],
+ "fabric": ["fabric cutting scissors", "textile fabric rolls", "tailor measuring"],
+ "shop": ["clothing store shopping", "clothes rack store", "fashion boutique"],
+ "racks": ["clothes hangers rack", "clothes on hangers"],
+ "truck": ["truck highway", "delivery truck road"],
+ "warehouse": ["warehouse boxes logistics", "distribution center conveyor"],
+ "stock": ["stock market screen", "stock chart"],
+ "money": ["euro banknotes counting", "money cash counting"],
+ "city": ["city skyline aerial", "city street crowd"],
+ "building": ["skyscraper aerial", "office building glass"],
+ "camera": ["camera flash photographers", "paparazzi camera flash"],
+ "newspaper": ["newspaper printing press", "reading newspaper"],
+ "train": ["old steam train", "railway tracks"],
+ "mountains": ["mountain village fog", "mountains spain"],
+ "sea": ["ocean waves rocks", "port harbor boats"],
+ "street": ["people walking street", "pedestrians crossing"]
+}
