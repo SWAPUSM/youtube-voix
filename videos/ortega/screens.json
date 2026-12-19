@@ -1,8 +1,38 @@
 [
- {"key": "ara_face", "url": "https://en.ara.cat/business/fifty-years-of-zara-the-fashion-juggernaut_130_5578215.html", "mark": "Until 1999, no one had ever seen his face in a newspaper", "domain": "ara.cat"},
- {"key": "fortune_gates", "url": "https://fortune.com/2015/10/25/billionaire-richest-man-ortega/", "mark": "briefly overtook Bill Gates", "domain": "fortune.com"},
- {"key": "trd_landlord", "url": "https://therealdeal.com/national/2026/04/13/zara-founder-tops-global-landlord-ranks-with-25b-empire", "mark": "$25 billion property portfolio", "domain": "therealdeal.com"},
- {"key": "fu_profit", "url": "https://fashionunited.com/news/business/inditex-posts-6-22-billion-euro-profit-in-2025-and-3-19-percent-sales-growth/2026031171084", "mark": "net profit of 6.22 billion euros", "domain": "fashionunited.com"},
- {"key": "rg_dividend", "url": "https://www.retailgazette.co.uk/?p=200953", "mark": "record €3.23 billion dividend", "domain": "retailgazette.co.uk"},
- {"key": "fu_brick", "url": "https://fashionunited.com/news/business/inditexs-money-turns-to-brick-and-mortar/2026070673328", "mark": "acquiring 216 properties while selling just ten", "domain": "fashionunited.com"}
+ {
+  "key": "fortune_gates",
+  "url": "https://fortune.com/2015/10/25/billionaire-richest-man-ortega/",
+  "mark": "briefly overtook Bill Gates",
+  "domain": "fortune.com"
+ },
+ {
+  "key": "trd_landlord",
+  "url": "https://therealdeal.com/national/2026/04/13/zara-founder-tops-global-landlord-ranks-with-25b-empire",
+  "mark": "$25 billion property portfolio",
+  "domain": "therealdeal.com"
+ },
+ {
+  "key": "fortune_photo",
+  "url": "https://fortune.com/2013/01/08/meet-amancio-ortega-the-third-richest-man-in-the-world/",
+  "mark": "Until 1999 no photograph of Ortega had ever been published",
+  "domain": "fortune.com"
+ },
+ {
+  "key": "rin_profit",
+  "url": "https://www.retail-insight-network.com/news/inditex-reports-profit-growth-fy25/",
+  "mark": "\u20ac6.22bn",
+  "domain": "retail-insight-network.com"
+ },
+ {
+  "key": "naira_div",
+  "url": "https://nairametrics.com/2026/03/12/zara-billionaire-amancio-ortega-to-receive-e3-2-billion-dividend-from-inditex",
+  "mark": "about \u20ac3.2 billion",
+  "domain": "nairametrics.com"
+ },
+ {
+  "key": "idealista_prop",
+  "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2026/04/23/893862-how-zara-s-founder-became-the-world-s-property-king",
+  "mark": "more than 200 buildings across 13 countries",
+  "domain": "idealista.com"
+ }
 ]
