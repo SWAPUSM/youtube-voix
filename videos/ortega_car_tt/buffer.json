@@ -1,0 +1,32 @@
+{
+ "metadata": {
+  "instagram": {
+   "type": "post",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "ortega_invisible",
+   "due": "2026-12-25T15:00:00.000Z",
+   "title": "The Invisible Billionaire Behind Zara",
+   "text": "He built Zara. Until 1999, no newspaper had ever published his photo. Swipe to meet the invisible billionaire 👔\n\nSend this to someone who shops at Zara.\nFull story on YouTube: Hidden Empires.\n\n#zara #amancioortega #inditex #billionaire #business #fashion #hiddenempires",
+   "services": [
+    "tiktok"
+   ],
+   "images": [
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/ortega/carousels/ortega_invisible/01.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/ortega/carousels/ortega_invisible/02.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/ortega/carousels/ortega_invisible/03.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/ortega/carousels/ortega_invisible/04.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/ortega/carousels/ortega_invisible/05.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/ortega/carousels/ortega_invisible/06.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/ortega/carousels/ortega_invisible/07.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/ortega/carousels/ortega_invisible/08.jpg"
+   ]
+  }
+ ]
+}

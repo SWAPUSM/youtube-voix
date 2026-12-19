@@ -1,0 +1,24 @@
+{
+ "metadata": {
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "landlord",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/ortega/short_landlord_a.mp4",
+   "due": "2026-12-27T19:00:00.000Z",
+   "title": "Zara's Founder Bought 216 Buildings. He Sold 10.",
+   "text": "Through Pontegadea, the founder of Zara has bought about 216 properties since 2001, and sold just ten. Forbes calls him the richest real estate owner on Earth. Full story on YouTube: Hidden Empires.\n\n#zara #amancioortega #realestate #billionaire #business #hiddenempires",
+   "services": [
+    "tiktok"
+   ],
+   "thumb_ms": 103600
+  }
+ ]
+}

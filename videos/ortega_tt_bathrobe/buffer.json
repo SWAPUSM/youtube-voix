@@ -1,0 +1,24 @@
+{
+ "metadata": {
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "bathrobe",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/ortega/short_bathrobe_a.mp4",
+   "due": "2026-12-25T19:00:00.000Z",
+   "title": "Zara Started With One Bathrobe",
+   "text": "Before Zara, Amancio Ortega and Rosalía Mera cut open an expensive bathrobe to make it for much less. Then came the store that was almost called Zorba. Full story on YouTube: Hidden Empires.\n\n#zara #amancioortega #fashion #business #brandhistory #hiddenempires",
+   "services": [
+    "tiktok"
+   ],
+   "thumb_ms": 105300
+  }
+ ]
+}
