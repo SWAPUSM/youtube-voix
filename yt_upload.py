@@ -11,7 +11,7 @@ data = json.load(open(path))
 ids_file = os.path.join(os.path.dirname(path), "yt_ids.txt")
 done = open(ids_file).read() if os.path.exists(ids_file) else ""
 for p in data["posts"]:
-    if f" {p['key']} " in f" {done} ":
+    if p["key"] in {l.split()[0] for l in done.splitlines() if l.strip()}:
         print("deja fait", p["key"]); continue
     try:
         vid = urllib.request.urlopen(p["url"]).read()
