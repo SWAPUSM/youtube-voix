@@ -138,7 +138,7 @@ P[10] = [real("coruna2:4", big="Delivery boy at Gala", cues={"big": "shirt shop 
 P[11] = [words(["Remember", "*that shop.*"], cues=["Remember that shop"], size=150),
          real("coruna2:0", at="Because one day", big="200 meters away", cues={"big": "two hundred meters"}, style="lower")]
 P[12] = [real("fabric:1", big="La Maja", cues={"big": "called La Maja"}, style="lower"),
-         words(["Antonio", "& *Josefa*"], at="His brother Antonio", cues=["His brother Antonio", "his sister Josefa"], size=130)]
+         words(["Antonio", "*and Josefa*"], at="His brother Antonio", cues=["His brother Antonio", "his sister Josefa"], size=130)]
 P[13] = [words(["*Rosalía Mera*"], cues=["Rosalía Mera"], size=170, style="stamp")]
 P[14] = [clip("sewing:1", 1, big="His wife. His partner.", cues={"big": "his partner in everything"})]
 P[15] = [tl(YEARS, 1950, 1963, "1966", cues={"move": "nineteen sixty six"}),
@@ -157,7 +157,7 @@ P[21] = [words(["Amancio Ortega Gaona", "*→ G.O.A.*"], cues=["initials, backwa
 P[22] = [real("singer:2", big="Bathrobes and dresses", cues={"big": "bathrobes and dresses"}),
          real("tailor:1", at="And soon, Amancio", big="Thousands of seamstresses", cues={"big": "thousands of women"})]
 P[23] = [clip("truck:4", 1, big="Shops all over Spain", cues={"big": "shops all over Spain"}),
-         words(["Make it *fast.*", "Make it *cheap.*"], at="Do not wait", cues=["Make what people want, fast", "price they can pay"], size=140)]
+         words(["Make it fast.", "*Make it cheap.*"], at="Do not wait", cues=["Make what people want, fast", "price they can pay"], size=140)]
 P[24] = [clip("shop:3", 1, big="No control", cues={"big": "did not control"})]
 P[25] = [words(["Sell directly", "*to the customer.*"], cues=["sell directly", "to the customer"], size=140)]
 # ------------------------------------------------------------------ chapitre 3
@@ -166,15 +166,15 @@ P[26] = [tl(YEARS, 1963, 1975, "May 1975", cues={"move": "May nineteen seventy f
 P[27] = [words(["*ZORBA*"], cues=["call it Zorba"], size=230, style="stamp"),
          words(["After", "*Zorba the Greek*"], at="After the famous", cues=["After the famous film", "Zorba the Greek"], size=130)]
 P[28] = [words(["Name", "*already taken.*"], cues=["already had that name"], size=150)]
-P[29] = [words(["ZORBA → *ZARA*"], cues=["rearranged the letters"], size=180, style="stamp"),
+P[29] = [words(["ZORBA", "*→ ZARA*"], cues=["rearranged the letters"], size=180, style="stamp"),
          real("zara2:4", at="And Zorba became", big="Zara", cues={"big": "Zorba became Zara"})]
 P[30] = [chapter("Speed", "Chapter 3", pick="zara2:2"),
          clip("shop:2", 1, at="Zara sold copies", big="Fashion at ordinary prices", cues={"big": "ordinary people could afford"})]
 P[31] = [words(["*Speed.*"], cues=["Speed"], size=230, style="stamp")]
-P[32] = [hero(48, "forty eight hours", pick="truck:2", suffix="h", kicker="Max time for a store order"),
+P[32] = [hero(48, "forty eight hours", pick="clips:truck:2", suffix="h", kicker="Max time for a store order"),
          clip("warehouse:0", 1, at="Stores received new", big="New clothes twice a week", cues={"big": "twice a week"}),
          clip("racks:1", 1, at="When a style", big="Sold out = gone", cues={"big": "gone for good"})]
-P[33] = [words(["Rivals: *months.*", "Zara: *weeks.*"], cues=["many months in advance", "in a few weeks"], size=140)]
+P[33] = [words(["Rivals: months.", "*Zara: weeks.*"], cues=["many months in advance", "in a few weeks"], size=140)]
 P[34] = [clip("shop:0", 1, big="Buy it now", cues={"big": "buy it now"}),
          words(["Next week,", "*it's gone.*"], at="Because next week", cues=["Because next week", "will not be here"], size=150)]
 P[35] = [clip("sewing:3", 1, big="Production close to home", cues={"big": "close to home"})]
@@ -198,17 +198,17 @@ P[42] = [chapter("The man with no face", "Chapter 4", pick="coruna2:2")]
 P[43] = [words(["He refused", "*to be seen.*"], cues=["refused to be seen"], size=160)]
 P[44] = [words(["No interviews.", "No TV.", "*No red carpet.*"], cues=["No interviews", "No television", "red carpet"], size=130)]
 P[45] = [clip("newspaper:0", 1, big="Almost no picture", cues={"big": "almost no picture"}),
-         words(["\"*Armando*\""], at="Some articles even", cues=["called him Armando"], size=180, style="stamp")]
+         words(["*\"Armando\"*"], at="Some articles even", cues=["called him Armando"], size=180, style="stamp")]
 P[46] = [clip("street:5", 1, big="Did he exist?", cues={"big": "existed at all"})]
 P[47] = [real("zara2:1", big="One of Europe's biggest companies", cues={"big": "biggest companies in Europe"}),
          clip("street:1", 1, at="And almost nobody", big="Unrecognized", cues={"big": "recognize him on the street"})]
 P[48] = [words(["A shy man.", "*Work in peace.*"], cues=["describe a shy man", "work in peace"], size=150),
-         real("coruna2:0", at="and walk around", label="A Coruña", move="push")]
+         real("coruna2:3", at="and walk around", label="A Coruña", move="push")]
 P[49] = [tl(YEARS, 1985, 1999, "1999", cues={"move": "nineteen ninety nine"}),
          words(["No", "*choice.*"], at="he had no", cues=["had no choice"], size=180)]
 P[50] = [real("bolsa:1", label="Madrid Stock Exchange", move="push"),
-         clip("stock:0", 1, at="And investors want", big="Investors want a face", cues={"big": "see the man"})]
-P[51] = [screen("fortune_photo", mark="official photo of its founder")]
+         clip("camera:2", 1, at="And investors want", big="Investors want a face", cues={"big": "see the man"})]
+P[51] = [words(["First official photo:", "*the 1999 annual report*"], cues=["annual report", "official photo of its founder"], size=130)]
 P[52] = [clip("camera:5", 1, big="Age 63: a face, at last", cues={"big": "finally discovered his face"}),
          words(["A normal", "*looking man.*"], at="A normal looking", cues=["A normal looking man", "without a second look"], size=150)]
 P[53] = [tl(YEARS, 1999, 2001, "May 2001", cues={"move": "May two thousand one"}),
@@ -222,7 +222,7 @@ P[57] = [real("brands2:3", big="Massimo Dutti", cues={"big": "Massimo Dutti"}),
          real("zara_city:0", at="One brand after", big="One brand after another", cues={"big": "One brand after another"})]
 P[58] = [tl(YEARS, 2001, 2015, "Oct. 23, 2015", cues={"move": "October twenty third"})]
 P[59] = [clip("stock:0", 1, big="Record share price", cues={"big": "hit a record"}),
-         hero(80, "eighty billion dollars", at="And for a", pick="building:4", prefix="$", suffix="B", kicker="Ortega's fortune", sub="Forbes, Oct. 23, 2015")]
+         hero(80, "eighty billion dollars", at="And for a", pick="clips:building:4", prefix="$", suffix="B", kicker="Ortega's fortune", sub="Forbes, Oct. 23, 2015")]
 P[60] = [words(["More than", "*Bill Gates.*"], cues=["More than Bill Gates"], size=160, style="stamp")]
 P[61] = [screen("fortune_gates", mark="richest person on the planet"),
          words(["Richest on Earth.", "*Zero interviews.*"], at="Without one interview", cues=["Without one interview"], size=130)]
@@ -233,8 +233,7 @@ P[64] = [chapter("The landlord", "Chapter 5", pick="picasso:0")]
 P[65] = [clip("money:3", 1, big="The numbers today", cues={"big": "numbers today"})]
 P[66] = [hero(39.9, "almost forty billion euros", pick="zara2:3", prefix="€", suffix="B", dec=1,
               kicker="Inditex sales", sub="last financial year"),
-         words(["5,460 stores.", "*8 brands.*"], at="More than five", cues=["five thousand four hundred stores", "Eight brands"], size=140),
-         screen("rin_profit", at="And over six", mark="six billion euros of profit")]
+         words(["5,460 stores.", "*8 brands.*"], at="More than five", cues=["five thousand four hundred stores", "Eight brands"], size=140)]
 P[67] = [hero(59, "fifty nine percent", pick="zara2:0", suffix="%", kicker="Ortega's stake in Inditex")]
 P[68] = [clip("money:2", 1, big="A dividend", cues={"big": "A dividend"})]
 P[69] = [hero(3.2, "three point two billion euros", pick="euros:0", prefix="€", suffix="B", dec=1,
@@ -249,38 +248,38 @@ P[74] = [real("office:0", big="Pontegadea", cues={"big": "called Pontegadea"}),
 P[75] = [real("picasso:0", label="Madrid · Torre Picasso", move="push"),
          real("london:0", at="In London", label="London", move="left"),
          real("miami:0", at="In Miami", label="Miami", move="push"),
-         real("nyc2:0", at="In New York", label="New York", move="right"),
+         real("nyc:1", at="In New York", label="New York", move="right"),
          real("seoul:0", at="In Seoul", label="Seoul", move="push")]
-P[76] = [hero(3, "more than three billion dollars", pick="building:2", prefix="$", suffix="B+", kicker="Spent on buildings in 2025", sub="8 countries")]
+P[76] = [hero(3, "more than three billion dollars", pick="clips:building:2", prefix="$", suffix="B+", kicker="Spent on buildings in 2025", sub="8 countries")]
 P[77] = [real("vancouver:5", label="Vancouver", move="push"),
          words(["Rented to", "*Amazon.*"], at="A giant office", cues=["giant office complex", "rented to Amazon"], size=150)]
-P[78] = [hero(850, "eight hundred and fifty million dollars", pick="building:4", prefix="$", suffix="M", kicker="Paid for one building"),
+P[78] = [hero(850, "eight hundred and fifty million dollars", pick="clips:building:1", prefix="$", suffix="M", kicker="Paid for one building"),
          words(["*In cash.*"], at="In cash", cues=["In cash"], size=200, style="stamp")]
 P[79] = [clip("city:5", 1, big="The most surprising number", cues={"big": "most surprising number"})]
 P[80] = [{"cols": [{"big": "216", "sub": "properties bought"}, {"big": "10", "sub": "sold", "highlight": True}],
           "cues": {"c0": "two hundred and sixteen properties", "c1": "sold just ten"}}]
 P[81] = [words(["He doesn't flip.", "*He keeps.*"], cues=["does not flip buildings", "He keeps them"], size=150)]
-P[82] = [clip("money:3", 1, big="Rent, every year", cues={"big": "year after year"}),
+P[82] = [clip("building:5", 1, big="Rent, every year", cues={"big": "year after year"}),
          words(["Taxes saved:", "*hundreds of millions*"], at="And according to", cues=["according to Forbes", "hundreds of millions"], size=130)]
 P[83] = [screen("trd_landlord", mark="Forbes looked at all of it"),
-         hero(25, "around twenty five billion dollars", at="And it found", pick="miami:3", prefix="$", suffix="B",
+         hero(25, "around twenty five billion dollars", at="And it found", pick="miami:7", prefix="$", suffix="B",
               kicker="Real estate portfolio", sub="Forbes, April 2026"),
-         screen("idealista_prop", at="More than two", mark="thirteen countries")]
+         words(["200+ buildings.", "*13 countries.*"], at="More than two", cues=["two hundred buildings", "thirteen countries"], size=140)]
 P[84] = [words(["The richest", "*real estate owner on Earth*"], cues=["richest real estate owner"], size=130)]
 P[85] = [real("seoul:1", big="Bigger than any property king", cues={"big": "Bigger than any property king"})]
 P[86] = [clip("street:0", 1, big="Few know his name", cues={"big": "know his name"})]
-P[87] = [hero(140, "more than one hundred and forty billion dollars", pick="zara_city:0", prefix="$", suffix="B+",
+P[87] = [hero(140, "more than one hundred and forty billion dollars", pick="london:1", prefix="$", suffix="B+",
               kicker="His total fortune", sub="Forbes estimate")]
-P[88] = [real("ortega_pt:7", big="About €300M for cancer machines", cues={"big": "cancer machines"}),
+P[88] = [words(["About €300M", "*for cancer machines*"], cues=["three hundred million euros", "cancer machines"], size=140),
          words(["Praised by many.", "*Criticized by some.*"], at="A gift that", cues=["praised by many", "criticized by some"], size=130)]
 P[89] = [clip("sea:0", 1, big="Let's put it together", cues={"big": "put it together"})]
-P[90] = [real("coruna_old:1", big="Left school at 14", cues={"big": "left school at fourteen"})]
+P[90] = [real("singer:0", big="Left school at 14", cues={"big": "left school at fourteen"})]
 P[91] = [real("singer:2", big="A bathrobe, cut open", cues={"big": "cut open at home"})]
 P[92] = [words(["Almost", "*Zorba.*"], cues=["almost called Zorba"], size=180, style="stamp")]
-P[93] = [real("zara2:4", big="Invisible", cues={"big": "stayed invisible"})]
-P[94] = [real("zara_city:0", big="He dressed the planet", cues={"big": "dressed the planet"}),
+P[93] = [real("zara:2", big="Invisible", cues={"big": "stayed invisible"})]
+P[94] = [real("brands2:2", big="He dressed the planet", cues={"big": "dressed the planet"}),
          real("miami:1", at="Then, quietly", big="Then he started buying it", cues={"big": "started buying it"})]
-P[95] = [real("coruna2:2", big="Which billionaire next?", cues={"big": "comments"})]
+P[95] = [clip("sea:1", 1, big="Which billionaire next?", cues={"big": "comments"})]
 P[96] = [clip("city:0", 2, big="Subscribe", cues={"big": "subscribe"})]
 
 

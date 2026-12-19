@@ -554,7 +554,7 @@
     {
      "words": [
       "Antonio",
-      "& *Josefa*"
+      "*and Josefa*"
      ],
      "size": 130,
      "cues": {
@@ -818,8 +818,8 @@
     },
     {
      "words": [
-      "Make it *fast.*",
-      "Make it *cheap.*"
+      "Make it fast.",
+      "*Make it cheap.*"
      ],
      "size": 140,
      "cues": {
@@ -939,7 +939,8 @@
    "shots": [
     {
      "words": [
-      "ZORBA → *ZARA*"
+      "ZORBA",
+      "*→ ZARA*"
      ],
      "size": 180,
      "style": "stamp",
@@ -1020,7 +1021,7 @@
      "cues": {
       "count": "forty eight hours"
      },
-     "pick": "real:truck:2",
+     "pick": "clips:truck:2",
      "sfx": [
       [
        "impact",
@@ -1054,8 +1055,8 @@
    "shots": [
     {
      "words": [
-      "Rivals: *months.*",
-      "Zara: *weeks.*"
+      "Rivals: months.",
+      "*Zara: weeks.*"
      ],
      "size": 140,
      "cues": {
@@ -1359,7 +1360,7 @@
     },
     {
      "words": [
-      "\"*Armando*\""
+      "*\"Armando\"*"
      ],
      "size": 180,
      "style": "stamp",
@@ -1421,7 +1422,7 @@
     },
     {
      "img": true,
-     "pick": "real:coruna2:0",
+     "pick": "real:coruna2:3",
      "label": "A Coruña",
      "move": "push",
      "at": "and walk around"
@@ -1475,7 +1476,7 @@
      "move": "push"
     },
     {
-     "clip": "clips:stock:0",
+     "clip": "clips:camera:2",
      "start": 1,
      "big": "Investors want a face",
      "cues": {
@@ -1489,9 +1490,14 @@
    "p": 51,
    "shots": [
     {
-     "screen": "fortune_photo",
+     "words": [
+      "First official photo:",
+      "*the 1999 annual report*"
+     ],
+     "size": 130,
      "cues": {
-      "mark": "official photo of its founder"
+      "w0": "annual report",
+      "w1": "official photo of its founder"
      }
     }
    ]
@@ -1692,7 +1698,7 @@
      "cues": {
       "count": "eighty billion dollars"
      },
-     "pick": "real:building:4",
+     "pick": "clips:building:4",
      "sfx": [
       [
        "impact",
@@ -1844,13 +1850,6 @@
       "w1": "Eight brands"
      },
      "at": "More than five"
-    },
-    {
-     "screen": "rin_profit",
-     "cues": {
-      "mark": "six billion euros of profit"
-     },
-     "at": "And over six"
     }
    ]
   },
@@ -2041,7 +2040,7 @@
     },
     {
      "img": true,
-     "pick": "real:nyc2:0",
+     "pick": "real:nyc:1",
      "label": "New York",
      "move": "right",
      "at": "In New York"
@@ -2070,7 +2069,7 @@
      "cues": {
       "count": "more than three billion dollars"
      },
-     "pick": "real:building:2",
+     "pick": "clips:building:2",
      "sfx": [
       [
        "impact",
@@ -2118,7 +2117,7 @@
      "cues": {
       "count": "eight hundred and fifty million dollars"
      },
-     "pick": "real:building:4",
+     "pick": "clips:building:1",
      "sfx": [
       [
        "impact",
@@ -2195,7 +2194,7 @@
    "p": 82,
    "shots": [
     {
-     "clip": "clips:money:3",
+     "clip": "clips:building:5",
      "start": 1,
      "big": "Rent, every year",
      "cues": {
@@ -2237,7 +2236,7 @@
      "cues": {
       "count": "around twenty five billion dollars"
      },
-     "pick": "real:miami:3",
+     "pick": "real:miami:7",
      "sfx": [
       [
        "impact",
@@ -2248,9 +2247,14 @@
      "at": "And it found"
     },
     {
-     "screen": "idealista_prop",
+     "words": [
+      "200+ buildings.",
+      "*13 countries.*"
+     ],
+     "size": 140,
      "cues": {
-      "mark": "thirteen countries"
+      "w0": "two hundred buildings",
+      "w1": "thirteen countries"
      },
      "at": "More than two"
     }
@@ -2312,7 +2316,7 @@
      "cues": {
       "count": "more than one hundred and forty billion dollars"
      },
-     "pick": "real:zara_city:0",
+     "pick": "real:london:1",
      "sfx": [
       [
        "impact",
@@ -2327,11 +2331,14 @@
    "p": 88,
    "shots": [
     {
-     "img": true,
-     "pick": "real:ortega_pt:7",
-     "big": "About €300M for cancer machines",
+     "words": [
+      "About €300M",
+      "*for cancer machines*"
+     ],
+     "size": 140,
      "cues": {
-      "big": "cancer machines"
+      "w0": "three hundred million euros",
+      "w1": "cancer machines"
      }
     },
     {
@@ -2366,7 +2373,7 @@
    "shots": [
     {
      "img": true,
-     "pick": "real:coruna_old:1",
+     "pick": "real:singer:0",
      "big": "Left school at 14",
      "cues": {
       "big": "left school at fourteen"
@@ -2408,7 +2415,7 @@
    "shots": [
     {
      "img": true,
-     "pick": "real:zara2:4",
+     "pick": "real:zara:2",
      "big": "Invisible",
      "cues": {
       "big": "stayed invisible"
@@ -2421,7 +2428,7 @@
    "shots": [
     {
      "img": true,
-     "pick": "real:zara_city:0",
+     "pick": "real:brands2:2",
      "big": "He dressed the planet",
      "cues": {
       "big": "dressed the planet"
@@ -2442,8 +2449,8 @@
    "p": 95,
    "shots": [
     {
-     "img": true,
-     "pick": "real:coruna2:2",
+     "clip": "clips:sea:1",
+     "start": 1,
      "big": "Which billionaire next?",
      "cues": {
       "big": "comments"
