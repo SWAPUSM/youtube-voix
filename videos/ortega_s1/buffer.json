@@ -1,0 +1,49 @@
+{
+ "metadata": {
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "faceless",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/ortega/short_faceless_a.mp4",
+   "due": "2026-12-24T19:00:00.000Z",
+   "title": "The Zara Billionaire Nobody Had Ever Seen",
+   "text": "Until 1999, no newspaper had ever published a photo of the man who built Zara. Some people even doubted he existed. Full story on YouTube: Hidden Empires.\n\n#zara #amancioortega #inditex #billionaire #business #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 95600
+  },
+  {
+   "key": "richest",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/ortega/short_richest_a.mp4",
+   "due": "2026-12-26T19:00:00.000Z",
+   "title": "Zara's Founder Was the Richest Man on Earth. For Hours.",
+   "text": "On October 23, 2015, Inditex shares hit a record and Forbes put Zara's founder ahead of Bill Gates. Today his dividend is about 3.2 billion euros a year. Full story on YouTube: Hidden Empires.\n\n#zara #amancioortega #billgates #billionaire #money #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 82900
+  },
+  {
+   "key": "landlord",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/ortega/short_landlord_a.mp4",
+   "due": "2026-12-27T19:00:00.000Z",
+   "title": "Zara's Founder Bought 216 Buildings. He Sold 10.",
+   "text": "Through Pontegadea, the founder of Zara has bought about 216 properties since 2001, and sold just ten. Forbes calls him the richest real estate owner on Earth. Full story on YouTube: Hidden Empires.\n\n#zara #amancioortega #realestate #billionaire #business #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 103600
+  }
+ ]
+}
