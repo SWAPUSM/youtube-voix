@@ -1,0 +1,2468 @@
+{
+ "engine": "motion",
+ "ready": true,
+ "crf": 22,
+ "music": [
+  {
+   "p": 1,
+   "mood": "calm"
+  },
+  {
+   "p": 4,
+   "mood": "tense"
+  },
+  {
+   "p": 6,
+   "mood": "calm"
+  },
+  {
+   "p": 16,
+   "mood": "build"
+  },
+  {
+   "p": 26,
+   "mood": "build"
+  },
+  {
+   "p": 30,
+   "mood": "peak"
+  },
+  {
+   "p": 38,
+   "mood": "build"
+  },
+  {
+   "p": 42,
+   "mood": "dark"
+  },
+  {
+   "p": 49,
+   "mood": "tense"
+  },
+  {
+   "p": 53,
+   "mood": "build"
+  },
+  {
+   "p": 58,
+   "mood": "peak"
+  },
+  {
+   "p": 62,
+   "mood": "tense"
+  },
+  {
+   "p": 66,
+   "mood": "build"
+  },
+  {
+   "p": 73,
+   "mood": "peak"
+  },
+  {
+   "p": 79,
+   "mood": "tense"
+  },
+  {
+   "p": 83,
+   "mood": "peak"
+  },
+  {
+   "p": 89,
+   "mood": "calm"
+  }
+ ],
+ "palette": [
+  [
+   1,
+   [
+    240,
+    236,
+    228
+   ]
+  ],
+  [
+   6,
+   [
+    214,
+    178,
+    120
+   ]
+  ],
+  [
+   16,
+   [
+    200,
+    170,
+    120
+   ]
+  ],
+  [
+   26,
+   [
+    240,
+    236,
+    228
+   ]
+  ],
+  [
+   30,
+   [
+    255,
+    212,
+    0
+   ]
+  ],
+  [
+   42,
+   [
+    170,
+    170,
+    170
+   ]
+  ],
+  [
+   54,
+   [
+    255,
+    212,
+    0
+   ]
+  ],
+  [
+   62,
+   [
+    214,
+    178,
+    120
+   ]
+  ],
+  [
+   89,
+   [
+    240,
+    236,
+    228
+   ]
+  ]
+ ],
+ "shorts": [
+  {
+   "key": "faceless",
+   "title": "The billionaire\\Nnobody had seen",
+   "from": 42,
+   "to": 53,
+   "cover": "real:coruna2:2",
+   "hook_line": "No *photo* until 1999",
+   "hook": "Until nineteen ninety nine, no newspaper had ever published a photo of the man who built Zara. Some people even doubted he existed."
+  },
+  {
+   "key": "bathrobe",
+   "title": "Zara started\\Nwith a bathrobe",
+   "from": 16,
+   "to": 29,
+   "cover": "real:singer:2",
+   "hook_line": "One *bathrobe*",
+   "hook": "Zara started with a bathrobe. The founder and his wife cut one open at home, to make it for much less."
+  },
+  {
+   "key": "richest",
+   "title": "Richest man on Earth\\Nfor a few hours",
+   "from": 58,
+   "to": 71,
+   "cover": "real:zara_city:0",
+   "hook_line": "Richest for *hours*",
+   "hook": "For a few hours in twenty fifteen, the founder of Zara was the richest man on Earth. And today, Zara pays him about three point two billion euros a year."
+  },
+  {
+   "key": "landlord",
+   "title": "Zara's founder\\Nbuys buildings",
+   "from": 72,
+   "to": 86,
+   "cover": "real:picasso:0",
+   "hook_line": "*216* buildings",
+   "hook": "The founder of Zara has bought about two hundred and sixteen buildings. And he has sold just ten."
+  }
+ ],
+ "outro": 16,
+ "channel": "Hidden Empires",
+ "parallax": true,
+ "theme": {
+  "accent": [
+   214,
+   178,
+   120
+  ],
+  "gold": [
+   255,
+   212,
+   0
+  ],
+  "bg": [
+   10,
+   6,
+   6
+  ],
+  "glows": [
+   [
+    110,
+    20,
+    20
+   ],
+   [
+    80,
+    66,
+    12
+   ],
+   [
+    50,
+    14,
+    14
+   ]
+  ]
+ },
+ "title": "The Invisible Billionaire Behind Zara",
+ "titles": [
+  "The Invisible Billionaire Behind Zara",
+  "The Zara Founder Nobody Had Ever Seen",
+  "Zara's Founder Is Secretly the World's Biggest Landlord"
+ ],
+ "description": "Until 1999, no newspaper had ever published a photo of Amancio Ortega. Yet he built Zara, became for a few hours the richest man on Earth, and quietly turned his fortune into the world's biggest private real estate empire.\n\nThe hidden story of Amancio Ortega: the delivery boy at the Gala shirt shop, the quilted bathrobe he and Rosalía Mera cut open, GOA, the store that was almost called Zorba, Zara's obsession with speed, the man with no face, the 2001 IPO, October 23, 2015, the €3.2 billion dividend and Pontegadea's 200+ buildings.\n\nFigures: Inditex FY2025 results, Forbes (March and April 2026), Fortune, The Real Deal, ARA, El Español. The Zorba story is how it is usually told.",
+ "tags": [
+  "Amancio Ortega",
+  "Zara",
+  "Inditex",
+  "Rosalía Mera",
+  "Pontegadea",
+  "fast fashion",
+  "billionaire",
+  "richest man",
+  "Spain",
+  "business documentary",
+  "real estate"
+ ],
+ "thumbnails": [],
+ "scenes": [
+  {
+   "p": 1,
+   "shots": [
+    {
+     "clip": "clips:newspaper:2",
+     "start": 1,
+     "big": "No photo. Until 1999.",
+     "cues": {
+      "big": "nineteen ninety nine"
+     }
+    },
+    {
+     "words": [
+      "Did he even",
+      "*exist?*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Some people even",
+      "w1": "doubted he existed"
+     },
+     "at": "Some people even"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "shots": [
+    {
+     "clip": "clips:racks:1",
+     "start": 1,
+     "big": "You may be wearing his clothes",
+     "cues": {
+      "big": "wearing his clothes"
+     }
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:zara2:4",
+     "big": "He built Zara",
+     "cues": {
+      "big": "He built Zara"
+     }
+    },
+    {
+     "clip": "clips:stock:0",
+     "start": 1,
+     "big": "Richest man on Earth",
+     "cues": {
+      "big": "richest man on Earth"
+     },
+     "at": "He became, for"
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 200,
+      "suffix": "+",
+      "kicker": "Buildings he owns",
+      "sub": "around the world"
+     },
+     "cues": {
+      "count": "more than two hundred buildings"
+     },
+     "pick": "real:miami:3",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "And today, while"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "shots": [
+    {
+     "clip": "clips:street:4",
+     "start": 1,
+     "big": "Who is he?",
+     "cues": {
+      "big": "So who is he"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:busdongo:1",
+     "big": "Left school at 14",
+     "cues": {
+      "big": "left school at fourteen"
+     },
+     "style": "lower",
+     "at": "How does a"
+    },
+    {
+     "clip": "clips:camera:0",
+     "start": 1,
+     "big": "Hiding from the cameras",
+     "cues": {
+      "big": "hiding from the cameras"
+     },
+     "at": "And why did"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "Amancio Ortega",
+      "kicker": "The hidden story of"
+     },
+     "pick": "real:zara_city:0",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The shirt shop",
+      "kicker": "Chapter 1"
+     },
+     "pick": "real:coruna_old:1",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1936,
+       1950,
+       1963,
+       1975,
+       1985,
+       1999,
+       2001,
+       2015,
+       2026
+      ],
+      "from": 1936,
+      "focus": 1936,
+      "caption": "March 1936"
+     },
+     "cues": {
+      "move": "March nineteen thirty six"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:busdongo:1",
+     "label": "Busdongo de Arbas station · León, Spain",
+     "move": "push",
+     "at": "in Busdongo, a"
+    },
+    {
+     "clip": "clips:train:0",
+     "start": 1,
+     "big": "His father: a railway worker",
+     "cues": {
+      "big": "worked on the railways"
+     },
+     "at": "His father worked"
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:train:0",
+     "label": "Steam trains of Spain",
+     "move": "left"
+    },
+    {
+     "img": true,
+     "pick": "real:coruna_old:0",
+     "label": "A Coruña, Galicia",
+     "move": "push",
+     "at": "And in the end"
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "shots": [
+    {
+     "words": [
+      "At 14,",
+      "*he left school.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Money was tight",
+      "w1": "Amancio left school"
+     }
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:coruna2:4",
+     "big": "Delivery boy at Gala",
+     "cues": {
+      "big": "shirt shop called Gala"
+     },
+     "style": "lower"
+    },
+    {
+     "clip": "clips:racks:0",
+     "start": 1,
+     "big": "He watched",
+     "cues": {
+      "big": "he watched"
+     },
+     "at": "He carried packages"
+    },
+    {
+     "clip": "clips:fabric:0",
+     "start": 1,
+     "big": "What sold. What didn't.",
+     "cues": {
+      "big": "what they left on the shelf"
+     },
+     "at": "How the fabric"
+    }
+   ]
+  },
+  {
+   "p": 11,
+   "shots": [
+    {
+     "words": [
+      "Remember",
+      "*that shop.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Remember that shop"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:coruna2:0",
+     "big": "200 meters away",
+     "cues": {
+      "big": "two hundred meters"
+     },
+     "style": "lower",
+     "at": "Because one day"
+    }
+   ]
+  },
+  {
+   "p": 12,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:fabric:1",
+     "big": "La Maja",
+     "cues": {
+      "big": "called La Maja"
+     },
+     "style": "lower"
+    },
+    {
+     "words": [
+      "Antonio",
+      "& *Josefa*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "His brother Antonio",
+      "w1": "his sister Josefa"
+     },
+     "at": "His brother Antonio"
+    }
+   ]
+  },
+  {
+   "p": 13,
+   "shots": [
+    {
+     "words": [
+      "*Rosalía Mera*"
+     ],
+     "size": 170,
+     "style": "stamp",
+     "cues": {
+      "w0": "Rosalía Mera"
+     }
+    }
+   ]
+  },
+  {
+   "p": 14,
+   "shots": [
+    {
+     "clip": "clips:sewing:1",
+     "start": 1,
+     "big": "His wife. His partner.",
+     "cues": {
+      "big": "his partner in everything"
+     }
+    }
+   ]
+  },
+  {
+   "p": 15,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1936,
+       1950,
+       1963,
+       1975,
+       1985,
+       1999,
+       2001,
+       2015,
+       2026
+      ],
+      "from": 1950,
+      "focus": 1963,
+      "caption": "1966"
+     },
+     "cues": {
+      "move": "nineteen sixty six"
+     }
+    },
+    {
+     "words": [
+      "One of the richest",
+      "*women in Spain*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "kept her shares",
+      "w1": "richest women in Spain"
+     },
+     "at": "But Rosalía kept"
+    }
+   ]
+  },
+  {
+   "p": 16,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The bathrobe",
+      "kicker": "Chapter 2"
+     },
+     "pick": "real:fabric:2",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    },
+    {
+     "img": true,
+     "pick": "real:fabric:0",
+     "big": "Quilted bathrobes",
+     "cues": {
+      "big": "Quilted bathrobes"
+     },
+     "at": "Quilted bathrobes"
+    },
+    {
+     "words": [
+      "Beautiful.",
+      "*Too expensive.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "And expensive",
+      "w1": "Too expensive"
+     },
+     "at": "And expensive"
+    }
+   ]
+  },
+  {
+   "p": 17,
+   "shots": [
+    {
+     "clip": "clips:fabric:1",
+     "start": 1,
+     "big": "They cut it open",
+     "cues": {
+      "big": "cut it open"
+     }
+    }
+   ]
+  },
+  {
+   "p": 18,
+   "shots": [
+    {
+     "clip": "clips:sewing:2",
+     "start": 1,
+     "big": "Every seam",
+     "cues": {
+      "big": "every seam"
+     }
+    },
+    {
+     "words": [
+      "Same thing.",
+      "*Much less.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "the same thing",
+      "w1": "for much less"
+     },
+     "at": "And they asked"
+    }
+   ]
+  },
+  {
+   "p": 19,
+   "shots": [
+    {
+     "words": [
+      "*Yes.*"
+     ],
+     "size": 220,
+     "style": "stamp",
+     "cues": {
+      "w0": "The answer was yes"
+     }
+    }
+   ]
+  },
+  {
+   "p": 20,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1936,
+       1950,
+       1963,
+       1975,
+       1985,
+       1999,
+       2001,
+       2015,
+       2026
+      ],
+      "from": 1950,
+      "focus": 1963,
+      "caption": "1963"
+     },
+     "cues": {
+      "move": "nineteen sixty three"
+     }
+    },
+    {
+     "words": [
+      "*GOA*"
+     ],
+     "size": 230,
+     "style": "stamp",
+     "cues": {
+      "w0": "He called it GOA"
+     },
+     "at": "He called it"
+    }
+   ]
+  },
+  {
+   "p": 21,
+   "shots": [
+    {
+     "words": [
+      "Amancio Ortega Gaona",
+      "*→ G.O.A.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "initials, backwards",
+      "w1": "Amancio Ortega Gaona"
+     }
+    }
+   ]
+  },
+  {
+   "p": 22,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:singer:2",
+     "big": "Bathrobes and dresses",
+     "cues": {
+      "big": "bathrobes and dresses"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:tailor:1",
+     "big": "Thousands of seamstresses",
+     "cues": {
+      "big": "thousands of women"
+     },
+     "at": "And soon, Amancio"
+    }
+   ]
+  },
+  {
+   "p": 23,
+   "shots": [
+    {
+     "clip": "clips:truck:4",
+     "start": 1,
+     "big": "Shops all over Spain",
+     "cues": {
+      "big": "shops all over Spain"
+     }
+    },
+    {
+     "words": [
+      "Make it *fast.*",
+      "Make it *cheap.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "Make what people want, fast",
+      "w1": "price they can pay"
+     },
+     "at": "Do not wait"
+    }
+   ]
+  },
+  {
+   "p": 24,
+   "shots": [
+    {
+     "clip": "clips:shop:3",
+     "start": 1,
+     "big": "No control",
+     "cues": {
+      "big": "did not control"
+     }
+    }
+   ]
+  },
+  {
+   "p": 25,
+   "shots": [
+    {
+     "words": [
+      "Sell directly",
+      "*to the customer.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "sell directly",
+      "w1": "to the customer"
+     }
+    }
+   ]
+  },
+  {
+   "p": 26,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1936,
+       1950,
+       1963,
+       1975,
+       1985,
+       1999,
+       2001,
+       2015,
+       2026
+      ],
+      "from": 1963,
+      "focus": 1975,
+      "caption": "May 1975"
+     },
+     "cues": {
+      "move": "May nineteen seventy five"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:coruna2:1",
+     "label": "A Coruña · the first store opened on Juan Flórez Street",
+     "move": "push",
+     "at": "Juan Flórez Street"
+    }
+   ]
+  },
+  {
+   "p": 27,
+   "shots": [
+    {
+     "words": [
+      "*ZORBA*"
+     ],
+     "size": 230,
+     "style": "stamp",
+     "cues": {
+      "w0": "call it Zorba"
+     }
+    },
+    {
+     "words": [
+      "After",
+      "*Zorba the Greek*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "After the famous film",
+      "w1": "Zorba the Greek"
+     },
+     "at": "After the famous"
+    }
+   ]
+  },
+  {
+   "p": 28,
+   "shots": [
+    {
+     "words": [
+      "Name",
+      "*already taken.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "already had that name"
+     }
+    }
+   ]
+  },
+  {
+   "p": 29,
+   "shots": [
+    {
+     "words": [
+      "ZORBA → *ZARA*"
+     ],
+     "size": 180,
+     "style": "stamp",
+     "cues": {
+      "w0": "rearranged the letters"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:zara2:4",
+     "big": "Zara",
+     "cues": {
+      "big": "Zorba became Zara"
+     },
+     "at": "And Zorba became"
+    }
+   ]
+  },
+  {
+   "p": 30,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "Speed",
+      "kicker": "Chapter 3"
+     },
+     "pick": "real:zara2:2",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    },
+    {
+     "clip": "clips:shop:2",
+     "start": 1,
+     "big": "Fashion at ordinary prices",
+     "cues": {
+      "big": "ordinary people could afford"
+     },
+     "at": "Zara sold copies"
+    }
+   ]
+  },
+  {
+   "p": 31,
+   "shots": [
+    {
+     "words": [
+      "*Speed.*"
+     ],
+     "size": 230,
+     "style": "stamp",
+     "cues": {
+      "w0": "Speed"
+     }
+    }
+   ]
+  },
+  {
+   "p": 32,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 48,
+      "suffix": "h",
+      "kicker": "Max time for a store order"
+     },
+     "cues": {
+      "count": "forty eight hours"
+     },
+     "pick": "real:truck:2",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "clip": "clips:warehouse:0",
+     "start": 1,
+     "big": "New clothes twice a week",
+     "cues": {
+      "big": "twice a week"
+     },
+     "at": "Stores received new"
+    },
+    {
+     "clip": "clips:racks:1",
+     "start": 1,
+     "big": "Sold out = gone",
+     "cues": {
+      "big": "gone for good"
+     },
+     "at": "When a style"
+    }
+   ]
+  },
+  {
+   "p": 33,
+   "shots": [
+    {
+     "words": [
+      "Rivals: *months.*",
+      "Zara: *weeks.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "many months in advance",
+      "w1": "in a few weeks"
+     }
+    }
+   ]
+  },
+  {
+   "p": 34,
+   "shots": [
+    {
+     "clip": "clips:shop:0",
+     "start": 1,
+     "big": "Buy it now",
+     "cues": {
+      "big": "buy it now"
+     }
+    },
+    {
+     "words": [
+      "Next week,",
+      "*it's gone.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Because next week",
+      "w1": "will not be here"
+     },
+     "at": "Because next week"
+    }
+   ]
+  },
+  {
+   "p": 35,
+   "shots": [
+    {
+     "clip": "clips:sewing:3",
+     "start": 1,
+     "big": "Production close to home",
+     "cues": {
+      "big": "close to home"
+     }
+    }
+   ]
+  },
+  {
+   "p": 36,
+   "shots": [
+    {
+     "hf": "model_flow",
+     "data": {
+      "title": "Where the clothes were made (2011)",
+      "labels": [
+       "Spain",
+       "Portugal",
+       "Morocco"
+      ],
+      "icons": [
+       "store",
+       "store",
+       "store"
+      ],
+      "chips": [
+       "Close to the stores",
+       "Hours by truck",
+       "About half of all clothes"
+      ]
+     },
+     "cues": {
+      "top": "about half",
+      "k0": "made in Spain",
+      "k1": "Portugal",
+      "k2": "and Morocco"
+     },
+     "sfx": [
+      [
+       "pop",
+       "k0",
+       0.8
+      ],
+      [
+       "pop",
+       "k1",
+       0.9
+      ],
+      [
+       "pop",
+       "k2",
+       1.0
+      ]
+     ]
+    },
+    {
+     "clip": "clips:truck:0",
+     "start": 1,
+     "big": "Stores in days",
+     "cues": {
+      "big": "stores in days"
+     },
+     "at": "A truck could"
+    }
+   ]
+  },
+  {
+   "p": 37,
+   "shots": [
+    {
+     "words": [
+      "Costs more.",
+      "*Reacts faster.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "cost more per shirt",
+      "w1": "react in weeks"
+     }
+    },
+    {
+     "clip": "clips:warehouse:2",
+     "start": 1,
+     "big": "No mountains of unsold clothes",
+     "cues": {
+      "big": "mountains of clothes"
+     },
+     "at": "And it was"
+    }
+   ]
+  },
+  {
+   "p": 38,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1936,
+       1950,
+       1963,
+       1975,
+       1985,
+       1999,
+       2001,
+       2015,
+       2026
+      ],
+      "from": 1975,
+      "focus": 1985,
+      "caption": "1985"
+     },
+     "cues": {
+      "move": "nineteen eighty five"
+     }
+    },
+    {
+     "words": [
+      "*Inditex*"
+     ],
+     "size": 210,
+     "style": "stamp",
+     "cues": {
+      "w0": "Inditex"
+     },
+     "at": "Inditex"
+    }
+   ]
+  },
+  {
+   "p": 39,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:arteixo:6",
+     "big": "Still in Arteixo",
+     "cues": {
+      "big": "still in Arteixo"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:coruna_old:1",
+     "label": "A Coruña",
+     "move": "left",
+     "at": "A few kilometers"
+    }
+   ]
+  },
+  {
+   "p": 40,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:porto:1",
+     "big": "1988: first store abroad",
+     "cues": {
+      "big": "first store outside Spain"
+     },
+     "move": "push"
+    },
+    {
+     "img": true,
+     "pick": "real:nyc2:0",
+     "big": "New York",
+     "cues": {
+      "big": "New York"
+     },
+     "at": "The next year"
+    },
+    {
+     "img": true,
+     "pick": "real:paris:1",
+     "big": "Paris",
+     "cues": {
+      "big": "Then Paris"
+     },
+     "at": "Then Paris"
+    }
+   ]
+  },
+  {
+   "p": 41,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:zara_city:2",
+     "big": "The man behind it was vanishing",
+     "cues": {
+      "big": "was vanishing"
+     }
+    }
+   ]
+  },
+  {
+   "p": 42,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The man with no face",
+      "kicker": "Chapter 4"
+     },
+     "pick": "real:coruna2:2",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 43,
+   "shots": [
+    {
+     "words": [
+      "He refused",
+      "*to be seen.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "refused to be seen"
+     }
+    }
+   ]
+  },
+  {
+   "p": 44,
+   "shots": [
+    {
+     "words": [
+      "No interviews.",
+      "No TV.",
+      "*No red carpet.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "No interviews",
+      "w1": "No television",
+      "w2": "red carpet"
+     }
+    }
+   ]
+  },
+  {
+   "p": 45,
+   "shots": [
+    {
+     "clip": "clips:newspaper:0",
+     "start": 1,
+     "big": "Almost no picture",
+     "cues": {
+      "big": "almost no picture"
+     }
+    },
+    {
+     "words": [
+      "\"*Armando*\""
+     ],
+     "size": 180,
+     "style": "stamp",
+     "cues": {
+      "w0": "called him Armando"
+     },
+     "at": "Some articles even"
+    }
+   ]
+  },
+  {
+   "p": 46,
+   "shots": [
+    {
+     "clip": "clips:street:5",
+     "start": 1,
+     "big": "Did he exist?",
+     "cues": {
+      "big": "existed at all"
+     }
+    }
+   ]
+  },
+  {
+   "p": 47,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:zara2:1",
+     "big": "One of Europe's biggest companies",
+     "cues": {
+      "big": "biggest companies in Europe"
+     }
+    },
+    {
+     "clip": "clips:street:1",
+     "start": 1,
+     "big": "Unrecognized",
+     "cues": {
+      "big": "recognize him on the street"
+     },
+     "at": "And almost nobody"
+    }
+   ]
+  },
+  {
+   "p": 48,
+   "shots": [
+    {
+     "words": [
+      "A shy man.",
+      "*Work in peace.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "describe a shy man",
+      "w1": "work in peace"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:coruna2:0",
+     "label": "A Coruña",
+     "move": "push",
+     "at": "and walk around"
+    }
+   ]
+  },
+  {
+   "p": 49,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1936,
+       1950,
+       1963,
+       1975,
+       1985,
+       1999,
+       2001,
+       2015,
+       2026
+      ],
+      "from": 1985,
+      "focus": 1999,
+      "caption": "1999"
+     },
+     "cues": {
+      "move": "nineteen ninety nine"
+     }
+    },
+    {
+     "words": [
+      "No",
+      "*choice.*"
+     ],
+     "size": 180,
+     "cues": {
+      "w0": "had no choice"
+     },
+     "at": "he had no"
+    }
+   ]
+  },
+  {
+   "p": 50,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:bolsa:1",
+     "label": "Madrid Stock Exchange",
+     "move": "push"
+    },
+    {
+     "clip": "clips:stock:0",
+     "start": 1,
+     "big": "Investors want a face",
+     "cues": {
+      "big": "see the man"
+     },
+     "at": "And investors want"
+    }
+   ]
+  },
+  {
+   "p": 51,
+   "shots": [
+    {
+     "screen": "fortune_photo",
+     "cues": {
+      "mark": "official photo of its founder"
+     }
+    }
+   ]
+  },
+  {
+   "p": 52,
+   "shots": [
+    {
+     "clip": "clips:camera:5",
+     "start": 1,
+     "big": "Age 63: a face, at last",
+     "cues": {
+      "big": "finally discovered his face"
+     }
+    },
+    {
+     "words": [
+      "A normal",
+      "*looking man.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "A normal looking man",
+      "w1": "without a second look"
+     },
+     "at": "A normal looking"
+    }
+   ]
+  },
+  {
+   "p": 53,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1936,
+       1950,
+       1963,
+       1975,
+       1985,
+       1999,
+       2001,
+       2015,
+       2026
+      ],
+      "from": 1999,
+      "focus": 2001,
+      "caption": "May 2001"
+     },
+     "cues": {
+      "move": "May two thousand one"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:bolsa:5",
+     "big": "About 26% sold",
+     "cues": {
+      "big": "About a quarter"
+     },
+     "at": "About a quarter"
+    },
+    {
+     "words": [
+      "Richest man",
+      "*in Spain.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "former delivery boy",
+      "w1": "richest man in Spain"
+     },
+     "at": "And with that"
+    }
+   ]
+  },
+  {
+   "p": 54,
+   "shots": [
+    {
+     "clip": "clips:city:0",
+     "start": 1,
+     "big": "Only the beginning",
+     "cues": {
+      "big": "only the beginning"
+     }
+    }
+   ]
+  },
+  {
+   "p": 55,
+   "shots": [
+    {
+     "words": [
+      "2011: steps down.",
+      "*2022: Marta.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "two thousand eleven",
+      "w1": "his daughter Marta"
+     }
+    }
+   ]
+  },
+  {
+   "p": 56,
+   "shots": [
+    {
+     "words": [
+      "He never sold",
+      "*his shares.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "never sold his shares"
+     }
+    }
+   ]
+  },
+  {
+   "p": 57,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:brands2:3",
+     "big": "Massimo Dutti",
+     "cues": {
+      "big": "Massimo Dutti"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:brands:0",
+     "big": "Bershka",
+     "cues": {
+      "big": "Bershka"
+     },
+     "at": "Bershka"
+    },
+    {
+     "img": true,
+     "pick": "real:zara_city:0",
+     "big": "One brand after another",
+     "cues": {
+      "big": "One brand after another"
+     },
+     "at": "One brand after"
+    }
+   ]
+  },
+  {
+   "p": 58,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1936,
+       1950,
+       1963,
+       1975,
+       1985,
+       1999,
+       2001,
+       2015,
+       2026
+      ],
+      "from": 2001,
+      "focus": 2015,
+      "caption": "Oct. 23, 2015"
+     },
+     "cues": {
+      "move": "October twenty third"
+     }
+    }
+   ]
+  },
+  {
+   "p": 59,
+   "shots": [
+    {
+     "clip": "clips:stock:0",
+     "start": 1,
+     "big": "Record share price",
+     "cues": {
+      "big": "hit a record"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 80,
+      "prefix": "$",
+      "suffix": "B",
+      "kicker": "Ortega's fortune",
+      "sub": "Forbes, Oct. 23, 2015"
+     },
+     "cues": {
+      "count": "eighty billion dollars"
+     },
+     "pick": "real:building:4",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "And for a"
+    }
+   ]
+  },
+  {
+   "p": 60,
+   "shots": [
+    {
+     "words": [
+      "More than",
+      "*Bill Gates.*"
+     ],
+     "size": 160,
+     "style": "stamp",
+     "cues": {
+      "w0": "More than Bill Gates"
+     }
+    }
+   ]
+  },
+  {
+   "p": 61,
+   "shots": [
+    {
+     "screen": "fortune_gates",
+     "cues": {
+      "mark": "richest person on the planet"
+     }
+    },
+    {
+     "words": [
+      "Richest on Earth.",
+      "*Zero interviews.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "Without one interview"
+     },
+     "at": "Without one interview"
+    }
+   ]
+  },
+  {
+   "p": 62,
+   "shots": [
+    {
+     "clip": "clips:city:2",
+     "start": 1,
+     "big": "The turn nobody sees",
+     "cues": {
+      "big": "most people never see"
+     }
+    }
+   ]
+  },
+  {
+   "p": 63,
+   "shots": [
+    {
+     "words": [
+      "Not",
+      "*Zara.*"
+     ],
+     "size": 200,
+     "cues": {
+      "w0": "not Zara itself"
+     }
+    }
+   ]
+  },
+  {
+   "p": 64,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The landlord",
+      "kicker": "Chapter 5"
+     },
+     "pick": "real:picasso:0",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 65,
+   "shots": [
+    {
+     "clip": "clips:money:3",
+     "start": 1,
+     "big": "The numbers today",
+     "cues": {
+      "big": "numbers today"
+     }
+    }
+   ]
+  },
+  {
+   "p": 66,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 39.9,
+      "prefix": "€",
+      "suffix": "B",
+      "dec": 1,
+      "kicker": "Inditex sales",
+      "sub": "last financial year"
+     },
+     "cues": {
+      "count": "almost forty billion euros"
+     },
+     "pick": "real:zara2:3",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "words": [
+      "5,460 stores.",
+      "*8 brands.*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "five thousand four hundred stores",
+      "w1": "Eight brands"
+     },
+     "at": "More than five"
+    },
+    {
+     "screen": "rin_profit",
+     "cues": {
+      "mark": "six billion euros of profit"
+     },
+     "at": "And over six"
+    }
+   ]
+  },
+  {
+   "p": 67,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 59,
+      "suffix": "%",
+      "kicker": "Ortega's stake in Inditex"
+     },
+     "cues": {
+      "count": "fifty nine percent"
+     },
+     "pick": "real:zara2:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 68,
+   "shots": [
+    {
+     "clip": "clips:money:2",
+     "start": 1,
+     "big": "A dividend",
+     "cues": {
+      "big": "A dividend"
+     }
+    }
+   ]
+  },
+  {
+   "p": 69,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 3.2,
+      "prefix": "€",
+      "suffix": "B",
+      "dec": 1,
+      "kicker": "His dividend this year"
+     },
+     "cues": {
+      "count": "three point two billion euros"
+     },
+     "pick": "real:euros:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 70,
+   "shots": [
+    {
+     "screen": "naira_div",
+     "cues": {
+      "mark": "Three point two billion"
+     }
+    },
+    {
+     "words": [
+      "In one year.",
+      "*Without selling a share.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "In one year",
+      "w1": "single share"
+     },
+     "at": "In one year"
+    }
+   ]
+  },
+  {
+   "p": 71,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 9,
+      "prefix": "€",
+      "suffix": "M",
+      "kicker": "Every single day"
+     },
+     "cues": {
+      "count": "almost nine million euros"
+     },
+     "pick": "real:coins:4",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 72,
+   "shots": [
+    {
+     "clip": "clips:money:0",
+     "start": 1,
+     "big": "So what does he do with it?",
+     "cues": {
+      "big": "all that money"
+     }
+    }
+   ]
+  },
+  {
+   "p": 73,
+   "shots": [
+    {
+     "words": [
+      "He buys",
+      "*buildings.*"
+     ],
+     "size": 180,
+     "style": "stamp",
+     "cues": {
+      "w0": "He buys buildings"
+     }
+    }
+   ]
+  },
+  {
+   "p": 74,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:office:0",
+     "big": "Pontegadea",
+     "cues": {
+      "big": "called Pontegadea"
+     }
+    },
+    {
+     "clip": "clips:building:0",
+     "start": 1,
+     "big": "Towers. Hotels. Streets.",
+     "cues": {
+      "big": "Office towers"
+     },
+     "at": "Office towers"
+    }
+   ]
+  },
+  {
+   "p": 75,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:picasso:0",
+     "label": "Madrid · Torre Picasso",
+     "move": "push"
+    },
+    {
+     "img": true,
+     "pick": "real:london:0",
+     "label": "London",
+     "move": "left",
+     "at": "In London"
+    },
+    {
+     "img": true,
+     "pick": "real:miami:0",
+     "label": "Miami",
+     "move": "push",
+     "at": "In Miami"
+    },
+    {
+     "img": true,
+     "pick": "real:nyc2:0",
+     "label": "New York",
+     "move": "right",
+     "at": "In New York"
+    },
+    {
+     "img": true,
+     "pick": "real:seoul:0",
+     "label": "Seoul",
+     "move": "push",
+     "at": "In Seoul"
+    }
+   ]
+  },
+  {
+   "p": 76,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 3,
+      "prefix": "$",
+      "suffix": "B+",
+      "kicker": "Spent on buildings in 2025",
+      "sub": "8 countries"
+     },
+     "cues": {
+      "count": "more than three billion dollars"
+     },
+     "pick": "real:building:2",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 77,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:vancouver:5",
+     "label": "Vancouver",
+     "move": "push"
+    },
+    {
+     "words": [
+      "Rented to",
+      "*Amazon.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "giant office complex",
+      "w1": "rented to Amazon"
+     },
+     "at": "A giant office"
+    }
+   ]
+  },
+  {
+   "p": 78,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 850,
+      "prefix": "$",
+      "suffix": "M",
+      "kicker": "Paid for one building"
+     },
+     "cues": {
+      "count": "eight hundred and fifty million dollars"
+     },
+     "pick": "real:building:4",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "words": [
+      "*In cash.*"
+     ],
+     "size": 200,
+     "style": "stamp",
+     "cues": {
+      "w0": "In cash"
+     },
+     "at": "In cash"
+    }
+   ]
+  },
+  {
+   "p": 79,
+   "shots": [
+    {
+     "clip": "clips:city:5",
+     "start": 1,
+     "big": "The most surprising number",
+     "cues": {
+      "big": "most surprising number"
+     }
+    }
+   ]
+  },
+  {
+   "p": 80,
+   "shots": [
+    {
+     "cols": [
+      {
+       "big": "216",
+       "sub": "properties bought"
+      },
+      {
+       "big": "10",
+       "sub": "sold",
+       "highlight": true
+      }
+     ],
+     "cues": {
+      "c0": "two hundred and sixteen properties",
+      "c1": "sold just ten"
+     }
+    }
+   ]
+  },
+  {
+   "p": 81,
+   "shots": [
+    {
+     "words": [
+      "He doesn't flip.",
+      "*He keeps.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "does not flip buildings",
+      "w1": "He keeps them"
+     }
+    }
+   ]
+  },
+  {
+   "p": 82,
+   "shots": [
+    {
+     "clip": "clips:money:3",
+     "start": 1,
+     "big": "Rent, every year",
+     "cues": {
+      "big": "year after year"
+     }
+    },
+    {
+     "words": [
+      "Taxes saved:",
+      "*hundreds of millions*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "according to Forbes",
+      "w1": "hundreds of millions"
+     },
+     "at": "And according to"
+    }
+   ]
+  },
+  {
+   "p": 83,
+   "shots": [
+    {
+     "screen": "trd_landlord",
+     "cues": {
+      "mark": "Forbes looked at all of it"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 25,
+      "prefix": "$",
+      "suffix": "B",
+      "kicker": "Real estate portfolio",
+      "sub": "Forbes, April 2026"
+     },
+     "cues": {
+      "count": "around twenty five billion dollars"
+     },
+     "pick": "real:miami:3",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "And it found"
+    },
+    {
+     "screen": "idealista_prop",
+     "cues": {
+      "mark": "thirteen countries"
+     },
+     "at": "More than two"
+    }
+   ]
+  },
+  {
+   "p": 84,
+   "shots": [
+    {
+     "words": [
+      "The richest",
+      "*real estate owner on Earth*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "richest real estate owner"
+     }
+    }
+   ]
+  },
+  {
+   "p": 85,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:seoul:1",
+     "big": "Bigger than any property king",
+     "cues": {
+      "big": "Bigger than any property king"
+     }
+    }
+   ]
+  },
+  {
+   "p": 86,
+   "shots": [
+    {
+     "clip": "clips:street:0",
+     "start": 1,
+     "big": "Few know his name",
+     "cues": {
+      "big": "know his name"
+     }
+    }
+   ]
+  },
+  {
+   "p": 87,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 140,
+      "prefix": "$",
+      "suffix": "B+",
+      "kicker": "His total fortune",
+      "sub": "Forbes estimate"
+     },
+     "cues": {
+      "count": "more than one hundred and forty billion dollars"
+     },
+     "pick": "real:zara_city:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 88,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:ortega_pt:7",
+     "big": "About €300M for cancer machines",
+     "cues": {
+      "big": "cancer machines"
+     }
+    },
+    {
+     "words": [
+      "Praised by many.",
+      "*Criticized by some.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "praised by many",
+      "w1": "criticized by some"
+     },
+     "at": "A gift that"
+    }
+   ]
+  },
+  {
+   "p": 89,
+   "shots": [
+    {
+     "clip": "clips:sea:0",
+     "start": 1,
+     "big": "Let's put it together",
+     "cues": {
+      "big": "put it together"
+     }
+    }
+   ]
+  },
+  {
+   "p": 90,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:coruna_old:1",
+     "big": "Left school at 14",
+     "cues": {
+      "big": "left school at fourteen"
+     }
+    }
+   ]
+  },
+  {
+   "p": 91,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:singer:2",
+     "big": "A bathrobe, cut open",
+     "cues": {
+      "big": "cut open at home"
+     }
+    }
+   ]
+  },
+  {
+   "p": 92,
+   "shots": [
+    {
+     "words": [
+      "Almost",
+      "*Zorba.*"
+     ],
+     "size": 180,
+     "style": "stamp",
+     "cues": {
+      "w0": "almost called Zorba"
+     }
+    }
+   ]
+  },
+  {
+   "p": 93,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:zara2:4",
+     "big": "Invisible",
+     "cues": {
+      "big": "stayed invisible"
+     }
+    }
+   ]
+  },
+  {
+   "p": 94,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:zara_city:0",
+     "big": "He dressed the planet",
+     "cues": {
+      "big": "dressed the planet"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:miami:1",
+     "big": "Then he started buying it",
+     "cues": {
+      "big": "started buying it"
+     },
+     "at": "Then, quietly"
+    }
+   ]
+  },
+  {
+   "p": 95,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:coruna2:2",
+     "big": "Which billionaire next?",
+     "cues": {
+      "big": "comments"
+     }
+    }
+   ]
+  },
+  {
+   "p": 96,
+   "shots": [
+    {
+     "clip": "clips:city:0",
+     "start": 2,
+     "big": "Subscribe",
+     "cues": {
+      "big": "subscribe"
+     }
+    }
+   ]
+  }
+ ]
+}
