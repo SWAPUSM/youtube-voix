@@ -1,32 +1,189 @@
 {
- "ortega_pt": ["Amancio Ortega", "Amancio Ortega Gaona"],
- "coruna": ["A Coruña", "A Coruña port", "La Coruña city"],
- "coruna_old": ["A Coruña galerías Marina", "A Coruña old town", "La Coruña 1950s"],
- "busdongo": ["Busdongo de Arbas", "Arbas León mountains", "Puerto de Pajares"],
- "train": ["RENFE steam locomotive", "Spanish steam train", "old railway station Spain"],
- "juanflorez": ["Rúa Juan Flórez A Coruña", "Juan Flórez A Coruña", "A Coruña shopping street"],
- "firstzara": ["Zara Juan Flórez A Coruña", "first Zara store A Coruña"],
- "sewing": ["vintage sewing machine", "seamstress sewing machine", "sewing workshop 1960s"],
- "fabric": ["fabric rolls textile", "textile workshop", "tailor cutting fabric"],
- "zara": ["Zara store facade", "Zara shop window", "Zara store"],
- "zara_city": ["Zara Fifth Avenue New York", "Zara Paris store", "Zara flagship store"],
- "arteixo": ["Inditex Arteixo", "Inditex headquarters", "Arteixo"],
- "porto": ["Rua de Santa Catarina Porto", "Porto shopping street"],
- "nyc": ["Lexington Avenue New York", "Fifth Avenue New York shops"],
- "paris": ["Boulevard Haussmann Paris", "Paris Opéra boulevard"],
- "bolsa": ["Palacio de la Bolsa de Madrid", "Bolsa de Madrid"],
- "gates": ["Bill Gates", "Bill Gates portrait"],
- "rosalia_pt": ["Rosalía Mera"],
- "marta_pt": ["Marta Ortega"],
- "isla_pt": ["Pablo Isla"],
- "brands": ["Massimo Dutti store", "Bershka store", "Pull&Bear store", "Stradivarius store"],
- "picasso": ["Torre Picasso Madrid"],
- "vancouver": ["Canada Post building Vancouver", "The Post Vancouver", "Vancouver downtown skyline"],
- "miami": ["Miami downtown skyline", "Brickell Miami"],
- "london": ["London Regent Street", "London office buildings"],
- "seoul": ["Seoul skyline", "Gangnam Seoul"],
- "office": ["office tower glass", "modern office building facade"],
- "hospital": ["radiotherapy linear accelerator", "proton therapy", "hospital oncology"],
- "euros": ["euro banknotes", "500 euro note"],
- "galicia": ["Galicia coast", "Torre de Hércules"]
+ "ortega_pt": [
+  "Amancio Ortega",
+  "Amancio Ortega Gaona"
+ ],
+ "coruna": [
+  "A Coruña",
+  "A Coruña port",
+  "La Coruña city"
+ ],
+ "coruna_old": [
+  "A Coruña galerías Marina",
+  "A Coruña old town",
+  "La Coruña 1950s"
+ ],
+ "busdongo": [
+  "Busdongo de Arbas",
+  "Arbas León mountains",
+  "Puerto de Pajares"
+ ],
+ "train": [
+  "RENFE steam locomotive",
+  "Spanish steam train",
+  "old railway station Spain"
+ ],
+ "juanflorez": [
+  "Rúa Juan Flórez A Coruña",
+  "Juan Flórez A Coruña",
+  "A Coruña shopping street"
+ ],
+ "firstzara": [
+  "Zara Juan Flórez A Coruña",
+  "first Zara store A Coruña"
+ ],
+ "sewing": [
+  "vintage sewing machine",
+  "seamstress sewing machine",
+  "sewing workshop 1960s"
+ ],
+ "fabric": [
+  "fabric rolls textile",
+  "textile workshop",
+  "tailor cutting fabric"
+ ],
+ "zara": [
+  "Zara store facade",
+  "Zara shop window",
+  "Zara store"
+ ],
+ "zara_city": [
+  "Zara Fifth Avenue New York",
+  "Zara Paris store",
+  "Zara flagship store"
+ ],
+ "arteixo": [
+  "Inditex Arteixo",
+  "Inditex headquarters",
+  "Arteixo"
+ ],
+ "porto": [
+  "Rua de Santa Catarina Porto",
+  "Porto shopping street"
+ ],
+ "nyc": [
+  "Lexington Avenue New York",
+  "Fifth Avenue New York shops"
+ ],
+ "paris": [
+  "Boulevard Haussmann Paris",
+  "Paris Opéra boulevard"
+ ],
+ "bolsa": [
+  "Palacio de la Bolsa de Madrid",
+  "Bolsa de Madrid"
+ ],
+ "gates": [
+  "Bill Gates",
+  "Bill Gates portrait"
+ ],
+ "rosalia_pt": [
+  "Rosalía Mera"
+ ],
+ "marta_pt": [
+  "Marta Ortega"
+ ],
+ "isla_pt": [
+  "Pablo Isla"
+ ],
+ "brands": [
+  "Massimo Dutti store",
+  "Bershka store",
+  "Pull&Bear store",
+  "Stradivarius store"
+ ],
+ "picasso": [
+  "Torre Picasso Madrid"
+ ],
+ "vancouver": [
+  "Canada Post building Vancouver",
+  "The Post Vancouver",
+  "Vancouver downtown skyline"
+ ],
+ "miami": [
+  "Miami downtown skyline",
+  "Brickell Miami"
+ ],
+ "london": [
+  "London Regent Street",
+  "London office buildings"
+ ],
+ "seoul": [
+  "Seoul skyline",
+  "Gangnam Seoul"
+ ],
+ "office": [
+  "office tower glass",
+  "modern office building facade"
+ ],
+ "hospital": [
+  "radiotherapy linear accelerator",
+  "proton therapy",
+  "hospital oncology"
+ ],
+ "euros": [
+  "euro banknotes",
+  "500 euro note"
+ ],
+ "galicia": [
+  "Galicia coast",
+  "Torre de Hércules"
+ ],
+ "hercules": [
+  "Torre de Hércules",
+  "Tower of Hercules A Coruña"
+ ],
+ "coruna2": [
+  "Avenida de la Marina A Coruña",
+  "Riazor A Coruña",
+  "Praza de María Pita"
+ ],
+ "inditex": [
+  "Inditex sede Arteixo",
+  "Inditex Arteixo edificio",
+  "Inditex logistics center"
+ ],
+ "singer": [
+  "Singer sewing machine",
+  "máquina de coser antigua",
+  "antique sewing machine"
+ ],
+ "tailor": [
+  "tailor shop",
+  "textile factory workers",
+  "garment factory sewing"
+ ],
+ "zara2": [
+  "Zara Gran Vía Madrid",
+  "Zara Oxford Street",
+  "Zara Shibuya",
+  "Zara tienda"
+ ],
+ "zara3": [
+  "Zara Shanghai",
+  "Zara store interior",
+  "Zara Times Square"
+ ],
+ "brands2": [
+  "Massimo Dutti",
+  "Pull and Bear tienda",
+  "Stradivarius tienda",
+  "Oysho"
+ ],
+ "canadapost": [
+  "Canada Post Building Vancouver",
+  "Vancouver Canada Post",
+  "West Georgia Street Vancouver"
+ ],
+ "nyc2": [
+  "Manhattan skyline",
+  "Fifth Avenue Manhattan"
+ ],
+ "coins": [
+  "euro coins"
+ ],
+ "newspapers": [
+  "Spanish newspapers kiosk",
+  "newspaper kiosk Spain"
+ ]
 }
