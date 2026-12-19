@@ -5,7 +5,7 @@ python buffer_post.py post <video>      -> programme les Shorts de videos/<video
 import json, os, sys, urllib.request
 
 API = "https://api.buffer.com"
-KEY = os.environ["BUFFER_API_KEY"]
+KEY = os.environ["BUFFER_API_KEY"].strip()
 
 
 def gql(query, variables=None):
