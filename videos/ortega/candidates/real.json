@@ -434,8 +434,164 @@
   }
  ],
  "firstzara": [],
- "sewing": [],
- "fabric": [],
+ "sewing": [
+  {
+   "id": "commons:File:Vintage sewing machine (Unsplash).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Vintage_sewing_machine_%28Unsplash%29.jpg/3840px-Vintage_sewing_machine_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Vintage sewing machine (Unsplash).jpg",
+   "author": "Clem Onojeghuo clemono2",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vintage_sewing_machine_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Vintage sewing box (Unsplash).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Vintage_sewing_box_%28Unsplash%29.jpg/3840px-Vintage_sewing_box_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Vintage sewing box (Unsplash).jpg",
+   "author": "Annie Spratt anniespratt",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vintage_sewing_box_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:1940s calendar (5847987439).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/1940s_calendar_%285847987439%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "1940s calendar (5847987439).jpg",
+   "author": "in pastel from Canada",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:1940s_calendar_(5847987439).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Main Street Looking East, 1910 - Kendrick, Idaho (16430755884).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Main_Street_Looking_East%2C_1910_-_Kendrick%2C_Idaho_%2816430755884%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Main Street Looking East, 1910 - Kendrick, Idaho (16430755884).jpg",
+   "author": "Steve Shook from Moscow, Idaho, USA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Main_Street_Looking_East,_1910_-_Kendrick,_Idaho_(16430755884).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Main Street, circa 1910 - Kendrick, Idaho (33832564000).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Main_Street%2C_circa_1910_-_Kendrick%2C_Idaho_%2833832564000%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Main Street, circa 1910 - Kendrick, Idaho (33832564000).jpg",
+   "author": "Steve Shook from Moscow, Idaho, USA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Main_Street,_circa_1910_-_Kendrick,_Idaho_(33832564000).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Main Street Looking East, 1910 - Kendrick, Idaho (4262583870).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Main_Street_Looking_East%2C_1910_-_Kendrick%2C_Idaho_%284262583870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Main Street Looking East, 1910 - Kendrick, Idaho (4262583870).jpg",
+   "author": "Steve Shook from Moscow, Idaho, USA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Main_Street_Looking_East,_1910_-_Kendrick,_Idaho_(4262583870).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "openverse:65d35f2b-1917-4702-a03b-9bf6852713bd",
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azU4OTAxNDYyLXdpa2ltZWRpYS1pbWFnZS1rcDZhZWlvYi5qcGc.jpg",
+   "title": "Vintage sewing machine",
+   "author": "Unknown",
+   "license": "CC0",
+   "page": "https://www.rawpixel.com/image/3337500/free-photo-image-sewing-appliance-vintage",
+   "source": "rawpixel",
+   "thumb": "https://api.openverse.org/v1/images/65d35f2b-1917-4702-a03b-9bf6852713bd/thumb/"
+  },
+  {
+   "id": "openverse:a0de1e5f-c00e-4f46-a398-311bddf5a1f2",
+   "url": "https://media.sketchfab.com/models/4f6c74f9f904439b8554078d1be14821/thumbnails/4012ede2347b4d12b72bae48aa952a77/ab9d3adc0d5849ef948b3244de911714.jpeg",
+   "title": "Vintage sewing machine",
+   "author": "Halil Kantarci",
+   "license": "CC BY 4.0",
+   "page": "https://sketchfab.com/3d-models/4f6c74f9f904439b8554078d1be14821",
+   "source": "sketchfab",
+   "thumb": "https://api.openverse.org/v1/images/a0de1e5f-c00e-4f46-a398-311bddf5a1f2/thumb/"
+  }
+ ],
+ "fabric": [
+  {
+   "id": "openverse:ccdbbd4a-ad9e-4387-9423-faa69fe2e6b4",
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJmYWJyaWNfdGV4dGlsZV9jbG90aF9zaWxrLWltYWdlLWt5YmR1NXJrLmpwZw.jpg",
+   "title": "Textile rolls",
+   "author": "Unknown",
+   "license": "CC0",
+   "page": "https://www.rawpixel.com/image/6038451/textile-rolls-free-public-domain-cc0-photo",
+   "source": "rawpixel",
+   "thumb": "https://api.openverse.org/v1/images/ccdbbd4a-ad9e-4387-9423-faa69fe2e6b4/thumb/"
+  },
+  {
+   "id": "openverse:30532215-e9d3-4106-bb3a-143c419091c7",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTAzL2ZsNzQ5NjYyNzAwOC1pbWFnZS5qcGc.jpg",
+   "title": "Man rolling fabric, 1936. Photographer:",
+   "author": "U.S. National Archives",
+   "license": "CC0",
+   "page": "https://www.rawpixel.com/image/8769965/photo-image-vintage-person-car",
+   "source": "rawpixel",
+   "thumb": "https://api.openverse.org/v1/images/30532215-e9d3-4106-bb3a-143c419091c7/thumb/"
+  },
+  {
+   "id": "openverse:43beb91b-cfe9-43b9-a6a9-d6ea3bc2f9f5",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2ZyZmFicmljX2Nsb3RoX2Zhc2hpb25fdGV4dGlsZS1pbWFnZS1reWJkdDJ2NS5qcGc.jpg",
+   "title": "Textile rolls",
+   "author": "Unknown",
+   "license": "CC0",
+   "page": "https://www.rawpixel.com/image/6038201/textile-rolls-free-public-domain-cc0-photo",
+   "source": "rawpixel",
+   "thumb": "https://api.openverse.org/v1/images/43beb91b-cfe9-43b9-a6a9-d6ea3bc2f9f5/thumb/"
+  },
+  {
+   "id": "openverse:6661be29-5ae7-469c-bb0d-3322675c9298",
+   "url": "https://pd.w.org/2026/03/89569be0ff9ecaad2.59775922-2048x1407.jpeg",
+   "title": "A vibrant array of rolled fabrics in various colors and patterns, displayed vertically side by side.",
+   "author": "Manjil Aryal",
+   "license": "CC0",
+   "page": "https://wordpress.org/photos/photo/89569be0ff/",
+   "source": "wordpress",
+   "thumb": "https://api.openverse.org/v1/images/6661be29-5ae7-469c-bb0d-3322675c9298/thumb/"
+  },
+  {
+   "id": "openverse:e3b747a6-f352-4689-aab2-5ce1ab579e3d",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA4L2xyL21pYTE3MDQ1LWltYWdlLmpwZw.jpg",
+   "title": "Imperial 12-symbol robe dark blue",
+   "author": "Unknown",
+   "license": "CC0",
+   "page": "https://www.rawpixel.com/image/7656114/photo-image-clouds-vintage-art",
+   "source": "rawpixel",
+   "thumb": "https://api.openverse.org/v1/images/e3b747a6-f352-4689-aab2-5ce1ab579e3d/thumb/"
+  },
+  {
+   "id": "openverse:0fe24113-ba42-4fd2-84d2-3a0d38336be9",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA3L21pYTQ4MDUtaW1hZ2UuanBn.jpg",
+   "title": "Rare rolled paper decorated traveling",
+   "author": "Unknown",
+   "license": "CC0",
+   "page": "https://www.rawpixel.com/image/7460241/image-paper-fabric-public-domain",
+   "source": "rawpixel",
+   "thumb": "https://api.openverse.org/v1/images/0fe24113-ba42-4fd2-84d2-3a0d38336be9/thumb/"
+  },
+  {
+   "id": "openverse:aea29cae-ae65-441c-8f65-7d1cde29e561",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Western_Market_interior_%287943688046%29.jpg",
+   "title": "Western Market interior (7943688046)",
+   "author": "shankar s. from Poona (pune), India, India",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=175517840",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/aea29cae-ae65-441c-8f65-7d1cde29e561/thumb/"
+  },
+  {
+   "id": "openverse:371c737d-ee49-4819-bf30-14e410881ec0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Textile_workshop_on_wilkes_street_-_panoramio.jpg",
+   "title": "Textile workshop on wilkes street - panoramio",
+   "author": "el ui",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=47838694",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/371c737d-ee49-4819-bf30-14e410881ec0/thumb/"
+  }
+ ],
  "zara": [
   {
    "id": "commons:File:ZARA on Rbson street is closing temporarily because of COVID-19 pandemic (49733268072).jpg",
@@ -465,9 +621,183 @@
    "source": "Wikimedia Commons"
   }
  ],
- "zara_city": [],
- "arteixo": [],
- "porto": [],
+ "zara_city": [
+  {
+   "id": "commons:File:London - Zara Soho Flagship Store.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/London_-_Zara_Soho_Flagship_Store.jpg/3840px-London_-_Zara_Soho_Flagship_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "London - Zara Soho Flagship Store.jpg",
+   "author": "Fred Romero from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:London_-_Zara_Soho_Flagship_Store.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Gent - Voormalig Theâtre Pathé (48180153356).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Gent_-_Voormalig_The%C3%A2tre_Path%C3%A9_%2848180153356%29.jpg/3840px-Gent_-_Voormalig_The%C3%A2tre_Path%C3%A9_%2848180153356%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Gent - Voormalig Theâtre Pathé (48180153356).jpg",
+   "author": "Fred Romero from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gent_-_Voormalig_The%C3%A2tre_Path%C3%A9_(48180153356).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Nice - Former headquarters of Banque Commerciale Italienne (48092472623).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Nice_-_Former_headquarters_of_Banque_Commerciale_Italienne_%2848092472623%29.jpg/3840px-Nice_-_Former_headquarters_of_Banque_Commerciale_Italienne_%2848092472623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Nice - Former headquarters of Banque Commerciale Italienne (48092472623).jpg",
+   "author": "Fred Romero from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nice_-_Former_headquarters_of_Banque_Commerciale_Italienne_(48092472623).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "arteixo": [
+  {
+   "id": "commons:File:Casa do concello de Arteixo.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Casa_do_concello_de_Arteixo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Casa do concello de Arteixo.JPG",
+   "author": "Xosé Antonio",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Casa_do_concello_de_Arteixo.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Nova igrexa de Santiago de Arteixo, Arteixo.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Nova_igrexa_de_Santiago_de_Arteixo%2C_Arteixo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Nova igrexa de Santiago de Arteixo, Arteixo.jpg",
+   "author": "Jose Luis Cernadas Iglesias from Coruña, España",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nova_igrexa_de_Santiago_de_Arteixo,_Arteixo.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:MTN25-0045c1-2014-Arteixo.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/MTN25-0045c1-2014-Arteixo.jpg/3840px-MTN25-0045c1-2014-Arteixo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "MTN25-0045c1-2014-Arteixo.jpg",
+   "author": "Centro Nacional de Información Geográfica",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:MTN25-0045c1-2014-Arteixo.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Figueiroa Arteixo A Coruña Galiza wikigl.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Figueiroa_Arteixo_A_Coru%C3%B1a_Galiza_wikigl.jpg/3840px-Figueiroa_Arteixo_A_Coru%C3%B1a_Galiza_wikigl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Figueiroa Arteixo A Coruña Galiza wikigl.jpg",
+   "author": "Nemigo",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Figueiroa_Arteixo_A_Coru%C3%B1a_Galiza_wikigl.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:MTN25-0045c1-2000-Arteixo.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/MTN25-0045c1-2000-Arteixo.jpg/3840px-MTN25-0045c1-2000-Arteixo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "MTN25-0045c1-2000-Arteixo.jpg",
+   "author": "Centro Nacional de Información Geográfica",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:MTN25-0045c1-2000-Arteixo.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:O Rañal Arteixo A Coruña wGL.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/O_Ra%C3%B1al_Arteixo_A_Coru%C3%B1a_wGL.jpg/3840px-O_Ra%C3%B1al_Arteixo_A_Coru%C3%B1a_wGL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "O Rañal Arteixo A Coruña wGL.jpg",
+   "author": "Nemigo",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:O_Ra%C3%B1al_Arteixo_A_Coru%C3%B1a_wGL.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Arteixo, A Coruña, Spain - panoramio.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Arteixo%2C_A_Coru%C3%B1a%2C_Spain_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Arteixo, A Coruña, Spain - panoramio.jpg",
+   "author": "marsares",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Arteixo,_A_Coru%C3%B1a,_Spain_-_panoramio.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:MTN25-0045c1-1983-Arteijo.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/MTN25-0045c1-1983-Arteijo.jpg/3840px-MTN25-0045c1-1983-Arteijo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "MTN25-0045c1-1983-Arteijo.jpg",
+   "author": "Centro Nacional de Información Geográfica",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:MTN25-0045c1-1983-Arteijo.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "porto": [
+  {
+   "id": "commons:File:Rua de Santa Catarina (Porto).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Rua_de_Santa_Catarina_%28Porto%29.jpg/3840px-Rua_de_Santa_Catarina_%28Porto%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Rua de Santa Catarina (Porto).jpg",
+   "author": "Bernard Gagnon",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rua_de_Santa_Catarina_(Porto).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Rua de Santa Catarina.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Rua_de_Santa_Catarina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Rua de Santa Catarina.jpg",
+   "author": "António M.L. Cabral",
+   "license": "CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Rua_de_Santa_Catarina.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Rua de Santa Catarina Porto.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Rua_de_Santa_Catarina_Porto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Rua de Santa Catarina Porto.jpg",
+   "author": "Vlach Pavel",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rua_de_Santa_Catarina_Porto.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Ulice Rua de Santa Catarina (2).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Ulice_Rua_de_Santa_Catarina_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Ulice Rua de Santa Catarina (2).jpg",
+   "author": "Vlach Pavel",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ulice_Rua_de_Santa_Catarina_(2).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Rua de Santa Catarina, Porto (29918812506).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Rua_de_Santa_Catarina%2C_Porto_%2829918812506%29.jpg/3840px-Rua_de_Santa_Catarina%2C_Porto_%2829918812506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Rua de Santa Catarina, Porto (29918812506).jpg",
+   "author": "Turismo En Portugal",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rua_de_Santa_Catarina,_Porto_(29918812506).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Ulice Rua de Santa Catarina.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ulice_Rua_de_Santa_Catarina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Ulice Rua de Santa Catarina.jpg",
+   "author": "Vlach Pavel",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ulice_Rua_de_Santa_Catarina.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Porto, Portugal (54564211565).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Porto%2C_Portugal_%2854564211565%29.jpg/3840px-Porto%2C_Portugal_%2854564211565%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Porto, Portugal (54564211565).jpg",
+   "author": "Bit Boy from san francisco, usa",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Porto,_Portugal_(54564211565).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Let S Go Shopping Downstairs (129139389).jpeg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Let_S_Go_Shopping_Downstairs_%28129139389%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Let S Go Shopping Downstairs (129139389).jpeg",
+   "author": "Sergio Miranda",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Let_S_Go_Shopping_Downstairs_(129139389).jpeg",
+   "source": "Wikimedia Commons"
+  }
+ ],
  "nyc": [
   {
    "id": "commons:File:Saks Fifth Avenue New+York+Holiday+Windows+2020+xmas+windowalk 05.jpg",
@@ -656,7 +986,26 @@
    "source": "Wikimedia Commons"
   }
  ],
- "rosalia_pt": [],
+ "rosalia_pt": [
+  {
+   "id": "commons:File:Rosalía Mera siempre.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Rosal%C3%ADa_Mera_siempre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Rosalía Mera siempre.jpg",
+   "author": "Nemigo",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rosal%C3%ADa_Mera_siempre.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Fundación Paideia María Pita A Coruña.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Fundaci%C3%B3n_Paideia_Mar%C3%ADa_Pita_A_Coru%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Fundación Paideia María Pita A Coruña.jpg",
+   "author": "Ajuanta",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fundaci%C3%B3n_Paideia_Mar%C3%ADa_Pita_A_Coru%C3%B1a.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
  "marta_pt": [],
  "isla_pt": [
   {
@@ -736,7 +1085,71 @@
    "source": "Wikimedia Commons"
   }
  ],
- "vancouver": [],
+ "vancouver": [
+  {
+   "id": "commons:File:Vancouver fire department automobile apparatus in front of post office (HS85-10-22255).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Vancouver_fire_department_automobile_apparatus_in_front_of_post_office_%28HS85-10-22255%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Vancouver fire department automobile apparatus in front of post office (HS85-10-22255).jpg",
+   "author": "William J. Carpenter",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Vancouver_fire_department_automobile_apparatus_in_front_of_post_office_(HS85-10-22255).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:WinchBuilding.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/WinchBuilding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "WinchBuilding.jpg",
+   "author": "No machine-readable author provided. Bobanny assumed (based on copyright claims).",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:WinchBuilding.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:CustomsExaminingWarehouse.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/CustomsExaminingWarehouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "CustomsExaminingWarehouse.jpg",
+   "author": "No machine-readable author provided. Bobanny assumed (based on copyright claims).",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:CustomsExaminingWarehouse.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Building in Vancouver, Canada (41955415195).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Building_in_Vancouver%2C_Canada_%2841955415195%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Building in Vancouver, Canada (41955415195).jpg",
+   "author": "Lee Coursey from Decatur, GA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Building_in_Vancouver,_Canada_(41955415195).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Post Office 1938.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Post_Office_1938.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Post Office 1938.jpg",
+   "author": "Province Newspaper",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Post_Office_1938.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Canada place Vancouver (44673021812).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Canada_place_Vancouver_%2844673021812%29.jpg/3840px-Canada_place_Vancouver_%2844673021812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Canada place Vancouver (44673021812).jpg",
+   "author": "dronepicr",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Canada_place_Vancouver_(44673021812).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Toronto Dominion Bank Building Vancouver 2011.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Toronto_Dominion_Bank_Building_Vancouver_2011.jpg/3840px-Toronto_Dominion_Bank_Building_Vancouver_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Toronto Dominion Bank Building Vancouver 2011.jpg",
+   "author": "rommy ghaly from Vancouver, Canada",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Toronto_Dominion_Bank_Building_Vancouver_2011.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
  "miami": [
   {
    "id": "commons:File:Downtown Miami Skyline photo Don Ramey Logan.jpg",
@@ -1092,5 +1505,511 @@
    "page": "https://commons.wikimedia.org/wiki/File:R%C3%ADa_de_Vigo_Galicia_2.jpg",
    "source": "Wikimedia Commons"
   }
- ]
+ ],
+ "hercules": [],
+ "coruna2": [
+  {
+   "id": "commons:File:Avenida de la Marina. La Coruña.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Avenida_de_la_Marina._La_Coru%C3%B1a.jpg/3840px-Avenida_de_la_Marina._La_Coru%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Avenida de la Marina. La Coruña.jpg",
+   "author": "José Luis Filpo Cabana",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Avenida_de_la_Marina._La_Coru%C3%B1a.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Plaza de María Pita, La Coruña.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Plaza_de_Mar%C3%ADa_Pita%2C_La_Coru%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Plaza de María Pita, La Coruña.jpg",
+   "author": "José Luis Filpo Cabana",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Mar%C3%ADa_Pita,_La_Coru%C3%B1a.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Plaza de María Pita (457836204).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Plaza_de_Mar%C3%ADa_Pita_%28457836204%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Plaza de María Pita (457836204).jpg",
+   "author": "José Antonio Gil Martínez from Vigo, Spain",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Mar%C3%ADa_Pita_(457836204).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Plaza de María Pita (A Coruña) - panoramio.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Plaza_de_Mar%C3%ADa_Pita_%28A_Coru%C3%B1a%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Plaza de María Pita (A Coruña) - panoramio.jpg",
+   "author": "MaRiA-89",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Mar%C3%ADa_Pita_(A_Coru%C3%B1a)_-_panoramio.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Maria Pita (3638171489).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Maria_Pita_%283638171489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Maria Pita (3638171489).jpg",
+   "author": "amaianos from Galicia",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Maria_Pita_(3638171489).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "inditex": [],
+ "singer": [
+  {
+   "id": "commons:File:Singer treadle sewing machine under a staircase on the Île d'Orléans.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Singer_treadle_sewing_machine_under_a_staircase_on_the_%C3%8Ele_d%27Orl%C3%A9ans.jpg/3840px-Singer_treadle_sewing_machine_under_a_staircase_on_the_%C3%8Ele_d%27Orl%C3%A9ans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Singer treadle sewing machine under a staircase on the Île d'Orléans.jpg",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Singer_treadle_sewing_machine_under_a_staircase_on_the_%C3%8Ele_d%27Orl%C3%A9ans.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Frankfurt, Germany - Antique sewing machines in thrift store.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Frankfurt%2C_Germany_-_Antique_sewing_machines_in_thrift_store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Frankfurt, Germany - Antique sewing machines in thrift store.jpg",
+   "author": "Alexis Jazz",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt,_Germany_-_Antique_sewing_machines_in_thrift_store.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Antique sewing machine (Unsplash).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Antique_sewing_machine_%28Unsplash%29.jpg/3840px-Antique_sewing_machine_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Antique sewing machine (Unsplash).jpg",
+   "author": "Annie Spratt anniespratt",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_sewing_machine_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Antique sewing machine (22288137081).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Antique_sewing_machine_%2822288137081%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Antique sewing machine (22288137081).jpg",
+   "author": "Thomas Quine",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_sewing_machine_(22288137081).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Antique sewing machine (44197403254).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Antique_sewing_machine_%2844197403254%29.jpg/3840px-Antique_sewing_machine_%2844197403254%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Antique sewing machine (44197403254).jpg",
+   "author": "Thomas Quine",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_sewing_machine_(44197403254).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Antique Husqvarna sewing machine (44201160084).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Antique_Husqvarna_sewing_machine_%2844201160084%29.jpg/3840px-Antique_Husqvarna_sewing_machine_%2844201160084%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Antique Husqvarna sewing machine (44201160084).jpg",
+   "author": "Thomas Quine",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_Husqvarna_sewing_machine_(44201160084).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Antique leatherworker's sewing machine (49828606631).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Antique_leatherworker%27s_sewing_machine_%2849828606631%29.jpg/3840px-Antique_leatherworker%27s_sewing_machine_%2849828606631%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Antique leatherworker's sewing machine (49828606631).jpg",
+   "author": "Thomas Quine",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_leatherworker%27s_sewing_machine_(49828606631).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Antique electrical sewing machine (28605356195).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Antique_electrical_sewing_machine_%2828605356195%29.jpg/3840px-Antique_electrical_sewing_machine_%2828605356195%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Antique electrical sewing machine (28605356195).jpg",
+   "author": "Thomas Quine",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_electrical_sewing_machine_(28605356195).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "tailor": [
+  {
+   "id": "commons:File:Tailor shop (41950693771).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tailor_shop_%2841950693771%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Tailor shop (41950693771).jpg",
+   "author": "greg westfall from Fort Worth, Texas, USA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tailor_shop_(41950693771).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:(Eaton's) View of tailor shop (I0012360).jpeg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%28Eaton%27s%29_View_of_tailor_shop_%28I0012360%29.jpeg/3840px-%28Eaton%27s%29_View_of_tailor_shop_%28I0012360%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "(Eaton's) View of tailor shop (I0012360).jpeg",
+   "author": "T. Eaton Company [photographer unknown]",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:(Eaton%27s)_View_of_tailor_shop_(I0012360).jpeg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Local Tailor at Arambol, Goa.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Local_Tailor_at_Arambol%2C_Goa.jpg/3840px-Local_Tailor_at_Arambol%2C_Goa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Local Tailor at Arambol, Goa.jpg",
+   "author": "RioRiyoRio",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Local_Tailor_at_Arambol,_Goa.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:A tailor sign.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/A_tailor_sign.jpg/3840px-A_tailor_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "A tailor sign.jpg",
+   "author": "Maximden",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:A_tailor_sign.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Andrew-johnson-tailor-shop-tn1.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Andrew-johnson-tailor-shop-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Andrew-johnson-tailor-shop-tn1.jpg",
+   "author": "Brian Stansberry",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrew-johnson-tailor-shop-tn1.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Workers group in factory Manilla in Turku.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Workers_group_in_factory_Manilla_in_Turku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Workers group in factory Manilla in Turku.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Workers_group_in_factory_Manilla_in_Turku.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Beaumont Knitting Mill workers - Glen Williams, Ontario - 1893.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Beaumont_Knitting_Mill_workers_-_Glen_Williams%2C_Ontario_-_1893.jpg/3840px-Beaumont_Knitting_Mill_workers_-_Glen_Williams%2C_Ontario_-_1893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Beaumont Knitting Mill workers - Glen Williams, Ontario - 1893.jpg",
+   "author": "A.G. Smith, Toronto, Photographer",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Beaumont_Knitting_Mill_workers_-_Glen_Williams,_Ontario_-_1893.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:This textile factory was bombed in July leaving more than 1,300 people unemployed Many of the workers are now looking for work as day laborers Sanaa Yemen Nov-2015.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/This_textile_factory_was_bombed_in_July_leaving_more_than_1%2C300_people_unemployed_Many_of_the_workers_are_now_looking_for_work_as_day_laborers_Sanaa_Yemen_Nov-2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "This textile factory was bombed in July leaving more than 1,300 people unemployed Many of the workers are now looking for work as day laborers Sanaa Yemen Nov-2015.jpg",
+   "author": "Almigdad Mojalli (VOA)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:This_textile_factory_was_bombed_in_July_leaving_more_than_1,300_people_unemployed_Many_of_the_workers_are_now_looking_for_work_as_day_laborers_Sanaa_Yemen_Nov-2015.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "zara2": [
+  {
+   "id": "commons:File:Burgos - Tienda Zara en la calle Vitoria.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Burgos_-_Tienda_Zara_en_la_calle_Vitoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Burgos - Tienda Zara en la calle Vitoria.jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Burgos_-_Tienda_Zara_en_la_calle_Vitoria.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Bilbao - Tienda de Zara en Gran Vía 23 (01).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Bilbao_-_Tienda_de_Zara_en_Gran_V%C3%ADa_23_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Bilbao - Tienda de Zara en Gran Vía 23 (01).jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Tienda_de_Zara_en_Gran_V%C3%ADa_23_(01).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Bilbao - Tienda de Zara en Gran Vía 23 (08).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bilbao_-_Tienda_de_Zara_en_Gran_V%C3%ADa_23_%2808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Bilbao - Tienda de Zara en Gran Vía 23 (08).jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Tienda_de_Zara_en_Gran_V%C3%ADa_23_(08).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Bilbao - Tienda de Zara en Gran Vía 23 (09).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Bilbao_-_Tienda_de_Zara_en_Gran_V%C3%ADa_23_%2809%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Bilbao - Tienda de Zara en Gran Vía 23 (09).jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Tienda_de_Zara_en_Gran_V%C3%ADa_23_(09).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Vitoria - Tienda de Zara en la calle General Álava.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Vitoria_-_Tienda_de_Zara_en_la_calle_General_%C3%81lava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Vitoria - Tienda de Zara en la calle General Álava.jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Tienda_de_Zara_en_la_calle_General_%C3%81lava.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Vitoria - Tienda de Zara Home en la calle Dato.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Vitoria_-_Tienda_de_Zara_Home_en_la_calle_Dato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Vitoria - Tienda de Zara Home en la calle Dato.jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Tienda_de_Zara_Home_en_la_calle_Dato.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:León - Tienda de Zara en la Avenida de Ordoño II.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Le%C3%B3n_-_Tienda_de_Zara_en_la_Avenida_de_Ordo%C3%B1o_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "León - Tienda de Zara en la Avenida de Ordoño II.jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_-_Tienda_de_Zara_en_la_Avenida_de_Ordo%C3%B1o_II.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:León - Tienda de Zara en la Calle Alcázar de Toledo.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Le%C3%B3n_-_Tienda_de_Zara_en_la_Calle_Alc%C3%A1zar_de_Toledo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "León - Tienda de Zara en la Calle Alcázar de Toledo.jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_-_Tienda_de_Zara_en_la_Calle_Alc%C3%A1zar_de_Toledo.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "zara3": [],
+ "brands2": [
+  {
+   "id": "commons:File:Massimo Dutti (8172132483).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Massimo_Dutti_%288172132483%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Massimo Dutti (8172132483).jpg",
+   "author": "Erwin Soo from Singapore, Singapore",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Massimo_Dutti_(8172132483).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Lido and Massimo Dutti, Paris 23 August 2013.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Lido_and_Massimo_Dutti%2C_Paris_23_August_2013.jpg/3840px-Lido_and_Massimo_Dutti%2C_Paris_23_August_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Lido and Massimo Dutti, Paris 23 August 2013.jpg",
+   "author": "flightlog",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lido_and_Massimo_Dutti,_Paris_23_August_2013.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Madrid - Massimo Dutti (Serrano 48) 2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Madrid_-_Massimo_Dutti_%28Serrano_48%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Madrid - Massimo Dutti (Serrano 48) 2.jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Massimo_Dutti_(Serrano_48)_2.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Madrid - Massimo Dutti (Serrano 48) 1.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Madrid_-_Massimo_Dutti_%28Serrano_48%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Madrid - Massimo Dutti (Serrano 48) 1.jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Massimo_Dutti_(Serrano_48)_1.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Vitoria - Massimo Dutti (Calle General Álava).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Vitoria_-_Massimo_Dutti_%28Calle_General_%C3%81lava%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Vitoria - Massimo Dutti (Calle General Álava).jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Massimo_Dutti_(Calle_General_%C3%81lava).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:San Sebastián - Massimo Dutti (Avenida de la Libertad nº 21) 1.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/San_Sebasti%C3%A1n_-_Massimo_Dutti_%28Avenida_de_la_Libertad_n%C2%BA_21%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "San Sebastián - Massimo Dutti (Avenida de la Libertad nº 21) 1.jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Sebasti%C3%A1n_-_Massimo_Dutti_(Avenida_de_la_Libertad_n%C2%BA_21)_1.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Granada - Massimo Dutti.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Granada_-_Massimo_Dutti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Granada - Massimo Dutti.jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Granada_-_Massimo_Dutti.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Sevilla - Massimo Dutti.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Sevilla_-_Massimo_Dutti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Sevilla - Massimo Dutti.jpg",
+   "author": "Zarateman",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sevilla_-_Massimo_Dutti.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "canadapost": [
+  {
+   "id": "commons:File:Vancouver fire department automobile apparatus in front of post office (HS85-10-22255).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Vancouver_fire_department_automobile_apparatus_in_front_of_post_office_%28HS85-10-22255%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Vancouver fire department automobile apparatus in front of post office (HS85-10-22255).jpg",
+   "author": "William J. Carpenter",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Vancouver_fire_department_automobile_apparatus_in_front_of_post_office_(HS85-10-22255).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:WinchBuilding.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/WinchBuilding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "WinchBuilding.jpg",
+   "author": "No machine-readable author provided. Bobanny assumed (based on copyright claims).",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:WinchBuilding.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:CustomsExaminingWarehouse.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/CustomsExaminingWarehouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "CustomsExaminingWarehouse.jpg",
+   "author": "No machine-readable author provided. Bobanny assumed (based on copyright claims).",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:CustomsExaminingWarehouse.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Building in Vancouver, Canada (41955415195).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Building_in_Vancouver%2C_Canada_%2841955415195%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Building in Vancouver, Canada (41955415195).jpg",
+   "author": "Lee Coursey from Decatur, GA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Building_in_Vancouver,_Canada_(41955415195).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Post Office 1938.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Post_Office_1938.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Post Office 1938.jpg",
+   "author": "Province Newspaper",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Post_Office_1938.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Canada place Vancouver (44673021812).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Canada_place_Vancouver_%2844673021812%29.jpg/3840px-Canada_place_Vancouver_%2844673021812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Canada place Vancouver (44673021812).jpg",
+   "author": "dronepicr",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Canada_place_Vancouver_(44673021812).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Toronto Dominion Bank Building Vancouver 2011.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Toronto_Dominion_Bank_Building_Vancouver_2011.jpg/3840px-Toronto_Dominion_Bank_Building_Vancouver_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Toronto Dominion Bank Building Vancouver 2011.jpg",
+   "author": "rommy ghaly from Vancouver, Canada",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Toronto_Dominion_Bank_Building_Vancouver_2011.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Corner West Georgia Str and Hornby Str, Vancouver - panoramio.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Corner_West_Georgia_Str_and_Hornby_Str%2C_Vancouver_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Corner West Georgia Str and Hornby Str, Vancouver - panoramio.jpg",
+   "author": "qwesy qwesy",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Corner_West_Georgia_Str_and_Hornby_Str,_Vancouver_-_panoramio.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "nyc2": [
+  {
+   "id": "commons:File:Manhattan skyline from Upper New York Bay, 20231001 1041 0889.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Manhattan_skyline_from_Upper_New_York_Bay%2C_20231001_1041_0889.jpg/3840px-Manhattan_skyline_from_Upper_New_York_Bay%2C_20231001_1041_0889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Manhattan skyline from Upper New York Bay, 20231001 1041 0889.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manhattan_skyline_from_Upper_New_York_Bay,_20231001_1041_0889.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "coins": [
+  {
+   "id": "commons:File:Zoropsis spinimana with one euro coin 2024-08-28.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Zoropsis_spinimana_with_one_euro_coin_2024-08-28.jpg/3840px-Zoropsis_spinimana_with_one_euro_coin_2024-08-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Zoropsis spinimana with one euro coin 2024-08-28.jpg",
+   "author": "Hubert Berberich (HubiB)",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Zoropsis_spinimana_with_one_euro_coin_2024-08-28.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Euro coins (02).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Euro_coins_%2802%29.jpg/3840px-Euro_coins_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Euro coins (02).jpg",
+   "author": "Lukasz Kobus - European Commission",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_(02).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Euro coins (08).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Euro_coins_%2808%29.jpg/3840px-Euro_coins_%2808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Euro coins (08).jpg",
+   "author": "Lukasz Kobus - European Commission",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_(08).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Euro coins (07).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Euro_coins_%2807%29.jpg/3840px-Euro_coins_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Euro coins (07).jpg",
+   "author": "Lukasz Kobus - European Commission",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_(07).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Euro coins (09).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Euro_coins_%2809%29.jpg/3840px-Euro_coins_%2809%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Euro coins (09).jpg",
+   "author": "Lukasz Kobus - European Commission",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_(09).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Euro coins (03).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Euro_coins_%2803%29.jpg/3840px-Euro_coins_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Euro coins (03).jpg",
+   "author": "Lukasz Kobus - European Commission",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_(03).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Euro coins (01).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Euro_coins_%2801%29.jpg/3840px-Euro_coins_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Euro coins (01).jpg",
+   "author": "Lukasz Kobus - European Commission",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_(01).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Euro coins (16).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Euro_coins_%2816%29.jpg/3840px-Euro_coins_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Euro coins (16).jpg",
+   "author": "Lukasz Kobus - European Commission",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Euro_coins_(16).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "newspapers": []
 }

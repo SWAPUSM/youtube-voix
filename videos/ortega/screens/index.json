@@ -50,5 +50,83 @@
    1440,
    1600
   ]
+ },
+ "fortune_photo": {
+  "file": "fortune_photo.png",
+  "url": "https://fortune.com/2013/01/08/meet-amancio-ortega-the-third-richest-man-in-the-world/",
+  "domain": "fortune.com",
+  "h1": [
+   89,
+   260.59375,
+   181.015625,
+   280.59375
+  ],
+  "mark": [
+   [
+    273.515625,
+    1359.65625,
+    712.734375,
+    1379.65625
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "rin_profit": {
+  "file": "rin_profit.png",
+  "url": "https://www.retail-insight-network.com/news/inditex-reports-profit-growth-fy25/",
+  "domain": "retail-insight-network.com",
+  "h1": [
+   8,
+   29.4375,
+   1432,
+   66.4375
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "naira_div": {
+  "file": "naira_div.png",
+  "url": "https://nairametrics.com/2026/03/12/zara-billionaire-amancio-ortega-to-receive-e3-2-billion-dividend-from-inditex",
+  "domain": "nairametrics.com",
+  "h1": [
+   32,
+   260.171875,
+   708,
+   418.5625
+  ],
+  "mark": [
+   [
+    410.890625,
+    601.546875,
+    538.390625,
+    621.546875
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "idealista_prop": {
+  "file": "idealista_prop.png",
+  "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2026/04/23/893862-how-zara-s-founder-became-the-world-s-property-king",
+  "domain": "idealista.com",
+  "h1": [
+   272,
+   128,
+   697.375,
+   178
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
  }
 }
