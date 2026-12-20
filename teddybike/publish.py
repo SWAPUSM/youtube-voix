@@ -47,6 +47,18 @@ def main(week):
                 {"o": orgs[0]["id"]}).get("channels", [])
     by = {c["service"].lower(): c for c in chans}
     print("comptes Buffer:", {k: v.get("displayName") or v.get("name") for k, v in by.items()})
+    # Securite : la cle doit etre celle du Buffer de Teddy Bike (jamais celui des videos YouTube).
+    names = " ".join(f'{c.get("name")} {c.get("displayName")}' for c in chans).lower()
+    if "teddy" not in names:
+        print("MAUVAIS COMPTE BUFFER : aucun compte Teddy Bike avec cette cle. Rien n'est programme.")
+        out = HERE / "published" / f"{week}.json"
+        if os.environ.get("RESET") == "oui" and out.exists():  # on retire les posts mis par erreur sur ce compte
+            for k, pid in json.load(open(out)).get("buffer_ids", {}).items():
+                r = gql(key, """mutation($i: DeletePostInput!) { deletePost(input:$i) { __typename ... on MutationError { message } } }""", {"i": {"id": pid}})
+                print("supprime (mauvais compte)", k, pid, r)
+            out.unlink()
+            return  # pour que le robot enregistre la suppression
+        sys.exit(1)
     mut = """mutation($i: CreatePostInput!) { createPost(input:$i) {
       ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }"""
     posts = [
