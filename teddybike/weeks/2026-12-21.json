@@ -1,0 +1,105 @@
+{
+ "monday": "2026-12-21",
+ "theme": "How renting works (message, delivery) + which car for your trip",
+ "reel": {
+  "voice": "am_fenrir",
+  "speed": 1.05,
+  "scenes": [
+   {
+    "type": "hook",
+    "photo": "site:scooters",
+    "line1": "NO HASSLE",
+    "line2": "rental in Samui",
+    "badge_big": "2",
+    "badge_small": "STEPS",
+    "tag": "then just ride",
+    "say": [
+     "Need a ride in **Samui?**",
+     "With us, it takes just **two steps.**"
+    ]
+   },
+   {
+    "type": "list",
+    "chip": "STEP 01",
+    "title1": "Message us",
+    "title2": "on WhatsApp.",
+    "items": [
+     {"icon": "clock", "text": "Your dates"},
+     {"icon": "pin", "text": "Where you stay"},
+     {"icon": "scooter", "text": "Scooter or car"}
+    ],
+    "say": [
+     "Step one: **message us** on WhatsApp.",
+     "Send your dates and **where you stay.**"
+    ]
+   },
+   {
+    "type": "map",
+    "chip": "STEP 02",
+    "title1": "We bring it",
+    "title2": "to your villa.",
+    "labels": ["Bophut", "Chaweng", "Lamai", "Nathon"],
+    "zone": false,
+    "legend1": "Delivered to your villa",
+    "say": [
+     "Step two: we **bring it to your villa.**",
+     "Helmets and a phone holder come **free** with every scooter."
+    ]
+   },
+   {
+    "type": "stats",
+    "chip": "GOOD TO KNOW",
+    "title1": "Free delivery",
+    "title2": "for longer trips.",
+    "vehicle": "honda-click-125",
+    "stats": [
+     {"value": 3, "suffix": "+ days", "label": "scooters", "decimals": 0},
+     {"value": 4, "suffix": "+ days", "label": "cars", "decimals": 0},
+     {"value": 250, "suffix": " ฿", "label": "scooters / day", "decimals": 0}
+    ],
+    "say": [
+     "Delivery is **free** from three days for scooters.",
+     "And from **four days** for cars."
+    ]
+   },
+   {
+    "type": "cta",
+    "title1": "Scooter or car,",
+    "title2": "at your door.",
+    "vehicle": "suzuki-swift",
+    "price_value": 900,
+    "price_label": "cars / day",
+    "say": [
+     "Scooter or car, **we deliver it.**",
+     "Book in two minutes on **WhatsApp.**"
+    ]
+   }
+  ],
+  "caption": "Renting in Samui with us = 2 easy steps 🛵🚗\n1. Message us on WhatsApp: your dates and where you stay\n2. We bring your ride to your villa\n\nFree delivery from 3 days (scooters) and 4 days (cars). Helmets included. WhatsApp: +66 62 418 3134\n\n#kohsamui #scooterrental #carrental #samuitips #thailandtravel"
+ },
+ "carousel": {
+  "eyebrow": "Teddy Bike Samui guide",
+  "title1": "Which car",
+  "title2": "for your trip?",
+  "subtitle": "5 cars, from 900 ฿ a day",
+  "vehicles": ["suzuki-swift", "toyota-fortuner", "toyota-hilux-revo"],
+  "slides": [
+   {"kind": "vehicle", "vehicle": "suzuki-swift", "name": "Suzuki Swift", "best": ["Couples and city trips", "Easy to drive and park"], "rates": [["City", 5], ["Luggage", 2], ["Big group", 1]]},
+   {"kind": "vehicle", "vehicle": "toyota-yaris", "name": "Toyota Yaris", "best": ["Comfort for two", "Small and easy to park"], "rates": [["City", 5], ["Luggage", 3], ["Big group", 2]]},
+   {"kind": "vehicle", "vehicle": "toyota-ativ", "name": "Toyota Ativ", "best": ["Small families", "A real boot for your bags"], "rates": [["City", 4], ["Luggage", 4], ["Big group", 2]]},
+   {"kind": "vehicle", "vehicle": "toyota-hilux-revo", "name": "Hilux Revo", "best": ["Steep roads and hill villas", "Room for gear in the back"], "rates": [["City", 2], ["Luggage", 4], ["Big group", 3]]},
+   {"kind": "vehicle", "vehicle": "toyota-fortuner", "name": "Fortuner", "category": "SUV · 7 seats", "best": ["Groups of up to 7", "Families with luggage"], "rates": [["City", 2], ["Luggage", 5], ["Big group", 5]]}
+  ],
+  "cta": {"eyebrow": "Need a car?", "title1": "At your villa,", "title2": "free from 4 days.", "text": "Send your dates and where you stay on WhatsApp. English & French spoken."},
+  "caption": "Which car fits your Samui trip? Swipe to compare 👉\nFrom the Suzuki Swift at 900 ฿ a day for two, to the 7-seat Fortuner for the whole family.\nFree delivery to your villa from 4 days.\n\nWhatsApp: +66 62 418 3134\n#kohsamui #carrental #samui #familytravel #thailandtravel"
+ },
+ "friday": {
+  "kind": "pub",
+  "vehicle": "honda-adv-160",
+  "eyebrow": "Happy holidays · Samui",
+  "title1": "Explore more.",
+  "title2": "Ride further.",
+  "second_price": {"label": "Cars from", "value": 900},
+  "caption": "Merry Christmas from all of us at Teddy Bike Samui 🎄🛵\nThe Honda ADV 160 is 500 ฿ a day, cars from 900 ฿. Free delivery to your villa from 3 days for scooters, 4 days for cars.\n\nBook on WhatsApp: +66 62 418 3134\n#kohsamui #scooterrental #samui #christmasinthailand #islandlife"
+ }
+}
