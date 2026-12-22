@@ -43,8 +43,15 @@ def main(week):
     P = json.load(open(HERE / "work" / week / "posts.json"))
     base = f"https://raw.githubusercontent.com/{REPO}/teddybike-media/{week}/"
     orgs = gql(key, "query { account { organizations { id name } } }")["account"]["organizations"]
-    chans = gql(key, "query($o: OrganizationId!) { channels(input:{organizationId:$o}) { id name displayName service } }",
-                {"o": orgs[0]["id"]}).get("channels", [])
+    # Une meme cle peut ouvrir plusieurs organisations Buffer (Teddy Bike, Hidden Empires...) : on prend celle de Teddy Bike.
+    chans = []
+    for o in orgs:
+        cs = gql(key, "query($o: OrganizationId!) { channels(input:{organizationId:$o}) { id name displayName service } }",
+                 {"o": o["id"]}).get("channels", [])
+        print("organisation Buffer:", o.get("name"), [c.get("displayName") or c.get("name") for c in cs])
+        if "teddy" in (" ".join(f'{c.get("name")} {c.get("displayName")}' for c in cs) + " " + str(o.get("name"))).lower():
+            chans = cs; break
+        chans = chans or cs
     by = {c["service"].lower(): c for c in chans}
     print("comptes Buffer:", {k: v.get("displayName") or v.get("name") for k, v in by.items()})
     # Securite : la cle doit etre celle du Buffer de Teddy Bike (jamais celui des videos YouTube).
