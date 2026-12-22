@@ -89,7 +89,17 @@ def comment(vid, text):
     body = {"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": text}}}}
     out = call("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet", body)
     print("COMMENTAIRE", vid, out.get("id") or out)
-if sys.argv[1].startswith("settags|"):
+def replyto(vid, who, text):
+    th = call(f"https://www.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId={vid}&maxResults=50")
+    for t in th.get("items", []):
+        c = t["snippet"]["topLevelComment"]
+        if who.lower() in c["snippet"]["authorDisplayName"].lower():
+            out = call("https://www.googleapis.com/youtube/v3/comments?part=snippet", {"snippet": {"parentId": c["id"], "textOriginal": text}})
+            print("REPONSE", c["snippet"]["authorDisplayName"], out.get("id") or out); return
+    print("REPONSE introuvable", [t["snippet"]["topLevelComment"]["snippet"]["authorDisplayName"] for t in th.get("items", [])], th.get("erreur"))
+if sys.argv[1].startswith("replyto|"):
+    _, vid, who, text = sys.argv[1].split("|", 3); replyto(vid, who, text)
+elif sys.argv[1].startswith("settags|"):
     _, vid, tags = sys.argv[1].split("|", 2); settags(vid, [t.strip() for t in tags.split(",") if t.strip()])
 elif sys.argv[1].startswith("comment|"):
     _, vid, text = sys.argv[1].split("|", 2); comment(vid, text)
