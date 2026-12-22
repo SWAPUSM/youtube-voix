@@ -97,7 +97,11 @@ def replyto(vid, who, text):
             out = call("https://www.googleapis.com/youtube/v3/comments?part=snippet", {"snippet": {"parentId": c["id"], "textOriginal": text}})
             print("REPONSE", c["snippet"]["authorDisplayName"], out.get("id") or out); return
     print("REPONSE introuvable", [t["snippet"]["topLevelComment"]["snippet"]["authorDisplayName"] for t in th.get("items", [])], th.get("erreur"))
-if sys.argv[1].startswith("replyto|"):
+if sys.argv[1].startswith("replies|"):
+    r = call("https://www.googleapis.com/youtube/v3/comments?part=snippet&maxResults=20&parentId="+sys.argv[1].split("|")[1])
+    for c in r.get("items", []): print("REP", c["snippet"]["authorDisplayName"], c["snippet"].get("moderationStatus"), c["snippet"]["textOriginal"][:80])
+    print("REP total", len(r.get("items", [])), r.get("erreur",""))
+elif sys.argv[1].startswith("replyto|"):
     _, vid, who, text = sys.argv[1].split("|", 3); replyto(vid, who, text)
 elif sys.argv[1].startswith("settags|"):
     _, vid, tags = sys.argv[1].split("|", 2); settags(vid, [t.strip() for t in tags.split(",") if t.strip()])
