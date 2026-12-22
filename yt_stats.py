@@ -97,7 +97,24 @@ def replyto(vid, who, text):
             out = call("https://www.googleapis.com/youtube/v3/comments?part=snippet", {"snippet": {"parentId": c["id"], "textOriginal": text}})
             print("REPONSE", c["snippet"]["authorDisplayName"], out.get("id") or out); return
     print("REPONSE introuvable", [t["snippet"]["topLevelComment"]["snippet"]["authorDisplayName"] for t in th.get("items", [])], th.get("erreur"))
-if sys.argv[1].startswith("replies|"):
+def comments(hours=24):
+    import datetime
+    ch = call("https://www.googleapis.com/youtube/v3/channels?part=id&mine=true")["items"][0]["id"]
+    lim = datetime.datetime.utcnow() - datetime.timedelta(hours=hours)
+    th = call(f"https://www.googleapis.com/youtube/v3/commentThreads?part=snippet,replies&allThreadsRelatedToChannelId={ch}&maxResults=100&order=time")
+    for t in th.get("items", []):
+        c = t["snippet"]["topLevelComment"]["snippet"]
+        reps = t.get("replies", {}).get("comments", [])
+        me = c.get("authorChannelId", {}).get("value") == ch
+        answered = any(r["snippet"].get("authorChannelId", {}).get("value") == ch for r in reps)
+        last = max([c["publishedAt"]] + [r["snippet"]["publishedAt"] for r in reps])
+        if datetime.datetime.strptime(last[:19], "%Y-%m-%dT%H:%M:%S") < lim: continue
+        print("COM", t["snippet"]["videoId"], c["publishedAt"], "CHAINE" if me else ("REPONDU" if answered else "ARepondre"), "|", c["authorDisplayName"], "|", c["textOriginal"].replace("\n", " ")[:300])
+        for r in reps: print("   REP", r["snippet"]["publishedAt"], "|", r["snippet"]["authorDisplayName"], "|", r["snippet"]["textOriginal"].replace("\n", " ")[:200])
+    print("COM total", len(th.get("items", [])), th.get("erreur", ""))
+if sys.argv[1].startswith("comments"):
+    comments(int(sys.argv[1].split("|")[1]) if "|" in sys.argv[1] else 24)
+elif sys.argv[1].startswith("replies|"):
     r = call("https://www.googleapis.com/youtube/v3/comments?part=snippet&maxResults=20&parentId="+sys.argv[1].split("|")[1])
     for c in r.get("items", []): print("REP", c["snippet"]["authorDisplayName"], c["snippet"].get("moderationStatus"), c["snippet"]["textOriginal"][:80])
     print("REP total", len(r.get("items", [])), r.get("erreur",""))
