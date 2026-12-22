@@ -77,7 +77,23 @@ def settitle(vid, title):
                                {"Authorization":"Bearer "+TOK, "Content-Type":"application/json"}, method="PUT")
     out = json.load(urllib.request.urlopen(r))
     print("TITRE", vid, "|", old, "->", out["snippet"]["title"])
-if sys.argv[1].startswith("delete|"):
+def settags(vid, tags):
+    v = call("https://www.googleapis.com/youtube/v3/videos?part=snippet&id="+vid)["items"][0]
+    sn = v["snippet"]
+    body = {"id": vid, "snippet": {k: sn[k] for k in ("title","description","categoryId","defaultLanguage","defaultAudioLanguage") if k in sn}}
+    body["snippet"]["tags"] = tags
+    r = urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=snippet", json.dumps(body).encode(),
+                               {"Authorization":"Bearer "+TOK, "Content-Type":"application/json"}, method="PUT")
+    out = json.load(urllib.request.urlopen(r)); print("TAGS", vid, out["snippet"].get("tags"))
+def comment(vid, text):
+    body = {"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": text}}}}
+    out = call("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet", body)
+    print("COMMENTAIRE", vid, out.get("id") or out)
+if sys.argv[1].startswith("settags|"):
+    _, vid, tags = sys.argv[1].split("|", 2); settags(vid, [t.strip() for t in tags.split(",") if t.strip()])
+elif sys.argv[1].startswith("comment|"):
+    _, vid, text = sys.argv[1].split("|", 2); comment(vid, text)
+elif sys.argv[1].startswith("delete|"):
     for vid in sys.argv[1].split("|")[1].split(","):
         r = urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?id="+vid, headers={"Authorization":"Bearer "+TOK}, method="DELETE")
         try: urllib.request.urlopen(r); print("SUPPRIME", vid)
