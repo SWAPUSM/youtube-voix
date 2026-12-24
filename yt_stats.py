@@ -114,6 +114,15 @@ def comments(hours=24):
     print("COM total", len(th.get("items", [])), th.get("erreur", ""))
 if sys.argv[1].startswith("comments"):
     comments(int(sys.argv[1].split("|")[1]) if "|" in sys.argv[1] else 24)
+elif sys.argv[1].startswith("retention|"):
+    import datetime as _d
+    for vid in sys.argv[1].split("|")[1].split(","):
+        r = a({"startDate": "2026-11-20", "endDate": _d.date.today(), "metrics": "audienceWatchRatio,relativeRetentionPerformance",
+               "dimensions": "elapsedVideoTimeRatio", "filters": "video=="+vid})
+        rows = r.get("rows") or []
+        pts = {round(x[0],2): round(x[1],2) for x in rows}
+        pick = [0.01,0.03,0.05,0.1,0.2,0.3,0.5,0.7,0.9,1.0]
+        print("RET", vid, len(rows), [(k, pts.get(k)) for k in pick], r.get("erreur",""))
 elif sys.argv[1].startswith("replies|"):
     r = call("https://www.googleapis.com/youtube/v3/comments?part=snippet&maxResults=20&parentId="+sys.argv[1].split("|")[1])
     for c in r.get("items", []): print("REP", c["snippet"]["authorDisplayName"], c["snippet"].get("moderationStatus"), c["snippet"]["textOriginal"][:80])
