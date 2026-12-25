@@ -1,0 +1,176 @@
+#voice: am_fenrir
+#speed: 1.0
+#human: on
+In two thousand three, the most famous toy company in the world was losing money on the very boxes it sold. Some of its sets cost more to make than the price written on them. And nobody inside the company knew.
+
+The debt had reached eight hundred million dollars. The cash was almost gone. And the people in charge were quietly asking a question no one had dared to ask in seventy years.
+
+Was this the end of LEGO?
+
+Today, that same company makes more than thirteen billion dollars a year. It is the biggest toy maker on the planet.
+
+{speed=0.95 before=0.3} So how did a little wooden toy shop survive two fires, a world war, and its own mistakes? Who nearly destroyed it? And who saved it?
+
+This is the hidden story of LEGO.
+
+It starts with a carpenter.
+
+His name was Ole Kirk Christiansen. He was born in April eighteen ninety one, in the countryside of Jutland, in Denmark. He was the tenth child of a poor family.
+
+In nineteen sixteen, he bought a small carpentry shop in Billund, a tiny village in the middle of nowhere. He made doors, windows, stepladders and ironing boards for the farmers around him.
+
+And then, in nineteen twenty four, disaster.
+
+Two of his young sons were playing with wood shavings in the workshop. A fire started. And in a few hours, the workshop and the family home were gone.
+
+Ole did not give up. He built again, bigger this time.
+
+But the worst was still coming. In nineteen twenty nine, the Great Depression hit. The farmers had no money. Nobody was buying furniture anymore.
+
+So Ole looked at the wood left over in his shop, and he had an idea. If people could not afford furniture, maybe they could still afford a small gift for their children.
+
+In nineteen thirty two, he started making wooden toys. Little cars, yo-yos, and a wooden duck that opened its beak when you pulled it.
+
+Ole was obsessed with quality. And there is a little story that shows it.
+
+One day, his son Godtfred proudly told him he had saved the company some money. Instead of three coats of varnish on a batch of wooden ducks, he had used only two.
+
+Ole was not impressed. He ordered his son to go back to the train station, collect the boxes, and finish the job. Alone. Through the night.
+
+The lesson stayed with Godtfred for the rest of his life. Later, he carved his father's motto onto a wooden sign in the workshop. Only the best is good enough.
+
+Keep that sentence in mind. Because one day, LEGO would forget it.
+
+Now, his company needed a name. And the way he found it is a story LEGO still tells today.
+
+He organized a competition among his employees. The prize was a bottle of his own homemade wine.
+
+And the winner was Ole himself.
+
+He took two Danish words, leg godt, which mean play well, and he joined them together. LEGO.
+
+Years later, people noticed something funny. In Latin, lego can mean I put together. Ole did not plan that. But it fits perfectly.
+
+{before=0.4} And then, fire struck again.
+
+On the night of March twentieth, nineteen forty two, while Denmark was under German occupation, a fire tore through the LEGO factory. The building burned to the ground. Every model, every pattern, all of it, gone.
+
+Ole was fifty years old. He later admitted the fire almost broke his will to carry on. What made him rebuild, he said, was his sense of duty to his sons and to his workers.
+
+He drew every toy again, by hand. And one year later, a new factory was standing.
+
+But the real turning point was not made of wood.
+
+After the war, Ole bought a machine that very few people in Denmark had. A plastic injection molding machine. It was expensive. His family thought it was a crazy risk.
+
+He started making small plastic bricks that could stack on top of each other. But there was a problem. They did not hold together very well. A tower would fall apart if you picked it up.
+
+His son Godtfred kept working on it. And on January twenty eighth, nineteen fifty eight, LEGO filed a patent in Copenhagen for a new design. Studs on top. And hollow tubes underneath.
+
+That was the secret. The tubes grip the studs. Press two bricks together, and they stay together. Pull, and they come apart.
+
+Six weeks later, on March eleventh, nineteen fifty eight, Ole Kirk Christiansen died of a heart attack. He was sixty six.
+
+He never saw what his little brick would become.
+
+And here is something incredible. LEGO has kept that same basic brick ever since. A brick made in nineteen fifty eight still clicks onto a brick made today.
+
+For the next forty years, LEGO grew and grew. New colors, little figures, wheels, trains, castles, space ships. Legoland opened next to the factory in Billund, in nineteen sixty eight.
+
+By the nineteen nineties, LEGO was one of the most loved brands on Earth.
+
+{before=0.4} And then, it all started to go wrong.
+
+Kids were changing. They had Game Boys. They had PlayStations. And the people running LEGO started to panic. They believed plastic bricks were the past.
+
+In nineteen ninety eight, LEGO posted its first loss in its history.
+
+So the company tried everything. Video games. Clothes. Watches. Television shows. More theme parks. New toys that had almost nothing to do with building.
+
+And inside the factories, something strange was happening.
+
+Between nineteen ninety seven and two thousand four, the number of different pieces LEGO made more than doubled. From a little over six thousand, to more than fourteen thousand.
+
+The colors went from six, to more than fifty.
+
+When the company finally checked, it found that ninety percent of the new pieces had been used in only one set. Just once. And then never again.
+
+Every new piece needs a new mold. And every mold costs a fortune.
+
+There were eight different police officer figures, and six different chefs, so similar that you could barely tell them apart.
+
+But the worst discovery was this.
+
+Some sets came with a little motor, or with light up fiber optic tubes. And for some of those sets, the parts alone cost LEGO more than the price of the whole box in the shop.
+
+Every one of them was sold at a loss. And nobody actually knew.
+
+{before=0.4} By two thousand three, the numbers were terrifying.
+
+Sales had collapsed. LEGO lost around three hundred million dollars that year. And the forecast for the next year was even worse. A loss of up to four hundred million.
+
+The debt reached five billion Danish kroner. About eight hundred million dollars.
+
+The company that never lost money for sixty six years was now running out of cash. And there was a real risk it could be broken up, or sold.
+
+The family had to make a choice they had never made before.
+
+For more than seventy years, LEGO had been run by a Christiansen. The founder, then his son, then his grandson, Kjeld Kirk Kristiansen.
+
+But in two thousand four, Kjeld stepped aside. And for the first time ever, LEGO was given to someone outside the family.
+
+His name was Jørgen Vig Knudstorp. He was a young executive who had joined the company only a few years earlier. He had never run a big company in his life.
+
+And his message was brutal. If we continue like this, he warned, in a few years, there will be no LEGO.
+
+{before=0.4} What he did next was painful.
+
+He stopped almost everything that was not a brick. The company went back to its core. Building toys, for children.
+
+He cut the number of different pieces by more than half. From then on, a small team of veteran designers had to approve every new piece. If you wanted to add one, you had to remove another.
+
+He cut jobs. Thousands of them. In Billund, almost half of the local workers lost their job, as production moved to the Czech Republic and to Mexico.
+
+And then, he did something that shocked Denmark.
+
+In two thousand five, LEGO sold seventy percent of its Legoland theme parks. The four parks, in Denmark, England, Germany and California, went to the American investment firm Blackstone, for three hundred and seventy five million euros.
+
+For many Danes, it felt like selling the family jewels.
+
+But the money came at exactly the right time. LEGO paid down its debt. And it could finally breathe.
+
+Knudstorp also did something LEGO had never really done before. He started listening to the fans. The adults who still built with LEGO bricks, who designed their own creations, and who knew the product better than some of the people inside the company.
+
+And slowly, the numbers turned.
+
+{before=0.4} The comeback was faster than anyone expected.
+
+In two thousand fourteen, a film called The LEGO Movie became a worldwide hit. Sales exploded.
+
+And that year, for the first time, LEGO passed Mattel, the maker of Barbie, to become the biggest toy maker in the world by sales.
+
+Business reporters at the time pointed out an amazing fact. LEGO buys plastic for around one dollar a kilo. And it sells it, shaped as bricks, for about seventy five dollars a kilo.
+
+That is the real magic of LEGO.
+
+And remember those theme parks the family had to sell? In twenty nineteen, the family's investment company, KIRKBI, teamed up with Blackstone and a Canadian pension fund to buy the whole company that runs Legoland. A deal worth around six billion pounds.
+
+Fourteen years after selling the parks to survive, the family bought them back.
+
+{before=0.4} So where is LEGO today?
+
+In twenty twenty five, LEGO made eighty three and a half billion Danish kroner. That is about thirteen billion dollars. Its net profit was more than two and a half billion dollars, the biggest in its history.
+
+It grew more than twice as fast as the toy market. It sells more than eight hundred and sixty different sets. And it employs more than thirty three thousand people.
+
+And it is still owned by the same family. The grandchildren and great grandchildren of a carpenter from Billund.
+
+So what is the lesson of LEGO?
+
+Maybe it is this. When LEGO tried to be everything, it almost died. When it went back to the one thing it did better than anyone, the little brick, it became an empire.
+
+A man lost his workshop twice to fire. He started making toys because nobody could afford his furniture. And the brick his son finished, just weeks before he died, is still clicking together in homes all over the world.
+
+Play well.
+
+{before=0.4} Now, we want to hear from you. Which empire should we uncover next? Tell us in the comments. And if you enjoyed this story, subscribe to Hidden Empires. There is always a secret behind the biggest names.
