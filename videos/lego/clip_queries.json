@@ -1,0 +1,21 @@
+{
+ "fire": ["fire burning wood", "house fire night", "flames close up"],
+ "embers": ["embers burning", "smoke ruins"],
+ "carpenter": ["carpenter woodworking", "woodworking workshop", "wood shavings plane"],
+ "varnish": ["varnish brush wood", "painting wood brush"],
+ "train": ["old train station", "steam train"],
+ "bricks": ["lego bricks", "building blocks toy", "toy bricks child"],
+ "kids": ["child playing toys", "kids building blocks"],
+ "gaming": ["video game controller", "kids playing video games"],
+ "factory": ["plastic factory machine", "injection molding", "factory production line"],
+ "pellets": ["plastic pellets", "plastic granules"],
+ "money": ["money counting cash", "dollar bills"],
+ "stockdown": ["stock market crash", "red stock chart"],
+ "office": ["business meeting tense", "boardroom meeting"],
+ "papers": ["documents papers desk", "signing contract"],
+ "park": ["amusement park rides", "theme park"],
+ "cinema": ["cinema audience", "movie theater"],
+ "city": ["city skyline night", "city aerial"],
+ "storm": ["storm clouds", "dark clouds timelapse"],
+ "snow": ["winter night village", "snow countryside"]
+}
