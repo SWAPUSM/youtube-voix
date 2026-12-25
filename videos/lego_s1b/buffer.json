@@ -1,0 +1,25 @@
+{
+ "metadata": {
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "fire",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/lego/short_fire.mp4",
+   "due": "2026-12-30T19:00:00.000Z",
+   "title": "LEGO Started With a Fire",
+   "text": "Before LEGO existed, the founder's two young sons burned down his workshop and his home. Then came the Great Depression. Full story on YouTube: Hidden Empires.\n\n#lego #history #entrepreneur #brandhistory #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 66600
+  }
+ ]
+}
