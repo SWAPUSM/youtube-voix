@@ -196,7 +196,7 @@ P[41] = [clip("gaming:2", 1, big="Game Boys. PlayStations.", cues={"big": "They 
          words(["\"Bricks are", "*the past.\"*"], at="They believed plastic", cues=["They believed plastic", "were the past"], size=140)]
 P[42] = [tl(YEARS, 1958, 1998, "1998", cues={"move": "In nineteen ninety eight"}),
          words(["First loss", "*in its history*"], at="LEGO posted its", cues=["posted its first loss", "in its history"], size=150, style="stamp")]
-P[43] = [clip("gaming:3", 1, big="Video games", cues={"big": "Video games"}),
+P[43] = [clip("gaming:2", 6, big="Video games", cues={"big": "Video games"}),
          clip("park:1", 1, at="Clothes. Watches.", big="Clothes. Watches. TV. Parks.", cues={"big": "More theme parks"}),
          words(["Almost nothing", "*to do with building*"], at="New toys that", cues=["almost nothing", "to do with building"], size=130)]
 P[44] = [clip("factory:0", 1, big="Inside the factories", cues={"big": "inside the factories"})]
