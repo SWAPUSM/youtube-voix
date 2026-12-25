@@ -43,7 +43,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Legoland Billund - Lufthavnen.jpg" by Legoland Billund Resort (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Legoland_Billund_-_Lufthavnen.jpg
 - "joystick, game, gamepad, controller, console, playstation, video games" by Im_kamma (Pixabay License), Pixabay: https://pixabay.com/videos/id-246909/
 - "office, conflict, discussion, colleagues, stress, female, male, workplace, lapto" by Samidurrakzai (Pixabay License), Pixabay: https://pixabay.com/videos/id-202135/
-- "video game, gamer, game controller, gameplay, television, hand, gaming, home ent" by ninosouza (Pixabay License), Pixabay: https://pixabay.com/videos/id-37255/
 - "fairground, amusement park, amusement ride, spinning ride, rotation, tilting, pa" by NickyPe (Pixabay License), Pixabay: https://pixabay.com/videos/id-120286/
 - "factory, automation, conveyor belt, production line, packaging machine, bottle, " by PHNguyen (Pixabay License), Pixabay: https://pixabay.com/videos/id-31325/
 - "Washing LEGO Bricks - 3.jpg" by Bill Ward from El Cerrito, CA, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Washing_LEGO_Bricks_-_3.jpg
