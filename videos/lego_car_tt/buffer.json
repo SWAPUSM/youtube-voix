@@ -1,0 +1,32 @@
+{
+ "metadata": {
+  "instagram": {
+   "type": "post",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "lego_bankrupt",
+   "due": "2026-12-29T15:00:00.000Z",
+   "title": "LEGO Almost Went Bankrupt",
+   "text": "LEGO almost went bankrupt in 2003. Today it makes $13 billion a year. Swipe for the hidden story 🧱\n\nSend this to someone who still has a box of LEGO.\nFull story on YouTube: Hidden Empires.\n\n#lego #legohistory #business #brandhistory #toys #hiddenempires",
+   "services": [
+    "tiktok"
+   ],
+   "images": [
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/lego/carousels/lego_bankrupt/01.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/lego/carousels/lego_bankrupt/02.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/lego/carousels/lego_bankrupt/03.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/lego/carousels/lego_bankrupt/04.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/lego/carousels/lego_bankrupt/05.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/lego/carousels/lego_bankrupt/06.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/lego/carousels/lego_bankrupt/07.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/lego/carousels/lego_bankrupt/08.jpg"
+   ]
+  }
+ ]
+}
