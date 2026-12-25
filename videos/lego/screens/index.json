@@ -1,0 +1,190 @@
+{
+ "lego_2025": {
+  "file": "lego_2025.png",
+  "url": "https://www.lego.com/en-us/aboutus/news/2026/march/the-lego-group-delivers-record-results-in-2025-driven-by-strong-brand-and-innovative-portfolio",
+  "domain": "lego.com",
+  "h1": [
+   186.671875,
+   260.5,
+   1253.328125,
+   375.5
+  ],
+  "mark": [
+   [
+    384,
+    2046.5,
+    789.921875,
+    2064.5
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "fortune_2014": {
+  "file": "fortune_2014.png",
+  "url": "https://fortune.com/2014/09/04/barbie-schmarbie-lego-is-now-the-worlds-top-toymaker/",
+  "domain": "fortune.com",
+  "h1": [
+   89,
+   260.59375,
+   181.015625,
+   280.59375
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "fortune_2019": {
+  "file": "fortune_2019.png",
+  "url": "https://fortune.com/2019/06/28/legoland-lego-family-acquires-theme-parks/",
+  "domain": "fortune.com",
+  "h1": [
+   89,
+   260.59375,
+   181.015625,
+   280.59375
+  ],
+  "mark": [
+   [
+    48,
+    355.59375,
+    575.453125,
+    403.59375
+   ],
+   [
+    48,
+    403.59375,
+    364.484375,
+    451.59375
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "blackstone_2005": {
+  "file": "blackstone_2005.png",
+  "url": "https://www.blackstone.com/news/press/major-new-force-in-european-leisure-as-blackstone-acquires-legoland/",
+  "domain": "blackstone.com",
+  "h1": [
+   240.5,
+   252,
+   1184.5,
+   540
+  ],
+  "mark": [
+   [
+    579.8125,
+    354,
+    1142.65625,
+    438
+   ],
+   [
+    582.4375,
+    450,
+    842.546875,
+    534
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "rte_2005": {
+  "file": "rte_2005.png",
+  "url": "https://www.rte.ie/news/business/2005/0713/65393-lego-business",
+  "domain": "rte.ie",
+  "h1": [
+   160,
+   146,
+   900,
+   186
+  ],
+  "mark": [
+   [
+    160,
+    144,
+    762.609375,
+    187
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "wharton": {
+  "file": "wharton.png",
+  "url": "https://knowledge.wharton.upenn.edu/article/innovation-almost-bankrupted-lego-until-it-rebuilt-with-a-better-blueprint/",
+  "domain": "knowledge.wharton.upenn.edu",
+  "h1": [
+   8,
+   29.4375,
+   1432,
+   66.4375
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "rte_2014": {
+  "file": "rte_2014.png",
+  "url": "https://www.rte.ie/news/business/2014/0904/641407-lego-results",
+  "domain": "rte.ie",
+  "h1": [
+   160,
+   146,
+   900,
+   226
+  ],
+  "mark": [
+   [
+    160,
+    144,
+    852.359375,
+    187
+   ],
+   [
+    160,
+    184,
+    305.125,
+    227
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "lego_fire": {
+  "file": "lego_fire.png",
+  "url": "https://www.lego.com/de-de/history/articles/c-disaster-strikes",
+  "domain": "lego.com",
+  "h1": [
+   376,
+   260.203125,
+   1408,
+   390
+  ],
+  "mark": [
+   [
+    261.328125,
+    458,
+    400.375,
+    474
+   ]
+  ],
+  "size": [
+   1440,
+   1600
+  ]
+ }
+}
