@@ -1,0 +1,79 @@
+# Credits images
+
+Images sous licence libre (domaine public, CC0 ou CC BY).
+
+Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette video.
+
+- "building block, toy, plastic, construction, piece, brick, green, yellow, wheel, " by Adam_Ausev_One (Pixabay License), Pixabay: https://pixabay.com/videos/id-225112/
+- "LEGOStoreFairviewMall10.JPG" by Raysonho @ Open Grid Scheduler / Grid Engine (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:LEGOStoreFairviewMall10.JPG
+- "storm, thunderstorm, ocean, sky, rain, waves, wind, dark-clouds, rough-sea, fury" by Macb3t (Pixabay License), Pixabay: https://pixabay.com/videos/id-16160/
+- "The LEGO Campus in Billund (2025)" by Michał Beim (CC BY 4.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=193681842
+- "LEGO house interior stairs" by Sintakso (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=81106617
+- "campfire, night, flame, fire, camp, burning, wood, outdoors, bonfire, sparks, or" by JoshuaWoroniecki (Pixabay License), Pixabay: https://pixabay.com/videos/id-257593/
+- "storm, cloud, dark, landscape, mountain, overcast, dramatic, atmospheric, thunde" by 46851258 (Pixabay License), Pixabay: https://pixabay.com/videos/id-278750/
+- "LEGO house exterior 02" by Sintakso (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=81106615
+- "Billund Kro - (1).jpg" by Hubertus (CC BY 2.5), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Billund_Kro_-_(1).jpg
+- "Ole Kirk Christiansen famille" by Unknown authorUnknown author (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=151769586
+- "Johan Thomas Lundbye - Bøndergårde i Vejby - 1843.jpg" by Johan Lundbye (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Johan_Thomas_Lundbye_-_B%C3%B8nderg%C3%A5rde_i_Vejby_-_1843.jpg
+- "Billund skyline.jpg" by HartOve (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Billund_skyline.jpg
+- "carpentry, woodworking, handmade, craftsmanship, wood, planer, tools, manual, ar" by AndyWolares (Pixabay License), Pixabay: https://pixabay.com/videos/id-166808/
+- "carpenter, hand plane, wood, woodworking, planing, hand tool, wood slab, live ed" by AndyWolares (Pixabay License), Pixabay: https://pixabay.com/videos/id-166807/
+- "fire, flames, wood, burn, campfire, heat, warmth, embers, glow, firewood, bonfir" by NickyPe (Pixabay License), Pixabay: https://pixabay.com/videos/id-192687/
+- "campfire, fire, flame, smoke, wood, ember, spark, night, twilight, campsite, out" by Engin_Akyurt (Pixabay License), Pixabay: https://pixabay.com/videos/id-236711/
+- "snow, village, winter, traditional, architecture, gassho, shirakawa, unesco, jap" by Kanenori (Pixabay License), Pixabay: https://pixabay.com/videos/id-327388/
+- "carpenter, woodworking, table saw, wood, lumber, hand, cutting, saw, workshop, c" by AndyWolares (Pixabay License), Pixabay: https://pixabay.com/videos/id-166809/
+- "Tiny wooden car toys (29044772760).jpg" by Thomas Quine (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tiny_wooden_car_toys_(29044772760).jpg
+- "Trade Aid Store Gifts, Wooden Car Model.jpg" by Ingolfson (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Trade_Aid_Store_Gifts,_Wooden_Car_Model.jpg
+- "brush, paint, painting, hand, wood, wooden surface, table, furniture, varnish, c" by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-6385/
+- "steam locomotive, steam train, railway station, train platform, railway track, a" by FelicioFato (Pixabay License), Pixabay: https://pixabay.com/videos/id-14953/
+- "aerial view, village, town, winter, snow, dusk, blue hour, night light, city lig" by Ibrahim1980 (Pixabay License), Pixabay: https://pixabay.com/videos/id-167115/
+- "timber, wood, woodworking, workshop, table saw, circular saw, saw blade, lumber," by AliceSilver (Pixabay License), Pixabay: https://pixabay.com/videos/id-91377/
+- "Grindsted Kirke - (1)" by Hubertus (CC BY 2.5), wikimedia: https://commons.wikimedia.org/w/index.php?curid=2200856
+- "fireplace, fire, flames, warmth, cosy, heat, glowing, burning, hearth, campfire," by RelaxVideos (Pixabay License), Pixabay: https://pixabay.com/videos/id-1971/
+- "fireplace, flames, cozy, warm, log, burning, hearth, winter, embers, crackle, wo" by MountainDweller (Pixabay License), Pixabay: https://pixabay.com/videos/id-190776/
+- "lego.com" by lego.com (screenshot (commentary)), Screenshot: https://www.lego.com/de-de/history/articles/c-disaster-strikes
+- "Ole Christiansen Give" by Unknown authorUnknown author (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=151769402
+- "Wittmann 2026 (13).jpg" by Bricetofly (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Wittmann_2026_(13).jpg
+- "Arburg-swiss plastic 2026.jpg" by Bricetofly (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Arburg-swiss_plastic_2026.jpg
+- "drawing, coloring, student, school, classroom, education, concentration, marker," by AlexKopeykin (Pixabay License), Pixabay: https://pixabay.com/videos/id-106701/
+- "Nyhavn Copenhagen 2014 10.jpg" by Julian Herzog (Website) (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Nyhavn_Copenhagen_2014_10.jpg
+- "child, girl, toy, building-block, plastic-brick, play, pretend-play, constructio" by KukNatalya (Pixabay License), Pixabay: https://pixabay.com/videos/id-31931/
+- "Washing LEGO Bricks - 1.jpg" by Bill Ward from El Cerrito, CA, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Washing_LEGO_Bricks_-_1.jpg
+- "Zona LEGO de la Biblioteca Nacional de El Salvador.jpg" by Casa Presidencial El Salvador (CC0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Zona_LEGO_de_la_Biblioteca_Nacional_de_El_Salvador.jpg
+- "Legoland Hovedindgang 1968" by Legoland Billund Resort (CC BY 3.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=65515696
+- "Legoland Billund - Lufthavnen.jpg" by Legoland Billund Resort (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Legoland_Billund_-_Lufthavnen.jpg
+- "joystick, game, gamepad, controller, console, playstation, video games" by Im_kamma (Pixabay License), Pixabay: https://pixabay.com/videos/id-246909/
+- "office, conflict, discussion, colleagues, stress, female, male, workplace, lapto" by Samidurrakzai (Pixabay License), Pixabay: https://pixabay.com/videos/id-202135/
+- "video game, gamer, gaming, gamepad, controller, joystick, hand, monitor, screen," by ninosouza (Pixabay License), Pixabay: https://pixabay.com/videos/id-37253/
+- "fairground, amusement park, amusement ride, spinning ride, rotation, tilting, pa" by NickyPe (Pixabay License), Pixabay: https://pixabay.com/videos/id-120286/
+- "factory, automation, conveyor belt, production line, packaging machine, bottle, " by PHNguyen (Pixabay License), Pixabay: https://pixabay.com/videos/id-31325/
+- "Washing LEGO Bricks - 3.jpg" by Bill Ward from El Cerrito, CA, USA (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Washing_LEGO_Bricks_-_3.jpg
+- "production, factory, bottles, liquid, conveyor, automated, industrial, filling, " by PrakashChavda (Pixabay License), Pixabay: https://pixabay.com/videos/id-81241/
+- "Lego minifigure statue.jpg" by DC (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Lego_minifigure_statue.jpg
+- "Presenter at Lego Bricks Cascade 2018.jpg" by Pete Forsyth (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Presenter_at_Lego_Bricks_Cascade_2018.jpg
+- "teamwork, team, meeting, presentation, presenter, office, business, collaboratio" by DespiertaYa (Pixabay License), Pixabay: https://pixabay.com/videos/id-273922/
+- "man, professional, businessman, lawyer, attorney, suit, tie, beard, confidence, " by Roque_dg (Pixabay License), Pixabay: https://pixabay.com/videos/id-198887/
+- "Lego firefighter with real fire in background.jpg" by Shixart1985 (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Lego_firefighter_with_real_fire_in_background.jpg
+- "female teacher, preschool, young child, early learning, education, classroom, ed" by u_1hbl77nf3n (Pixabay License), Pixabay: https://pixabay.com/videos/id-185023/
+- "writing, hand, pen, ballpoint pen, paper, handwriting, note, note-taking, desk, " by u_ptap8vcm8a (Pixabay License), Pixabay: https://pixabay.com/videos/id-170117/
+- "RiseRenderV2.jpg" by Roberto Garay Barthell Ee100duna (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:RiseRenderV2.jpg
+- "Entrance to Legoland Windsor.jpg" by Rob Young profile (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Entrance_to_Legoland_Windsor.jpg
+- "Legoland Theme Parks around the World as of 2023.png" by HansBrooke97 (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Legoland_Theme_Parks_around_the_World_as_of_2023.png
+- "blackstone.com" by blackstone.com (screenshot (commentary)), Screenshot: https://www.blackstone.com/news/press/major-new-force-in-european-leisure-as-blackstone-acquires-legoland/
+- "rte.ie" by rte.ie (screenshot (commentary)), Screenshot: https://www.rte.ie/news/business/2005/0713/65393-lego-business
+- "230204-N-TG517-172 - Visitors build LEGO ship models during Naval Museum's 12th Annual Brick by Brick; LEGO Shipbuilding event.jpg" by Max Lonzanida (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:230204-N-TG517-172_-_Visitors_build_LEGO_ship_models_during_Naval_Museum%27s_12th_Annual_Brick_by_Brick;_LEGO_Shipbuilding_event.jpg
+- "【清明上河圖 Lego 樂高版】成功打破健力士世界紀錄，成為全球最大的樂高立體情景模型！【廣東話｜中文字幕】.webm" by YouTube (香港背包) (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:%E3%80%90%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9C%96_Lego_%E6%A8%82%E9%AB%98%E7%89%88%E3%80%91%E6%88%90%E5%8A%9F%E6%89%93%E7%A0%B4%E5%81%A5%E5%8A%9B%E5%A3%AB%E4%B8%96%E7%95%8C%E7%B4%80%E9%8C%84%EF%BC%8C%E6%88%90%E7%82%BA%E5%85%A8%E7%90%83%E6%9C%80%E5%A4%A7%E7%9A%84%E6%A8%82%E9%AB%98%E7%AB%8B%E9%AB%94%E6%83%85%E6%99%AF%E6%A8%A1%E5%9E%8B%EF%BC%81%E3%80%90%E5%BB%A3%E6%9D%B1%E8%A9%B1%EF%BD%9C%E4%B8%AD%E6%96%87%E5%AD%97%E5%B9%95%E3%80%91.webm
+- "Legoland California - 52871740219.jpg" by Jeremy Thompson (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Legoland_California_-_52871740219.jpg
+- "cinema seats, cinema, armchairs, public" by LaDoncella (Pixabay License), Pixabay: https://pixabay.com/videos/id-246231/
+- "rte.ie" by rte.ie (screenshot (commentary)), Screenshot: https://www.rte.ie/news/business/2014/0904/641407-lego-results
+- "Legoland Resort Hotel Windsor.jpg" by Dave Catchpole (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Legoland_Resort_Hotel_Windsor.jpg
+- "fortune.com" by fortune.com (screenshot (commentary)), Screenshot: https://fortune.com/2019/06/28/legoland-lego-family-acquires-theme-parks/
+- "LEGO Innovation House" by Michał Beim (CC BY 4.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=193682218
+- "lego.com" by lego.com (screenshot (commentary)), Screenshot: https://www.lego.com/en-us/aboutus/news/2026/march/the-lego-group-delivers-record-results-in-2025-driven-by-strong-brand-and-innovative-portfolio
+- "Lego store Rock Ctr 2022 jeh.jpg" by Jim.henderson (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Lego_store_Rock_Ctr_2022_jeh.jpg
+- "Legoland California - 52871740029.jpg" by Jeremy Thompson (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Legoland_California_-_52871740029.jpg
+- "storm, rain, rainstorm, storm-cloud, dark-cloud, rain-shower, downpour, weather," by adege (Pixabay License), Pixabay: https://pixabay.com/videos/id-173330/
+- "child, toy, building-block, construction-set, plastic, toy-vehicle, wheel, toy-p" by Adam_Ausev_One (Pixabay License), Pixabay: https://pixabay.com/videos/id-225113/
+- "fire, flame, campfire, heat, wood, burning, ignite, red, combustion, blaze, glow" by gustavo_belemmi (Pixabay License), Pixabay: https://pixabay.com/videos/id-3742/
+- "woodworking, plunge-saw, circular-saw, saw, wood, timber, pine, countertop, plan" by romyrwood (Pixabay License), Pixabay: https://pixabay.com/videos/id-125458/
+- "Saigon, landscape, Vietnam, travel, light, city, cityscape, night, reflection, r" by kieutruongphoto (Pixabay License), Pixabay: https://pixabay.com/videos/id-14385/
