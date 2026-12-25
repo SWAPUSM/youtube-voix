@@ -1,0 +1,82 @@
+{
+ "accent": [
+  228,
+  40,
+  32
+ ],
+ "gold": [
+  255,
+  212,
+  0
+ ],
+ "handle": "@thehiddenempirestv",
+ "carousels": [
+  {
+   "key": "lego_bankrupt",
+   "due": "2026-12-29T15:00:00.000Z",
+   "caption": "LEGO almost went bankrupt in 2003. Today it makes $13 billion a year. Swipe for the hidden story 🧱\n\nSend this to someone who still has a box of LEGO.\nFull story on YouTube: Hidden Empires.\n\n#lego #legohistory #business #brandhistory #toys #hiddenempires",
+   "slides": [
+    {
+     "kind": "cover",
+     "photo": "real:legohouse:0",
+     "kicker": "The hidden empire of LEGO",
+     "title": "LEGO almost went *bankrupt*",
+     "size": 140
+    },
+    {
+     "kind": "fact",
+     "photo": "real:ole_pt:0",
+     "n": "1",
+     "kicker": "1932",
+     "title": "A carpenter *with no customers*",
+     "body": "During the Great Depression, Ole Kirk Christiansen started making <b>wooden toys</b> in Billund, Denmark."
+    },
+    {
+     "kind": "fact",
+     "photo": "real:billund:3",
+     "n": "2",
+     "kicker": "1934",
+     "title": "The name won *a bottle of wine*",
+     "body": "\"Leg godt\" means <b>play well</b>. He ran a contest among his staff for the name. And won it himself."
+    },
+    {
+     "kind": "fact",
+     "photo": "real:bricks:5",
+     "n": "3",
+     "kicker": "1958",
+     "title": "The brick that *still clicks*",
+     "body": "Studs on top, tubes underneath. A 1958 brick still fits <b>a brick made today</b>."
+    },
+    {
+     "kind": "fact",
+     "photo": "real:minifig:0",
+     "n": "4",
+     "kicker": "2004",
+     "title": "14,000 pieces. *90% used once.*",
+     "body": "Some sets cost more to make than <b>the price on the box</b>. In 2003, LEGO lost about $300 million."
+    },
+    {
+     "kind": "fact",
+     "photo": "real:legoland:2",
+     "n": "5",
+     "kicker": "2005",
+     "title": "They sold *Legoland*",
+     "body": "70% of the parks went to Blackstone for <b>€375 million</b>. In 2019, the family bought them back."
+    },
+    {
+     "kind": "fact",
+     "photo": "real:store:3",
+     "n": "6",
+     "kicker": "2025",
+     "title": "$13 billion. *A record.*",
+     "body": "About <b>$13 billion</b> in revenue and $2.6 billion in profit. Still owned by the same family."
+    },
+    {
+     "kind": "end",
+     "photo": "real:billund:6",
+     "title": "It tried to be everything. *Then it went back to the brick.*"
+    }
+   ]
+  }
+ ]
+}
