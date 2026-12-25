@@ -1,0 +1,85 @@
+{
+ "metadata": {
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "loss",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/lego/short_loss.mp4",
+   "due": "2026-12-28T19:00:00.000Z",
+   "title": "LEGO Was Selling Sets at a Loss. Nobody Knew.",
+   "text": "In 2003, some LEGO sets cost more to make than the price on the box. LEGO lost about $300 million that year. Full story on YouTube: Hidden Empires.\n\n#lego #business #bankruptcy #brandhistory #money #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 73800
+  },
+  {
+   "key": "pieces",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/lego/short_pieces.mp4",
+   "due": "2026-12-29T19:00:00.000Z",
+   "title": "14,000 Pieces Almost Killed LEGO",
+   "text": "By 2004, LEGO made more than 14,000 different pieces. 90% of the new ones were used in just one set. Full story on YouTube: Hidden Empires.\n\n#lego #business #toys #brandhistory #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 70300
+  },
+  {
+   "key": "fire",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/lego/short_fire.mp4",
+   "due": "2026-12-30T19:00:00.000Z",
+   "title": "LEGO Started With a Fire",
+   "text": "Before LEGO existed, the founder's two young sons burned down his workshop and his home. Then came the Great Depression. Full story on YouTube: Hidden Empires.\n\n#lego #history #entrepreneur #brandhistory #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 66600
+  },
+  {
+   "key": "duck",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/lego/short_duck.mp4",
+   "due": "2026-12-31T19:00:00.000Z",
+   "title": "The Wooden Duck That Made LEGO",
+   "text": "The LEGO founder sent his son back out to varnish a batch of wooden ducks. One missing coat. Only the best is good enough. Full story on YouTube: Hidden Empires.\n\n#lego #history #quality #entrepreneur #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 65600
+  },
+  {
+   "key": "name",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/lego/short_name.mp4",
+   "due": "2027-01-01T19:00:00.000Z",
+   "title": "How LEGO Got Its Name",
+   "text": "LEGO got its name from a contest. The prize was a bottle of homemade wine. And the boss won it himself. Full story on YouTube: Hidden Empires.\n\n#lego #funfacts #history #brandhistory #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 70100
+  },
+  {
+   "key": "legoland",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/lego/short_legoland.mp4",
+   "due": "2027-01-02T19:00:00.000Z",
+   "title": "LEGO Sold Legoland. Then Bought It Back.",
+   "text": "To survive, LEGO sold 70% of its Legoland parks in 2005. Fourteen years later, the family bought them back in a £6 billion deal. Full story on YouTube: Hidden Empires.\n\n#lego #legoland #business #money #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 105900
+  }
+ ]
+}
