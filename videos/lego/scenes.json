@@ -330,7 +330,7 @@
      ]
     },
     {
-     "clip": "clips:storm:1",
+     "clip": "clips:city:4",
      "start": 1,
      "big": "A question nobody dared ask",
      "cues": {
@@ -695,7 +695,7 @@
     {
      "img": true,
      "pick": "real:woodtoys:2",
-     "big": "The wooden duck",
+     "big": "Wooden toys",
      "cues": {
       "big": "a wooden duck"
      },
@@ -851,15 +851,11 @@
    "p": 23,
    "shots": [
     {
-     "words": [
-      "The winner:",
-      "*Ole himself.*"
-     ],
-     "size": 160,
-     "style": "stamp",
+     "img": true,
+     "pick": "real:ole_pt:0",
+     "big": "The winner: Ole himself",
      "cues": {
-      "w0": "And the winner",
-      "w1": "was Ole himself"
+      "big": "was Ole himself"
      }
     }
    ]
@@ -885,9 +881,9 @@
      "size": 230,
      "style": "stamp",
      "cues": {
-      "w0": "joined them together"
+      "w0": "LEGO"
      },
-     "at": "LEGO"
+     "at": "and he joined"
     }
    ]
   },
@@ -952,13 +948,6 @@
       "big": "a fire tore through the LEGO factory"
      },
      "at": "a fire tore"
-    },
-    {
-     "screen": "lego_fire",
-     "cues": {
-      "mark": "all of it"
-     },
-     "at": "Every model, every"
     }
    ]
   },
@@ -1779,15 +1768,11 @@
      }
     },
     {
-     "words": [
-      "Outside",
-      "*the family*"
-     ],
-     "size": 160,
-     "style": "stamp",
+     "clip": "clips:office:5",
+     "start": 1,
+     "big": "Outside the family",
      "cues": {
-      "w0": "for the first time ever",
-      "w1": "outside the family"
+      "big": "outside the family"
      },
      "at": "And for the"
     }
@@ -1797,11 +1782,13 @@
    "p": 60,
    "shots": [
     {
-     "clip": "clips:office:4",
-     "start": 1,
-     "big": "Jørgen Vig Knudstorp",
+     "words": [
+      "Jørgen Vig",
+      "*Knudstorp*"
+     ],
+     "size": 150,
      "cues": {
-      "big": "Jørgen Vig Knudstorp"
+      "w0": "Jørgen Vig Knudstorp"
      }
     },
     {
@@ -2047,15 +2034,6 @@
      "cues": {
       "big": "listening to the fans"
      }
-    },
-    {
-     "clip": "clips:bricks:3",
-     "start": 1,
-     "big": "Adult builders",
-     "cues": {
-      "big": "their own creations"
-     },
-     "at": "The adults who"
     }
    ]
   },
@@ -2174,14 +2152,11 @@
    "p": 75,
    "shots": [
     {
-     "words": [
-      "Plastic:",
-      "*$1 a kilo*"
-     ],
-     "size": 150,
+     "clip": "clips:money:3",
+     "start": 1,
+     "big": "Plastic: $1 a kilo",
      "cues": {
-      "w0": "Business reporters",
-      "w1": "one dollar a kilo"
+      "big": "one dollar a kilo"
      }
     },
     {
@@ -2290,12 +2265,6 @@
    "p": 80,
    "shots": [
     {
-     "screen": "lego_2025",
-     "cues": {
-      "mark": "eighty three and a half billion"
-     }
-    },
-    {
      "hf": "hero_number",
      "data": {
       "value": 13,
@@ -2314,8 +2283,7 @@
        "count",
        0.9
       ]
-     ],
-     "at": "That is about"
+     ]
     },
     {
      "words": [
@@ -2444,8 +2412,8 @@
    "p": 85,
    "shots": [
     {
-     "clip": "clips:fire:5",
-     "start": 1,
+     "clip": "clips:fire:1",
+     "start": 6,
      "big": "Two fires",
      "cues": {
       "big": "twice to fire"

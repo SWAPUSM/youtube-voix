@@ -118,7 +118,7 @@ P[1] = [clip("blocks:5", 1, big="2003", cues={"big": "In two thousand three"}),
         real("store:1", at="was losing money", big="Losing money on every box", cues={"big": "very boxes it sold"}),
         words(["Nobody", "*knew.*"], at="And nobody inside", cues=["And nobody inside", "the company knew"], size=170)]
 P[2] = [hero(800, "eight hundred million dollars", pick="clips:money:0", prefix="$", suffix="M", kicker="LEGO's debt", sub="2003"),
-        clip("storm:1", 1, at="And the people", big="A question nobody dared ask", cues={"big": "no one had dared"})]
+        clip("city:4", 1, at="And the people", big="A question nobody dared ask", cues={"big": "no one had dared"})]
 P[3] = [words(["The end", "*of LEGO?*"], cues=["Was this the end", "of LEGO"], size=170, style="stamp")]
 P[4] = [hero(13, "thirteen billion dollars", pick="campus:0", prefix="$", suffix="B", kicker="LEGO revenue", sub="2025, a record"),
         real("legohouse:0", at="It is the", big="Biggest toy maker on Earth", cues={"big": "biggest toy maker on the planet"})]
@@ -145,7 +145,7 @@ P[14] = [clip("carpenter:2", 1, big="An idea", cues={"big": "he had an idea"}),
          words(["A small gift", "*for children*"], at="If people could", cues=["could still afford", "for their children"], size=140)]
 P[15] = [tl(YEARS, 1916, 1932, "1932", cues={"move": "In nineteen thirty two"}),
          real("woodtoys:0", at="Little cars", label="Wooden toy cars", move="push"),
-         real("woodtoys:2", at="and a wooden duck", big="The wooden duck", cues={"big": "a wooden duck"})]
+         real("woodtoys:2", at="and a wooden duck", big="Wooden toys", cues={"big": "a wooden duck"})]
 # ------------------------------------------------------------------ le canard
 P[16] = [words(["Obsessed", "*with quality*"], cues=["obsessed with quality"], size=150)]
 P[17] = [clip("varnish:1", 1, big="3 coats of varnish", cues={"big": "three coats of varnish"}),
@@ -159,14 +159,13 @@ P[20] = [words(["One day, LEGO", "*would forget it.*"], cues=["Keep that sentenc
 # ------------------------------------------------------------------ le nom
 P[21] = [real("billund:3", big="A name", cues={"big": "needed a name"}, style="lower")]
 P[22] = [words(["The prize:", "*homemade wine*"], cues=["organized a competition", "his own homemade wine"], size=150)]
-P[23] = [words(["The winner:", "*Ole himself.*"], cues=["And the winner", "was Ole himself"], size=160, style="stamp")]
+P[23] = [real("ole_pt:0", big="The winner: Ole himself", cues={"big": "was Ole himself"})]
 P[24] = [words(["LEG GODT", "*= play well*"], cues=["leg godt", "mean play well"], size=160),
-         words(["*LEGO*"], at="LEGO", cues=["joined them together"], size=230, style="stamp")]
+         words(["*LEGO*"], at="and he joined", cues=["LEGO"], size=230, style="stamp")]
 P[25] = [words(["Latin: lego =", "*I put together*"], cues=["In Latin", "I put together"], size=140)]
 P[26] = [clip("fire:1", 1, big="Fire, again", cues={"big": "fire struck again"})]
 P[27] = [tl(YEARS, 1932, 1942, "March 20, 1942", cues={"move": "March twentieth"}),
-         clip("fire:2", 1, at="a fire tore", big="The factory burns", cues={"big": "a fire tore through the LEGO factory"}),
-         screen("lego_fire", at="Every model, every", mark="all of it")]
+         clip("fire:2", 1, at="a fire tore", big="The factory burns", cues={"big": "a fire tore through the LEGO factory"})]
 P[28] = [clip("embers:1", 1, big="He almost gave up", cues={"big": "almost broke his will"}),
          words(["For his sons.", "*For his workers.*"], at="What made him", cues=["What made him rebuild", "to his workers"], size=130)]
 P[29] = [real("ole_pt:3", big="Every toy, redrawn by hand", cues={"big": "He drew every toy again"}),
@@ -225,8 +224,8 @@ P[57] = [clip("office:3", 1, big="A choice never made before", cues={"big": "nev
 P[58] = [words(["Founder → son", "*→ grandson*"], cues=["The founder, then his son", "then his grandson"], size=140),
          words(["Kjeld Kirk", "*Kristiansen*"], at="Kjeld Kirk Kristiansen", cues=["Kjeld Kirk Kristiansen"], size=150)]
 P[59] = [tl(YEARS, 1998, 2004, "2004", cues={"move": "But in two thousand four"}),
-         words(["Outside", "*the family*"], at="And for the", cues=["for the first time ever", "outside the family"], size=160, style="stamp")]
-P[60] = [clip("office:4", 1, big="Jørgen Vig Knudstorp", cues={"big": "Jørgen Vig Knudstorp"}),
+         clip("office:5", 1, at="And for the", big="Outside the family", cues={"big": "outside the family"})]
+P[60] = [words(["Jørgen Vig", "*Knudstorp*"], cues=["Jørgen Vig Knudstorp"], size=150),
          words(["Never ran", "*a big company*"], at="He had never", cues=["He had never run", "a big company"], size=140)]
 P[61] = [quote("If we continue like this, in a few years, there will be no LEGO.", "Jørgen Vig Knudstorp",
                cue="If we continue like this")]
@@ -247,8 +246,7 @@ P[67] = [tl(YEARS, 2004, 2004, "2005", cues={"move": "In two thousand five"}),
 P[68] = [real("legoland:0", big="Selling the family jewels", cues={"big": "the family jewels"})]
 P[69] = [screen("rte_2005", mark="exactly the right time"),
          words(["Debt", "*paid down.*"], at="LEGO paid down", cues=["paid down its debt"], size=170)]
-P[70] = [real("bricks:2", big="Listening to the fans", cues={"big": "listening to the fans"}),
-         clip("bricks:3", 1, at="The adults who", big="Adult builders", cues={"big": "their own creations"})]
+P[70] = [real("bricks:2", big="Listening to the fans", cues={"big": "listening to the fans"})]
 P[71] = [words(["The numbers", "*turned.*"], cues=["And slowly", "the numbers turned"], size=170)]
 # ------------------------------------------------------------------ chapitre 6 : le retour
 P[72] = [chapter("The comeback", "Chapter 6", pick="legoland2:6")]
@@ -257,7 +255,7 @@ P[73] = [tl(YEARS, 2004, 2014, "2014", cues={"move": "In two thousand fourteen"}
          words(["Sales", "*exploded.*"], at="Sales exploded", cues=["Sales exploded"], size=180)]
 P[74] = [screen("rte_2014", mark="LEGO passed Mattel"),
          words(["World's", "*#1 toy maker*"], at="to become the", cues=["the biggest toy maker", "by sales"], size=150, style="stamp")]
-P[75] = [words(["Plastic:", "*$1 a kilo*"], cues=["Business reporters", "one dollar a kilo"], size=150),
+P[75] = [clip("money:3", 1, big="Plastic: $1 a kilo", cues={"big": "one dollar a kilo"}),
          words(["Bricks:", "*$75 a kilo*"], at="And it sells", cues=["And it sells it", "seventy five dollars a kilo"], size=150)]
 P[76] = [words(["The real", "*magic.*"], cues=["the real magic"], size=180, style="stamp")]
 P[77] = [real("legoland:3", big="The parks they had to sell", cues={"big": "had to sell"}),
@@ -266,8 +264,7 @@ P[77] = [real("legoland:3", big="The parks they had to sell", cues={"big": "had 
 P[78] = [words(["14 years later:", "*bought back.*"], cues=["Fourteen years", "bought them back"], size=140, style="stamp")]
 # ------------------------------------------------------------------ aujourd'hui
 P[79] = [real("legohouse:1", big="LEGO today", cues={"big": "where is LEGO today"})]
-P[80] = [screen("lego_2025", mark="eighty three and a half billion"),
-         hero(13, "about thirteen billion dollars", at="That is about", pick="clips:city:2", prefix="$", suffix="B", kicker="Revenue 2025", sub="DKK 83.5 billion"),
+P[80] = [hero(13, "about thirteen billion dollars", pick="clips:city:2", prefix="$", suffix="B", kicker="Revenue 2025", sub="DKK 83.5 billion"),
          words(["Record profit:", "*$2.6 billion*"], at="Its net profit", cues=["Its net profit", "biggest in its history"], size=140)]
 P[81] = [words(["2x faster", "*than the market*"], cues=["twice as fast", "the toy market"], size=150),
          real("store:3", at="It sells more", big="860+ sets", cues={"big": "eight hundred and sixty"}),
@@ -278,7 +275,7 @@ P[83] = [words(["The", "*lesson?*"], cues=["the lesson of LEGO"], size=180)]
 P[84] = [clip("storm:5", 1, big="Trying to be everything", cues={"big": "tried to be everything"}),
          clip("blocks:4", 1, at="When it went", big="Back to the brick", cues={"big": "the little brick"}),
          words(["An", "*empire.*"], at="it became an", cues=["it became an empire"], size=200, style="stamp")]
-P[85] = [clip("fire:5", 1, big="Two fires", cues={"big": "twice to fire"}),
+P[85] = [clip("fire:1", 6, big="Two fires", cues={"big": "twice to fire"}),
          clip("carpenter:4", 1, at="He started making", big="Toys instead of furniture", cues={"big": "afford his furniture"}),
          real("legohouse:2", at="And the brick", big="Still clicking", cues={"big": "still clicking together"})]
 P[86] = [words(["*Play well.*"], cues=["Play well"], size=220, style="stamp")]
