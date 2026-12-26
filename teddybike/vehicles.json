@@ -79,16 +79,6 @@
    881
   ]
  },
- "suzuki-swift": {
-  "name": "Suzuki Swift",
-  "category": "Car \u00b7 city",
-  "price": 900,
-  "type": "car",
-  "size": [
-   1040,
-   610
-  ]
- },
  "toyota-yaris": {
   "name": "Toyota Yaris",
   "category": "Car \u00b7 city",
@@ -107,16 +97,6 @@
   "size": [
    1086,
    528
-  ]
- },
- "mazda-2": {
-  "name": "Mazda 2",
-  "category": "Car \u00b7 city",
-  "price": 1300,
-  "type": "car",
-  "size": [
-   1097,
-   533
   ]
  },
  "toyota-hilux-revo": {

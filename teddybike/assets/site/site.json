@@ -39,14 +39,12 @@
   "Tmax 560": 3874
  },
  "cars": {
-  "h": 3510,
+  "h": 2636,
   "Our cars": 129,
-  "Swift": 605,
-  "Yaris": 1041,
-  "Ativ": 1504,
-  "Mazda 2": 1941,
-  "Hilux Revo": 2377,
-  "Fortuner": 2814
+  "Yaris": 605,
+  "Ativ": 1041,
+  "Hilux Revo": 1504,
+  "Fortuner": 1941
  },
  "vehicle-honda-click-125": {
   "h": 2476,
@@ -96,12 +94,6 @@
   "Conditions & documents": 826,
   "Book this vehicle": 1299
  },
- "vehicle-suzuki-swift": {
-  "h": 2347,
-  "Swift": 476,
-  "Conditions & documents": 717,
-  "Book this vehicle": 1191
- },
  "vehicle-toyota-yaris": {
   "h": 2325,
   "Yaris": 454,
@@ -113,12 +105,6 @@
   "Ativ": 469,
   "Conditions & documents": 711,
   "Book this vehicle": 1184
- },
- "vehicle-mazda-2": {
-  "h": 2342,
-  "Mazda 2": 471,
-  "Conditions & documents": 713,
-  "Book this vehicle": 1186
  },
  "vehicle-toyota-hilux-revo": {
   "h": 2388,

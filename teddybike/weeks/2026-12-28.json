@@ -1,0 +1,435 @@
+{
+ "monday": "2026-12-28",
+ "theme": "Your first day on Samui (story) + 3 beaches to ride to",
+ "reel": {
+  "style": "story",
+  "bg": "site:samui/silver-beach-view",
+  "voiceover": {
+   "engine": "elevenlabs",
+   "voice": "Liam (TX3LPaxmHKxFdv7VOQHJ)",
+   "model": "eleven_multilingual_v2",
+   "url": "https://elevenlabsusercontent.com/database/workspace/ac6412df326a4d8fb812b8d837c6043b/content_generation/nCjku1zi6sbahk3iUYxe/yDuEMU2Vob9mzADnxpwl/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-multilingual-v2_You%20just%20landed_2026-12-26T16%3A12%3A01.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-multilingual-v2_You%2520just%2520landed_2026-12-26T16%253A12%253A01.mp3&Expires=1798394400&KeyName=assets-cdn-key-1&Signature=dmA3GfudtDE9UjS9R8tCLrWeZmo=",
+   "url2": "https://storage.googleapis.com/xi-backend/database/workspace/ac6412df326a4d8fb812b8d837c6043b/content_generation/nCjku1zi6sbahk3iUYxe/yDuEMU2Vob9mzADnxpwl/content.mp3?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=xi-backend-prod%40xi-labs.iam.gserviceaccount.com%2F20261226%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261226T161203Z&X-Goog-Expires=90000&X-Goog-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-multilingual-v2_You%20just%20landed_2026-12-26T16%3A12%3A01.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-multilingual-v2_You%2520just%2520landed_2026-12-26T16%253A12%253A01.mp3&X-Goog-Signature=87d6b69b771cb01318a66a2e0331284c0f04e84430f2eef03c911454351c98351c43c12d35c004aa0d63655c5fd48530c6a28947b5922f6697cf85d0368370fba6326a7fbbb1bcec327b82fa067c78ec4695d7e5579763b0fb546a6431480cebe45bbe68bb1cacaf77a7daac2aa258c79461e49be3b105ea69280cafa9abe44be4675c9844d08bf53ff61b6e1dd7f26ed3be8b94d8fe2158d2b60ccae68f75f38dec99801c9322c4b8cd750857ce022d6ea6b68354b22aeb4bfe7b91bb3c93d0405ec304e2d4fc794291c08100a547a3d03138c7cc22046a8120847cf96def4afd6ead49e2ad7b65c338eeea0d2fec4cca4b0e04d7981ce0cca6c2cfedb96486",
+   "words": [
+    {
+     "text": "You",
+     "start": 0,
+     "end": 0.151
+    },
+    {
+     "text": "just",
+     "start": 0.221,
+     "end": 0.348
+    },
+    {
+     "text": "landed",
+     "start": 0.395,
+     "end": 0.65
+    },
+    {
+     "text": "in",
+     "start": 0.685,
+     "end": 0.731
+    },
+    {
+     "text": "Koh",
+     "start": 0.801,
+     "end": 0.987
+    },
+    {
+     "text": "Samui.",
+     "start": 1.022,
+     "end": 1.602
+    },
+    {
+     "text": "Now",
+     "start": 1.985,
+     "end": 2.159
+    },
+    {
+     "text": "you",
+     "start": 2.229,
+     "end": 2.299
+    },
+    {
+     "text": "need",
+     "start": 2.345,
+     "end": 2.485
+    },
+    {
+     "text": "wheels.",
+     "start": 2.531,
+     "end": 3.1
+    },
+    {
+     "text": "Scooters",
+     "start": 3.344,
+     "end": 3.727
+    },
+    {
+     "text": "start",
+     "start": 3.75,
+     "end": 3.947
+    },
+    {
+     "text": "at",
+     "start": 3.994,
+     "end": 4.063
+    },
+    {
+     "text": "250",
+     "start": 4.098,
+     "end": 4.807
+    },
+    {
+     "text": "baht",
+     "start": 4.876,
+     "end": 5.062
+    },
+    {
+     "text": "a",
+     "start": 5.108,
+     "end": 5.132
+    },
+    {
+     "text": "day.",
+     "start": 5.19,
+     "end": 5.654
+    },
+    {
+     "text": "Pick",
+     "start": 5.979,
+     "end": 6.177
+    },
+    {
+     "text": "your",
+     "start": 6.223,
+     "end": 6.327
+    },
+    {
+     "text": "ride",
+     "start": 6.385,
+     "end": 6.583
+    },
+    {
+     "text": "on",
+     "start": 6.606,
+     "end": 6.664
+    },
+    {
+     "text": "our",
+     "start": 6.699,
+     "end": 6.792
+    },
+    {
+     "text": "website.",
+     "start": 6.838,
+     "end": 7.535
+    },
+    {
+     "text": "Helmets",
+     "start": 7.779,
+     "end": 8.255
+    },
+    {
+     "text": "and",
+     "start": 8.429,
+     "end": 8.626
+    },
+    {
+     "text": "a",
+     "start": 8.673,
+     "end": 8.696
+    },
+    {
+     "text": "phone",
+     "start": 8.742,
+     "end": 8.986
+    },
+    {
+     "text": "holder",
+     "start": 9.009,
+     "end": 9.265
+    },
+    {
+     "text": "are",
+     "start": 9.323,
+     "end": 9.439
+    },
+    {
+     "text": "included.",
+     "start": 9.474,
+     "end": 9.996
+    },
+    {
+     "text": "Then",
+     "start": 10.379,
+     "end": 10.588
+    },
+    {
+     "text": "send",
+     "start": 10.67,
+     "end": 10.844
+    },
+    {
+     "text": "us",
+     "start": 10.902,
+     "end": 10.983
+    },
+    {
+     "text": "a",
+     "start": 11.029,
+     "end": 11.053
+    },
+    {
+     "text": "message",
+     "start": 11.099,
+     "end": 11.401
+    },
+    {
+     "text": "on",
+     "start": 11.436,
+     "end": 11.505
+    },
+    {
+     "text": "WhatsApp.",
+     "start": 11.552,
+     "end": 12.167
+    },
+    {
+     "text": "We",
+     "start": 12.771,
+     "end": 12.91
+    },
+    {
+     "text": "bring",
+     "start": 12.968,
+     "end": 13.119
+    },
+    {
+     "text": "it",
+     "start": 13.154,
+     "end": 13.212
+    },
+    {
+     "text": "to",
+     "start": 13.235,
+     "end": 13.282
+    },
+    {
+     "text": "your",
+     "start": 13.34,
+     "end": 13.468
+    },
+    {
+     "text": "hotel,",
+     "start": 13.526,
+     "end": 14.048
+    },
+    {
+     "text": "free",
+     "start": 14.223,
+     "end": 14.455
+    },
+    {
+     "text": "from",
+     "start": 14.49,
+     "end": 14.617
+    },
+    {
+     "text": "three",
+     "start": 14.675,
+     "end": 14.873
+    },
+    {
+     "text": "days.",
+     "start": 14.919,
+     "end": 15.43
+    },
+    {
+     "text": "Then",
+     "start": 16.127,
+     "end": 16.429
+    },
+    {
+     "text": "go",
+     "start": 16.603,
+     "end": 16.765
+    },
+    {
+     "text": "explore.",
+     "start": 16.835,
+     "end": 17.392
+    },
+    {
+     "text": "Teddy",
+     "start": 18.089,
+     "end": 18.367
+    },
+    {
+     "text": "Bike",
+     "start": 18.425,
+     "end": 18.82
+    },
+    {
+     "text": "Samui.",
+     "start": 18.936,
+     "end": 19.586
+    },
+    {
+     "text": "Your",
+     "start": 20.19,
+     "end": 20.411
+    },
+    {
+     "text": "ride",
+     "start": 20.492,
+     "end": 20.724
+    },
+    {
+     "text": "is",
+     "start": 20.747,
+     "end": 20.829
+    },
+    {
+     "text": "waiting.",
+     "start": 20.887,
+     "end": 21.595
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "type": "photo",
+    "photo": "site:samui/bophut-boats",
+    "place": "Bophut",
+    "text": "You just landed in *Koh Samui.*",
+    "say": "You just landed in Koh Samui."
+   },
+   {
+    "type": "photo",
+    "photo": "site:samui/lamai-beach",
+    "vehicle": "honda-click-125",
+    "price": "250",
+    "zoom": "out",
+    "text": "Now you need *wheels.*",
+    "say": "Now you need wheels. Scooters start at 250 baht a day."
+   },
+   {
+    "type": "phone",
+    "page": "scooters",
+    "from": 0,
+    "to": "Click 125",
+    "flank": [
+     "honda-pcx-150",
+     "yamaha-xmax-300"
+    ],
+    "text": "Pick your *ride* online.",
+    "say": "Pick your ride on our website."
+   },
+   {
+    "type": "phone",
+    "page": "vehicle-honda-click-125",
+    "from": 0,
+    "to": "Conditions",
+    "stickers": [
+     {
+      "text": "Helmets included",
+      "icon": "helmet"
+     },
+     {
+      "text": "Phone holder",
+      "icon": "phone",
+      "gold": true
+     }
+    ],
+    "text": "Everything is *included.*",
+    "say": "Helmets and a phone holder are included."
+   },
+   {
+    "type": "phone",
+    "page": "home",
+    "from": "Your ride is waiting",
+    "to": "Your ride is waiting",
+    "chat": "Hi! A Click for 5 days?",
+    "text": "Send us a *message.*",
+    "say": "Then send us a message on WhatsApp."
+   },
+   {
+    "type": "photo",
+    "photo": "site:samui/silver-beach-view",
+    "place": "Silver Beach",
+    "text": "Then go *explore.*",
+    "say": "We bring it to your hotel, free from three days. Then go explore."
+   },
+   {
+    "type": "end",
+    "text": "Your ride is *waiting.*",
+    "vehicle": "honda-click-125",
+    "say": "Teddy Bike Samui. Your ride is waiting."
+   }
+  ],
+  "caption": "Your first day on Koh Samui, sorted 🛵🌴\nPick your scooter online, send us a WhatsApp, and we bring it to your hotel (free delivery from 3 days).\nScooters from 250 ฿ a day, helmets and phone holder included.\n\nWhatsApp: +66 62 418 3134\n📷 Per Meistrup, Christophe95, FullofTravel (CC BY-SA, Wikimedia Commons)\n#kohsamui #scooterrental #samuitravel #thailandtravel #islandlife"
+ },
+ "carousel": {
+  "eyebrow": "Teddy Bike Samui guide",
+  "title1": "3 beaches",
+  "title2": "to ride to",
+  "subtitle": "Plus one tip for parking your scooter",
+  "vehicles": [
+   "honda-click-125",
+   "yamaha-nmax-155",
+   "honda-pcx-150"
+  ],
+  "photo": "site:samui/silver-beach-view",
+  "slides": [
+   {
+    "kind": "tip",
+    "icon": "wave",
+    "title": "Lamai Beach",
+    "text": "A long sandy beach on the east coast, with plenty of cafés and restaurants nearby.",
+    "photo": "site:samui/lamai-beach"
+   },
+   {
+    "kind": "tip",
+    "icon": "camera",
+    "title": "Silver Beach",
+    "text": "A small bay between Chaweng and Lamai, with clear water and big rocks. Great for a swim.",
+    "photo": "site:samui/silver-beach"
+   },
+   {
+    "kind": "tip",
+    "icon": "palm",
+    "title": "Bophut",
+    "text": "Our home on the north coast: Fisherman's Village, a calm beach and lots of restaurants.",
+    "photo": "site:samui/bophut-boats"
+   },
+   {
+    "kind": "tip",
+    "icon": "shield",
+    "title": "Park smart",
+    "text": "Park in the shade, take your helmet with you and lock the steering every time."
+   }
+  ],
+  "cta": {
+   "eyebrow": "Ready for the beach?",
+   "title1": "Beach day?",
+   "title2": "We bring the bike.",
+   "text": "Free delivery to your hotel from 3 days. Helmets and phone holder included."
+  },
+  "caption": "3 beaches to ride to on Koh Samui 🏝️ Swipe 👉\nLamai Beach, Silver Beach and Bophut, plus one tip to park your scooter safely.\nScooters from 250 ฿ a day. Book on WhatsApp: +66 62 418 3134\n\n📷 Wikimedia Commons: FullofTravel, Christophe95, F. Achilli, P. Meistrup (CC BY / BY-SA)\n#kohsamui #samuibeaches #lamaibeach #scooterrental #thailandtravel"
+ },
+ "friday": {
+  "kind": "paysage",
+  "photo": "site:samui/big-buddha-sea",
+  "eyebrow": "Koh Samui · Thailand",
+  "title1": "Happy New Year",
+  "title2": "from Samui!",
+  "text": "New year, new roads to explore. We wish you a great 2027.",
+  "offers": [
+   "Scooters from 250 ฿",
+   "Cars from 1,100 ฿"
+  ],
+  "caption": "Happy New Year from all of us at Teddy Bike Samui 🎉🌴\nNew year, new roads to explore. Scooters from 250 ฿ and cars from 1,100 ฿ a day, free delivery to your hotel (3+ days scooters, 4+ days cars).\n\nWhatsApp: +66 62 418 3134\n📷 Christophe95, CC BY-SA 4.0 (Wikimedia Commons)\n#kohsamui #happynewyear #samui #islandlife #scooterrental"
+ }
+}

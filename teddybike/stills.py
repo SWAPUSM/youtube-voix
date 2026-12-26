@@ -173,12 +173,15 @@ def tip_slide(s, k, n, A, photos):
         visual = (f'<img class="abs" src="{uri}" style="inset:0;width:1080px;height:1350px;object-fit:cover">'
                   '<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(14,27,42,.55) 0%,rgba(14,27,42,0) 24%,rgba(14,27,42,0) 40%,rgba(14,27,42,.88) 66%,rgba(14,27,42,.97) 100%)"></div>')
     else:
-        visual = f'<div class="abs" style="left:0;right:0;top:120px;height:640px;display:flex;align-items:center;justify-content:center">{icon(s.get("icon", "star"), 340, "#C9A24D", 1.4)}</div>'
+        bu, _, _ = scene(k + 2)
+        visual = (f'<img class="abs" src="{bu}" style="inset:-30px;width:1140px;height:1410px;object-fit:cover;filter:blur(14px) brightness(.45)">'
+                  f'<div class="abs" style="left:290px;top:200px;width:500px;height:500px;border-radius:50%;background:radial-gradient(rgba(201,162,77,.28),transparent 70%)"></div>'
+                  f'<div class="abs" style="left:0;right:0;top:150px;height:600px;display:flex;align-items:center;justify-content:center">{icon(s.get("icon", "star"), 320, "#E8CF92", 1.4)}</div>')
     return f'''<div class="s nv">{visual}
 <div class="top"><img src="{A}badge.png" style="filter:drop-shadow(0 6px 14px rgba(0,0,0,.4))">{idx(k, n)}</div>
 <div class="abs" style="left:70px;right:70px;top:800px;color:#fff">
 <div style="display:flex;align-items:center;gap:20px"><span style="width:96px;height:96px;border-radius:50%;background:#C9A24D;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 14px 30px rgba(0,0,0,.35)">{icon(s.get("icon", "star"), 56, "#142639", 2.4)}</span>
-<span style="font-size:26px;font-weight:600;letter-spacing:.3em;color:#E8CF92">{e((place or "Koh Samui").upper())}</span></div>
+<span style="font-size:26px;font-weight:600;letter-spacing:.3em;color:#E8CF92">{e(("Koh Samui" if not place or place.lower() == str(s.get("title", "")).lower() else place).upper())} · {k:02d}</span></div>
 <div class="serif" style="font-size:{fit(s.get("title"), 88, 20)}px;font-weight:800;line-height:1.02;margin-top:26px">{e(s.get("title"))}</div>
 <p style="font-size:35px;line-height:1.42;color:rgba(255,255,255,.86);margin-top:20px">{e(s.get("text"))}</p></div>
 <div class="foot" style="color:rgba(255,255,255,.75)"><span style="font-size:19px">{e(s.get("footnote") or cred)}</span><span>{ARROW.format(c="#E8CF92")}</span></div></div>'''
@@ -186,21 +189,21 @@ def tip_slide(s, k, n, A, photos):
 
 def cta_slide(c, A, V=None, vehicle=None):
     uri, place, cred = scene(3)
-    veh = (f'<img class="veh" src="{A}vehicles/{vehicle}.png" style="left:640px;top:330px;width:400px;height:340px;'
-           f'filter:drop-shadow(0 40px 30px rgba(0,0,0,.6))">') if vehicle else ''
+    veh = (f'<div class="abs" style="left:300px;top:742px;width:480px;height:40px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent)"></div>'
+           f'<img class="veh" src="{A}vehicles/{vehicle}.png" style="left:340px;top:500px;width:400px;height:270px;filter:drop-shadow(0 30px 24px rgba(0,0,0,.6))">') if vehicle else ''
     feats = ''.join(f'<div style="display:flex;align-items:center;gap:14px;padding:22px 24px;border-radius:22px;background:rgba(255,255,255,.08);border:1.5px solid rgba(201,162,77,.6);font-size:28px">{icon(i, 44, "#C9A24D", 1.8)}{e(t)}</div>'
-                    for i, t in [("truck", "Free delivery 3+ days"), ("helmet", "Helmets included"), ("star", "4.9 · 245+ reviews"), ("clock", "Open 9 am – 7 pm")])
-    al = "flex-start" if vehicle else "center"
+                    for i, t in [("truck", "Free delivery"), ("helmet", "Helmets included"), ("star", "4.9 · 245+ reviews"), ("clock", "Open 9 am – 7 pm")])
+    t = max(c.get("title1", ""), c.get("title2", ""), key=len)
     return f'''<div class="s nv">
 <img class="abs" src="{uri}" style="inset:0;width:1080px;height:1350px;object-fit:cover;filter:blur(3px)">
-<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(14,27,42,.95) 0%,rgba(14,27,42,.75) 45%,rgba(14,27,42,.96) 72%)"></div>
+<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(14,27,42,.95) 0%,rgba(14,27,42,.72) 45%,rgba(14,27,42,.96) 70%)"></div>
 <div class="abs" style="left:40px;right:40px;top:40px;bottom:40px;border:2px solid rgba(232,207,146,.5);border-radius:28px"></div>
-<div class="abs" style="left:90px;right:{440 if vehicle else 90}px;top:110px;display:flex;flex-direction:column;align-items:{al};text-align:{'left' if vehicle else 'center'}">
-<img src="{A}badge.png" style="width:150px"><span class="eyebrow" style="color:#E8CF92;margin-top:30px">{e(c.get("eyebrow", "Teddy Bike Samui"))}</span>
-<h1 class="serif" style="font-size:{fit(max(c.get("title1", ""), c.get("title2", ""), key=len), 84 if vehicle else 96, 12 if vehicle else 17)}px;line-height:1.04;font-weight:800;margin-top:22px">{e(c.get("title1"))}<br><i style="color:#E8CF92">{e(c.get("title2"))}</i></h1></div>
+<div class="abs" style="left:80px;right:80px;top:90px;display:flex;flex-direction:column;align-items:center;text-align:center">
+<img src="{A}badge.png" style="width:130px"><span class="eyebrow" style="color:#E8CF92;margin-top:24px">{e(c.get("eyebrow", "Teddy Bike Samui"))}</span>
+<h1 class="serif" style="font-size:{fit(t, 96, 17)}px;line-height:1.04;font-weight:800;margin-top:18px">{e(c.get("title1"))}<br><i style="color:#E8CF92">{e(c.get("title2"))}</i></h1></div>
 {veh}
-<p class="abs" style="left:90px;right:90px;top:690px;font-size:33px;line-height:1.45;color:rgba(255,255,255,.88)">{e(c.get("text"))}</p>
-<div class="abs" style="left:90px;right:90px;top:880px;display:grid;grid-template-columns:1fr 1fr;gap:18px;color:#fff">{feats}</div>
+<p class="abs" style="left:110px;right:110px;top:{790 if vehicle else 560}px;text-align:center;font-size:32px;line-height:1.4;color:rgba(255,255,255,.9)">{e(c.get("text"))}</p>
+<div class="abs" style="left:90px;right:90px;top:900px;display:grid;grid-template-columns:1fr 1fr;gap:18px;color:#fff">{feats}</div>
 <div class="abs" style="left:0;right:0;top:1110px;display:flex;flex-direction:column;align-items:center;gap:20px">
 <span style="display:flex;align-items:center;gap:16px;background:#25D366;color:#fff;font-size:44px;font-weight:600;padding:24px 54px;border-radius:999px;box-shadow:0 20px 50px rgba(37,211,102,.35)">{WA.replace('fill="#25D366"', 'fill="#fff"').replace('34', '46')}+66 62 418 3134</span>
 <span style="font-size:30px;color:rgba(255,255,255,.8)">teddybikesamui.com</span></div></div>'''
@@ -246,7 +249,7 @@ def friday(f, A, V, photos):
     sc = min(760 / w, 560 / h)
     W, HH = int(w * sc), int(h * sc)
     left, top = 70 + (700 - W) // 2, 1060 - HH
-    p2 = f.get('second_price') or {'label': 'Cars from', 'value': 900}
+    p2 = f.get('second_price') or {'label': 'Cars from', 'value': 1100}
     body = f'''<div class="s" style="background:#F3F1EA">
 <img class="abs" src="{uri}" style="left:0;top:0;width:1080px;height:860px;object-fit:cover">
 <div class="abs" style="left:0;top:0;width:1080px;height:862px;background:linear-gradient(180deg,rgba(14,27,42,.88) 0%,rgba(14,27,42,.45) 32%,rgba(14,27,42,0) 58%,rgba(243,241,234,0) 80%,#F3F1EA 100%)"></div>

@@ -84,9 +84,60 @@ def resolve_photos(week, work):
 
 
 # ---------------------------------------------------------------- voix
+def el_voice(reel, work):
+    """Voix ElevenLabs : le fichier (lien dans "voiceover") est telecharge une fois et garde dans voices/<semaine>.mp3.
+    Les temps des mots ("words") donnent le debut de chaque phrase."""
+    vo = reel["voiceover"]
+    mp3 = HERE / "voices" / f"{reel['_week']}.mp3"
+    mp3.parent.mkdir(exist_ok=True)
+    if not mp3.exists():
+        for u in (vo.get("url"), vo.get("url2")):
+            if not u:
+                continue
+            try:
+                urllib.request.urlretrieve(u, mp3); break
+            except Exception as err:
+                print("voix: telechargement rate", err)
+    if not mp3.exists():
+        raise RuntimeError("voix ElevenLabs introuvable (lien expire ?)")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ar", str(SR), "-ac", "1", str(work / "voice_raw.wav")], check=True)
+    lead = 0.35
+    raw = _read_wav(work / "voice_raw.wav")
+    words = [w for w in vo.get("words", []) if w.get("type", "word") == "word"]
+    lines = [(i, l) for i, s in enumerate(reel["scenes"]) for l in s["say"]]
+    counts = [len(re.sub(r"\*\*", "", l).split()) for _, l in lines]
+    if not words or sum(counts) != len(words):  # secours : temps au prorata des lettres
+        print("voix: mots non alignes", sum(counts), len(words))
+        tot = len(raw) / SR; n = sum(len(l) for _, l in lines); t = 0; words = []
+        for (_, l), c in zip(lines, counts):
+            d = tot * len(l) / n
+            words += [{"start": t + d * j / c, "end": t + d * (j + 1) / c} for j in range(c)]; t += d
+    # mots de chaque phrase, puis decoupe par scene avec un silence pour que chaque scene dure au moins "dur"
+    k, lw = 0, []
+    for (i, l), c in zip(lines, counts):
+        lw.append((i, l, words[k:k + c])); k += c
+    nsc = len(reel["scenes"])
+    first = [next(ws[0]["start"] for j, _, ws in lw if j == i) for i in range(nsc)]
+    cuts = [0.0] + [max(0.0, first[i] - 0.08) for i in range(1, nsc)] + [len(raw) / SR]
+    out, caps, t = [np.zeros(int(SR * lead))], [], lead
+    for i in range(nsc):
+        seg = raw[int(cuts[i] * SR):int(cuts[i + 1] * SR)]
+        mind = float(reel["scenes"][i].get("dur", 3.4 if i == nsc - 1 else 2.6))
+        for j, l, ws in lw:
+            if j == i:
+                caps.append([round((t + ws[0]["start"] - cuts[i]) * 1000), round((t + ws[-1]["end"] - cuts[i]) * 1000), l, i])
+        pad = max(0.0, mind - len(seg) / SR)
+        out += [seg, np.zeros(int(SR * pad))]; t += len(seg) / SR + pad
+    a = np.concatenate(out)
+    wav = work / "voice.wav"; _write_wav(wav, a, 1)
+    return wav, caps, len(a) / SR
+
+
 def make_voice(reel, work, no_voice=False):
     """Fabrique la voix (Kokoro, voix Fenrir) puis enleve les silences trop longs.
     Renvoie (chemin wav, [[debut_ms, fin_ms, texte_html, scene_index]...], duree_s)."""
+    if reel.get("voiceover") and not no_voice:
+        return el_voice(reel, work)
     lines = []
     for i, s in enumerate(reel["scenes"]):
         for line in s["say"]:
@@ -178,12 +229,12 @@ def soundtrack(voice_wav, starts, end_s, extra_pops, out):
     def pop():
         tt = np.arange(int(SR*.08))/SR; f = 420 + 580*np.exp(-tt*45); return np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-tt*40)
     w = whoosh()
-    for s in starts[1:]: add(sfx, w, s/1000 - .45, .35)
-    for p in extra_pops: add(sfx, pop(), p, .22)
+    for s in starts[1:]: add(sfx, w, s/1000 - .45, .25)
+    for p in extra_pops: add(sfx, pop(), p, .10)
     voice = np.zeros(n); v = _read_wav(voice_wav); voice[:min(n, len(v))] = v[:n]
     env = np.convolve(np.abs(voice), np.ones(int(SR*.25))/int(SR*.25), "same")
-    duck = np.convolve(np.where(env > .01, .45, 1.0), np.ones(int(SR*.15))/int(SR*.15), "same")
-    mix = mus/max(1e-6, np.abs(mus).max())*.32*duck + sfx/max(1e-6, np.abs(sfx).max())*.30
+    duck = np.convolve(np.where(env > .01, .35, 1.0), np.ones(int(SR*.15))/int(SR*.15), "same")
+    mix = mus/max(1e-6, np.abs(mus).max())*.30*duck + sfx/max(1e-6, np.abs(sfx).max())*.12
     if np.abs(voice).max() > 0: mix += voice/np.abs(voice).max()*.92
     fo = np.ones(n); m = int(SR*1.2); fo[-m:] = np.linspace(1, 0, m); mix *= fo*np.minimum(1, t/.3)
     mix /= max(1, np.abs(mix).max()/.97)
@@ -237,15 +288,15 @@ def build_story_reel(reel, work, photos, no_voice=False):
         for k in ("photo",):
             if s.get(k):
                 s.setdefault("credit", _credit(s[k])); s[k] = photos[s[k]]
-    voiced = reel.get("voice") not in (None, False, "") and all(s.get("say") for s in scenes)
+    voiced = all(s.get("say") for s in scenes)
     if voiced:
         wav, caps, dur = make_voice(reel, work, no_voice)
         starts = []
         for i in range(len(scenes)):
             first = next(c for c in caps if c[3] == i)[0]
-            starts.append(0 if i == 0 else max(first - 170, starts[-1] + 1800))
-        end_ms = int(dur * 1000) + 1300
-        caps_html = [[a, b + 250, re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", stills.e(l).replace("&amp;", "&"))] for a, b, l, _ in caps]
+            starts.append(0 if i == 0 else max(first - 250, starts[-1] + 1400))
+        end_ms = int(dur * 1000) + 1200
+        caps_html = []  # le texte a l'ecran remplace les sous-titres
     else:
         starts, t = [], 0
         for s in scenes:
@@ -297,6 +348,9 @@ def build(week_path, no_voice=False):
     import datetime as _dt
     stills.SEED[0] = _dt.date.fromisoformat(week["monday"]).isocalendar()[1] if "monday" in week else 0
     reel = week["reel"]
+    reel["_week"] = name
+    for sc_ in reel["scenes"]:
+        if isinstance(sc_.get("say"), str): sc_["say"] = [sc_["say"]]
     style = reel.get("style", "motion")
     if style in ("story", "timer"):
         if reel.get("bg"): photos.setdefault(reel["bg"], resolve_photos({"photo": reel["bg"]}, work)[reel["bg"]])

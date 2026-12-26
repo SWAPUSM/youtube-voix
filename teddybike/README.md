@@ -79,6 +79,15 @@ Pages du site disponibles (`assets/site/`, titres dans `site.json`) : `home` (ti
 "Shooting Range", "Zipline", "Private car island tour", "Motocross tour", "How it works", "Frequent questions", "Travelers love the experience", "Your ride is waiting"),
 `scooters`, `cars`, `vehicle-<slug>` (ex. `vehicle-yamaha-nmax-155` ; titres "Conditions & documents", "Book this vehicle").
 
+### Voix off ElevenLabs (recommandé pour tous les styles, demande de Teddy)
+Chaque scène a `"say"` (1 ou 2 phrases courtes, anglais simple). Avec l'outil ElevenLabs `creative_generate_speech`
+(modèle `eleven_multilingual_v2`, voix Liam `TX3LPaxmHKxFdv7VOQHJ`, 1 seule prise), génère TOUT le texte d'un coup, une phrase de scène par ligne,
+puis `creative_get_flow_run_status` donne le lien et les mots. Mets dans `reel` :
+`"voiceover": {"url": <download_url>, "url2": <fallback_download_url>, "words": [{"text","start","end"} pour chaque mot de type "word"]}`.
+Le robot télécharge le fichier (gardé dans `voices/<semaine>.mp3`), et chaque scène dure le temps de sa phrase (au moins `"dur"`, 2,6 s par défaut).
+Le nombre de mots de tous les `say` doit être égal au nombre de mots renvoyés (écrire les nombres en chiffres comme dans le texte envoyé).
+Sans `voiceover`, la voix Kokoro du robot est utilisée. Bruitages discrets : la voix passe avant tout.
+
 ## Images (carrousel et vendredi)
 
 Les slides véhicule, la couverture, la dernière slide et la pub du vendredi mettent automatiquement une vraie photo de Samui derrière
@@ -88,7 +97,7 @@ Les slides tip avec photo sont en plein écran : choisir une photo "site:samui/<
 ## Règles de contenu
 
 - Anglais simple, ton chaleureux, comme une petite équipe locale.
-- Faits autorisés : prix de `vehicles.json`, livraison gratuite (scooters dès 3 jours, voitures dès 4 jours),
+- Faits autorisés : prix de `vehicles.json` (flyer de déc. 2026 : scooters dès 250 ฿/jour, voitures dès 1 100 ฿/jour ; plus de Suzuki Swift ni de Mazda 2), livraison gratuite (scooters dès 3 jours, voitures dès 4 jours),
   casques et support téléphone offerts, 4,9 sur Google (245+ avis), anglais et français parlés,
   ouvert de 9 h à 19 h, WhatsApp +66 62 418 3134, teddybikesamui.com, activités (motocross, tyrolienne, stand de tir, tour de l'île en voiture).
 - Faits du site et du flyer : assistance en moins d'une heure en cas de problème (WhatsApp), paiement à la livraison (cash, PromptPay, Revolut, Wise),

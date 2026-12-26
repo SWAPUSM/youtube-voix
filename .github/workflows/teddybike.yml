@@ -152,7 +152,7 @@ jobs:
       - name: Garder la trace (photos deja utilisees, IDs Buffer)
         run: |
           git config user.name "teddybike-bot"; git config user.email "teddybike-bot@users.noreply.github.com"
-          git add teddybike/used_photos.json teddybike/published/ 2>/dev/null || true
+          git add teddybike/used_photos.json teddybike/published/ teddybike/voices/ 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -q -m "Teddy Bike : suivi ${{ steps.pick.outputs.weeks }}"
             git pull -q --rebase origin main && git push -q origin HEAD:main

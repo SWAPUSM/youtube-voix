@@ -73,7 +73,7 @@ AN.photo=(i,t,d,s)=>{const z=s.zoom==='out'?[1.18,1.02]:[1.02,1.16],px=s.pan||0;
  animHead(`s${i}h`,t+150);A(`s${i}sb`,[{opacity:0,transform:'translateY(30px)'},{opacity:1,transform:'none'}],t+700,600);
  A(`s${i}v`,[{transform:'translateX(1150px) skewX(-12deg)',filter:'blur(16px) drop-shadow(0 50px 40px rgba(0,0,0,.45))'},{transform:'translateX(-30px) skewX(2deg)',offset:.75},{transform:'none',filter:'blur(0) drop-shadow(0 50px 40px rgba(0,0,0,.45))'}],t+500,1000,OUT);
  A(`s${i}sh`,[{opacity:0,transform:'scaleX(.3)'},{opacity:1,transform:'none'}],t+900,700);
- A(`s${i}pr`,[{transform:'scale(0) rotate(-120deg)'},{transform:'scale(1) rotate(-8deg)'}],t+1300,700,SPR);
+ A(`s${i}pr`,[{transform:'scale(0) rotate(-120deg)'},{transform:'scale(1) rotate(-8deg)'}],t+950,700,SPR);
  A(`s${i}tg`,[{opacity:0,transform:'translateX(-60px)'},{opacity:1,transform:'none'}],t+900,600);};
 // ---------- téléphone qui fait défiler le site
 function phonePos(s){const x=(1080-PW)/2+(s.shift||0), y=TIMER?470:(s.text?520:300);return [x,y];}
@@ -92,9 +92,9 @@ AN.phone=(i,t,d,s,prev)=>{const sc=(PW-40)/400,img=$(`s${i}pimg`),from=(s.from||
  else pt.style.transform=base;
  A(pt,[{transform:base+' translateY(0)'},{transform:`rotateY(${tilt*.6}deg) rotateX(3deg) translateY(-14px)`}],t+850,Math.max(1,d),IO,{fill:'forwards'});
  (s.flank||[]).forEach((v,k)=>A(`s${i}f${k}`,[{opacity:0,translate:(k%2?'420px':'-420px')+' 0'},{opacity:1,translate:'0 0'}],t+250+k*200,800,OUT));
- (s.stickers||[]).forEach((st,k)=>{const r=k%2?4:-5;A(`s${i}k${k}`,[{transform:`rotate(${r}deg) scale(0)`},{transform:`rotate(${r}deg) scale(1)`}],t+700+k*550,600,SPR);
-  A(`s${i}k${k}`,[{translate:'0 0'},{translate:'0 -12px'}],t+1300+k*550,1400,IO,{iterations:Infinity,direction:'alternate'});});
- if(s.chat){A(`s${i}cb`,[{opacity:0,transform:'translateY(80px) scale(.6)'},{opacity:1,transform:'none'}],t+900,650,SPR);}
+ (s.stickers||[]).forEach((st,k)=>{const r=k%2?4:-5;A(`s${i}k${k}`,[{transform:`rotate(${r}deg) scale(0)`},{transform:`rotate(${r}deg) scale(1)`}],t+450+k*450,600,SPR);
+  A(`s${i}k${k}`,[{translate:'0 0'},{translate:'0 -12px'}],t+1050+k*450,1400,IO,{iterations:Infinity,direction:'alternate'});});
+ if(s.chat){A(`s${i}cb`,[{opacity:0,transform:'translateY(80px) scale(.6)'},{opacity:1,transform:'none'}],t+600,650,SPR);}
  animHead(`s${i}h`,t+(prev==='phone'?0:150));};
 // ---------- 3 téléphones en éventail (final « tout ça sur une page »)
 B.phones=(s,i)=>{const w=330,h=700;let o='';(s.pages||[]).slice(0,3).forEach((p,k)=>{o+=`<div id="s${i}q${k}" class="abs" style="inset:0">${phoneHTML(`s${i}p${k}`,p,[40,375,710][k],[760,700,760][k],w,h)}</div>`;});
@@ -138,8 +138,8 @@ const root=$('root'),SC=D.scenes,N=SC.length,END=D.end;
 SC.forEach((s,i)=>{const d=document.createElement('div');d.className='L';d.id='S'+i;d.innerHTML=B[s.type](s,i);root.appendChild(d);});
 SC.forEach((s,i)=>{const t=s.start,e=i<N-1?SC[i+1].start:END,prev=i?SC[i-1].type:null;
  const same=prev==='phone'&&s.type==='phone';
- A('S'+i,[{opacity:0},{opacity:1}],t-(i?250:0),i?(same?300:450):1,'linear');
- if(i<N-1){const nx=SC[i+1].type;A('S'+i,[{opacity:1},{opacity:0}],e-(nx==='phone'&&s.type==='phone'?250:200),nx==='phone'&&s.type==='phone'?300:450,'linear',{fill:'forwards'});}
+ A('S'+i,[{opacity:0},{opacity:1}],t-(i?80:0),i?(same?260:340):1,'linear');
+ if(i<N-1){A('S'+i,[{opacity:1},{opacity:0}],e-220,240,'linear',{fill:'forwards'});}
  AN[s.type](i,t,e-t,s,prev);});
 // minuteur (style « timer ») : temps qui compte + étiquette de l'étape
 if(TIMER){$('timer').style.opacity=1;A('tbar',[{transform:'scaleX(0)'},{transform:'scaleX(1)'}],0,END,'linear');
