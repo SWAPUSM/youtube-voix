@@ -70,41 +70,96 @@ def veh_box(v, area_top=380, area_bottom=920, max_w=820):
     return left, top, W, HH
 
 
+import json as _json
+from pathlib import Path as _P
+_HERE = _P(__file__).resolve().parent
+_CRED = _json.load(open(_HERE / "photo_credits.json")) if (_HERE / "photo_credits.json").exists() else {}
+SCENES = ["lamai-beach", "silver-beach-view", "bophut-boats", "big-buddha-sea", "hin-ta-hin-yai"]
+PLACE = {"lamai-beach": "Lamai Beach", "silver-beach-view": "Silver Beach", "silver-beach": "Silver Beach", "bophut-boats": "Bophut",
+         "big-buddha-sea": "Big Buddha", "big-buddha": "Big Buddha", "hin-ta-hin-yai": "Hin Ta Hin Yai", "na-muang-waterfall": "Na Muang Waterfall"}
+SEED = [0]  # change chaque semaine (build) pour varier les photos
+
+
+def scene(k):
+    """Photo vérifiée de Samui n° k (tourne chaque semaine) -> (uri, lieu, crédit)."""
+    return scene_named(SCENES[(k + SEED[0]) % len(SCENES)])
+
+
+def scene_named(name):
+    c = _CRED.get(name, {})
+    cred = f"Photo: {c.get('author', '').split(' from ')[0]}, {c.get('license', '')}" if c else ""
+    return (_HERE / "assets" / "photos" / "samui" / f"{name}.jpg").as_uri(), PLACE.get(name, "Koh Samui"), cred
+
+
+def photo_of(key, photos):
+    """Clé "site:samui/x" -> (uri, lieu, crédit) ; autre clé -> (uri, '', '')."""
+    if key and key.startswith("site:samui/"):
+        return scene_named(key.split("/", 1)[1])
+    return (photos.get(key), "", "") if key else (None, "", "")
+
+
+def credit(c, pos="right:26px;bottom:18px"):
+    if not c:
+        return ''
+    return f'<div class="abs" style="font-size:17px;color:rgba(255,255,255,.85);text-shadow:0 1px 4px rgba(0,0,0,.5);{pos}">{e(c)}</div>'
+
+
+def pin(place, x, y):
+    if not place:
+        return ''
+    return (f'<div class="abs" style="left:{x}px;top:{y}px;display:flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;'
+            f'background:rgba(14,27,42,.66);border:1.5px solid rgba(232,207,146,.7);color:#fff;font-size:26px;font-weight:600">{icon("pin", 30, "#E8CF92", 2.4)}{e(place)}</div>')
+
+
+def idx(k, n):
+    return f'<span class="idx" style="color:#fff;padding:10px 20px;border-radius:999px;background:rgba(14,27,42,.55)">{k:02d} / {n:02d}</span>'
+
+
 def cover(c, A, V, photos):
     vs = c.get('vehicles') or []
+    uri, place, cred = photo_of(c['photo'], photos) if c.get('photo') else scene(0)
     imgs = ''
-    spots = [(20, 830, 420), (590, 890, 450), (380, 720, 330)]
+    spots = [(-10, 800, 470), (600, 840, 480), (300, 700, 420)]
     for (x, y, w), k in zip(spots, vs[:3]):
-        imgs += f'<img class="veh" src="{A}vehicles/{k}.png" style="left:{x}px;top:{y}px;width:{w}px;height:{int(w*0.78)}px;filter:drop-shadow(0 40px 40px rgba(0,0,0,.5))">'
-    bg = ''
-    if c.get('photo'):
-        bg = (f'<img class="abs" src="{photos[c["photo"]]}" style="inset:0;width:1080px;height:1350px;object-fit:cover">'
-              '<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(16,31,48,.92) 0%,rgba(16,31,48,.55) 50%,rgba(16,31,48,.85) 100%)"></div>')
-    return f'''<div class="s nv">{bg}
-<div class="abs" style="left:0;right:0;top:80px;display:flex;flex-direction:column;align-items:center;text-align:center">
-<img src="{A}badge.png" style="width:150px"><span class="eyebrow" style="color:#E8CF92;margin-top:30px">{e(c.get("eyebrow"))}</span>
-<h1 class="serif" style="font-size:{fit(c.get("title1"),124,11)}px;line-height:1.02;font-weight:800;margin-top:24px">{e(c.get("title1"))}<br><i style="color:#E8CF92">{e(c.get("title2"))}</i></h1>
-<p style="font-size:34px;color:rgba(255,255,255,.8);margin-top:24px">{e(c.get("subtitle"))}</p></div>
+        imgs += f'<img class="veh" src="{A}vehicles/{k}.png" style="left:{x}px;top:{y}px;width:{w}px;height:{int(w * 0.8)}px;filter:drop-shadow(0 40px 36px rgba(0,0,0,.6))">'
+    return f'''<div class="s nv">
+<img class="abs" src="{uri}" style="inset:0;width:1080px;height:1350px;object-fit:cover">
+<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(14,27,42,.92) 0%,rgba(14,27,42,.62) 38%,rgba(14,27,42,.15) 62%,rgba(14,27,42,.75) 100%)"></div>
+<div class="abs" style="left:40px;right:40px;top:40px;bottom:40px;border:2px solid rgba(232,207,146,.55);border-radius:28px"></div>
+<div class="abs" style="left:0;right:0;top:90px;display:flex;flex-direction:column;align-items:center;text-align:center">
+<img src="{A}badge.png" style="width:140px;filter:drop-shadow(0 8px 20px rgba(0,0,0,.4))">
+<div style="display:flex;align-items:center;gap:22px;margin-top:28px"><i style="width:70px;height:2px;background:#C9A24D"></i><span class="eyebrow" style="color:#E8CF92">{e(c.get("eyebrow"))}</span><i style="width:70px;height:2px;background:#C9A24D"></i></div>
+<h1 class="serif" style="font-size:{fit(c.get("title1"), 128, 11)}px;line-height:1.0;font-weight:800;margin-top:22px;text-shadow:0 6px 30px rgba(0,0,0,.5)">{e(c.get("title1"))}<br><i style="color:#E8CF92">{e(c.get("title2"))}</i></h1>
+<p style="font-size:34px;color:#fff;margin-top:24px;padding:12px 30px;border-radius:999px;background:rgba(14,27,42,.55)">{e(c.get("subtitle"))}</p></div>
 {imgs}
-<div class="abs" style="left:60px;bottom:60px;display:flex;align-items:center;gap:14px;font-size:30px;font-weight:600;color:#fff;padding:16px 28px;border-radius:999px;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.35)">Swipe {ARROW.format(c="#fff")}</div>
-<div class="line" style="left:0;width:700px;top:1290px"></div></div>'''
+<div class="abs" style="left:76px;bottom:80px;display:flex;align-items:center;gap:14px;font-size:30px;font-weight:600;color:#142639;padding:16px 30px;border-radius:999px;background:#E8CF92">Swipe {ARROW.format(c="#142639")}</div>
+{pin(place, 640, 1192) if not vs else ''}{credit(cred, pos="right:60px;bottom:52px")}</div>'''
 
 
-def vehicle_slide(s, k, n, A, V):
+def vehicle_slide(s, k, n, A, V, photos=None):
     v = V[s['vehicle']]
-    left, top, W, HH = veh_box(v)
+    uri, place, cred = photo_of(s['photo'], photos or {}) if s.get('photo') else scene(k)
+    w, h = v['size']
+    sc = min(860 / w, 430 / h)
+    W, HH = int(w * sc), int(h * sc)
+    left, top = (1080 - W) // 2, 905 - HH
     name = s.get('name') or v['name']
     rates = ''.join(f'<p><span>{e(l)}</span><em>' + ''.join(f'<u class="{"on" if j < r else ""}"></u>' for j in range(5)) + '</em></p>'
                     for l, r in (s.get('rates') or [])[:3])
     best = ''.join(f'<div>{e(b)}</div>' for b in (s.get('best') or [])[:2])
     foot = s.get('footnote') or ('Helmets & phone holder included' if v['type'] == 'scooter' else 'Free delivery from 4 days')
-    return f'''<div class="s cr">
-<div class="line" style="left:-200px;width:1400px;top:180px;opacity:.6"></div>
-<div class="top"><img src="{A}badge.png"><span class="idx">{k:02d} / {n:02d}</span></div>
-<div class="name" style="font-size:{fit(name,100,11)}px"><small>{e((s.get("category") or v["category"]).upper())}</small>{e(name)}</div>
-<div class="price"><span>from</span><b>{v["price"]:,} ฿</b><span>per day</span></div>
-<div class="floor" style="left:{left+30}px;top:{top+HH-30}px;width:{W-60}px"></div><img class="veh" src="{A}vehicles/{s["vehicle"]}.png" style="left:{left}px;top:{top}px;width:{W}px;height:{HH}px">
-<div class="best"><div class="bl"><h3>BEST FOR</h3>{best}</div><div class="rt">{rates}</div></div>
+    return f'''<div class="s" style="background:#F3F1EA">
+<img class="abs" src="{uri}" style="left:0;top:0;width:1080px;height:780px;object-fit:cover">
+<div class="abs" style="left:0;top:0;width:1080px;height:782px;background:linear-gradient(180deg,rgba(14,27,42,.85) 0%,rgba(14,27,42,.35) 30%,rgba(14,27,42,0) 55%,rgba(243,241,234,0) 78%,rgba(243,241,234,1) 100%)"></div>
+<div class="top"><img src="{A}badge.png" style="filter:drop-shadow(0 6px 14px rgba(0,0,0,.4))">{idx(k, n)}</div>
+<div class="abs" style="left:70px;top:200px;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.5)"><div style="font-size:28px;font-weight:600;letter-spacing:.32em;color:#E8CF92">{e((s.get("category") or v["category"]).upper())}</div>
+<div class="serif" style="font-size:{fit(name, 110, 11)}px;font-weight:800;line-height:1;margin-top:14px">{e(name)}</div></div>
+<div class="abs" style="right:66px;top:186px;width:220px;height:220px;border-radius:50%;background:#C9A24D;border:6px solid #fff;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#142639;box-shadow:0 20px 50px rgba(0,0,0,.35);transform:rotate(-6deg)">
+<span style="font-size:22px;font-weight:600;letter-spacing:.12em">FROM</span><b class="serif" style="font-size:{60 if v["price"] >= 1000 else 70}px;line-height:1">{v["price"]:,}</b><span style="font-size:24px;font-weight:600">฿ / day</span></div>
+{pin(place, 70, 380)}{credit(cred, pos="left:80px;top:452px")}
+<div class="floor" style="left:{left + 40}px;top:{top + HH - 34}px;width:{W - 80}px;height:60px;background:radial-gradient(closest-side,rgba(20,38,57,.45),rgba(20,38,57,0))"></div>
+<img class="veh" src="{A}vehicles/{s["vehicle"]}.png" style="left:{left}px;top:{top}px;width:{W}px;height:{HH}px;filter:drop-shadow(0 40px 34px rgba(20,38,57,.4))">
+<div class="best" style="bottom:120px;box-shadow:0 30px 60px rgba(20,38,57,.25);border:2px solid rgba(201,162,77,.5)"><div class="bl"><h3>BEST FOR</h3>{best}</div><div class="rt">{rates}</div></div>
 <div class="foot"><span>{e(foot)}</span>{dots(k, n + 2)}<span>{ARROW.format(c="#1C3350")}</span></div></div>'''
 
 
@@ -112,31 +167,43 @@ FALLBACK = set()  # photos Pixabay non trouvees a Samui : la slide montre l'icon
 
 
 def tip_slide(s, k, n, A, photos):
-    ph = photos.get(s.get('photo')) if s.get('photo') and s.get('photo') not in FALLBACK else None
-    top_area = (f'<div class="abs" style="left:70px;right:70px;top:190px;height:560px;border-radius:34px;overflow:hidden;box-shadow:0 30px 60px rgba(20,38,57,.25)"><img src="{ph}" style="width:100%;height:100%;object-fit:cover"></div>'
-                if ph else f'<div class="abs" style="left:70px;right:70px;top:190px;height:560px;border-radius:34px;background:#1C3350;display:flex;align-items:center;justify-content:center">{icon(s.get("icon","star"),300,"#C9A24D",1.6)}</div>')
-    return f'''<div class="s cr">
-<div class="top"><img src="{A}badge.png"><span class="idx">{k:02d} / {n:02d}</span></div>
-{top_area}
-<div class="abs" style="left:110px;top:700px;width:120px;height:120px;border-radius:50%;background:#C9A24D;display:flex;align-items:center;justify-content:center;box-shadow:0 16px 30px rgba(201,162,77,.45)">{icon(s.get("icon","star"),70,"#142639",2.4)}</div>
-<div class="abs" style="left:70px;right:70px;top:850px">
-<div class="serif" style="font-size:{fit(s.get("title"),76,22)}px;font-weight:800;line-height:1.05">{e(s.get("title"))}</div>
-<p style="font-size:34px;line-height:1.45;color:#3C5470;margin-top:22px">{e(s.get("text"))}</p></div>
-<div class="foot"><span>{e(s.get("footnote",""))}</span>{dots(k, n + 2)}<span>{ARROW.format(c="#1C3350")}</span></div></div>'''
+    ok = s.get('photo') and s.get('photo') not in FALLBACK
+    uri, place, cred = photo_of(s.get('photo'), photos) if ok else (None, '', '')
+    if uri:
+        visual = (f'<img class="abs" src="{uri}" style="inset:0;width:1080px;height:1350px;object-fit:cover">'
+                  '<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(14,27,42,.55) 0%,rgba(14,27,42,0) 24%,rgba(14,27,42,0) 40%,rgba(14,27,42,.88) 66%,rgba(14,27,42,.97) 100%)"></div>')
+    else:
+        visual = f'<div class="abs" style="left:0;right:0;top:120px;height:640px;display:flex;align-items:center;justify-content:center">{icon(s.get("icon", "star"), 340, "#C9A24D", 1.4)}</div>'
+    return f'''<div class="s nv">{visual}
+<div class="top"><img src="{A}badge.png" style="filter:drop-shadow(0 6px 14px rgba(0,0,0,.4))">{idx(k, n)}</div>
+<div class="abs" style="left:70px;right:70px;top:800px;color:#fff">
+<div style="display:flex;align-items:center;gap:20px"><span style="width:96px;height:96px;border-radius:50%;background:#C9A24D;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 14px 30px rgba(0,0,0,.35)">{icon(s.get("icon", "star"), 56, "#142639", 2.4)}</span>
+<span style="font-size:26px;font-weight:600;letter-spacing:.3em;color:#E8CF92">{e((place or "Koh Samui").upper())}</span></div>
+<div class="serif" style="font-size:{fit(s.get("title"), 88, 20)}px;font-weight:800;line-height:1.02;margin-top:26px">{e(s.get("title"))}</div>
+<p style="font-size:35px;line-height:1.42;color:rgba(255,255,255,.86);margin-top:20px">{e(s.get("text"))}</p></div>
+<div class="foot" style="color:rgba(255,255,255,.75)"><span style="font-size:19px">{e(s.get("footnote") or cred)}</span><span>{ARROW.format(c="#E8CF92")}</span></div></div>'''
 
 
-def cta_slide(c, A):
+def cta_slide(c, A, V=None, vehicle=None):
+    uri, place, cred = scene(3)
+    veh = (f'<img class="veh" src="{A}vehicles/{vehicle}.png" style="left:640px;top:330px;width:400px;height:340px;'
+           f'filter:drop-shadow(0 40px 30px rgba(0,0,0,.6))">') if vehicle else ''
+    feats = ''.join(f'<div style="display:flex;align-items:center;gap:14px;padding:22px 24px;border-radius:22px;background:rgba(255,255,255,.08);border:1.5px solid rgba(201,162,77,.6);font-size:28px">{icon(i, 44, "#C9A24D", 1.8)}{e(t)}</div>'
+                    for i, t in [("truck", "Free delivery 3+ days"), ("helmet", "Helmets included"), ("star", "4.9 · 245+ reviews"), ("clock", "Open 9 am – 7 pm")])
+    al = "flex-start" if vehicle else "center"
     return f'''<div class="s nv">
-<div class="abs" style="left:0;right:0;top:110px;display:flex;flex-direction:column;align-items:center;text-align:center">
-<img src="{A}badge.png" style="width:170px"><span class="eyebrow" style="color:#E8CF92;margin-top:34px">{e(c.get("eyebrow","Teddy Bike Samui"))}</span>
-<h1 class="serif" style="font-size:{fit(c.get("title1"),112,18)}px;line-height:1.04;font-weight:800;margin-top:24px">{e(c.get("title1"))}<br><i style="color:#E8CF92">{e(c.get("title2"))}</i></h1>
-<p style="font-size:36px;line-height:1.45;color:rgba(255,255,255,.82);margin-top:30px;padding:0 120px">{e(c.get("text"))}</p></div>
-<div class="abs" style="left:90px;right:90px;top:880px;display:grid;grid-template-columns:1fr 1fr;gap:20px;color:#fff">
-<div style="padding:26px;border-radius:24px;border:1.5px solid rgba(201,162,77,.6);font-size:30px;display:flex;align-items:center;gap:14px">{icon("truck",48,"#C9A24D",1.8)}Free delivery</div>
-<div style="padding:26px;border-radius:24px;border:1.5px solid rgba(201,162,77,.6);font-size:30px;display:flex;align-items:center;gap:14px">{icon("star",48,"#C9A24D",1.8)}4.9 · 245+ reviews</div></div>
-<div class="abs" style="left:0;right:0;top:1060px;display:flex;flex-direction:column;align-items:center;gap:26px">
-<span style="display:flex;align-items:center;gap:16px;background:#25D366;color:#fff;font-size:44px;font-weight:600;padding:26px 54px;border-radius:999px;box-shadow:0 20px 50px rgba(37,211,102,.35)">{WA.replace('fill="#25D366"', 'fill="#fff"').replace('34', '46')}+66 62 418 3134</span>
-<span style="font-size:32px;color:rgba(255,255,255,.8)">teddybikesamui.com</span></div></div>'''
+<img class="abs" src="{uri}" style="inset:0;width:1080px;height:1350px;object-fit:cover;filter:blur(3px)">
+<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(14,27,42,.95) 0%,rgba(14,27,42,.75) 45%,rgba(14,27,42,.96) 72%)"></div>
+<div class="abs" style="left:40px;right:40px;top:40px;bottom:40px;border:2px solid rgba(232,207,146,.5);border-radius:28px"></div>
+<div class="abs" style="left:90px;right:{440 if vehicle else 90}px;top:110px;display:flex;flex-direction:column;align-items:{al};text-align:{'left' if vehicle else 'center'}">
+<img src="{A}badge.png" style="width:150px"><span class="eyebrow" style="color:#E8CF92;margin-top:30px">{e(c.get("eyebrow", "Teddy Bike Samui"))}</span>
+<h1 class="serif" style="font-size:{fit(max(c.get("title1", ""), c.get("title2", ""), key=len), 84 if vehicle else 96, 12 if vehicle else 17)}px;line-height:1.04;font-weight:800;margin-top:22px">{e(c.get("title1"))}<br><i style="color:#E8CF92">{e(c.get("title2"))}</i></h1></div>
+{veh}
+<p class="abs" style="left:90px;right:90px;top:690px;font-size:33px;line-height:1.45;color:rgba(255,255,255,.88)">{e(c.get("text"))}</p>
+<div class="abs" style="left:90px;right:90px;top:880px;display:grid;grid-template-columns:1fr 1fr;gap:18px;color:#fff">{feats}</div>
+<div class="abs" style="left:0;right:0;top:1110px;display:flex;flex-direction:column;align-items:center;gap:20px">
+<span style="display:flex;align-items:center;gap:16px;background:#25D366;color:#fff;font-size:44px;font-weight:600;padding:24px 54px;border-radius:999px;box-shadow:0 20px 50px rgba(37,211,102,.35)">{WA.replace('fill="#25D366"', 'fill="#fff"').replace('34', '46')}+66 62 418 3134</span>
+<span style="font-size:30px;color:rgba(255,255,255,.8)">teddybikesamui.com</span></div></div>'''
 
 
 def carousel(c, A, V, photos):
@@ -144,8 +211,8 @@ def carousel(c, A, V, photos):
     n = len(slides)
     out = [cover(c, A, V, photos)]
     for k, s in enumerate(slides, 1):
-        out.append(vehicle_slide(s, k, n, A, V) if s.get('kind') == 'vehicle' else tip_slide(s, k, n, A, photos))
-    out.append(cta_slide(c.get('cta', {}), A))
+        out.append(vehicle_slide(s, k, n, A, V, photos) if s.get('kind') == 'vehicle' else tip_slide(s, k, n, A, photos))
+    out.append(cta_slide(c.get('cta', {}), A, V, c.get('cta', {}).get('vehicle') or (c.get('vehicles') or [None])[0]))
     return [page(b, A) for b in out]
 
 
@@ -153,34 +220,46 @@ TRUST = None
 
 
 def friday(f, A, V, photos):
+    trust = ''.join(f'<div>{icon(i, 46, "#C9A24D", 1.6)}<b>{e(a)}</b><span>{e(b)}</span></div>' for i, a, b in [
+        ('truck', 'Free delivery', 'scooters 3+ days'), ('helmet', 'Helmets included', 'with every scooter'),
+        ('star', '4.9 on Google', '245+ reviews'), ('people', 'English & French', 'spoken')])
     if f.get('kind') == 'paysage':
-        offers = ''.join(f'<div style="display:flex;align-items:center;gap:8px;padding:16px 26px;border-radius:18px;border:1.5px solid rgba(201,162,77,.75);color:#fff;font-size:27px">{e(o)}</div>' for o in f.get('offers', [])[:2])
-        body = f'''<div class="s" style="background:#1C3350">
-<img class="abs" src="{photos[f["photo"]]}" style="left:0;top:0;width:1080px;height:800px;object-fit:cover">
-<div class="abs" style="left:0;top:500px;width:1080px;height:302px;background:linear-gradient(180deg,rgba(28,51,80,0),#1C3350)"></div>
-<img class="abs" src="{A}badge.png" style="right:44px;top:40px;width:118px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))">
-<div class="abs" style="left:70px;right:70px;top:720px;text-align:center;display:flex;flex-direction:column;align-items:center">
-<span class="eyebrow" style="color:#C9A24D">{e(f.get("eyebrow"))}</span>
-<h1 class="serif" style="font-size:{fit(f.get("title1"),96,16)}px;line-height:1.02;color:#fff;font-weight:700;margin-top:18px">{e(f.get("title1"))}<br><i style="color:#9FB4CB">{e(f.get("title2"))}</i></h1>
-<p style="font-size:32px;line-height:1.4;color:rgba(255,255,255,.82);margin-top:22px;max-width:820px">{e(f.get("text"))}</p>
-<div style="margin-top:34px;display:flex;gap:18px">{offers}</div></div>
-<div class="fbar" style="background:#142639;border-top:none">{FOOT}</div></div>'''
-    else:
-        v = V[f['vehicle']]
-        left, top, W, HH = veh_box(v, 470, 1060, 650)
-        left = 80 + (650 - W) // 2
-        trust = ''.join(f'<div>{icon(i,46,"#C9A24D",1.6)}<b>{e(a)}</b><span>{e(b)}</span></div>' for i, a, b in [
-            ('truck', 'Free delivery', 'scooters 3+ days'), ('helmet', 'Helmets included', 'with every scooter'),
-            ('star', '4.9 on Google', '245+ reviews'), ('people', 'English & French', 'spoken')])
-        p2 = f.get('second_price') or {'label': 'Cars from', 'value': 900}
-        body = f'''<div class="s" style="background:radial-gradient(900px 620px at 50% 58%,#FFFFFF 0%,#EEF1EE 55%,#E2E8E3 100%)">
-<div class="abs" style="top:56px;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center">
-<img src="{A}badge.png" style="width:132px"><span class="eyebrow" style="color:#5E7A96;margin-top:22px">{e(f.get("eyebrow","Koh Samui · Thailand"))}</span>
-<h1 class="serif" style="font-size:{fit(f.get("title1"),132,10)}px;line-height:.95;font-weight:800;letter-spacing:-1px;margin-top:14px">{e(f.get("title1"))}<i style="display:block;font-style:italic;color:#5E7A96;font-weight:700;font-size:{fit(f.get("title2"),104,10)}px;margin-top:6px">{e(f.get("title2"))}</i></h1></div>
-<div class="floor" style="left:{left+20}px;top:{top+HH-28}px;width:{W-40}px"></div><img class="veh" src="{A}vehicles/{f["vehicle"]}.png" style="left:{left}px;top:{top}px;width:{W}px;height:{HH}px">
-<div class="abs" style="right:70px;top:640px;display:flex;flex-direction:column;gap:16px">
-<div style="width:250px;padding:18px 22px;border-radius:22px;background:#1C3350;color:#fff;display:flex;flex-direction:column;gap:2px;box-shadow:0 18px 40px rgba(20,38,57,.22)"><span style="font-size:22px;opacity:.8">{e(v["name"])} from</span><b class="serif" style="font-size:56px;line-height:1">{v["price"]:,} ฿</b><small style="font-size:22px;opacity:.75">per day</small></div>
-<div style="width:250px;padding:18px 22px;border-radius:22px;background:#fff;color:#1C3350;display:flex;flex-direction:column;gap:2px;box-shadow:0 18px 40px rgba(20,38,57,.12)"><span style="font-size:22px;opacity:.8">{e(p2["label"])}</span><b class="serif" style="font-size:56px;line-height:1">{p2["value"]:,} ฿</b><small style="font-size:22px;opacity:.75">per day</small></div></div>
-<div class="abs" style="left:50px;right:50px;top:1110px;padding:20px 10px;background:rgba(255,255,255,.75);border-radius:26px;border:1px solid rgba(28,51,80,.08)"><div class="trust">{trust}</div></div>
+        uri, place, cred = photo_of(f['photo'], photos)
+        offers = ''.join(f'<div style="padding:16px 28px;border-radius:999px;background:rgba(14,27,42,.6);border:1.5px solid rgba(232,207,146,.8);color:#fff;font-size:28px;font-weight:600">{e(o)}</div>' for o in f.get('offers', [])[:2])
+        body = f'''<div class="s" style="background:#142639">
+<img class="abs" src="{uri}" style="inset:0;width:1080px;height:1254px;object-fit:cover">
+<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(14,27,42,.55) 0%,rgba(14,27,42,0) 22%,rgba(14,27,42,0) 45%,rgba(14,27,42,.85) 72%,#142639 93%)"></div>
+<div class="abs" style="left:40px;right:40px;top:40px;bottom:136px;border:2px solid rgba(232,207,146,.55);border-radius:28px"></div>
+<img class="abs" src="{A}badge.png" style="left:76px;top:76px;width:130px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))">
+{pin(place, 600, 96)}
+<div class="abs" style="left:80px;right:80px;top:760px;color:#fff">
+<span class="eyebrow" style="color:#E8CF92">{e(f.get("eyebrow"))}</span>
+<h1 class="serif" style="font-size:{fit(max(f.get("title1", ""), f.get("title2", ""), key=len), 112, 14)}px;line-height:1.0;font-weight:800;margin-top:16px;text-shadow:0 6px 30px rgba(0,0,0,.5)">{e(f.get("title1"))}<br><i style="color:#E8CF92">{e(f.get("title2"))}</i></h1>
+<p style="font-size:33px;line-height:1.4;color:rgba(255,255,255,.88);margin-top:18px;max-width:880px">{e(f.get("text"))}</p>
+<div style="margin-top:26px;display:flex;gap:16px">{offers}</div></div>
+{credit(cred, pos="right:76px;top:160px")}
+<div class="fbar" style="background:#0E1B2A">{FOOT}</div></div>'''
+        return page(body, A)
+    v = V[f['vehicle']]
+    uri, place, cred = photo_of(f['photo'], photos) if f.get('photo') else scene(1)
+    w, h = v['size']
+    sc = min(760 / w, 560 / h)
+    W, HH = int(w * sc), int(h * sc)
+    left, top = 70 + (700 - W) // 2, 1060 - HH
+    p2 = f.get('second_price') or {'label': 'Cars from', 'value': 900}
+    body = f'''<div class="s" style="background:#F3F1EA">
+<img class="abs" src="{uri}" style="left:0;top:0;width:1080px;height:860px;object-fit:cover">
+<div class="abs" style="left:0;top:0;width:1080px;height:862px;background:linear-gradient(180deg,rgba(14,27,42,.88) 0%,rgba(14,27,42,.45) 32%,rgba(14,27,42,0) 58%,rgba(243,241,234,0) 80%,#F3F1EA 100%)"></div>
+<div class="abs" style="top:54px;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center;color:#fff">
+<img src="{A}badge.png" style="width:126px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))">
+<div style="display:flex;align-items:center;gap:20px;margin-top:20px"><i style="width:60px;height:2px;background:#C9A24D"></i><span class="eyebrow" style="color:#E8CF92">{e(f.get("eyebrow", "Koh Samui · Thailand"))}</span><i style="width:60px;height:2px;background:#C9A24D"></i></div>
+<h1 class="serif" style="font-size:{fit(f.get("title1"), 128, 11)}px;line-height:.98;font-weight:800;margin-top:12px;text-shadow:0 6px 30px rgba(0,0,0,.5)">{e(f.get("title1"))}<i style="display:block;color:#E8CF92;font-size:{fit(f.get("title2"), 104, 12)}px;margin-top:4px">{e(f.get("title2"))}</i></h1></div>
+{pin(place, 70, 560)}{credit(cred, pos="right:30px;top:830px")}
+<div class="floor" style="left:{left + 30}px;top:{top + HH - 30}px;width:{W - 60}px;height:56px;background:radial-gradient(closest-side,rgba(20,38,57,.45),rgba(20,38,57,0))"></div>
+<img class="veh" src="{A}vehicles/{f["vehicle"]}.png" style="left:{left}px;top:{top}px;width:{W}px;height:{HH}px;filter:drop-shadow(0 40px 34px rgba(20,38,57,.42))">
+<div class="abs" style="right:60px;top:700px;display:flex;flex-direction:column;gap:16px">
+<div style="width:260px;padding:20px 24px;border-radius:24px;background:#1C3350;color:#fff;display:flex;flex-direction:column;gap:2px;box-shadow:0 18px 40px rgba(20,38,57,.3);border:2px solid #C9A24D"><span style="font-size:22px;opacity:.85">{e(v["name"])}</span><b class="serif" style="font-size:60px;line-height:1">{v["price"]:,} ฿</b><small style="font-size:22px;opacity:.75">per day</small></div>
+<div style="width:260px;padding:20px 24px;border-radius:24px;background:#fff;color:#1C3350;display:flex;flex-direction:column;gap:2px;box-shadow:0 18px 40px rgba(20,38,57,.15)"><span style="font-size:22px;opacity:.8">{e(p2["label"])}</span><b class="serif" style="font-size:60px;line-height:1">{p2["value"]:,} ฿</b><small style="font-size:22px;opacity:.75">per day</small></div></div>
+<div class="abs" style="left:50px;right:50px;top:1100px;padding:20px 10px;background:#fff;border-radius:26px;box-shadow:0 16px 40px rgba(20,38,57,.1)"><div class="trust">{trust}</div></div>
 <div class="fbar">{FOOT}</div></div>'''
     return page(body, A)

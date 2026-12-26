@@ -200,6 +200,71 @@ def pops_for(scenes, starts):
     return out
 
 
+
+# ---------------------------------------------------------------- styles « story » / « timer » (reel2.html)
+SITE = json.load(open(HERE / "assets" / "site" / "site.json"))
+CREDITS = json.load(open(HERE / "photo_credits.json")) if (HERE / "photo_credits.json").exists() else {}
+
+
+def _offset(page, v):
+    if v is None or isinstance(v, (int, float)):
+        return v
+    for k, y in SITE.get(page, {}).items():  # nom d'un titre de la page (ex. "How it works")
+        if k.lower().startswith(str(v).lower()):
+            return max(0, y - 120)
+    raise ValueError(f"titre introuvable dans {page}: {v}")
+
+
+def _credit(key):
+    if key and key.startswith("site:samui/"):
+        c = CREDITS.get(key.split("/", 1)[1])
+        if c:
+            return f"Photo: {c['author'].split(' from ')[0]}, {c['license']}"
+    return None
+
+
+def build_story_reel(reel, work, photos, no_voice=False):
+    """Reel style « story » (photos + téléphone qui fait défiler le site) ou « timer » (chrono)."""
+    scenes = reel["scenes"]
+    for s in scenes:
+        if s["type"] == "phone":
+            if s["page"] not in SITE:
+                raise ValueError("page du site inconnue: " + s["page"])
+            s["from"] = _offset(s["page"], s.get("from", 0)); s["to"] = _offset(s["page"], s.get("to", s["from"]))
+        if s["type"] == "phones":
+            for p in s["pages"]:
+                assert p in SITE, p
+        for k in ("photo",):
+            if s.get(k):
+                s.setdefault("credit", _credit(s[k])); s[k] = photos[s[k]]
+    voiced = reel.get("voice") not in (None, False, "") and all(s.get("say") for s in scenes)
+    if voiced:
+        wav, caps, dur = make_voice(reel, work, no_voice)
+        starts = []
+        for i in range(len(scenes)):
+            first = next(c for c in caps if c[3] == i)[0]
+            starts.append(0 if i == 0 else max(first - 170, starts[-1] + 1800))
+        end_ms = int(dur * 1000) + 1300
+        caps_html = [[a, b + 250, re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", stills.e(l).replace("&amp;", "&"))] for a, b, l, _ in caps]
+    else:
+        starts, t = [], 0
+        for s in scenes:
+            starts.append(t); t += int(float(s.get("dur", 2.6)) * 1000)
+        end_ms = t + 400
+        wav = work / "voice.wav"; _write_wav(wav, np.zeros(int(SR * (end_ms / 1000 + 1))), 1); caps_html = []
+    for s, t in zip(scenes, starts):
+        s["start"] = t
+    bg = reel.get("bg")
+    data = {"assets": A_REL, "style": reel.get("style", "story"), "bg": photos.get(bg) if bg else None,
+            "scenes": scenes, "caps": caps_html, "end": end_ms}
+    (TPL / "data.js").write_text("window.DATA=" + json.dumps(data) + ";", encoding="utf-8")
+    pops = []
+    for s, t in zip(scenes, starts):
+        pops += [t / 1000 + .85 + k * .55 for k in range(len(s.get("stickers", [])))]
+        if s.get("chat"): pops.append(t / 1000 + 1.0)
+        pops += [t / 1000 + 1.45 + k * .22 for k in range(len(s.get("chips", [])))]
+    return wav, starts, end_ms, pops
+
 # ---------------------------------------------------------------- rendu
 async def render(jobs_png, reel_job):
     from playwright.async_api import async_playwright
@@ -229,18 +294,28 @@ def build(week_path, no_voice=False):
     work = HERE / "work" / name
     work.mkdir(parents=True, exist_ok=True)
     photos = resolve_photos(week, work)
+    import datetime as _dt
+    stills.SEED[0] = _dt.date.fromisoformat(week["monday"]).isocalendar()[1] if "monday" in week else 0
     reel = week["reel"]
-    wav, caps, dur = make_voice(reel, work, no_voice)
-    starts = []
-    for i in range(len(reel["scenes"])):
-        first = next(c for c in caps if c[3] == i)[0]
-        starts.append(0 if i == 0 else max(first - 170, starts[-1] + 2600))
-    end_ms = int(dur * 1000) + 1300
-    for s, t in zip(reel["scenes"], starts):
-        s["start"] = t
-        if s.get("photo"): s["photo"] = photos[s["photo"]]
-    caps_html = [[a, b + 250, re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", stills.e(l).replace("&amp;", "&"))] for a, b, l, _ in caps]
-    (TPL / "data.js").write_text("window.DATA=" + json.dumps({"assets": A_REL, "scenes": reel["scenes"], "caps": caps_html, "end": end_ms}) + ";", encoding="utf-8")
+    style = reel.get("style", "motion")
+    if style in ("story", "timer"):
+        if reel.get("bg"): photos.setdefault(reel["bg"], resolve_photos({"photo": reel["bg"]}, work)[reel["bg"]])
+        wav, starts, end_ms, pops = build_story_reel(reel, work, photos, no_voice)
+        tpl, cover_ms = TPL / "reel2.html", min(2400, starts[1] - 300 if len(starts) > 1 else 1500)
+    else:
+        wav, caps, dur = make_voice(reel, work, no_voice)
+        starts = []
+        for i in range(len(reel["scenes"])):
+            first = next(c for c in caps if c[3] == i)[0]
+            starts.append(0 if i == 0 else max(first - 170, starts[-1] + 2600))
+        end_ms = int(dur * 1000) + 1300
+        for s, t in zip(reel["scenes"], starts):
+            s["start"] = t
+            if s.get("photo"): s["photo"] = photos[s["photo"]]
+        caps_html = [[a, b + 250, re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", stills.e(l).replace("&amp;", "&"))] for a, b, l, _ in caps]
+        (TPL / "data.js").write_text("window.DATA=" + json.dumps({"assets": A_REL, "scenes": reel["scenes"], "caps": caps_html, "end": end_ms}) + ";", encoding="utf-8")
+        pops = pops_for(reel["scenes"], starts)
+        tpl, cover_ms = TPL / "reel.html", 2600
     jobs = []
     car = stills.carousel(week["carousel"], A_REL, V, photos)
     for k, h in enumerate(car, 1):
@@ -249,8 +324,8 @@ def build(week_path, no_voice=False):
     frames = work / "frames"
     if frames.exists(): shutil.rmtree(frames)
     frames.mkdir()
-    asyncio.run(render(jobs, (TPL / "reel.html", frames, end_ms, 2600, work / "reel_cover.jpg")))
-    soundtrack(wav, starts, end_ms / 1000, pops_for(reel["scenes"], starts), work / "mix.wav")
+    asyncio.run(render(jobs, (tpl, frames, end_ms, cover_ms, work / "reel_cover.jpg")))
+    soundtrack(wav, starts, end_ms / 1000, pops, work / "mix.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "f%05d.jpg"), "-i", str(work / "mix.wav"),
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
                     "-af", "loudnorm=I=-14:TP=-1.5", "-shortest", "-movflags", "+faststart", str(work / "reel.mp4")], check=True)

@@ -1,0 +1,135 @@
+{
+ "home": {
+  "h": 9497,
+  "TEDDY BIKE SAMUI": 131,
+  "Browse our vehicles": 991,
+  "Click 125": 1538,
+  "Rental without the hassle": 1984,
+  "Free delivery": 2225,
+  "All included": 2392,
+  "Fast assistance": 2560,
+  "English & French spoken": 2728,
+  "Activities": 2953,
+  "Shooting Range": 3372,
+  "Zipline": 3873,
+  "Private car island tour": 4373,
+  "Motocross tour": 4848,
+  "How it works": 5239,
+  "Message us on WhatsApp": 5504,
+  "Pick up or get it delivered": 5742,
+  "Pay at delivery & enjoy": 5981,
+  "Frequent questions": 6290,
+  "Travelers love the experience": 7126,
+  "Your ride is waiting": 8429,
+  "Koh Samui Pour Fran\u00e7ais": 8845
+ },
+ "scooters": {
+  "h": 4606,
+  "Our scooters": 129,
+  "City & Everyday": 366,
+  "Click 125": 650,
+  "PCX 150": 1086,
+  "Nmax 155": 1549,
+  "Adventure & Comfort": 1747,
+  "ADV 160": 2057,
+  "Xmax 300": 2493,
+  "ADV 350": 2930,
+  "Premium Maxi": 3128,
+  "X-ADV 750": 3438,
+  "Tmax 560": 3874
+ },
+ "cars": {
+  "h": 3510,
+  "Our cars": 129,
+  "Swift": 605,
+  "Yaris": 1041,
+  "Ativ": 1504,
+  "Mazda 2": 1941,
+  "Hilux Revo": 2377,
+  "Fortuner": 2814
+ },
+ "vehicle-honda-click-125": {
+  "h": 2476,
+  "Click 125": 562,
+  "Conditions & documents": 846,
+  "Book this vehicle": 1320
+ },
+ "vehicle-honda-pcx-150": {
+  "h": 2473,
+  "PCX 150": 559,
+  "Conditions & documents": 843,
+  "Book this vehicle": 1317
+ },
+ "vehicle-yamaha-nmax-155": {
+  "h": 2473,
+  "Nmax 155": 559,
+  "Conditions & documents": 843,
+  "Book this vehicle": 1317
+ },
+ "vehicle-honda-adv-160": {
+  "h": 2472,
+  "ADV 160": 558,
+  "Conditions & documents": 842,
+  "Book this vehicle": 1315
+ },
+ "vehicle-yamaha-xmax-300": {
+  "h": 2477,
+  "Xmax 300": 563,
+  "Conditions & documents": 847,
+  "Book this vehicle": 1320
+ },
+ "vehicle-honda-adv-350": {
+  "h": 2487,
+  "ADV 350": 573,
+  "Conditions & documents": 857,
+  "Book this vehicle": 1331
+ },
+ "vehicle-honda-x-adv-750": {
+  "h": 2456,
+  "X-ADV 750": 543,
+  "Conditions & documents": 827,
+  "Book this vehicle": 1300
+ },
+ "vehicle-yamaha-tmax-560": {
+  "h": 2455,
+  "Tmax 560": 542,
+  "Conditions & documents": 826,
+  "Book this vehicle": 1299
+ },
+ "vehicle-suzuki-swift": {
+  "h": 2347,
+  "Swift": 476,
+  "Conditions & documents": 717,
+  "Book this vehicle": 1191
+ },
+ "vehicle-toyota-yaris": {
+  "h": 2325,
+  "Yaris": 454,
+  "Conditions & documents": 695,
+  "Book this vehicle": 1169
+ },
+ "vehicle-toyota-ativ": {
+  "h": 2340,
+  "Ativ": 469,
+  "Conditions & documents": 711,
+  "Book this vehicle": 1184
+ },
+ "vehicle-mazda-2": {
+  "h": 2342,
+  "Mazda 2": 471,
+  "Conditions & documents": 713,
+  "Book this vehicle": 1186
+ },
+ "vehicle-toyota-hilux-revo": {
+  "h": 2388,
+  "Hilux Revo": 474,
+  "Conditions & documents": 758,
+  "Book this vehicle": 1232
+ },
+ "vehicle-toyota-fortuner": {
+  "h": 2398,
+  "Fortuner": 485,
+  "Conditions & documents": 769,
+  "Book this vehicle": 1242
+ }
+}

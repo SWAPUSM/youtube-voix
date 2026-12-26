@@ -53,11 +53,47 @@ ou `{"kind":"tip","icon","title","text","photo"?}`.
 
 Véhicules et prix : voir `vehicles.json` (prix du site teddybikesamui.com).
 
+## Styles de Reel (changer CHAQUE semaine, ne jamais refaire le même style deux semaines de suite)
+
+`"style"` dans `reel` : `"motion"` (animation graphique avec voix, format ci-dessus), `"story"` ou `"timer"`.
+Rotation conseillée : story → motion → timer → story… (voir la dernière semaine dans `history.md`).
+Varier aussi l'histoire racontée : arrivée à Samui, réserver en 10 s, un spot + un véhicule, comparaison, coulisses de la livraison…
+
+### `"story"` et `"timer"` (fichier `templates/reel2.html`) — sans voix, musique + texte à l'écran
+```
+"reel": {"style": "story", "bg": "site:samui/silver-beach-view", "scenes": [...6 à 9 scènes...], "caption": "..."}
+```
+Chaque scène a `"dur"` (secondes, 1.8 à 3.4 ; total 16 à 26 s). Texte à l'écran `"text"` : phrase courte (≤ 34 car.), `*mot*` = italique doré.
+Ton « histoire » à la 2e personne, une idée par scène (ex. « You just landed in *Koh Samui.* », « You need a *scooter.* »).
+- `photo` : `photo` ("site:samui/<lieu>" uniquement), `text`, `vehicle`? (arrive en glissant), `price`? (texte, ex. "400" = prix de vehicles.json), `place`? (nom du lieu), `zoom`? ("in"/"out").
+- `phone` : téléphone en 3D qui fait défiler le VRAI site. `page` (voir liste), `from` / `to` = titre de la page (ex. "How it works") ou nombre de pixels ;
+  `text`, `stickers`? [≤ 2 × {text ≤ 18 car., icon, gold?}], `flank`? [2 slugs de véhicules de chaque côté], `chat`? (bulle WhatsApp ≤ 34 car.).
+  Plusieurs scènes `phone` à la suite = le téléphone reste et seul l'écran change.
+- `phones` : 3 téléphones en éventail, `pages` [3 pages], `text` (final « tout sur une page »).
+- `vehicle` : véhicule en vedette, `vehicle`, `name`, `price` (nombre), `eyebrow`, `photo`? (floue derrière), `chips`? [≤ 3 × {text, icon}].
+- `end` : dernière scène obligatoire, `text`, `vehicle`? (WhatsApp, site et 4,9 ★ sont ajoutés tout seuls).
+Style `"timer"` : fond bleu nuit + chrono en haut (« Book a scooter in 10 s? »). Chaque scène a aussi `"label"` (≤ 24 car.) et `"time"` (secondes affichées au début de la scène),
+`"stop": true` = le chrono ne bouge pas pendant la scène, `"done": true` = étiquette en vert. Pas de `text` sur les scènes `phone` (l'étiquette le remplace).
+
+Pages du site disponibles (`assets/site/`, titres dans `site.json`) : `home` (titres : "Browse our vehicles", "Rental without the hassle", "Activities",
+"Shooting Range", "Zipline", "Private car island tour", "Motocross tour", "How it works", "Frequent questions", "Travelers love the experience", "Your ride is waiting"),
+`scooters`, `cars`, `vehicle-<slug>` (ex. `vehicle-yamaha-nmax-155` ; titres "Conditions & documents", "Book this vehicle").
+
+## Images (carrousel et vendredi)
+
+Les slides véhicule, la couverture, la dernière slide et la pub du vendredi mettent automatiquement une vraie photo de Samui derrière
+(elle change chaque semaine, crédit ajouté tout seul). On peut forcer la photo avec `"photo": "site:samui/<lieu>"` sur une slide, la couverture ou la pub.
+Les slides tip avec photo sont en plein écran : choisir une photo "site:samui/<lieu>" qui montre vraiment le sujet.
+
 ## Règles de contenu
 
 - Anglais simple, ton chaleureux, comme une petite équipe locale.
 - Faits autorisés : prix de `vehicles.json`, livraison gratuite (scooters dès 3 jours, voitures dès 4 jours),
   casques et support téléphone offerts, 4,9 sur Google (245+ avis), anglais et français parlés,
   ouvert de 9 h à 19 h, WhatsApp +66 62 418 3134, teddybikesamui.com, activités (motocross, tyrolienne, stand de tir, tour de l'île en voiture).
+- Faits du site et du flyer : assistance en moins d'une heure en cas de problème (WhatsApp), paiement à la livraison (cash, PromptPay, Revolut, Wise),
+  caution 2 000 ฿ remboursable OU passeport au choix, permis international (catégorie moto pour les scooters) + passeport, véhicules entretenus,
+  retrait possible à Bophut. Flyer : Honda Click 160 (400 ฿) et Honda CRF 300 (1 000 ฿) existent aussi, mais pas de photo : les citer seulement dans le texte.
+- Livraison : dire « to your hotel or villa », sans promettre une zone (le flyer dit Bophut, Lamai, Maenam).
 - Ne jamais inventer d'autres chiffres, promos ou garanties. Ne jamais dire « pas de caution ».
 - Varier les sujets chaque semaine (voir `history.md`) et le type de post du vendredi (pub / paysage).
