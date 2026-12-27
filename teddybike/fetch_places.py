@@ -22,6 +22,30 @@ def clean(s):
     return re.sub(r"<[^>]+>", "", s or "").strip()[:200]
 
 
+# "_hd" : retelecharge en grand (2400 px de haut au moins si possible) les photos deja choisies (photo_credits.json),
+# pour des images bien nettes en plein ecran vertical.
+if "_hd" in ONLY:
+    cred = json.load(open(HERE / "photo_credits.json"))
+    d = OUT / "_hd"; d.mkdir(parents=True, exist_ok=True); info = {}
+    for key, c in cred.items():
+        q = {"action": "query", "format": "json", "titles": c["title"], "prop": "imageinfo", "iiprop": "url|size|mime"}
+        try:
+            pg = next(iter(json.loads(get(API + urllib.parse.urlencode(q)))["query"]["pages"].values()))
+            ii = pg["imageinfo"][0]; w, h = ii["width"], ii["height"]
+            tw = min(w, max(2400, int(2600 * w / h)))  # assez grand pour 1920 px de haut
+            q["iiurlwidth"] = tw
+            ii = next(iter(json.loads(get(API + urllib.parse.urlencode(q)))["query"]["pages"].values()))["imageinfo"][0]
+            url = ii.get("thumburl") if tw < w else ii["url"]
+            (d / f"{key}.jpg").write_bytes(get(url)); info[key] = {"orig": [w, h], "url": url}
+            print("hd", key, w, h, "->", tw)
+        except Exception as err:
+            print("hd rate", key, err)
+        time.sleep(2)
+    json.dump(info, open(d / "info.json", "w"), indent=1)
+    ONLY = [x for x in ONLY if x != "_hd"]
+    if not ONLY:
+        sys.exit(0)
+
 places = json.load(open(HERE / "places.json"))
 for slug, p in places.items():
     if ONLY and slug not in ONLY:
@@ -30,7 +54,7 @@ for slug, p in places.items():
     for term in p["search"]:
         q = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
              "gsrsearch": f"{term} filetype:bitmap", "gsrlimit": 30, "prop": "imageinfo",
-             "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1400}
+             "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 2400}
         pages = {}
         for essai in range(4):  # Commons limite parfois la recherche : on reessaie
             try:
