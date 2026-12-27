@@ -1,0 +1,18 @@
+name: Motion Digital - recuperer les voix
+on:
+  push:
+    branches: [mds-voices]
+    paths: ["*.json"]
+permissions:
+  contents: write
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for f in *.json; do n="${f%.json}"; [ -f "$n.mp3" ] && continue
+            curl -fsSL "$(jq -r .url "$f")" -o "$n.mp3" || curl -fsSL "$(jq -r .url2 "$f")" -o "$n.mp3"; done
+          git config user.name voix-bot; git config user.email voix-bot@users.noreply.github.com
+          git add *.mp3; git diff --cached --quiet || { git commit -m "Voix Motion Digital"; git push; }
