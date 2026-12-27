@@ -132,8 +132,10 @@ def cover(c, A, V, photos):
     vs = c.get('vehicles') or []
     uri, place, cred = photo_of(c['photo'], photos) if c.get('photo') else scene(0)
     imgs = ''
-    spots = [(-10, 800, 470), (600, 840, 480), (300, 700, 420)]
-    for (x, y, w), k in zip(spots, vs[:3]):
+    # un seul vehicule sur la couverture (plusieurs scooters superposes, c'est moins beau)
+    spots = [(330, 790, 580)]
+    for (x, y, w), k in zip(spots, vs[:1]):
+        imgs += f'<div class="abs" style="left:{x + 40}px;top:{y + int(w * 0.8) - 50}px;width:{w - 80}px;height:80px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.75),transparent)"></div>'
         imgs += f'<img class="veh" src="{A}vehicles/{k}.png" style="left:{x}px;top:{y}px;width:{w}px;height:{int(w * 0.8)}px;filter:drop-shadow(0 40px 36px rgba(0,0,0,.6))">'
     return f'''<div class="s nv">
 <img class="abs" src="{uri}" style="inset:0;width:1080px;height:1350px;object-fit:cover">

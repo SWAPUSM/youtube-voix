@@ -180,7 +180,7 @@ for(let i=1;i<N;i++){const t=T[i],col=bgOf(i),st=(i-1)%4;const w=document.create
   A(w,[{transform:'scale(0) rotate(0deg)'},{transform:'scale(30) rotate(135deg)'}],t-450,520,IN,{fill:'forwards'});A(w,[{opacity:1},{opacity:0}],t+70,300,'linear',{fill:'forwards'});}}
 FX.init(A,END);for(let i=1;i<N;i++)FX.flash(T[i]-150,.45);
 // progress bar
-for(let i=0;i<N;i++){const d=document.createElement('div');d.innerHTML='<i></i>';$('bar').appendChild(d);const e=i<N-1?T[i+1]:END;A(d.firstChild,[{transform:'scaleX(0)'},{transform:'scaleX(1)'}],T[i],e-T[i],'linear');}
+// (pas de barre en haut : demande de Teddy)
 // particles
 for(let i=0;i<20;i++){const d=document.createElement('div');d.className='dot';const s=4+((i*7)%9);d.style.width=d.style.height=s+'px';d.style.left=((i*149)%1040)+'px';d.style.top=((i*313)%1920)+'px';d.style.opacity=.12+((i*3)%5)/14;$('dots').appendChild(d);A(d,[{transform:'translateY(0)'},{transform:`translateY(-${300+(i%5)*120}px)`}],0,6000+(i%4)*1500,'linear',{iterations:Infinity,direction:'alternate'});}
 // captions

@@ -175,9 +175,7 @@ SC.forEach((s,i)=>{const t=s.start,e=i<N-1?SC[i+1].start:END,prev=i?SC[i-1].type
  trIn(i,tr,t);if(i<N-1)trOut(i,trOf(i+1),e);
  if(tr!=='none'&&tr!=='fade')FX.flash(t-200,tr==='flash'?.95:.55);
  AN[s.type](i,t,e-t,s,prev);});
-// barres de progression façon « story » Instagram
-if(!TIMER){const bs=$('bars');SC.forEach((s,i)=>{const e=i<N-1?SC[i+1].start:END;const dv=document.createElement('div');dv.innerHTML=`<i id="bar${i}"></i>`;bs.appendChild(dv);
- A(`bar${i}`,[{transform:'scaleX(0)'},{transform:'scaleX(1)'}],s.start,Math.max(1,e-s.start),'linear');});}
+// (pas de barres en haut : demande de Teddy)
 // minuteur (style « timer ») : temps qui compte + étiquette de l'étape
 if(TIMER){$('timer').style.opacity=1;A('tbar',[{transform:'scaleX(0)'},{transform:'scaleX(1)'}],0,END,'linear');
  SC.forEach((s,i)=>{if(!s.label)return;const sp=document.createElement('span');sp.textContent=s.label;if(s.done)sp.style.color='#25D366';$('tlab').appendChild(sp);

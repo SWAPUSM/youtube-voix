@@ -90,12 +90,12 @@ Sans `voiceover`, la voix Kokoro du robot est utilisée. Bruitages discrets : la
 
 ### Effets (déc. 2026, `templates/fx.js`)
 Tous les Reels : photos étalonnées (couleurs chaudes, plus de lumière), grain de film, fuites de lumière, rayons de soleil et poussières lumineuses.
-Style story/timer : texte qui monte mot par mot avec soulignement doré, transitions variées (zoom, filé, cercle, glissé, flash), barres façon story Instagram,
+Style story/timer : texte qui monte mot par mot avec soulignement doré, transitions variées (zoom, filé, cercle, glissé, flash), PAS de barres en haut (Teddy n'aime pas),
 reflet qui passe sur l'écran du téléphone et sur la pastille de prix. Champ optionnel `"tr"` sur une scène pour forcer sa transition.
 
 ## Images (carrousel et vendredi)
 
-Les slides véhicule, la couverture, la dernière slide et la pub du vendredi mettent automatiquement une vraie photo de Samui derrière
+La couverture du carrousel montre UN seul véhicule (le 1er de "vehicles"). Les slides véhicule, la couverture, la dernière slide et la pub du vendredi mettent automatiquement une vraie photo de Samui derrière
 (elle change chaque semaine, crédit ajouté tout seul). On peut forcer la photo avec `"photo": "site:samui/<lieu>"` sur une slide, la couverture ou la pub.
 Les slides tip avec photo sont en plein écran : choisir une photo "site:samui/<lieu>" qui montre vraiment le sujet.
 
