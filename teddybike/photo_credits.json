@@ -54,5 +54,21 @@
   "title": "File:Lamai Beach 1.jpg",
   "author": "Christophe95",
   "license": "CC BY-SA 4.0"
+ },
+ "red-white-curb": {
+  "place": "thailand",
+  "source": "https://commons.wikimedia.org/wiki/File:%E3%82%B3%E3%82%AB%E3%82%B3%E3%83%BC%E3%83%A9%E8%BB%8A_2015_(19942552563).jpg",
+  "title": "File:コカコーラ車 2015 (19942552563).jpg",
+  "author": "Yosuke Tsuruta",
+  "license": "CC BY 2.0",
+  "note": "Chiang Mai (recadree : seulement le trottoir rouge et blanc)"
+ },
+ "red-white-curb-street": {
+  "place": "thailand",
+  "source": "https://commons.wikimedia.org/wiki/File:Street_in_Nong_Khai.jpg",
+  "title": "File:Street in Nong Khai.jpg",
+  "author": "Christophe95",
+  "license": "CC BY-SA 4.0",
+  "note": "Nong Khai"
  }
 }

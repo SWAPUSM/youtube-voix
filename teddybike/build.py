@@ -267,8 +267,8 @@ def _offset(page, v):
 
 
 def _credit(key):
-    if key and key.startswith("site:samui/"):
-        c = CREDITS.get(key.split("/", 1)[1])
+    if key and key.startswith("site:") and "/" in key:  # site:samui/<lieu> ou site:thailand/<sujet>
+        c = CREDITS.get(key.rsplit("/", 1)[1])
         if c:
             return f"Photo: {c['author'].split(' from ')[0]}, {c['license']}"
     return None
@@ -347,16 +347,16 @@ def build(week_path, no_voice=False):
     photos = resolve_photos(week, work)
     import datetime as _dt
     stills.SEED[0] = _dt.date.fromisoformat(week["monday"]).isocalendar()[1] if "monday" in week else 0
-    reel = week["reel"]
-    reel["_week"] = name
-    for sc_ in reel["scenes"]:
-        if isinstance(sc_.get("say"), str): sc_["say"] = [sc_["say"]]
-    style = reel.get("style", "motion")
-    if style in ("story", "timer"):
-        if reel.get("bg"): photos.setdefault(reel["bg"], resolve_photos({"photo": reel["bg"]}, work)[reel["bg"]])
-        wav, starts, end_ms, pops = build_story_reel(reel, work, photos, no_voice)
-        tpl, cover_ms = TPL / "reel2.html", min(2400, starts[1] - 300 if len(starts) > 1 else 1500)
-    else:
+    def prep(reel, vname):
+        """Prepare un Reel (voix + data.js) ; renvoie (wav, starts, end_ms, pops, tpl, cover_ms)."""
+        reel["_week"] = vname
+        for sc_ in reel["scenes"]:
+            if isinstance(sc_.get("say"), str): sc_["say"] = [sc_["say"]]
+        style = reel.get("style", "motion")
+        if style in ("story", "timer"):
+            if reel.get("bg"): photos.setdefault(reel["bg"], resolve_photos({"photo": reel["bg"]}, work)[reel["bg"]])
+            wav, starts, end_ms, pops = build_story_reel(reel, work, photos, no_voice)
+            return wav, starts, end_ms, pops, TPL / "reel2.html", min(2400, starts[1] - 300 if len(starts) > 1 else 1500)
         wav, caps, dur = make_voice(reel, work, no_voice)
         starts = []
         for i in range(len(reel["scenes"])):
@@ -368,28 +368,36 @@ def build(week_path, no_voice=False):
             if s.get("photo"): s["photo"] = photos[s["photo"]]
         caps_html = [[a, b + 250, re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", stills.e(l).replace("&amp;", "&"))] for a, b, l, _ in caps]
         (TPL / "data.js").write_text("window.DATA=" + json.dumps({"assets": A_REL, "scenes": reel["scenes"], "caps": caps_html, "end": end_ms}) + ";", encoding="utf-8")
-        pops = pops_for(reel["scenes"], starts)
-        tpl, cover_ms = TPL / "reel.html", 2600
+        return wav, starts, end_ms, pops_for(reel["scenes"], starts), TPL / "reel.html", 2600
+
+    fr = week["friday"]
+    friday_video = fr.get("kind") == "reel"  # formule 2027 : 2 videos (lundi, vendredi) + 1 carrousel (mercredi)
+    reels = [("reel", week["reel"], name)] + ([("friday", fr, name + "-friday")] if friday_video else [])
     jobs = []
     car = stills.carousel(week["carousel"], A_REL, V, photos)
     for k, h in enumerate(car, 1):
         p = TPL / f"_carousel_{k}.html"; p.write_text(h, encoding="utf-8"); jobs.append((p, work / f"carousel_{k}.png", 1080, 1350))
-    p = TPL / "_friday.html"; p.write_text(stills.friday(week["friday"], A_REL, V, photos), encoding="utf-8"); jobs.append((p, work / "friday.png", 1080, 1350))
-    frames = work / "frames"
-    if frames.exists(): shutil.rmtree(frames)
-    frames.mkdir()
-    asyncio.run(render(jobs, (tpl, frames, end_ms, cover_ms, work / "reel_cover.jpg")))
-    soundtrack(wav, starts, end_ms / 1000, pops, work / "mix.wav")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "f%05d.jpg"), "-i", str(work / "mix.wav"),
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
-                    "-af", "loudnorm=I=-14:TP=-1.5", "-shortest", "-movflags", "+faststart", str(work / "reel.mp4")], check=True)
-    shutil.rmtree(frames)
+    if not friday_video:
+        p = TPL / "_friday.html"; p.write_text(stills.friday(fr, A_REL, V, photos), encoding="utf-8"); jobs.append((p, work / "friday.png", 1080, 1350))
+    for n_, (out, reel, vname) in enumerate(reels):
+        wav, starts, end_ms, pops, tpl, cover_ms = prep(reel, vname)
+        frames = work / "frames"
+        if frames.exists(): shutil.rmtree(frames)
+        frames.mkdir()
+        asyncio.run(render(jobs if n_ == 0 else [], (tpl, frames, end_ms, cover_ms, work / f"{out}_cover.jpg")))
+        soundtrack(wav, starts, end_ms / 1000, pops, work / "mix.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames / "f%05d.jpg"), "-i", str(work / "mix.wav"),
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+                        "-af", "loudnorm=I=-14:TP=-1.5", "-shortest", "-movflags", "+faststart", str(work / f"{out}.mp4")], check=True)
+        shutil.rmtree(frames)
     for f in list(TPL.glob("_*.html")) + [TPL / "data.js"]:
         f.unlink(missing_ok=True)
+    reel = week["reel"]
     json.dump({"week": name, "monday": week["monday"],
                "reel": {"file": "reel.mp4", "cover": "reel_cover.jpg", "caption": reel["caption"]},
                "carousel": {"files": [f"carousel_{k}.png" for k in range(1, len(car) + 1)], "caption": week["carousel"]["caption"]},
-               "friday": {"file": "friday.png", "caption": week["friday"]["caption"]}},
+               "friday": ({"file": "friday.mp4", "cover": "friday_cover.jpg", "caption": fr["caption"]} if friday_video
+                          else {"file": "friday.png", "caption": fr["caption"]})},
               open(work / "posts.json", "w"), indent=1, ensure_ascii=False)
     print("OK", work)
     return work

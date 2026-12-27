@@ -76,8 +76,10 @@ def main(week):
          [{"image": {"url": base + f}} for f in P["carousel"]["files"]],
          {"instagram": {"type": "post", "shouldShareToFeed": True}, "facebook": {"type": "post"}, "tiktok": {"title": "Teddy Bike Samui"}}),
         ("friday", due(P["monday"], 4), P["friday"]["caption"],
-         [{"image": {"url": base + P["friday"]["file"]}}],
-         {"instagram": {"type": "post", "shouldShareToFeed": True}, "facebook": {"type": "post"}, "tiktok": {"title": "Teddy Bike Samui"}}),
+         [{"video": {"url": base + P["friday"]["file"], "metadata": {"thumbnailOffset": 2600}}}] if P["friday"]["file"].endswith(".mp4")
+         else [{"image": {"url": base + P["friday"]["file"]}}],
+         {"instagram": {"type": "reel", "shouldShareToFeed": True}, "facebook": {"type": "reel"}, "tiktok": {"title": "Teddy Bike Samui"}} if P["friday"]["file"].endswith(".mp4")
+         else {"instagram": {"type": "post", "shouldShareToFeed": True}, "facebook": {"type": "post"}, "tiktok": {"title": "Teddy Bike Samui"}}),
     ]
     only = [x for x in os.environ.get("ONLY", "").replace(",", " ").split() if x]
     # Securite : un post dont l'heure est deja passee (deja publie) n'est jamais supprime ni refait.

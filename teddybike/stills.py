@@ -98,16 +98,18 @@ def scene(k):
     return scene_named(SCENES[(k + SEED[0]) % len(SCENES)])
 
 
-def scene_named(name):
+def scene_named(name, folder="samui"):
     c = _CRED.get(name, {})
     cred = f"Photo: {c.get('author', '').split(' from ')[0]}, {c.get('license', '')}" if c else ""
-    return (_HERE / "assets" / "photos" / "samui" / f"{name}.jpg").as_uri(), PLACE.get(name, "Koh Samui"), cred
+    place = PLACE.get(name, "Koh Samui") if folder == "samui" else ""  # hors Samui : pas d'etiquette de lieu
+    return (_HERE / "assets" / "photos" / folder / f"{name}.jpg").as_uri(), place, cred
 
 
 def photo_of(key, photos):
     """Clé "site:samui/x" -> (uri, lieu, crédit) ; autre clé -> (uri, '', '')."""
-    if key and key.startswith("site:samui/"):
-        return scene_named(key.split("/", 1)[1])
+    if key and key.startswith("site:") and "/" in key:
+        folder, name = key[5:].rsplit("/", 1)
+        return scene_named(name, folder)
     return (photos.get(key), "", "") if key else (None, "", "")
 
 

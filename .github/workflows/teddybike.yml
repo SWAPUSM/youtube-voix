@@ -129,7 +129,7 @@ jobs:
           fi
           for w in ${{ steps.pick.outputs.weeks }}; do
             mkdir -p "/tmp/media/$w"
-            cp teddybike/work/$w/reel.mp4 teddybike/work/$w/reel_cover.jpg teddybike/work/$w/carousel_*.png teddybike/work/$w/friday.png teddybike/work/$w/posts.json "/tmp/media/$w/"
+            cp teddybike/work/$w/reel.mp4 teddybike/work/$w/reel_cover.jpg teddybike/work/$w/carousel_*.png teddybike/work/$w/friday* teddybike/work/$w/posts.json "/tmp/media/$w/"
           done
           cd /tmp/media
           git config user.name "teddybike-bot"; git config user.email "teddybike-bot@users.noreply.github.com"

@@ -68,7 +68,7 @@ for slug, p in places.items():
         print(" ", term, "->", len(pages)); time.sleep(2)
         for pg in sorted(pages.values(), key=lambda x: x.get("index", 99)):
             ii = (pg.get("imageinfo") or [{}])[0]
-            if pg["title"] in seen or ii.get("mime") != "image/jpeg" or ii.get("width", 0) < 1000:
+            if pg["title"] in seen or ii.get("mime") != "image/jpeg" or ii.get("width", 0) < 2400:  # assez grand pour etre net en plein ecran
                 continue
             seen.add(pg["title"])
             m = ii.get("extmetadata", {})
