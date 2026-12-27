@@ -89,7 +89,8 @@ _HERE = _P(__file__).resolve().parent
 _CRED = _json.load(open(_HERE / "photo_credits.json")) if (_HERE / "photo_credits.json").exists() else {}
 SCENES = ["lamai-beach", "silver-beach-view", "bophut-boats", "big-buddha-sea", "hin-ta-hin-yai"]
 PLACE = {"lamai-beach": "Lamai Beach", "silver-beach-view": "Silver Beach", "silver-beach": "Silver Beach", "bophut-boats": "Bophut",
-         "big-buddha-sea": "Big Buddha", "big-buddha": "Big Buddha", "hin-ta-hin-yai": "Hin Ta Hin Yai", "na-muang-waterfall": "Na Muang Waterfall"}
+         "big-buddha-sea": "Big Buddha", "big-buddha": "Big Buddha", "hin-ta-hin-yai": "Hin Ta Hin Yai", "na-muang-waterfall": "Na Muang Waterfall",
+         "chaweng-beach": "Chaweng Beach", "maenam-beach": "Mae Nam Beach"}
 SEED = [0]  # change chaque semaine (build) pour varier les photos
 
 

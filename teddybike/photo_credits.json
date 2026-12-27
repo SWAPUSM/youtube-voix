@@ -15,9 +15,9 @@
  },
  "na-muang-waterfall": {
   "place": "na-muang-waterfall",
-  "source": "https://commons.wikimedia.org/wiki/File:Namuang_Waterfall.jpg",
-  "title": "File:Namuang Waterfall.jpg",
-  "author": "Maksim Sundukov",
+  "source": "https://commons.wikimedia.org/wiki/File:TH-ko-samui-namuang2-wasserfall.jpg",
+  "title": "File:TH-ko-samui-namuang2-wasserfall.jpg",
+  "author": "Balou46",
   "license": "CC BY-SA 3.0"
  },
  "silver-beach": {
@@ -36,17 +36,17 @@
  },
  "hin-ta-hin-yai": {
   "place": "hin-ta-hin-yai",
-  "source": "https://commons.wikimedia.org/wiki/File:Hin_ta_hin_ja_lamai_koh_samui_-_panoramio.jpg",
-  "title": "File:Hin ta hin ja lamai koh samui - panoramio.jpg",
-  "author": "Dirk Enthoven",
-  "license": "CC BY 3.0"
+  "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%AB%E0%B8%B4%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%AB%E0%B8%B4%E0%B8%99%E0%B8%A2%E0%B8%B2%E0%B8%A2_%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%A2.jpg",
+  "title": "File:หินตาหินยาย สมุย.jpg",
+  "author": "Nipaporn Wanthong",
+  "license": "CC BY-SA 4.0"
  },
  "bophut-boats": {
   "place": "bophut-fishermans-village",
-  "source": "https://commons.wikimedia.org/wiki/File:Bo_Phut_Beach.jpg",
-  "title": "File:Bo Phut Beach.jpg",
-  "author": "Per Meistrup",
-  "license": "CC BY-SA 3.0"
+  "source": "https://commons.wikimedia.org/wiki/File:Bo_Phut_Beach_on_the_north_end_of_Koh_Samui.jpg",
+  "title": "File:Bo Phut Beach on the north end of Koh Samui.jpg",
+  "author": "Anthony_Byrne",
+  "license": "Public domain"
  },
  "lamai-beach": {
   "place": "lamai-beach",
@@ -70,5 +70,19 @@
   "author": "Christophe95",
   "license": "CC BY-SA 4.0",
   "note": "Nong Khai"
+ },
+ "chaweng-beach": {
+  "place": "chaweng-beach",
+  "source": "https://commons.wikimedia.org/wiki/File:Koh_Samui,_Island,_Beach,_Thailand.jpg",
+  "title": "File:Koh Samui, Island, Beach, Thailand.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0"
+ },
+ "maenam-beach": {
+  "place": "maenam-beach",
+  "source": "https://commons.wikimedia.org/wiki/File:00-beach_of_Mae_Nam,_Ko_Samui,_Thialand.jpg",
+  "title": "File:00-beach of Mae Nam, Ko Samui, Thialand.jpg",
+  "author": "Elmschrat",
+  "license": "CC BY-SA 4.0"
  }
 }
