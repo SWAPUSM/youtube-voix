@@ -34,7 +34,20 @@ body{width:1080px;height:1350px}
 .trust{display:flex;justify-content:space-between}
 .trust div{flex:1;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;font-size:21px;line-height:1.2;color:#1C3350}
 .trust div+div{border-left:1.5px solid rgba(28,51,80,.14)}.trust b{font-weight:600;font-size:23px}
+.grade{filter:saturate(1.32) contrast(1.09) brightness(1.05)}
+.warm{pointer-events:none;mix-blend-mode:soft-light;background:linear-gradient(160deg,rgba(255,170,80,.75) 0%,rgba(255,150,80,.18) 42%,rgba(10,110,150,.45) 100%)!important;filter:none!important}
+.sun{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(760px 560px at 88% 4%,rgba(255,200,120,.38),transparent 70%),radial-gradient(600px 500px at 0% 100%,rgba(255,130,70,.14),transparent 70%)}
+.grain{position:absolute;inset:0;pointer-events:none;z-index:99;opacity:.10;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.6 -.3'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
 '''
+import re as _re
+_IMG = _re.compile(r'<img class="abs" src="([^"]+)" style="([^"]*object-fit:cover[^"]*)">')
+
+
+def _grade(body):
+    """Etalonnage chaud de toutes les photos (plus de couleur et de lumiere) + reflet de soleil + grain."""
+    body = _IMG.sub(lambda m: f'<img class="abs grade" src="{m.group(1)}" style="{m.group(2)}"><div class="abs warm" style="{m.group(2)}"></div>', body)
+    i = body.rfind('</div>')
+    return body[:i] + '<div class="sun"></div><div class="grain"></div>' + body[i:]
 
 
 def e(s):
@@ -47,7 +60,7 @@ def fit(s, base, maxlen):
 
 def page(body, assets):
     return ('<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">'
-            '<script src="icons.js"></script><style>' + CSS + '</style></head><body>' + body +
+            '<script src="icons.js"></script><style>' + CSS + '</style></head><body>' + _grade(body) +
             '<script>document.querySelectorAll("[data-icon]").forEach(el=>el.innerHTML=iconSVG(el.dataset.icon,+el.dataset.size,el.dataset.color,+(el.dataset.sw||2)))</script></body></html>')
 
 
@@ -172,6 +185,13 @@ def tip_slide(s, k, n, A, photos):
     if uri:
         visual = (f'<img class="abs" src="{uri}" style="inset:0;width:1080px;height:1350px;object-fit:cover">'
                   '<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(14,27,42,.55) 0%,rgba(14,27,42,0) 24%,rgba(14,27,42,0) 40%,rgba(14,27,42,.88) 66%,rgba(14,27,42,.97) 100%)"></div>')
+    elif s.get('vehicle'):
+        bu, _, _ = scene(k + 2)
+        visual = (f'<img class="abs" src="{bu}" style="inset:-30px;width:1140px;height:1410px;object-fit:cover;filter:blur(5px) brightness(.62) saturate(1.3)">'
+                  '<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(14,27,42,.35) 0%,rgba(14,27,42,0) 30%,rgba(14,27,42,.75) 58%,rgba(14,27,42,.97) 72%)"></div>'
+                  '<div class="abs" style="left:190px;top:130px;width:700px;height:700px;border-radius:50%;background:radial-gradient(rgba(232,207,146,.38),transparent 68%)"></div>'
+                  '<div class="abs" style="left:220px;top:705px;width:640px;height:70px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.85),transparent)"></div>'
+                  f'<img class="veh" src="{A}vehicles/{s["vehicle"]}.png" style="left:190px;top:250px;width:700px;height:490px;filter:drop-shadow(0 30px 30px rgba(0,0,0,.55))">')
     else:
         bu, _, _ = scene(k + 2)
         visual = (f'<img class="abs" src="{bu}" style="inset:-30px;width:1140px;height:1410px;object-fit:cover;filter:blur(14px) brightness(.45)">'
@@ -195,8 +215,8 @@ def cta_slide(c, A, V=None, vehicle=None):
                     for i, t in [("truck", "Free delivery"), ("helmet", "Helmets included"), ("star", "4.9 · 245+ reviews"), ("clock", "Open 9 am – 7 pm")])
     t = max(c.get("title1", ""), c.get("title2", ""), key=len)
     return f'''<div class="s nv">
-<img class="abs" src="{uri}" style="inset:0;width:1080px;height:1350px;object-fit:cover;filter:blur(3px)">
-<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(14,27,42,.95) 0%,rgba(14,27,42,.72) 45%,rgba(14,27,42,.96) 70%)"></div>
+<img class="abs" src="{uri}" style="inset:0;width:1080px;height:1350px;object-fit:cover">
+<div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(14,27,42,.9) 0%,rgba(14,27,42,.45) 30%,rgba(14,27,42,.55) 50%,rgba(14,27,42,.94) 66%,rgba(14,27,42,.98) 100%)"></div>
 <div class="abs" style="left:40px;right:40px;top:40px;bottom:40px;border:2px solid rgba(232,207,146,.5);border-radius:28px"></div>
 <div class="abs" style="left:80px;right:80px;top:90px;display:flex;flex-direction:column;align-items:center;text-align:center">
 <img src="{A}badge.png" style="width:130px"><span class="eyebrow" style="color:#E8CF92;margin-top:24px">{e(c.get("eyebrow", "Teddy Bike Samui"))}</span>

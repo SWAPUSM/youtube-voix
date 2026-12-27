@@ -15,6 +15,7 @@ body{width:1080px;height:1920px;background:#142639}
 .h2{font-size:132px;line-height:1.05}
 </style>
 <script src="icons.js"></script>
+<script src="fx.js"></script>
 <script src="data.js"></script>
 </head><body>
 <div id="root"></div>
@@ -36,7 +37,7 @@ const fit=(s,base,max)=>Math.min(base,Math.floor(base*max/Math.max(1,String(s||'
 
 const B={}; // builders: return [html, cssClass]
 B.hook=(s,i)=>[`
-<img id="s${i}ph" class="abs" src="${s.photo}" style="left:-700px;top:0;width:2480px;height:1920px;object-fit:cover">
+<img id="s${i}ph" class="abs grade" src="${s.photo}" style="left:-700px;top:0;width:2480px;height:1920px;object-fit:cover"><div class="warm"></div><div class="warm2"></div>
 <div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(16,31,48,.9) 0%,rgba(16,31,48,.3) 45%,rgba(16,31,48,.2) 62%,rgba(16,31,48,.9) 100%)"></div>
 <div id="s${i}band" class="abs" style="left:-200px;top:545px;width:1500px;height:200px;background:#C9A24D;transform:rotate(-5deg);transform-origin:left center"></div>
 <img id="s${i}logo" class="abs" src="${AS}badge.png" style="left:455px;top:150px;width:170px">
@@ -177,6 +178,7 @@ for(let i=1;i<N;i++){const t=T[i],col=bgOf(i),st=(i-1)%4;const w=document.create
   A(b,[{transform:'translateY(-100%)'},{transform:'translateY(0)'}],t-450+k*40,380,IO,{fill:'forwards'});A(b,[{transform:'translateY(0)'},{transform:'translateY(110%)'}],t+80+k*40,420,IO,{fill:'forwards'});}}
  else {w.style.cssText+=`left:540px;top:960px;width:100px;height:100px;margin:-50px;border-radius:24px;background:${col};border:10px solid #C9A24D;transform:scale(0)`;
   A(w,[{transform:'scale(0) rotate(0deg)'},{transform:'scale(30) rotate(135deg)'}],t-450,520,IN,{fill:'forwards'});A(w,[{opacity:1},{opacity:0}],t+70,300,'linear',{fill:'forwards'});}}
+FX.init(A,END);for(let i=1;i<N;i++)FX.flash(T[i]-150,.45);
 // progress bar
 for(let i=0;i<N;i++){const d=document.createElement('div');d.innerHTML='<i></i>';$('bar').appendChild(d);const e=i<N-1?T[i+1]:END;A(d.firstChild,[{transform:'scaleX(0)'},{transform:'scaleX(1)'}],T[i],e-T[i],'linear');}
 // particles
@@ -186,6 +188,6 @@ D.caps.forEach(([s,e,h])=>{const el=document.createElement('span');el.innerHTML=
 // counters
 const CN=[...document.querySelectorAll('.cnt')];
 function counters(t){CN.forEach(c=>{const i=+c.dataset.s,k=+c.dataset.k,s0=T[i]+150+1100+k*150;const x=Math.max(0,Math.min(1,(t-s0)/1200));const v=+c.dataset.v*(1-Math.pow(1-x,3));c.textContent=(+c.dataset.dec)?v.toFixed(+c.dataset.dec):Math.round(v).toLocaleString('en-US');});}
-window.seek=t=>{document.getAnimations().forEach(a=>{a.pause();a.currentTime=t;});counters(t);};
+window.seek=t=>{document.getAnimations().forEach(a=>{a.pause();a.currentTime=t;});counters(t);FX.tick(t);};
 window.READY=true;
 </script></body></html>

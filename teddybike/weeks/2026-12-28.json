@@ -356,11 +356,34 @@
     "say": "Then send us a message on WhatsApp."
    },
    {
+    "type": "vehicle",
+    "vehicle": "honda-click-125",
+    "name": "Click 125",
+    "price": 250,
+    "eyebrow": "Delivered to your hotel",
+    "photo": "site:samui/bophut-boats",
+    "chips": [
+     {
+      "text": "Free from 3 days",
+      "icon": "truck"
+     },
+     {
+      "text": "Hotel or villa",
+      "icon": "pin"
+     },
+     {
+      "text": "Helmets included",
+      "icon": "helmet"
+     }
+    ],
+    "say": "We bring it to your hotel, free from three days."
+   },
+   {
     "type": "photo",
     "photo": "site:samui/silver-beach-view",
     "place": "Silver Beach",
     "text": "Then go *explore.*",
-    "say": "We bring it to your hotel, free from three days. Then go explore."
+    "say": "Then go explore."
    },
    {
     "type": "end",
@@ -408,7 +431,8 @@
     "kind": "tip",
     "icon": "shield",
     "title": "Park smart",
-    "text": "Park in the shade, take your helmet with you and lock the steering every time."
+    "text": "Park in the shade, take your helmet with you and lock the steering every time.",
+    "vehicle": "yamaha-nmax-155"
    }
   ],
   "cta": {

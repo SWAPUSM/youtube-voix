@@ -49,7 +49,7 @@ ou `"pixabay:mots clés en anglais"` (ex. `"pixabay:koh samui beach"`).
 Icônes : helmet, licence, fuel, sun, rain, phone, pin, star, shield, clock, camera, palm, wave, check, truck, key, car, scooter, money, map, warning, people.
 
 Slides du carrousel : `{"kind":"vehicle","vehicle","name"?,"category"?,"best":[2],"rates":[[label,1-5]×3]}`
-ou `{"kind":"tip","icon","title","text","photo"?}`.
+ou `{"kind":"tip","icon","title","text","photo"?,"vehicle"?}` (`vehicle` = un véhicule en grand quand le conseil n'a pas de photo de lieu).
 
 Véhicules et prix : voir `vehicles.json` (prix du site teddybikesamui.com).
 
@@ -87,6 +87,11 @@ puis `creative_get_flow_run_status` donne le lien et les mots. Mets dans `reel` 
 Le robot télécharge le fichier (gardé dans `voices/<semaine>.mp3`), et chaque scène dure le temps de sa phrase (au moins `"dur"`, 2,6 s par défaut).
 Le nombre de mots de tous les `say` doit être égal au nombre de mots renvoyés (écrire les nombres en chiffres comme dans le texte envoyé).
 Sans `voiceover`, la voix Kokoro du robot est utilisée. Bruitages discrets : la voix passe avant tout.
+
+### Effets (déc. 2026, `templates/fx.js`)
+Tous les Reels : photos étalonnées (couleurs chaudes, plus de lumière), grain de film, fuites de lumière, rayons de soleil et poussières lumineuses.
+Style story/timer : texte qui monte mot par mot avec soulignement doré, transitions variées (zoom, filé, cercle, glissé, flash), barres façon story Instagram,
+reflet qui passe sur l'écran du téléphone et sur la pastille de prix. Champ optionnel `"tr"` sur une scène pour forcer sa transition.
 
 ## Images (carrousel et vendredi)
 
