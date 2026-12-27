@@ -8,7 +8,8 @@ Dossier séparé des vidéos YouTube : rien ici ne touche aux robots, scripts ou
 2. Le robot GitHub « Teddy Bike - fabriquer et publier » démarre tout seul :
    voix Fenrir (Kokoro) → photos (site + Pixabay) → Reel animé, carrousel, post du vendredi.
 3. Les fichiers vont sur la branche `teddybike-media`, puis sont programmés dans Buffer
-   (clé `BUFFER_API_KEY_BIKE_2`) sur Instagram, Facebook et TikTok : Reel le lundi, carrousel le mercredi, post le vendredi, à 17 h (Koh Samui).
+   (clé `BUFFER_API_KEY_BIKE_2`) sur Instagram, Facebook et TikTok : Reel le lundi, carrousel le mercredi, 2e Reel le vendredi, à 17 h (Koh Samui).
+   **Depuis janvier 2027 (demande de Teddy) : 2 vidéos + 1 carrousel par semaine** → `friday` est un Reel (`"kind": "reel"`).
 
 ## Format d'une semaine (`weeks/*.json`)
 
@@ -19,7 +20,9 @@ Dossier séparé des vidéos YouTube : rien ici ne touche aux robots, scripts ou
  "reel": {"voice": "am_fenrir", "speed": 1.05, "scenes": [...5 scènes...], "caption": "..."},
  "carousel": {"eyebrow","title1","title2","subtitle","vehicles":[3 slugs],"photo"?: "...",
               "slides":[3 à 6 slides], "cta":{"eyebrow","title1","title2","text"}, "caption"},
- "friday": {"kind":"pub", "vehicle", "eyebrow", "title1", "title2", "second_price":{"label","value"}, "caption"}
+ "friday": {"kind":"reel", "style", "scenes", "voiceover"?, "caption"}   ← NORMAL depuis 2027 : 2e vidéo (même format que "reel",
+            voix ElevenLabs à part, fichier voices/<semaine>-friday.mp3 ; style différent du Reel du lundi)
+        ancien format image : {"kind":"pub", "vehicle", "eyebrow", "title1", "title2", "second_price":{"label","value"}, "caption"}
         ou {"kind":"paysage", "photo", "eyebrow", "title1", "title2", "text", "offers":[2 textes courts], "caption"}
 }
 ```
@@ -40,6 +43,10 @@ ou `"pixabay:mots clés en anglais"` (ex. `"pixabay:koh samui beach"`).
 **Toutes les photos doivent montrer le VRAI lieu de Koh Samui, vérifié à l'œil.** Plus de Pixabay pour les lieux.
 - Photothèque vérifiée : `assets/photos/samui/<lieu>.jpg` → `"site:samui/<lieu>"` (auteurs et licences dans `photo_credits.json`).
   Actuellement : big-buddha, big-buddha-sea, na-muang-waterfall, silver-beach, silver-beach-view, hin-ta-hin-yai, bophut-boats, lamai-beach.
+- **Images NETTES (Teddy y tient)** : photos en grand (2400 px de haut ou plus). `fetch_places.py` ne garde que les photos de 2400 px de large ou plus,
+  et `week=places only=_hd` retélécharge en grand celles de `photo_credits.json`. Une photo petite ou floue ne va jamais en plein écran.
+- Sujets hors Samui (pas des lieux) : `assets/photos/thailand/<sujet>.jpg` → `"site:thailand/<sujet>"` (pas d'étiquette de lieu, crédit automatique) :
+  `red-white-curb` (gros plan vertical d'un trottoir rouge et blanc, Chiang Mai) et `red-white-curb-street` (rue avec trottoirs rouges et blancs, Nong Khai).
 - Nouveau lieu : l'ajouter à `places.json`, lancer le robot avec `week=places` (et `only=<lieux>`), regarder les photos candidates
   (branche `teddybike-candidates`), ne garder QUE celles qui montrent vraiment le lieu, les copier dans `assets/photos/samui/` + `photo_credits.json`.
 - Crédit obligatoire (licences CC) : `"footnote": "Photo: Auteur, CC BY-SA 3.0"` sur les slides tip, et « 📷 Auteur (licence, Wikimedia Commons) » dans la légende pour la couverture et le vendredi.
@@ -108,6 +115,9 @@ Les slides tip avec photo sont en plein écran : choisir une photo "site:samui/<
 - Faits du site et du flyer : assistance en moins d'une heure en cas de problème (WhatsApp), paiement à la livraison (cash, PromptPay, Revolut, Wise),
   caution 2 000 ฿ remboursable OU passeport au choix, permis international (catégorie moto pour les scooters) + passeport, véhicules entretenus,
   retrait possible à Bophut. Flyer : Honda Click 160 (400 ฿) et Honda CRF 300 (1 000 ฿) existent aussi, mais pas de photo : les citer seulement dans le texte.
+- Trottoirs (vérifié, The Nation / Pattaya Mail) : rouge et blanc = interdit de s'arrêter et de se garer ; jaune et blanc = arrêt rapide seulement, pas de stationnement ;
+  noir et blanc = stationnement autorisé. Teddy : sur le rouge et blanc, la police peut bloquer le scooter et il faut payer une amende (ne pas donner de montant).
+- Couverture du carrousel : 1 seul véhicule (le 1er de "vehicles"), jamais de véhicules superposés. Pas de barres en haut des Reels.
 - Livraison : dire « to your hotel or villa », sans promettre une zone (le flyer dit Bophut, Lamai, Maenam).
 - Ne jamais inventer d'autres chiffres, promos ou garanties. Ne jamais dire « pas de caution ».
 - Varier les sujets chaque semaine (voir `history.md`) et le type de post du vendredi (pub / paysage).
