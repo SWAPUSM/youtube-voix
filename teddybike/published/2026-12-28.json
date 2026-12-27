@@ -1,15 +1,15 @@
 {
  "week": "2026-12-28",
  "buffer_ids": {
-  "friday-instagram": "6b30a23d6a8dfd2bf78b44d4",
-  "friday-facebook": "6b30a23eb240e18b87436f3b",
-  "friday-tiktok": "6b30a23eeecc05c0d3d2d32e",
-  "reel-instagram": "6b30b6e3eecc05c0d3d92661",
-  "reel-facebook": "6b30b6e3b240e18b874a2c71",
-  "reel-tiktok": "6b30b6e408ffecf39ecf5ead",
-  "carousel-instagram": "6b30b6e47c55a0d325811c89",
-  "carousel-facebook": "6b30b6e4b240e18b874a2c72",
-  "carousel-tiktok": "6b30b6e43b7750b7ea57cd1d"
+  "reel-instagram": "6b312956cd21efd2629a8fb8",
+  "reel-facebook": "6b3129563e18cd5004ba5d21",
+  "reel-tiktok": "6b3129567b4f623d9279195c",
+  "carousel-instagram": "6b312957099bea9d03108f30",
+  "carousel-facebook": "6b312957d0309689438e79ad",
+  "carousel-tiktok": "6b312957d0309689438e79ae",
+  "friday-instagram": "6b3129584276e63d63916274",
+  "friday-facebook": "6b312958463a1e36786c2109",
+  "friday-tiktok": "6b3129597b4f623d92791d5d"
  },
  "media": "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/teddybike-media/2026-12-28/"
 }
