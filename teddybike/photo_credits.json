@@ -71,17 +71,10 @@
   "license": "CC BY-SA 4.0",
   "note": "Nong Khai"
  },
- "chaweng-beach": {
-  "place": "chaweng-beach",
-  "source": "https://commons.wikimedia.org/wiki/File:Koh_Samui,_Island,_Beach,_Thailand.jpg",
-  "title": "File:Koh Samui, Island, Beach, Thailand.jpg",
-  "author": "Vyacheslav Argenberg",
-  "license": "CC BY 4.0"
- },
  "maenam-beach": {
   "place": "maenam-beach",
-  "source": "https://commons.wikimedia.org/wiki/File:00-beach_of_Mae_Nam,_Ko_Samui,_Thialand.jpg",
-  "title": "File:00-beach of Mae Nam, Ko Samui, Thialand.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:01-beach_of_Mae_Nam,_Ko_Samui,_Thialand.jpg",
+  "title": "File:01-beach of Mae Nam, Ko Samui, Thialand.jpg",
   "author": "Elmschrat",
   "license": "CC BY-SA 4.0"
  }

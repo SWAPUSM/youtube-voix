@@ -43,7 +43,7 @@ ou `"pixabay:mots clés en anglais"` (ex. `"pixabay:koh samui beach"`).
 **Toutes les photos doivent montrer le VRAI lieu de Koh Samui, vérifié à l'œil.** Plus de Pixabay pour les lieux.
 - Photothèque vérifiée : `assets/photos/samui/<lieu>.jpg` → `"site:samui/<lieu>"` (auteurs et licences dans `photo_credits.json`).
   Actuellement (toutes en grand et nettes, déc. 2026) : big-buddha, big-buddha-sea, na-muang-waterfall (verticale), silver-beach, silver-beach-view,
-  hin-ta-hin-yai, bophut-boats, lamai-beach, chaweng-beach, maenam-beach.
+  hin-ta-hin-yai, lamai-beach, maenam-beach. bophut-boats = photo moyenne (brumeuse) : PAS en plein écran (aucune belle photo nette de Bophut trouvée pour l'instant).
 - **Images NETTES (Teddy y tient)** : photos en grand (2400 px de haut ou plus). `fetch_places.py` ne garde que les photos de 2400 px de large ou plus,
   et `week=places only=_hd` retélécharge en grand celles de `photo_credits.json`. Une photo petite ou floue ne va jamais en plein écran.
 - Sujets hors Samui (pas des lieux) : `assets/photos/thailand/<sujet>.jpg` → `"site:thailand/<sujet>"` (pas d'étiquette de lieu, crédit automatique) :

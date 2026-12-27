@@ -301,8 +301,8 @@
   "scenes": [
    {
     "type": "photo",
-    "photo": "site:samui/bophut-boats",
-    "place": "Bophut",
+    "photo": "site:samui/big-buddha",
+    "place": "Big Buddha",
     "text": "You just landed in *Koh Samui.*",
     "say": "You just landed in Koh Samui."
    },
@@ -361,7 +361,7 @@
     "name": "Click 125",
     "price": 250,
     "eyebrow": "Delivered to your hotel",
-    "photo": "site:samui/bophut-boats",
+    "photo": "site:samui/maenam-beach",
     "chips": [
      {
       "text": "Free from 3 days",
@@ -392,7 +392,7 @@
     "say": "Teddy Bike Samui. Your ride is waiting."
    }
   ],
-  "caption": "Your first day on Koh Samui, sorted 🛵🌴\nPick your scooter online, send us a WhatsApp, and we bring it to your hotel (free delivery from 3 days).\nScooters from 250 ฿ a day, helmets and phone holder included.\n\nWhatsApp: +66 62 418 3134\n📷 Anthony Byrne (public domain), Christophe95, FullofTravel (CC BY-SA), Wikimedia Commons\n#kohsamui #scooterrental #samuitravel #thailandtravel #islandlife"
+  "caption": "Your first day on Koh Samui, sorted 🛵🌴\nPick your scooter online, send us a WhatsApp, and we bring it to your hotel (free delivery from 3 days).\nScooters from 250 ฿ a day, helmets and phone holder included.\n\nWhatsApp: +66 62 418 3134\n📷 Abrget47j, Christophe95, Elmschrat, FullofTravel (CC BY-SA, Wikimedia Commons)\n#kohsamui #scooterrental #samuitravel #thailandtravel #islandlife"
  },
  "carousel": {
   "eyebrow": "Teddy Bike Samui guide",
@@ -423,9 +423,9 @@
    {
     "kind": "tip",
     "icon": "palm",
-    "title": "Bophut",
-    "text": "Our home on the north coast: Fisherman's Village, a calm beach and lots of restaurants.",
-    "photo": "site:samui/bophut-boats"
+    "title": "Mae Nam Beach",
+    "text": "A calm, quieter beach on the north coast, with soft sand and a long wooden pier.",
+    "photo": "site:samui/maenam-beach"
    },
    {
     "kind": "tip",
@@ -441,7 +441,7 @@
    "title2": "We bring the bike.",
    "text": "Free delivery to your hotel from 3 days. Helmets and phone holder included."
   },
-  "caption": "3 beaches to ride to on Koh Samui 🏝️ Swipe 👉\nLamai Beach, Silver Beach and Bophut, plus one tip to park your scooter safely.\nScooters from 250 ฿ a day. Book on WhatsApp: +66 62 418 3134\n\n📷 Wikimedia Commons: FullofTravel, Christophe95, F. Achilli, A. Byrne (CC BY / BY-SA / public domain)\n#kohsamui #samuibeaches #lamaibeach #scooterrental #thailandtravel"
+  "caption": "3 beaches to ride to on Koh Samui 🏝️ Swipe 👉\nLamai Beach, Silver Beach and Mae Nam, plus one tip to park your scooter safely.\nScooters from 250 ฿ a day. Book on WhatsApp: +66 62 418 3134\n\n📷 Wikimedia Commons: FullofTravel, Christophe95, F. Achilli, Elmschrat (CC BY / BY-SA)\n#kohsamui #samuibeaches #lamaibeach #scooterrental #thailandtravel"
  },
  "friday": {
   "kind": "paysage",
