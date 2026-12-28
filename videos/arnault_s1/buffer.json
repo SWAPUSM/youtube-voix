@@ -1,0 +1,85 @@
+{
+ "metadata": {
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "franc",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/arnault/short_franc.mp4",
+   "due": "2027-01-03T19:00:00.000Z",
+   "title": "He Bought Dior for One Franc",
+   "text": "In 1984, Bernard Arnault bought a bankrupt French empire for one symbolic franc. Inside it was Christian Dior. Full story on YouTube: Hidden Empires.\n\n#bernardarnault #dior #lvmh #business #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 101800
+  },
+  {
+   "key": "taxi",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/arnault/short_taxi.mp4",
+   "due": "2027-01-04T19:00:00.000Z",
+   "title": "A Taxi Driver Inspired the Biggest Luxury Empire",
+   "text": "A New York taxi driver did not know the French president. But he knew Christian Dior. Full story on YouTube: Hidden Empires.\n\n#bernardarnault #dior #luxury #business #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 73300
+  },
+  {
+   "key": "wolf",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/arnault/short_wolf.mp4",
+   "due": "2027-01-05T19:00:00.000Z",
+   "title": "The Wolf in Cashmere",
+   "text": "The boss of Louis Vuitton invited Bernard Arnault in to help him. Then Arnault pushed him out. Full story on YouTube: Hidden Empires.\n\n#lvmh #louisvuitton #bernardarnault #business #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 78400
+  },
+  {
+   "key": "hermes",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/arnault/short_hermes.mp4",
+   "due": "2027-01-06T19:00:00.000Z",
+   "title": "LVMH Secretly Bought 17% of Hermès",
+   "text": "In 2010, the Hermès family found out that LVMH secretly owned about 17% of their company. Full story on YouTube: Hidden Empires.\n\n#hermes #lvmh #luxury #business #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 63599
+  },
+  {
+   "key": "notredame",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/arnault/short_notredame.mp4",
+   "due": "2027-01-07T19:00:00.000Z",
+   "title": "Notre-Dame: He Gave Twice as Much",
+   "text": "His rival pledged €100 million to rebuild Notre-Dame. The next morning, Bernard Arnault pledged €200 million. Full story on YouTube: Hidden Empires.\n\n#notredame #bernardarnault #paris #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 67800
+  },
+  {
+   "key": "loss",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/arnault/short_loss.mp4",
+   "due": "2027-01-08T19:00:00.000Z",
+   "title": "He Lost $62 Billion This Year",
+   "text": "According to Forbes, Bernard Arnault lost more money than anyone on Earth in 2026: more than $62 billion. Full story on YouTube: Hidden Empires.\n\n#bernardarnault #lvmh #forbes #money #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 86900
+  }
+ ]
+}
