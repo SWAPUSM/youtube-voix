@@ -13,3 +13,5 @@ jobs:
           wc -c page.html
           grep -oiE '(href|src|data-[a-z-]+)="[^"]*(video|mp4|m3u8|Arnault|arnault)[^"]*"' page.html | sort -u | head -80
           grep -oiE 'https?://[^"'"'"' ]*\.(mp4|m3u8)[^"'"'"' ]*' page.html | sort -u | head -20
+          grep -oiE '(mp4|m3u8|download|telecharg)[^"<> ]{0,200}' page.html | sort -u | head -40
+          grep -oiE '"(file|src|url|source)"\s*:\s*"[^"]+"' page.html | head -20
