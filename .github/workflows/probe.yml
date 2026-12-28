@@ -1,0 +1,15 @@
+name: Sonder une page
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        required: true
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sSL -A "Mozilla/5.0" "${{ inputs.url }}" -o page.html -w "HTTP %{http_code} %{url_effective}\n" || true
+          wc -c page.html
+          grep -oiE '(href|src|data-[a-z-]+)="[^"]*(video|mp4|m3u8|Arnault|arnault)[^"]*"' page.html | sort -u | head -80
+          grep -oiE 'https?://[^"'"'"' ]*\.(mp4|m3u8)[^"'"'"' ]*' page.html | sort -u | head -20
