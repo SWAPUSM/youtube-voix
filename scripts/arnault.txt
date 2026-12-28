@@ -1,0 +1,172 @@
+#voice: am_fenrir
+#speed: 1.0
+#human: on
+In nineteen eighty four, a young man bought a bankrupt French empire for one franc. Inside it was a fashion house called Christian Dior.
+
+That man became the richest person on the planet.
+
+And this year, he lost more money than anyone else on Earth. More than sixty billion dollars, in less than ten months.
+
+His name is Bernard Arnault. In France, they call him the wolf in cashmere.
+
+{speed=0.95 before=0.3} So how did a construction engineer from the north of France build the biggest luxury empire in history? Why did his rivals fear him so much? And what is happening to his fortune right now?
+
+This is the hidden story of Bernard Arnault.
+
+It starts in Roubaix, an old textile town in the north of France.
+
+Bernard Jean Étienne Arnault was born there on March fifth, nineteen forty nine. His mother was a pianist. His father ran the family construction company, Ferret-Savinel, founded by Bernard's grandfather.
+
+The boy was brilliant. He got into the École Polytechnique, the most elite engineering school in France. He graduated in nineteen seventy one, and went straight into his father's business.
+
+And that same year, something happened that he still talks about today.
+
+{before=0.4} It was his first trip to New York.
+
+At the airport, he jumped into a taxi. The driver was friendly. He said he loved France.
+
+So the young Frenchman asked him a question. Do you know who the president of France is?
+
+The driver shook his head. No, he said. But I know Christian Dior.
+
+That answer stayed with Arnault for years. A politician could be forgotten in a few months. But a great brand could travel around the world, and live for decades.
+
+Back in France, he was still building houses. And he was good at it. In the nineteen seventies, he convinced his father to sell the construction side of the company and to focus on property. Holiday homes. Apartments on the coast. It made a lot of money.
+
+By nineteen seventy eight, he was running the whole company.
+
+But in nineteen eighty one, France elected a socialist president, François Mitterrand. And Arnault did something that surprised many people. He packed his bags and moved his family to the United States.
+
+He built apartments in Florida. He watched how American businessmen worked. How they bought companies, cut costs, and sold what they did not need.
+
+He was learning. And he was waiting.
+
+{before=0.4} Then, in nineteen eighty four, he heard about an opportunity.
+
+Back in France, a giant group called Boussac was dying. It had been the empire of Marcel Boussac, the king of cotton. Textile factories. Shops. A furniture chain called Conforama. A diaper maker called Peaudouce. The famous Paris department store, Le Bon Marché.
+
+And hidden in the middle of all that, a fashion house. Christian Dior.
+
+The group had collapsed into bankruptcy. Thousands of jobs were at risk. The French government was looking for someone to save it.
+
+Arnault was only thirty five. Almost nobody in Paris knew his name. But he came back to France, teamed up with the investment bank Lazard, and put his family's money on the table.
+
+He won. And officially, he paid one symbolic franc for the whole group.
+
+The government thought it had found a saviour. It was wrong.
+
+{before=0.4} Arnault did not try to save the old empire. He took it apart.
+
+In just two years, around nine thousand workers lost their jobs. He sold the diaper business. He sold the furniture chain. He sold most of the textile factories. Hundreds of millions of dollars came back in.
+
+He kept only two things. Le Bon Marché. And Christian Dior.
+
+When officials said he had promised to save jobs, he answered that his only promise was to make the company profitable. And he did. By nineteen eighty seven, the group that had been bankrupt was making money again.
+
+The French press gave him a nickname. The Terminator.
+
+{before=0.4} But Dior was only the beginning.
+
+In nineteen eighty seven, two of the oldest names in French luxury joined forces. Louis Vuitton, the trunk maker. And Moët Hennessy, the champagne and cognac giant. Together they became LVMH.
+
+Very quickly, the two bosses started to fight. Henry Racamier, who ran Louis Vuitton, wanted help against his rival. So he invited a young investor in.
+
+Bernard Arnault.
+
+It was a huge mistake.
+
+Arnault began buying LVMH shares. Hundreds of millions of dollars. Then more. First he helped push out the boss of Moët Hennessy. And then, he turned against the man who had invited him.
+
+By January nineteen eighty nine, Arnault controlled forty three and a half percent of LVMH. On January thirteenth, nineteen eighty nine, he became its chairman. He was not even forty.
+
+Racamier fought back in court. He lost. And he was pushed out of Louis Vuitton, the company his own family had built.
+
+It was one of the toughest takeovers in French business history. And that is when people started to call Arnault the wolf in cashmere. Elegant on the outside. Ruthless underneath.
+
+{before=0.4} Now he had the machine. And he used it to buy.
+
+Givenchy. Celine. Kenzo. Sephora. Marc Jacobs. Fendi. Bulgari. Loro Piana. Rimowa. Year after year, brand after brand.
+
+Today, LVMH owns more than seventy five houses. And Arnault has a simple method. Take a famous old name. Give it a star designer. Open spectacular stores. Raise the prices. And never, ever sell cheap.
+
+But not everyone wanted to be bought.
+
+{before=0.4} In October twenty ten, the luxury world woke up to a shock.
+
+LVMH announced that it suddenly owned about seventeen percent of Hermès, the family company behind the famous Birkin bag.
+
+For years, LVMH had used complex financial contracts with banks, called equity swaps. On paper, they did not have to be declared. Then, almost overnight, they were turned into real shares.
+
+The Hermès family was furious. They felt they had been attacked in secret.
+
+The battle went on for years. In twenty thirteen, the French market regulator fined LVMH eight million euros, a record at the time, for hiding each stage of its stake building in Hermès.
+
+And in twenty fourteen, LVMH finally agreed to give up most of its shares. The wolf had lost this one.
+
+But he kept hunting.
+
+{before=0.4} And sometimes, France turned against him.
+
+In September twenty twelve, news broke that Arnault had asked for Belgian nationality. At that moment, the new government was planning a seventy five percent tax on incomes above one million euros.
+
+The left-wing newspaper Libération put his photo on its front page, smiling, with a suitcase in his hand. The headline was an insult. Get lost, rich idiot.
+
+Arnault sued the newspaper. He swore he was not trying to escape French taxes. And in April twenty thirteen, he withdrew his request.
+
+Then, in April twenty nineteen, the whole world watched Notre-Dame de Paris burn.
+
+The night of the fire, his great rival, the Pinault family, pledged one hundred million euros to rebuild it. The next morning, the Arnault family and LVMH answered. Two hundred million euros. Twice as much.
+
+Even in generosity, he wanted to be number one.
+
+{before=0.4} In twenty twenty one, LVMH completed the biggest deal in the history of luxury. It bought the American jeweller Tiffany and Company, for fifteen point eight billion dollars.
+
+Even that deal had a twist. In the middle of the pandemic, LVMH tried to walk away. Tiffany sued. And in the end, Arnault got the company for four hundred and twenty five million dollars less than the original price.
+
+{before=0.4} And then came the top of the world.
+
+In December twenty twenty two, Bernard Arnault passed Elon Musk to become the richest person on the planet.
+
+In twenty twenty three, his fortune went above two hundred billion dollars. LVMH became the most valuable company in Europe.
+
+His five children all work inside the empire. His daughter Delphine runs Dior, the very house that started it all. His four sons hold top jobs across the group. Everyone in Paris is asking the same question. Who will take the crown when he steps down?
+
+But power at that level brings questions too.
+
+{before=0.4} In January twenty twenty two, Arnault was called before a French Senate committee investigating who owns the country's newspapers. LVMH owns several of them.
+
+He had to swear to tell the truth. And when senators pressed him, he defended himself.
+
+He said, we are criticised even though we employ a lot of people, and even though we are the biggest contributor of taxes in France.
+
+To his supporters, he is a national champion. To his critics, he is a man with too much power. Both sides agree on one thing. Nobody in France has ever built anything like it.
+
+{before=0.4} And now, the twist.
+
+Twenty twenty six has been the worst year of Bernard Arnault's career.
+
+In the first three months alone, LVMH shares fell twenty eight percent. It was the worst quarter in the company's history. Worse than the financial crisis. Worse than the pandemic.
+
+Sales of Louis Vuitton and Dior slowed in China. And investors started to wonder if the luxury boom was over.
+
+In September, for the first time since twenty seventeen, Arnault dropped out of the ten richest people in the world.
+
+And according to Forbes, between March and Christmas, his family's fortune fell from one hundred and seventy one billion dollars, to around one hundred and nine billion.
+
+That is more than sixty two billion dollars gone. Around two hundred million dollars a day.
+
+By Forbes' count, no one on Earth lost more money this year.
+
+{before=0.4} But do not feel too sorry for him.
+
+Even after the fall, Arnault and his family are still worth more than one hundred billion dollars. LVMH still made more than eighty billion euros in sales last year, and almost eleven billion euros in profit. It still employs more than two hundred and eleven thousand people.
+
+And the man who bought a bankrupt empire for one franc is seventy seven years old, and still running it.
+
+So what is the real secret of Bernard Arnault?
+
+Maybe it is that taxi ride. He understood, long before anyone else, that a name can be worth more than a factory. Presidents come and go. Dior stays.
+
+The question now is whether that name is strong enough to survive the worst year of his life.
+
+{before=0.4} What do you think? Is the wolf in cashmere finished, or is he about to strike again? Tell us in the comments. And tell us which empire we should uncover next. If you enjoyed this story, subscribe to Hidden Empires. There is always a secret behind the biggest names.
