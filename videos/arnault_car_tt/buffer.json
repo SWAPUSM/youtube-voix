@@ -1,0 +1,32 @@
+{
+ "metadata": {
+  "instagram": {
+   "type": "post",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "arnault_wolf",
+   "due": "2027-01-01T15:00:00.000Z",
+   "title": "He Bought Dior for One Franc",
+   "text": "He bought Dior for one franc. He became the richest man on Earth. And in 2026, he lost $62 billion. Swipe for the hidden story of Bernard Arnault 🐺\n\nFull story on YouTube: Hidden Empires.\n\n#bernardarnault #lvmh #dior #luxury #business #hiddenempires",
+   "services": [
+    "tiktok"
+   ],
+   "images": [
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/arnault/carousels/arnault_wolf/01.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/arnault/carousels/arnault_wolf/02.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/arnault/carousels/arnault_wolf/03.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/arnault/carousels/arnault_wolf/04.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/arnault/carousels/arnault_wolf/05.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/arnault/carousels/arnault_wolf/06.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/arnault/carousels/arnault_wolf/07.jpg",
+    "https://raw.githubusercontent.com/SWAPUSM/youtube-voix/main/videos/arnault/carousels/arnault_wolf/08.jpg"
+   ]
+  }
+ ]
+}
