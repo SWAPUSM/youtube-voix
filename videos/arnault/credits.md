@@ -12,6 +12,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "business, presentation, chart, data, analytics, meeting, colleague, professional" by isuruzampa (Pixabay License), Pixabay: https://pixabay.com/videos/id-268230/
 - "storm, cloud, dark, landscape, mountain, overcast, dramatic, atmospheric, thunde" by 46851258 (Pixabay License), Pixabay: https://pixabay.com/videos/id-278750/
 - "Louis Vuitton Maison Champs Élysées (25110701838).jpg" by Ninara from Helsinki, Finland (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Louis_Vuitton_Maison_Champs_%C3%89lys%C3%A9es_(25110701838).jpg
+- "Paris, France, capital, city, aerial view, cityscape, Seine River, river, bridge" by zephylwer0 (Pixabay License), Pixabay: https://pixabay.com/videos/id-282564/
 - "new york, taxi cabs, street, traffic, evening, dusk, dawn, road, cars, jam, blur" by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-129/
 - "new york, nyc, city, urban, manhattan, architecture, usa, skyline, buildings, am" by guardiola86 (Pixabay License), Pixabay: https://pixabay.com/videos/id-26115/
 - "traffic, street, motion blur, bokeh, road traffic, car, taxi, yellow taxi, bus, " by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-3184/
@@ -25,7 +26,7 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Le Bon Marché, Paris 3 November 2008 - panoramio.jpg" by hiro449944 (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Le_Bon_March%C3%A9,_Paris_3_November_2008_-_panoramio.jpg
 - "textile, factory, worker, weaving, loom, fabric, machine, machinery, manufacturi" by EqualStock (Pixabay License), Pixabay: https://pixabay.com/videos/id-265356/
 - "money, man, counting, dollars, cash, wealth, investment, luxury, finance, bills," by RoyBuri (Pixabay License), Pixabay: https://pixabay.com/videos/id-109146/
-- "fortune.com" by fortune.com (screenshot (commentary)), Screenshot: https://fortune.com/europe/2024/12/11/bernard-arnault-one-franc-dior-deal-lvmh/
+- "money, currency, business, finance, cash, counting, hands, banknotes, economy, t" by rashed7671 (Pixabay License), Pixabay: https://pixabay.com/videos/id-172894/
 - "tornado, storm, field, twister, funnel, weather, extreme-weather, storm-chasing," by eyesonjason (Pixabay License), Pixabay: https://pixabay.com/videos/id-22070/
 - "Le Bon Marché, Paris 10 December 2016 01.jpg" by Guilhem Vellut from Paris, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Le_Bon_March%C3%A9,_Paris_10_December_2016_01.jpg
 - "Vitrine Christian Dior avenue Montaigne 004.jpg" by Frédéric BISSON from Rouen, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Vitrine_Christian_Dior_avenue_Montaigne_004.jpg
@@ -37,7 +38,6 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "handshake, business, cooperation, agreement, partnership, deal, communication, c" by huchideng0769 (Pixabay License), Pixabay: https://pixabay.com/videos/id-46284/
 - "Louis Vuitton flagship store at Avenue des Champs-Élysées (22288053650).jpg" by Jorge Láscar from Melbourne, Australia (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Louis_Vuitton_flagship_store_at_Avenue_des_Champs-%C3%89lys%C3%A9es_(22288053650).jpg
 - "gavel, judge, justice, law, courtroom, verdict, judgment, legal, court, decision" by Eaktas06 (Pixabay License), Pixabay: https://pixabay.com/videos/id-162047/
-- "upi.com" by upi.com (screenshot (commentary)), Screenshot: https://www.upi.com/Archives/1989/11/14/Racamier-fired-by-Vuitton/6017627022800/
 - "shopping mall, atrium, escalator, shopper, retail store, department store, shopp" by wcw6900 (Pixabay License), Pixabay: https://pixabay.com/videos/id-24114/
 - "fashion-show, model, fashion, runway, avant-garde, clothing, designer-fashion, c" by dianakuehn30010 (Pixabay License), Pixabay: https://pixabay.com/videos/id-25245/
 - "Hermès, 24 rue du Faubourg-Saint-Honoré, Paris 8e 3-1.jpg" by Polymagou (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Herm%C3%A8s,_24_rue_du_Faubourg-Saint-Honor%C3%A9,_Paris_8e_3-1.jpg
@@ -58,6 +58,5 @@ Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette 
 - "Façade latérale du Palais du Luxembourg" by Dinkum (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=25654674
 - "Paris, France, aerial view, cityscape, Les Invalides, golden dome, landmark, arc" by zephylwer0 (Pixabay License), Pixabay: https://pixabay.com/videos/id-282562/
 - "Boutique Louis Vuitton, 101 avenue des Champs-Élysées, Paris 8e 1.jpg" by Polymagou (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Boutique_Louis_Vuitton,_101_avenue_des_Champs-%C3%89lys%C3%A9es,_Paris_8e_1.jpg
-- "globalcosmeticsnews.com" by globalcosmeticsnews.com (screenshot (commentary)), Screenshot: https://www.globalcosmeticsnews.com/bernard-arnault-drops-out-of-worlds-top-10-richest-as-lvmh-faces-luxury-slowdown/
+- "sky, cloud, storm, sun, sunlight, sunbeam, dark-cloud, cloudscape, weather, natu" by adege (Pixabay License), Pixabay: https://pixabay.com/videos/id-186588/
 - "money, currency, dollar, cash, finance, banknotes, counting, wealth, investment," by rashed7671 (Pixabay License), Pixabay: https://pixabay.com/videos/id-172891/
-- "Paris, France, capital, city, aerial view, cityscape, Seine River, river, bridge" by zephylwer0 (Pixabay License), Pixabay: https://pixabay.com/videos/id-282564/
