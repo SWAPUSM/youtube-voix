@@ -87,7 +87,7 @@ import json as _json
 from pathlib import Path as _P
 _HERE = _P(__file__).resolve().parent
 _CRED = _json.load(open(_HERE / "photo_credits.json")) if (_HERE / "photo_credits.json").exists() else {}
-SCENES = ["lamai-beach", "silver-beach-view", "maenam-beach", "big-buddha-sea", "hin-ta-hin-yai"]  # photos nettes seulement
+SCENES = ["lamai-beach", "silver-beach-view", "big-buddha", "big-buddha-sea", "hin-ta-hin-yai"]  # photos nettes seulement
 PLACE = {"lamai-beach": "Lamai Beach", "silver-beach-view": "Silver Beach", "silver-beach": "Silver Beach", "bophut-boats": "Bophut",
          "big-buddha-sea": "Big Buddha", "big-buddha": "Big Buddha", "hin-ta-hin-yai": "Hin Ta Hin Yai", "na-muang-waterfall": "Na Muang Waterfall",
          "maenam-beach": "Mae Nam Beach"}
