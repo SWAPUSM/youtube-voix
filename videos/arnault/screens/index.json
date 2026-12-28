@@ -1,0 +1,98 @@
+{
+ "fortune_franc": {
+  "file": "fortune_franc.png",
+  "url": "https://fortune.com/europe/2024/12/11/bernard-arnault-one-franc-dior-deal-lvmh/",
+  "domain": "fortune.com",
+  "h1": [
+   89,
+   260.59375,
+   181.015625,
+   280.59375
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "bof_belgian": {
+  "file": "bof_belgian.png",
+  "url": "https://www.businessoffashion.com/news/news-analysis/frances-richest-man-ends-belgian-move-after-tax-furore/",
+  "domain": "businessoffashion.com",
+  "h1": [
+   272,
+   128,
+   910.25,
+   178
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "iw_amf": {
+  "file": "iw_amf.png",
+  "url": "https://www.industryweek.com/governance-risk-amp-compliance/french-regulators-fine-lvmh-hermes-stake",
+  "domain": "industryweek.com",
+  "h1": [
+   118,
+   90,
+   904.65625,
+   195.59375
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "rte_tiffany": {
+  "file": "rte_tiffany.png",
+  "url": "https://www.rte.ie/news/business/2021/0107/1188279-tiffany-lmvh-deal",
+  "domain": "rte.ie",
+  "h1": [
+   160,
+   146,
+   900,
+   226
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "gcn_top10": {
+  "file": "gcn_top10.png",
+  "url": "https://www.globalcosmeticsnews.com/bernard-arnault-drops-out-of-worlds-top-10-richest-as-lvmh-faces-luxury-slowdown/",
+  "domain": "globalcosmeticsnews.com",
+  "h1": [
+   240,
+   255,
+   831.59375,
+   376.390625
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ },
+ "rte_notredame": {
+  "file": "rte_notredame.png",
+  "url": "https://www.rte.ie/news/business/2019/0416/1042851-notre-dame-fire",
+  "domain": "rte.ie",
+  "h1": [
+   160,
+   146,
+   900,
+   226
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
+ }
+}
