@@ -1,0 +1,9379 @@
+{
+ "duration": 650.718,
+ "script_hash": "c9680a083fa1",
+ "voice": "am_fenrir",
+ "paragraphs": [
+  {
+   "index": 1,
+   "text": "In nineteen eighty four, a young man bought a bankrupt French empire for one franc. Inside it was a fashion house called Christian Dior.",
+   "start": 0.0,
+   "end": 8.204
+  },
+  {
+   "index": 2,
+   "text": "That man became the richest person on the planet.",
+   "start": 8.204,
+   "end": 11.327
+  },
+  {
+   "index": 3,
+   "text": "And this year, he lost more money than anyone else on Earth. More than sixty billion dollars, in less than ten months.",
+   "start": 11.327,
+   "end": 18.453
+  },
+  {
+   "index": 4,
+   "text": "His name is Bernard Arnault. In France, they call him the wolf in cashmere.",
+   "start": 18.453,
+   "end": 23.232
+  },
+  {
+   "index": 5,
+   "text": "So how did a construction engineer from the north of France build the biggest luxury empire in history? Why did his rivals fear him so much? And what is happening to his fortune right now?",
+   "start": 23.532,
+   "end": 35.099
+  },
+  {
+   "index": 6,
+   "text": "This is the hidden story of Bernard Arnault.",
+   "start": 35.099,
+   "end": 37.926
+  },
+  {
+   "index": 7,
+   "text": "It starts in Roubaix, an old textile town in the north of France.",
+   "start": 37.926,
+   "end": 42.276
+  },
+  {
+   "index": 8,
+   "text": "Bernard Jean Étienne Arnault was born there on March fifth, nineteen forty nine. His mother was a pianist. His father ran the family construction company, Ferret-Savinel, founded by Bernard's grandfather.",
+   "start": 42.276,
+   "end": 55.289
+  },
+  {
+   "index": 9,
+   "text": "The boy was brilliant. He got into the École Polytechnique, the most elite engineering school in France. He graduated in nineteen seventy one, and went straight into his father's business.",
+   "start": 55.289,
+   "end": 67.089
+  },
+  {
+   "index": 10,
+   "text": "And that same year, something happened that he still talks about today.",
+   "start": 67.089,
+   "end": 71.142
+  },
+  {
+   "index": 11,
+   "text": "It was his first trip to New York.",
+   "start": 71.542,
+   "end": 73.837
+  },
+  {
+   "index": 12,
+   "text": "At the airport, he jumped into a taxi. The driver was friendly. He said he loved France.",
+   "start": 73.837,
+   "end": 79.758
+  },
+  {
+   "index": 13,
+   "text": "So the young Frenchman asked him a question. Do you know who the president of France is?",
+   "start": 79.758,
+   "end": 84.736
+  },
+  {
+   "index": 14,
+   "text": "The driver shook his head. No, he said. But I know Christian Dior.",
+   "start": 84.736,
+   "end": 89.761
+  },
+  {
+   "index": 15,
+   "text": "That answer stayed with Arnault for years. A politician could be forgotten in a few months. But a great brand could travel around the world, and live for decades.",
+   "start": 89.761,
+   "end": 98.588
+  },
+  {
+   "index": 16,
+   "text": "Back in France, he was still building houses. And he was good at it. In the nineteen seventies, he convinced his father to sell the construction side of the company and to focus on property. Holiday homes. Apartments on the coast. It made a lot of money.",
+   "start": 98.588,
+   "end": 114.011
+  },
+  {
+   "index": 17,
+   "text": "By nineteen seventy eight, he was running the whole company.",
+   "start": 114.011,
+   "end": 117.516
+  },
+  {
+   "index": 18,
+   "text": "But in nineteen eighty one, France elected a socialist president, François Mitterrand. And Arnault did something that surprised many people. He packed his bags and moved his family to the United States.",
+   "start": 117.516,
+   "end": 129.578
+  },
+  {
+   "index": 19,
+   "text": "He built apartments in Florida. He watched how American businessmen worked. How they bought companies, cut costs, and sold what they did not need.",
+   "start": 129.578,
+   "end": 138.094
+  },
+  {
+   "index": 20,
+   "text": "He was learning. And he was waiting.",
+   "start": 138.094,
+   "end": 141.031
+  },
+  {
+   "index": 21,
+   "text": "Then, in nineteen eighty four, he heard about an opportunity.",
+   "start": 141.431,
+   "end": 145.208
+  },
+  {
+   "index": 22,
+   "text": "Back in France, a giant group called Boussac was dying. It had been the empire of Marcel Boussac, the king of cotton. Textile factories. Shops. A furniture chain called Conforama. A diaper maker called Peaudouce. The famous Paris department store, Le Bon Marché.",
+   "start": 145.208,
+   "end": 162.316
+  },
+  {
+   "index": 23,
+   "text": "And hidden in the middle of all that, a fashion house. Christian Dior.",
+   "start": 162.316,
+   "end": 166.721
+  },
+  {
+   "index": 24,
+   "text": "The group had collapsed into bankruptcy. Thousands of jobs were at risk. The French government was looking for someone to save it.",
+   "start": 166.721,
+   "end": 173.851
+  },
+  {
+   "index": 25,
+   "text": "Arnault was only thirty five. Almost nobody in Paris knew his name. But he came back to France, teamed up with the investment bank Lazard, and put his family's money on the table.",
+   "start": 173.851,
+   "end": 184.499
+  },
+  {
+   "index": 26,
+   "text": "He won. And officially, he paid one symbolic franc for the whole group.",
+   "start": 184.499,
+   "end": 189.573
+  },
+  {
+   "index": 27,
+   "text": "The government thought it had found a saviour. It was wrong.",
+   "start": 189.573,
+   "end": 193.234
+  },
+  {
+   "index": 28,
+   "text": "Arnault did not try to save the old empire. He took it apart.",
+   "start": 193.634,
+   "end": 197.815
+  },
+  {
+   "index": 29,
+   "text": "In just two years, around nine thousand workers lost their jobs. He sold the diaper business. He sold the furniture chain. He sold most of the textile factories. Hundreds of millions of dollars came back in.",
+   "start": 197.815,
+   "end": 210.914
+  },
+  {
+   "index": 30,
+   "text": "He kept only two things. Le Bon Marché. And Christian Dior.",
+   "start": 210.914,
+   "end": 215.988
+  },
+  {
+   "index": 31,
+   "text": "When officials said he had promised to save jobs, he answered that his only promise was to make the company profitable. And he did. By nineteen eighty seven, the group that had been bankrupt was making money again.",
+   "start": 215.988,
+   "end": 229.292
+  },
+  {
+   "index": 32,
+   "text": "The French press gave him a nickname. The Terminator.",
+   "start": 229.292,
+   "end": 232.717
+  },
+  {
+   "index": 33,
+   "text": "But Dior was only the beginning.",
+   "start": 233.117,
+   "end": 235.284
+  },
+  {
+   "index": 34,
+   "text": "In nineteen eighty seven, two of the oldest names in French luxury joined forces. Louis Vuitton, the trunk maker. And Moët Hennessy, the champagne and cognac giant. Together they became LVMH.",
+   "start": 235.284,
+   "end": 247.822
+  },
+  {
+   "index": 35,
+   "text": "Very quickly, the two bosses started to fight. Henry Racamier, who ran Louis Vuitton, wanted help against his rival. So he invited a young investor in.",
+   "start": 247.822,
+   "end": 257.07
+  },
+  {
+   "index": 36,
+   "text": "Bernard Arnault.",
+   "start": 257.07,
+   "end": 258.705
+  },
+  {
+   "index": 37,
+   "text": "It was a huge mistake.",
+   "start": 258.705,
+   "end": 260.638
+  },
+  {
+   "index": 38,
+   "text": "Arnault began buying LVMH shares. Hundreds of millions of dollars. Then more. First he helped push out the boss of Moët Hennessy. And then, he turned against the man who had invited him.",
+   "start": 260.638,
+   "end": 272.754
+  },
+  {
+   "index": 39,
+   "text": "By January nineteen eighty nine, Arnault controlled forty three and a half percent of LVMH. On January thirteenth, nineteen eighty nine, he became its chairman. He was not even forty.",
+   "start": 272.754,
+   "end": 284.617
+  },
+  {
+   "index": 40,
+   "text": "Racamier fought back in court. He lost. And he was pushed out of Louis Vuitton, the company his own family had built.",
+   "start": 284.617,
+   "end": 292.639
+  },
+  {
+   "index": 41,
+   "text": "It was one of the toughest takeovers in French business history. And that is when people started to call Arnault the wolf in cashmere. Elegant on the outside. Ruthless underneath.",
+   "start": 292.639,
+   "end": 303.447
+  },
+  {
+   "index": 42,
+   "text": "Now he had the machine. And he used it to buy.",
+   "start": 303.847,
+   "end": 307.196
+  },
+  {
+   "index": 43,
+   "text": "Givenchy. Celine. Kenzo. Sephora. Marc Jacobs. Fendi. Bulgari. Loro Piana. Rimowa. Year after year, brand after brand.",
+   "start": 307.196,
+   "end": 320.443
+  },
+  {
+   "index": 44,
+   "text": "Today, LVMH owns more than seventy five houses. And Arnault has a simple method. Take a famous old name. Give it a star designer. Open spectacular stores. Raise the prices. And never, ever sell cheap.",
+   "start": 320.443,
+   "end": 334.612
+  },
+  {
+   "index": 45,
+   "text": "But not everyone wanted to be bought.",
+   "start": 334.612,
+   "end": 337.078
+  },
+  {
+   "index": 46,
+   "text": "In October twenty ten, the luxury world woke up to a shock.",
+   "start": 337.478,
+   "end": 341.41
+  },
+  {
+   "index": 47,
+   "text": "LVMH announced that it suddenly owned about seventeen percent of Hermès, the family company behind the famous Birkin bag.",
+   "start": 341.41,
+   "end": 349.803
+  },
+  {
+   "index": 48,
+   "text": "For years, LVMH had used complex financial contracts with banks, called equity swaps. On paper, they did not have to be declared. Then, almost overnight, they were turned into real shares.",
+   "start": 349.803,
+   "end": 361.73
+  },
+  {
+   "index": 49,
+   "text": "The Hermès family was furious. They felt they had been attacked in secret.",
+   "start": 361.73,
+   "end": 366.23
+  },
+  {
+   "index": 50,
+   "text": "The battle went on for years. In twenty thirteen, the French market regulator fined LVMH eight million euros, a record at the time, for hiding each stage of its stake building in Hermès.",
+   "start": 366.23,
+   "end": 378.278
+  },
+  {
+   "index": 51,
+   "text": "And in twenty fourteen, LVMH finally agreed to give up most of its shares. The wolf had lost this one.",
+   "start": 378.278,
+   "end": 385.119
+  },
+  {
+   "index": 52,
+   "text": "But he kept hunting.",
+   "start": 385.119,
+   "end": 386.894
+  },
+  {
+   "index": 53,
+   "text": "And sometimes, France turned against him.",
+   "start": 387.294,
+   "end": 389.932
+  },
+  {
+   "index": 54,
+   "text": "In September twenty twelve, news broke that Arnault had asked for Belgian nationality. At that moment, the new government was planning a seventy five percent tax on incomes above one million euros.",
+   "start": 389.932,
+   "end": 402.603
+  },
+  {
+   "index": 55,
+   "text": "The left-wing newspaper Libération put his photo on its front page, smiling, with a suitcase in his hand. The headline was an insult. Get lost, rich idiot.",
+   "start": 402.603,
+   "end": 413.063
+  },
+  {
+   "index": 56,
+   "text": "Arnault sued the newspaper. He swore he was not trying to escape French taxes. And in April twenty thirteen, he withdrew his request.",
+   "start": 413.063,
+   "end": 421.545
+  },
+  {
+   "index": 57,
+   "text": "Then, in April twenty nineteen, the whole world watched Notre-Dame de Paris burn.",
+   "start": 421.545,
+   "end": 427.015
+  },
+  {
+   "index": 58,
+   "text": "The night of the fire, his great rival, the Pinault family, pledged one hundred million euros to rebuild it. The next morning, the Arnault family and LVMH answered. Two hundred million euros. Twice as much.",
+   "start": 427.015,
+   "end": 440.349
+  },
+  {
+   "index": 59,
+   "text": "Even in generosity, he wanted to be number one.",
+   "start": 440.349,
+   "end": 443.642
+  },
+  {
+   "index": 60,
+   "text": "In twenty twenty one, LVMH completed the biggest deal in the history of luxury. It bought the American jeweller Tiffany and Company, for fifteen point eight billion dollars.",
+   "start": 444.042,
+   "end": 455.218
+  },
+  {
+   "index": 61,
+   "text": "Even that deal had a twist. In the middle of the pandemic, LVMH tried to walk away. Tiffany sued. And in the end, Arnault got the company for four hundred and twenty five million dollars less than the original price.",
+   "start": 455.218,
+   "end": 468.682
+  },
+  {
+   "index": 62,
+   "text": "And then came the top of the world.",
+   "start": 469.082,
+   "end": 471.243
+  },
+  {
+   "index": 63,
+   "text": "In December twenty twenty two, Bernard Arnault passed Elon Musk to become the richest person on the planet.",
+   "start": 471.243,
+   "end": 478.142
+  },
+  {
+   "index": 64,
+   "text": "In twenty twenty three, his fortune went above two hundred billion dollars. LVMH became the most valuable company in Europe.",
+   "start": 478.142,
+   "end": 486.176
+  },
+  {
+   "index": 65,
+   "text": "His five children all work inside the empire. His daughter Delphine runs Dior, the very house that started it all. His four sons hold top jobs across the group. Everyone in Paris is asking the same question. Who will take the crown when he steps down?",
+   "start": 486.176,
+   "end": 500.753
+  },
+  {
+   "index": 66,
+   "text": "But power at that level brings questions too.",
+   "start": 500.753,
+   "end": 503.68
+  },
+  {
+   "index": 67,
+   "text": "In January twenty twenty two, Arnault was called before a French Senate committee investigating who owns the country's newspapers. LVMH owns several of them.",
+   "start": 504.08,
+   "end": 514.502
+  },
+  {
+   "index": 68,
+   "text": "He had to swear to tell the truth. And when senators pressed him, he defended himself.",
+   "start": 514.502,
+   "end": 519.578
+  },
+  {
+   "index": 69,
+   "text": "He said, we are criticised even though we employ a lot of people, and even though we are the biggest contributor of taxes in France.",
+   "start": 519.578,
+   "end": 527.615
+  },
+  {
+   "index": 70,
+   "text": "To his supporters, he is a national champion. To his critics, he is a man with too much power. Both sides agree on one thing. Nobody in France has ever built anything like it.",
+   "start": 527.615,
+   "end": 537.817
+  },
+  {
+   "index": 71,
+   "text": "And now, the twist.",
+   "start": 538.217,
+   "end": 539.912
+  },
+  {
+   "index": 72,
+   "text": "Twenty twenty six has been the worst year of Bernard Arnault's career.",
+   "start": 539.912,
+   "end": 544.43
+  },
+  {
+   "index": 73,
+   "text": "In the first three months alone, LVMH shares fell twenty eight percent. It was the worst quarter in the company's history. Worse than the financial crisis. Worse than the pandemic.",
+   "start": 544.43,
+   "end": 555.62
+  },
+  {
+   "index": 74,
+   "text": "Sales of Louis Vuitton and Dior slowed in China. And investors started to wonder if the luxury boom was over.",
+   "start": 555.62,
+   "end": 562.414
+  },
+  {
+   "index": 75,
+   "text": "In September, for the first time since twenty seventeen, Arnault dropped out of the ten richest people in the world.",
+   "start": 562.414,
+   "end": 569.479
+  },
+  {
+   "index": 76,
+   "text": "And according to Forbes, between March and Christmas, his family's fortune fell from one hundred and seventy one billion dollars, to around one hundred and nine billion.",
+   "start": 569.479,
+   "end": 579.549
+  },
+  {
+   "index": 77,
+   "text": "That is more than sixty two billion dollars gone. Around two hundred million dollars a day.",
+   "start": 579.549,
+   "end": 585.154
+  },
+  {
+   "index": 78,
+   "text": "By Forbes' count, no one on Earth lost more money this year.",
+   "start": 585.154,
+   "end": 588.913
+  },
+  {
+   "index": 79,
+   "text": "But do not feel too sorry for him.",
+   "start": 589.313,
+   "end": 591.654
+  },
+  {
+   "index": 80,
+   "text": "Even after the fall, Arnault and his family are still worth more than one hundred billion dollars. LVMH still made more than eighty billion euros in sales last year, and almost eleven billion euros in profit. It still employs more than two hundred and eleven thousand people.",
+   "start": 591.654,
+   "end": 608.837
+  },
+  {
+   "index": 81,
+   "text": "And the man who bought a bankrupt empire for one franc is seventy seven years old, and still running it.",
+   "start": 608.837,
+   "end": 615.037
+  },
+  {
+   "index": 82,
+   "text": "So what is the real secret of Bernard Arnault?",
+   "start": 615.037,
+   "end": 618.126
+  },
+  {
+   "index": 83,
+   "text": "Maybe it is that taxi ride. He understood, long before anyone else, that a name can be worth more than a factory. Presidents come and go. Dior stays.",
+   "start": 618.126,
+   "end": 628.26
+  },
+  {
+   "index": 84,
+   "text": "The question now is whether that name is strong enough to survive the worst year of his life.",
+   "start": 628.26,
+   "end": 633.758
+  },
+  {
+   "index": 85,
+   "text": "What do you think? Is the wolf in cashmere finished, or is he about to strike again? Tell us in the comments. And tell us which empire we should uncover next. If you enjoyed this story, subscribe to Hidden Empires. There is always a secret behind the biggest names.",
+   "start": 634.158,
+   "end": 650.718
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "s": 0.018,
+   "e": 0.118
+  },
+  {
+   "w": "nineteen",
+   "s": 0.118,
+   "e": 0.568
+  },
+  {
+   "w": "eighty",
+   "s": 0.568,
+   "e": 0.83
+  },
+  {
+   "w": "four,",
+   "s": 0.83,
+   "e": 1.268
+  },
+  {
+   "w": "a",
+   "s": 1.38,
+   "e": 1.506
+  },
+  {
+   "w": "young",
+   "s": 1.506,
+   "e": 1.768
+  },
+  {
+   "w": "man",
+   "s": 1.768,
+   "e": 2.068
+  },
+  {
+   "w": "bought",
+   "s": 2.068,
+   "e": 2.28
+  },
+  {
+   "w": "a",
+   "s": 2.28,
+   "e": 2.356
+  },
+  {
+   "w": "bankrupt",
+   "s": 2.356,
+   "e": 2.88
+  },
+  {
+   "w": "French",
+   "s": 2.88,
+   "e": 3.243
+  },
+  {
+   "w": "empire",
+   "s": 3.243,
+   "e": 3.818
+  },
+  {
+   "w": "for",
+   "s": 3.818,
+   "e": 3.968
+  },
+  {
+   "w": "one",
+   "s": 3.968,
+   "e": 4.23
+  },
+  {
+   "w": "franc.",
+   "s": 4.23,
+   "e": 4.702
+  },
+  {
+   "w": "Inside",
+   "s": 5.037,
+   "e": 5.425
+  },
+  {
+   "w": "it",
+   "s": 5.425,
+   "e": 5.5
+  },
+  {
+   "w": "was",
+   "s": 5.5,
+   "e": 5.6
+  },
+  {
+   "w": "a",
+   "s": 5.6,
+   "e": 5.662
+  },
+  {
+   "w": "fashion",
+   "s": 5.662,
+   "e": 6.037
+  },
+  {
+   "w": "house",
+   "s": 6.037,
+   "e": 6.312
+  },
+  {
+   "w": "called",
+   "s": 6.312,
+   "e": 6.612
+  },
+  {
+   "w": "Christian",
+   "s": 6.612,
+   "e": 7.062
+  },
+  {
+   "w": "Dior.",
+   "s": 7.062,
+   "e": 7.554
+  },
+  {
+   "w": "That",
+   "s": 8.204,
+   "e": 8.416
+  },
+  {
+   "w": "man",
+   "s": 8.416,
+   "e": 8.691
+  },
+  {
+   "w": "became",
+   "s": 8.691,
+   "e": 9.053
+  },
+  {
+   "w": "the",
+   "s": 9.053,
+   "e": 9.141
+  },
+  {
+   "w": "richest",
+   "s": 9.141,
+   "e": 9.516
+  },
+  {
+   "w": "person",
+   "s": 9.516,
+   "e": 9.928
+  },
+  {
+   "w": "on",
+   "s": 9.928,
+   "e": 10.028
+  },
+  {
+   "w": "the",
+   "s": 10.028,
+   "e": 10.116
+  },
+  {
+   "w": "planet.",
+   "s": 10.116,
+   "e": 10.677
+  },
+  {
+   "w": "And",
+   "s": 11.327,
+   "e": 11.457
+  },
+  {
+   "w": "this",
+   "s": 11.457,
+   "e": 11.645
+  },
+  {
+   "w": "year,",
+   "s": 11.645,
+   "e": 11.92
+  },
+  {
+   "w": "he",
+   "s": 11.97,
+   "e": 12.12
+  },
+  {
+   "w": "lost",
+   "s": 12.12,
+   "e": 12.482
+  },
+  {
+   "w": "more",
+   "s": 12.482,
+   "e": 12.745
+  },
+  {
+   "w": "money",
+   "s": 12.745,
+   "e": 13.07
+  },
+  {
+   "w": "than",
+   "s": 13.07,
+   "e": 13.232
+  },
+  {
+   "w": "anyone",
+   "s": 13.232,
+   "e": 13.607
+  },
+  {
+   "w": "else",
+   "s": 13.607,
+   "e": 13.857
+  },
+  {
+   "w": "on",
+   "s": 13.857,
+   "e": 14.045
+  },
+  {
+   "w": "Earth.",
+   "s": 14.045,
+   "e": 14.395
+  },
+  {
+   "w": "More",
+   "s": 14.693,
+   "e": 14.881
+  },
+  {
+   "w": "than",
+   "s": 14.881,
+   "e": 15.056
+  },
+  {
+   "w": "sixty",
+   "s": 15.056,
+   "e": 15.456
+  },
+  {
+   "w": "billion",
+   "s": 15.456,
+   "e": 15.893
+  },
+  {
+   "w": "dollars,",
+   "s": 15.893,
+   "e": 16.418
+  },
+  {
+   "w": "in",
+   "s": 16.493,
+   "e": 16.643
+  },
+  {
+   "w": "less",
+   "s": 16.643,
+   "e": 16.893
+  },
+  {
+   "w": "than",
+   "s": 16.893,
+   "e": 17.068
+  },
+  {
+   "w": "ten",
+   "s": 17.068,
+   "e": 17.318
+  },
+  {
+   "w": "months.",
+   "s": 17.318,
+   "e": 17.803
+  },
+  {
+   "w": "His",
+   "s": 18.46,
+   "e": 18.622
+  },
+  {
+   "w": "name",
+   "s": 18.622,
+   "e": 18.847
+  },
+  {
+   "w": "is",
+   "s": 18.847,
+   "e": 18.985
+  },
+  {
+   "w": "Bernard",
+   "s": 18.985,
+   "e": 19.435
+  },
+  {
+   "w": "Arnault.",
+   "s": 19.435,
+   "e": 20.017
+  },
+  {
+   "w": "In",
+   "s": 20.47,
+   "e": 20.59
+  },
+  {
+   "w": "France,",
+   "s": 20.59,
+   "e": 20.915
+  },
+  {
+   "w": "they",
+   "s": 20.953,
+   "e": 21.09
+  },
+  {
+   "w": "call",
+   "s": 21.09,
+   "e": 21.303
+  },
+  {
+   "w": "him",
+   "s": 21.303,
+   "e": 21.428
+  },
+  {
+   "w": "the",
+   "s": 21.428,
+   "e": 21.515
+  },
+  {
+   "w": "wolf",
+   "s": 21.515,
+   "e": 21.79
+  },
+  {
+   "w": "in",
+   "s": 21.79,
+   "e": 21.94
+  },
+  {
+   "w": "cashmere.",
+   "s": 21.94,
+   "e": 22.582
+  },
+  {
+   "w": "So",
+   "s": 23.582,
+   "e": 23.757
+  },
+  {
+   "w": "how",
+   "s": 23.757,
+   "e": 23.957
+  },
+  {
+   "w": "did",
+   "s": 23.957,
+   "e": 24.094
+  },
+  {
+   "w": "a",
+   "s": 24.094,
+   "e": 24.157
+  },
+  {
+   "w": "construction",
+   "s": 24.157,
+   "e": 24.857
+  },
+  {
+   "w": "engineer",
+   "s": 24.857,
+   "e": 25.457
+  },
+  {
+   "w": "from",
+   "s": 25.457,
+   "e": 25.619
+  },
+  {
+   "w": "the",
+   "s": 25.619,
+   "e": 25.707
+  },
+  {
+   "w": "north",
+   "s": 25.707,
+   "e": 25.994
+  },
+  {
+   "w": "of",
+   "s": 25.994,
+   "e": 26.119
+  },
+  {
+   "w": "France",
+   "s": 26.119,
+   "e": 26.644
+  },
+  {
+   "w": "build",
+   "s": 26.644,
+   "e": 26.982
+  },
+  {
+   "w": "the",
+   "s": 26.982,
+   "e": 27.132
+  },
+  {
+   "w": "biggest",
+   "s": 27.132,
+   "e": 27.594
+  },
+  {
+   "w": "luxury",
+   "s": 27.594,
+   "e": 28.132
+  },
+  {
+   "w": "empire",
+   "s": 28.132,
+   "e": 28.707
+  },
+  {
+   "w": "in",
+   "s": 28.707,
+   "e": 28.857
+  },
+  {
+   "w": "history?",
+   "s": 28.857,
+   "e": 29.451
+  },
+  {
+   "w": "Why",
+   "s": 29.885,
+   "e": 30.072
+  },
+  {
+   "w": "did",
+   "s": 30.072,
+   "e": 30.197
+  },
+  {
+   "w": "his",
+   "s": 30.197,
+   "e": 30.36
+  },
+  {
+   "w": "rivals",
+   "s": 30.36,
+   "e": 30.76
+  },
+  {
+   "w": "fear",
+   "s": 30.76,
+   "e": 30.947
+  },
+  {
+   "w": "him",
+   "s": 30.947,
+   "e": 31.147
+  },
+  {
+   "w": "so",
+   "s": 31.147,
+   "e": 31.36
+  },
+  {
+   "w": "much?",
+   "s": 31.36,
+   "e": 31.844
+  },
+  {
+   "w": "And",
+   "s": 32.247,
+   "e": 32.362
+  },
+  {
+   "w": "what",
+   "s": 32.362,
+   "e": 32.5
+  },
+  {
+   "w": "is",
+   "s": 32.5,
+   "e": 32.612
+  },
+  {
+   "w": "happening",
+   "s": 32.612,
+   "e": 33.062
+  },
+  {
+   "w": "to",
+   "s": 33.062,
+   "e": 33.15
+  },
+  {
+   "w": "his",
+   "s": 33.15,
+   "e": 33.325
+  },
+  {
+   "w": "fortune",
+   "s": 33.325,
+   "e": 33.787
+  },
+  {
+   "w": "right",
+   "s": 33.787,
+   "e": 34.062
+  },
+  {
+   "w": "now?",
+   "s": 34.062,
+   "e": 34.449
+  },
+  {
+   "w": "This",
+   "s": 35.099,
+   "e": 35.29
+  },
+  {
+   "w": "is",
+   "s": 35.29,
+   "e": 35.403
+  },
+  {
+   "w": "the",
+   "s": 35.403,
+   "e": 35.49
+  },
+  {
+   "w": "hidden",
+   "s": 35.49,
+   "e": 35.765
+  },
+  {
+   "w": "story",
+   "s": 35.765,
+   "e": 36.19
+  },
+  {
+   "w": "of",
+   "s": 36.19,
+   "e": 36.29
+  },
+  {
+   "w": "Bernard",
+   "s": 36.29,
+   "e": 36.74
+  },
+  {
+   "w": "Arnault.",
+   "s": 36.74,
+   "e": 37.276
+  },
+  {
+   "w": "It",
+   "s": 37.926,
+   "e": 38.042
+  },
+  {
+   "w": "starts",
+   "s": 38.042,
+   "e": 38.392
+  },
+  {
+   "w": "in",
+   "s": 38.392,
+   "e": 38.542
+  },
+  {
+   "w": "Roubaix,",
+   "s": 38.542,
+   "e": 39.117
+  },
+  {
+   "w": "an",
+   "s": 39.192,
+   "e": 39.33
+  },
+  {
+   "w": "old",
+   "s": 39.33,
+   "e": 39.655
+  },
+  {
+   "w": "textile",
+   "s": 39.655,
+   "e": 40.23
+  },
+  {
+   "w": "town",
+   "s": 40.23,
+   "e": 40.58
+  },
+  {
+   "w": "in",
+   "s": 40.58,
+   "e": 40.655
+  },
+  {
+   "w": "the",
+   "s": 40.655,
+   "e": 40.742
+  },
+  {
+   "w": "north",
+   "s": 40.742,
+   "e": 40.98
+  },
+  {
+   "w": "of",
+   "s": 40.98,
+   "e": 41.067
+  },
+  {
+   "w": "France.",
+   "s": 41.067,
+   "e": 41.626
+  },
+  {
+   "w": "Bernard",
+   "s": 42.276,
+   "e": 42.722
+  },
+  {
+   "w": "Jean",
+   "s": 42.722,
+   "e": 43.035
+  },
+  {
+   "w": "Étienne",
+   "s": 43.035,
+   "e": 43.497
+  },
+  {
+   "w": "Arnault",
+   "s": 43.497,
+   "e": 43.96
+  },
+  {
+   "w": "was",
+   "s": 43.96,
+   "e": 44.147
+  },
+  {
+   "w": "born",
+   "s": 44.147,
+   "e": 44.485
+  },
+  {
+   "w": "there",
+   "s": 44.485,
+   "e": 44.735
+  },
+  {
+   "w": "on",
+   "s": 44.735,
+   "e": 44.935
+  },
+  {
+   "w": "March",
+   "s": 44.935,
+   "e": 45.272
+  },
+  {
+   "w": "fifth,",
+   "s": 45.272,
+   "e": 45.635
+  },
+  {
+   "w": "nineteen",
+   "s": 45.71,
+   "e": 46.147
+  },
+  {
+   "w": "forty",
+   "s": 46.147,
+   "e": 46.485
+  },
+  {
+   "w": "nine.",
+   "s": 46.485,
+   "e": 46.882
+  },
+  {
+   "w": "His",
+   "s": 47.12,
+   "e": 47.295
+  },
+  {
+   "w": "mother",
+   "s": 47.295,
+   "e": 47.62
+  },
+  {
+   "w": "was",
+   "s": 47.62,
+   "e": 47.758
+  },
+  {
+   "w": "a",
+   "s": 47.758,
+   "e": 47.858
+  },
+  {
+   "w": "pianist.",
+   "s": 47.858,
+   "e": 48.536
+  },
+  {
+   "w": "His",
+   "s": 48.962,
+   "e": 49.124
+  },
+  {
+   "w": "father",
+   "s": 49.124,
+   "e": 49.511
+  },
+  {
+   "w": "ran",
+   "s": 49.511,
+   "e": 49.811
+  },
+  {
+   "w": "the",
+   "s": 49.811,
+   "e": 49.936
+  },
+  {
+   "w": "family",
+   "s": 49.936,
+   "e": 50.399
+  },
+  {
+   "w": "construction",
+   "s": 50.399,
+   "e": 51.024
+  },
+  {
+   "w": "company,",
+   "s": 51.024,
+   "e": 51.549
+  },
+  {
+   "w": "Ferret-Savinel,",
+   "s": 51.661,
+   "e": 52.599
+  },
+  {
+   "w": "founded",
+   "s": 52.711,
+   "e": 53.149
+  },
+  {
+   "w": "by",
+   "s": 53.149,
+   "e": 53.324
+  },
+  {
+   "w": "Bernard's",
+   "s": 53.324,
+   "e": 53.874
+  },
+  {
+   "w": "grandfather.",
+   "s": 53.874,
+   "e": 54.639
+  },
+  {
+   "w": "The",
+   "s": 55.289,
+   "e": 55.357
+  },
+  {
+   "w": "boy",
+   "s": 55.357,
+   "e": 55.595
+  },
+  {
+   "w": "was",
+   "s": 55.595,
+   "e": 55.757
+  },
+  {
+   "w": "brilliant.",
+   "s": 55.757,
+   "e": 56.389
+  },
+  {
+   "w": "He",
+   "s": 56.847,
+   "e": 56.949
+  },
+  {
+   "w": "got",
+   "s": 56.949,
+   "e": 57.162
+  },
+  {
+   "w": "into",
+   "s": 57.162,
+   "e": 57.424
+  },
+  {
+   "w": "the",
+   "s": 57.424,
+   "e": 57.574
+  },
+  {
+   "w": "École",
+   "s": 57.574,
+   "e": 58.024
+  },
+  {
+   "w": "Polytechnique,",
+   "s": 58.024,
+   "e": 58.949
+  },
+  {
+   "w": "the",
+   "s": 59.049,
+   "e": 59.149
+  },
+  {
+   "w": "most",
+   "s": 59.149,
+   "e": 59.437
+  },
+  {
+   "w": "elite",
+   "s": 59.437,
+   "e": 59.887
+  },
+  {
+   "w": "engineering",
+   "s": 59.887,
+   "e": 60.549
+  },
+  {
+   "w": "school",
+   "s": 60.549,
+   "e": 60.874
+  },
+  {
+   "w": "in",
+   "s": 60.874,
+   "e": 61.037
+  },
+  {
+   "w": "France.",
+   "s": 61.037,
+   "e": 61.633
+  },
+  {
+   "w": "He",
+   "s": 61.859,
+   "e": 61.971
+  },
+  {
+   "w": "graduated",
+   "s": 61.971,
+   "e": 62.683
+  },
+  {
+   "w": "in",
+   "s": 62.683,
+   "e": 62.808
+  },
+  {
+   "w": "nineteen",
+   "s": 62.808,
+   "e": 63.233
+  },
+  {
+   "w": "seventy",
+   "s": 63.233,
+   "e": 63.646
+  },
+  {
+   "w": "one,",
+   "s": 63.646,
+   "e": 64.083
+  },
+  {
+   "w": "and",
+   "s": 64.183,
+   "e": 64.308
+  },
+  {
+   "w": "went",
+   "s": 64.308,
+   "e": 64.521
+  },
+  {
+   "w": "straight",
+   "s": 64.521,
+   "e": 64.958
+  },
+  {
+   "w": "into",
+   "s": 64.958,
+   "e": 65.233
+  },
+  {
+   "w": "his",
+   "s": 65.233,
+   "e": 65.408
+  },
+  {
+   "w": "father's",
+   "s": 65.408,
+   "e": 65.833
+  },
+  {
+   "w": "business.",
+   "s": 65.833,
+   "e": 66.439
+  },
+  {
+   "w": "And",
+   "s": 67.089,
+   "e": 67.22
+  },
+  {
+   "w": "that",
+   "s": 67.22,
+   "e": 67.457
+  },
+  {
+   "w": "same",
+   "s": 67.457,
+   "e": 67.732
+  },
+  {
+   "w": "year,",
+   "s": 67.732,
+   "e": 68.007
+  },
+  {
+   "w": "something",
+   "s": 68.095,
+   "e": 68.482
+  },
+  {
+   "w": "happened",
+   "s": 68.482,
+   "e": 68.882
+  },
+  {
+   "w": "that",
+   "s": 68.882,
+   "e": 68.995
+  },
+  {
+   "w": "he",
+   "s": 68.995,
+   "e": 69.145
+  },
+  {
+   "w": "still",
+   "s": 69.145,
+   "e": 69.457
+  },
+  {
+   "w": "talks",
+   "s": 69.457,
+   "e": 69.77
+  },
+  {
+   "w": "about",
+   "s": 69.77,
+   "e": 70.057
+  },
+  {
+   "w": "today.",
+   "s": 70.057,
+   "e": 70.492
+  },
+  {
+   "w": "It",
+   "s": 71.542,
+   "e": 71.65
+  },
+  {
+   "w": "was",
+   "s": 71.65,
+   "e": 71.75
+  },
+  {
+   "w": "his",
+   "s": 71.75,
+   "e": 71.913
+  },
+  {
+   "w": "first",
+   "s": 71.913,
+   "e": 72.213
+  },
+  {
+   "w": "trip",
+   "s": 72.213,
+   "e": 72.488
+  },
+  {
+   "w": "to",
+   "s": 72.488,
+   "e": 72.575
+  },
+  {
+   "w": "New",
+   "s": 72.575,
+   "e": 72.688
+  },
+  {
+   "w": "York.",
+   "s": 72.688,
+   "e": 73.187
+  },
+  {
+   "w": "At",
+   "s": 73.837,
+   "e": 73.945
+  },
+  {
+   "w": "the",
+   "s": 73.945,
+   "e": 74.083
+  },
+  {
+   "w": "airport,",
+   "s": 74.083,
+   "e": 74.508
+  },
+  {
+   "w": "he",
+   "s": 74.558,
+   "e": 74.721
+  },
+  {
+   "w": "jumped",
+   "s": 74.721,
+   "e": 74.971
+  },
+  {
+   "w": "into",
+   "s": 74.971,
+   "e": 75.171
+  },
+  {
+   "w": "a",
+   "s": 75.171,
+   "e": 75.233
+  },
+  {
+   "w": "taxi.",
+   "s": 75.233,
+   "e": 75.868
+  },
+  {
+   "w": "The",
+   "s": 76.104,
+   "e": 76.173
+  },
+  {
+   "w": "driver",
+   "s": 76.173,
+   "e": 76.585
+  },
+  {
+   "w": "was",
+   "s": 76.585,
+   "e": 76.748
+  },
+  {
+   "w": "friendly.",
+   "s": 76.748,
+   "e": 77.374
+  },
+  {
+   "w": "He",
+   "s": 77.842,
+   "e": 77.95
+  },
+  {
+   "w": "said",
+   "s": 77.95,
+   "e": 78.138
+  },
+  {
+   "w": "he",
+   "s": 78.138,
+   "e": 78.25
+  },
+  {
+   "w": "loved",
+   "s": 78.25,
+   "e": 78.55
+  },
+  {
+   "w": "France.",
+   "s": 78.55,
+   "e": 79.108
+  },
+  {
+   "w": "So",
+   "s": 79.769,
+   "e": 79.857
+  },
+  {
+   "w": "the",
+   "s": 79.857,
+   "e": 79.944
+  },
+  {
+   "w": "young",
+   "s": 79.944,
+   "e": 80.194
+  },
+  {
+   "w": "Frenchman",
+   "s": 80.194,
+   "e": 80.682
+  },
+  {
+   "w": "asked",
+   "s": 80.682,
+   "e": 80.957
+  },
+  {
+   "w": "him",
+   "s": 80.957,
+   "e": 81.082
+  },
+  {
+   "w": "a",
+   "s": 81.082,
+   "e": 81.144
+  },
+  {
+   "w": "question.",
+   "s": 81.144,
+   "e": 81.736
+  },
+  {
+   "w": "Do",
+   "s": 81.984,
+   "e": 82.076
+  },
+  {
+   "w": "you",
+   "s": 82.076,
+   "e": 82.226
+  },
+  {
+   "w": "know",
+   "s": 82.226,
+   "e": 82.501
+  },
+  {
+   "w": "who",
+   "s": 82.501,
+   "e": 82.663
+  },
+  {
+   "w": "the",
+   "s": 82.663,
+   "e": 82.751
+  },
+  {
+   "w": "president",
+   "s": 82.751,
+   "e": 83.213
+  },
+  {
+   "w": "of",
+   "s": 83.213,
+   "e": 83.301
+  },
+  {
+   "w": "France",
+   "s": 83.301,
+   "e": 83.713
+  },
+  {
+   "w": "is?",
+   "s": 83.713,
+   "e": 84.086
+  },
+  {
+   "w": "The",
+   "s": 84.736,
+   "e": 84.806
+  },
+  {
+   "w": "driver",
+   "s": 84.806,
+   "e": 85.243
+  },
+  {
+   "w": "shook",
+   "s": 85.243,
+   "e": 85.443
+  },
+  {
+   "w": "his",
+   "s": 85.443,
+   "e": 85.606
+  },
+  {
+   "w": "head.",
+   "s": 85.606,
+   "e": 86.033
+  },
+  {
+   "w": "No,",
+   "s": 86.511,
+   "e": 86.686
+  },
+  {
+   "w": "he",
+   "s": 86.724,
+   "e": 86.861
+  },
+  {
+   "w": "said.",
+   "s": 86.861,
+   "e": 87.292
+  },
+  {
+   "w": "But",
+   "s": 87.795,
+   "e": 87.891
+  },
+  {
+   "w": "I",
+   "s": 87.891,
+   "e": 87.991
+  },
+  {
+   "w": "know",
+   "s": 87.991,
+   "e": 88.154
+  },
+  {
+   "w": "Christian",
+   "s": 88.154,
+   "e": 88.579
+  },
+  {
+   "w": "Dior.",
+   "s": 88.579,
+   "e": 89.111
+  },
+  {
+   "w": "That",
+   "s": 89.761,
+   "e": 89.903
+  },
+  {
+   "w": "answer",
+   "s": 89.903,
+   "e": 90.203
+  },
+  {
+   "w": "stayed",
+   "s": 90.203,
+   "e": 90.49
+  },
+  {
+   "w": "with",
+   "s": 90.49,
+   "e": 90.603
+  },
+  {
+   "w": "Arnault",
+   "s": 90.603,
+   "e": 90.953
+  },
+  {
+   "w": "for",
+   "s": 90.953,
+   "e": 91.078
+  },
+  {
+   "w": "years.",
+   "s": 91.078,
+   "e": 91.613
+  },
+  {
+   "w": "A",
+   "s": 91.887,
+   "e": 91.937
+  },
+  {
+   "w": "politician",
+   "s": 91.937,
+   "e": 92.612
+  },
+  {
+   "w": "could",
+   "s": 92.612,
+   "e": 92.724
+  },
+  {
+   "w": "be",
+   "s": 92.724,
+   "e": 92.862
+  },
+  {
+   "w": "forgotten",
+   "s": 92.862,
+   "e": 93.337
+  },
+  {
+   "w": "in",
+   "s": 93.337,
+   "e": 93.424
+  },
+  {
+   "w": "a",
+   "s": 93.424,
+   "e": 93.487
+  },
+  {
+   "w": "few",
+   "s": 93.487,
+   "e": 93.687
+  },
+  {
+   "w": "months.",
+   "s": 93.687,
+   "e": 94.14
+  },
+  {
+   "w": "But",
+   "s": 94.441,
+   "e": 94.537
+  },
+  {
+   "w": "a",
+   "s": 94.537,
+   "e": 94.612
+  },
+  {
+   "w": "great",
+   "s": 94.612,
+   "e": 94.95
+  },
+  {
+   "w": "brand",
+   "s": 94.95,
+   "e": 95.3
+  },
+  {
+   "w": "could",
+   "s": 95.3,
+   "e": 95.425
+  },
+  {
+   "w": "travel",
+   "s": 95.425,
+   "e": 95.825
+  },
+  {
+   "w": "around",
+   "s": 95.825,
+   "e": 96.162
+  },
+  {
+   "w": "the",
+   "s": 96.162,
+   "e": 96.25
+  },
+  {
+   "w": "world,",
+   "s": 96.25,
+   "e": 96.625
+  },
+  {
+   "w": "and",
+   "s": 96.675,
+   "e": 96.8
+  },
+  {
+   "w": "live",
+   "s": 96.8,
+   "e": 97.05
+  },
+  {
+   "w": "for",
+   "s": 97.05,
+   "e": 97.2
+  },
+  {
+   "w": "decades.",
+   "s": 97.2,
+   "e": 97.938
+  },
+  {
+   "w": "Back",
+   "s": 98.588,
+   "e": 98.789
+  },
+  {
+   "w": "in",
+   "s": 98.789,
+   "e": 98.901
+  },
+  {
+   "w": "France,",
+   "s": 98.901,
+   "e": 99.226
+  },
+  {
+   "w": "he",
+   "s": 99.264,
+   "e": 99.339
+  },
+  {
+   "w": "was",
+   "s": 99.339,
+   "e": 99.439
+  },
+  {
+   "w": "still",
+   "s": 99.439,
+   "e": 99.676
+  },
+  {
+   "w": "building",
+   "s": 99.676,
+   "e": 100.051
+  },
+  {
+   "w": "houses.",
+   "s": 100.051,
+   "e": 100.682
+  },
+  {
+   "w": "And",
+   "s": 100.928,
+   "e": 101.017
+  },
+  {
+   "w": "he",
+   "s": 101.017,
+   "e": 101.092
+  },
+  {
+   "w": "was",
+   "s": 101.092,
+   "e": 101.254
+  },
+  {
+   "w": "good",
+   "s": 101.254,
+   "e": 101.517
+  },
+  {
+   "w": "at",
+   "s": 101.517,
+   "e": 101.667
+  },
+  {
+   "w": "it.",
+   "s": 101.667,
+   "e": 101.934
+  },
+  {
+   "w": "In",
+   "s": 102.168,
+   "e": 102.255
+  },
+  {
+   "w": "the",
+   "s": 102.255,
+   "e": 102.343
+  },
+  {
+   "w": "nineteen",
+   "s": 102.343,
+   "e": 102.855
+  },
+  {
+   "w": "seventies,",
+   "s": 102.855,
+   "e": 103.568
+  },
+  {
+   "w": "he",
+   "s": 103.643,
+   "e": 103.793
+  },
+  {
+   "w": "convinced",
+   "s": 103.793,
+   "e": 104.33
+  },
+  {
+   "w": "his",
+   "s": 104.33,
+   "e": 104.53
+  },
+  {
+   "w": "father",
+   "s": 104.53,
+   "e": 104.918
+  },
+  {
+   "w": "to",
+   "s": 104.918,
+   "e": 105.055
+  },
+  {
+   "w": "sell",
+   "s": 105.055,
+   "e": 105.368
+  },
+  {
+   "w": "the",
+   "s": 105.368,
+   "e": 105.468
+  },
+  {
+   "w": "construction",
+   "s": 105.468,
+   "e": 106.18
+  },
+  {
+   "w": "side",
+   "s": 106.18,
+   "e": 106.48
+  },
+  {
+   "w": "of",
+   "s": 106.48,
+   "e": 106.555
+  },
+  {
+   "w": "the",
+   "s": 106.555,
+   "e": 106.643
+  },
+  {
+   "w": "company",
+   "s": 106.643,
+   "e": 107.205
+  },
+  {
+   "w": "and",
+   "s": 107.205,
+   "e": 107.33
+  },
+  {
+   "w": "to",
+   "s": 107.33,
+   "e": 107.455
+  },
+  {
+   "w": "focus",
+   "s": 107.455,
+   "e": 107.943
+  },
+  {
+   "w": "on",
+   "s": 107.943,
+   "e": 108.143
+  },
+  {
+   "w": "property.",
+   "s": 108.143,
+   "e": 108.769
+  },
+  {
+   "w": "Holiday",
+   "s": 109.067,
+   "e": 109.492
+  },
+  {
+   "w": "homes.",
+   "s": 109.492,
+   "e": 110.032
+  },
+  {
+   "w": "Apartments",
+   "s": 110.495,
+   "e": 111.008
+  },
+  {
+   "w": "on",
+   "s": 111.008,
+   "e": 111.108
+  },
+  {
+   "w": "the",
+   "s": 111.108,
+   "e": 111.195
+  },
+  {
+   "w": "coast.",
+   "s": 111.195,
+   "e": 111.749
+  },
+  {
+   "w": "It",
+   "s": 112.195,
+   "e": 112.298
+  },
+  {
+   "w": "made",
+   "s": 112.298,
+   "e": 112.473
+  },
+  {
+   "w": "a",
+   "s": 112.473,
+   "e": 112.536
+  },
+  {
+   "w": "lot",
+   "s": 112.536,
+   "e": 112.773
+  },
+  {
+   "w": "of",
+   "s": 112.773,
+   "e": 112.861
+  },
+  {
+   "w": "money.",
+   "s": 112.861,
+   "e": 113.361
+  },
+  {
+   "w": "By",
+   "s": 114.011,
+   "e": 114.149
+  },
+  {
+   "w": "nineteen",
+   "s": 114.149,
+   "e": 114.574
+  },
+  {
+   "w": "seventy",
+   "s": 114.574,
+   "e": 114.924
+  },
+  {
+   "w": "eight,",
+   "s": 114.924,
+   "e": 115.224
+  },
+  {
+   "w": "he",
+   "s": 115.299,
+   "e": 115.449
+  },
+  {
+   "w": "was",
+   "s": 115.449,
+   "e": 115.636
+  },
+  {
+   "w": "running",
+   "s": 115.636,
+   "e": 115.961
+  },
+  {
+   "w": "the",
+   "s": 115.961,
+   "e": 116.049
+  },
+  {
+   "w": "whole",
+   "s": 116.049,
+   "e": 116.299
+  },
+  {
+   "w": "company.",
+   "s": 116.299,
+   "e": 116.866
+  },
+  {
+   "w": "But",
+   "s": 117.516,
+   "e": 117.625
+  },
+  {
+   "w": "in",
+   "s": 117.625,
+   "e": 117.75
+  },
+  {
+   "w": "nineteen",
+   "s": 117.75,
+   "e": 118.2
+  },
+  {
+   "w": "eighty",
+   "s": 118.2,
+   "e": 118.562
+  },
+  {
+   "w": "one,",
+   "s": 118.562,
+   "e": 118.975
+  },
+  {
+   "w": "France",
+   "s": 119.087,
+   "e": 119.5
+  },
+  {
+   "w": "elected",
+   "s": 119.5,
+   "e": 119.95
+  },
+  {
+   "w": "a",
+   "s": 119.95,
+   "e": 120.075
+  },
+  {
+   "w": "socialist",
+   "s": 120.075,
+   "e": 120.675
+  },
+  {
+   "w": "president,",
+   "s": 120.675,
+   "e": 121.225
+  },
+  {
+   "w": "François",
+   "s": 121.275,
+   "e": 121.775
+  },
+  {
+   "w": "Mitterrand.",
+   "s": 121.775,
+   "e": 122.366
+  },
+  {
+   "w": "And",
+   "s": 122.664,
+   "e": 122.784
+  },
+  {
+   "w": "Arnault",
+   "s": 122.784,
+   "e": 123.246
+  },
+  {
+   "w": "did",
+   "s": 123.246,
+   "e": 123.484
+  },
+  {
+   "w": "something",
+   "s": 123.484,
+   "e": 123.959
+  },
+  {
+   "w": "that",
+   "s": 123.959,
+   "e": 124.109
+  },
+  {
+   "w": "surprised",
+   "s": 124.109,
+   "e": 124.709
+  },
+  {
+   "w": "many",
+   "s": 124.709,
+   "e": 124.934
+  },
+  {
+   "w": "people.",
+   "s": 124.934,
+   "e": 125.378
+  },
+  {
+   "w": "He",
+   "s": 125.604,
+   "e": 125.717
+  },
+  {
+   "w": "packed",
+   "s": 125.717,
+   "e": 126.042
+  },
+  {
+   "w": "his",
+   "s": 126.042,
+   "e": 126.204
+  },
+  {
+   "w": "bags",
+   "s": 126.204,
+   "e": 126.704
+  },
+  {
+   "w": "and",
+   "s": 126.704,
+   "e": 126.842
+  },
+  {
+   "w": "moved",
+   "s": 126.842,
+   "e": 127.167
+  },
+  {
+   "w": "his",
+   "s": 127.167,
+   "e": 127.329
+  },
+  {
+   "w": "family",
+   "s": 127.329,
+   "e": 127.754
+  },
+  {
+   "w": "to",
+   "s": 127.754,
+   "e": 127.842
+  },
+  {
+   "w": "the",
+   "s": 127.842,
+   "e": 127.929
+  },
+  {
+   "w": "United",
+   "s": 127.929,
+   "e": 128.379
+  },
+  {
+   "w": "States.",
+   "s": 128.379,
+   "e": 128.928
+  },
+  {
+   "w": "He",
+   "s": 129.585,
+   "e": 129.685
+  },
+  {
+   "w": "built",
+   "s": 129.685,
+   "e": 129.922
+  },
+  {
+   "w": "apartments",
+   "s": 129.922,
+   "e": 130.435
+  },
+  {
+   "w": "in",
+   "s": 130.435,
+   "e": 130.597
+  },
+  {
+   "w": "Florida.",
+   "s": 130.597,
+   "e": 131.241
+  },
+  {
+   "w": "He",
+   "s": 131.635,
+   "e": 131.736
+  },
+  {
+   "w": "watched",
+   "s": 131.736,
+   "e": 132.061
+  },
+  {
+   "w": "how",
+   "s": 132.061,
+   "e": 132.236
+  },
+  {
+   "w": "American",
+   "s": 132.236,
+   "e": 132.761
+  },
+  {
+   "w": "businessmen",
+   "s": 132.761,
+   "e": 133.336
+  },
+  {
+   "w": "worked.",
+   "s": 133.336,
+   "e": 133.77
+  },
+  {
+   "w": "How",
+   "s": 133.982,
+   "e": 134.117
+  },
+  {
+   "w": "they",
+   "s": 134.117,
+   "e": 134.255
+  },
+  {
+   "w": "bought",
+   "s": 134.255,
+   "e": 134.53
+  },
+  {
+   "w": "companies,",
+   "s": 134.53,
+   "e": 135.08
+  },
+  {
+   "w": "cut",
+   "s": 135.13,
+   "e": 135.38
+  },
+  {
+   "w": "costs,",
+   "s": 135.38,
+   "e": 135.855
+  },
+  {
+   "w": "and",
+   "s": 135.905,
+   "e": 136.042
+  },
+  {
+   "w": "sold",
+   "s": 136.042,
+   "e": 136.392
+  },
+  {
+   "w": "what",
+   "s": 136.392,
+   "e": 136.53
+  },
+  {
+   "w": "they",
+   "s": 136.53,
+   "e": 136.68
+  },
+  {
+   "w": "did",
+   "s": 136.68,
+   "e": 136.817
+  },
+  {
+   "w": "not",
+   "s": 136.817,
+   "e": 137.03
+  },
+  {
+   "w": "need.",
+   "s": 137.03,
+   "e": 137.444
+  },
+  {
+   "w": "He",
+   "s": 138.094,
+   "e": 138.204
+  },
+  {
+   "w": "was",
+   "s": 138.204,
+   "e": 138.367
+  },
+  {
+   "w": "learning.",
+   "s": 138.367,
+   "e": 138.972
+  },
+  {
+   "w": "And",
+   "s": 139.426,
+   "e": 139.557
+  },
+  {
+   "w": "he",
+   "s": 139.557,
+   "e": 139.632
+  },
+  {
+   "w": "was",
+   "s": 139.632,
+   "e": 139.807
+  },
+  {
+   "w": "waiting.",
+   "s": 139.807,
+   "e": 140.381
+  },
+  {
+   "w": "Then,",
+   "s": 141.444,
+   "e": 141.669
+  },
+  {
+   "w": "in",
+   "s": 141.719,
+   "e": 141.844
+  },
+  {
+   "w": "nineteen",
+   "s": 141.844,
+   "e": 142.294
+  },
+  {
+   "w": "eighty",
+   "s": 142.294,
+   "e": 142.557
+  },
+  {
+   "w": "four,",
+   "s": 142.557,
+   "e": 142.969
+  },
+  {
+   "w": "he",
+   "s": 143.044,
+   "e": 143.194
+  },
+  {
+   "w": "heard",
+   "s": 143.194,
+   "e": 143.432
+  },
+  {
+   "w": "about",
+   "s": 143.432,
+   "e": 143.682
+  },
+  {
+   "w": "an",
+   "s": 143.682,
+   "e": 143.769
+  },
+  {
+   "w": "opportunity.",
+   "s": 143.769,
+   "e": 144.558
+  },
+  {
+   "w": "Back",
+   "s": 145.208,
+   "e": 145.407
+  },
+  {
+   "w": "in",
+   "s": 145.407,
+   "e": 145.544
+  },
+  {
+   "w": "France,",
+   "s": 145.544,
+   "e": 145.969
+  },
+  {
+   "w": "a",
+   "s": 146.019,
+   "e": 146.132
+  },
+  {
+   "w": "giant",
+   "s": 146.132,
+   "e": 146.469
+  },
+  {
+   "w": "group",
+   "s": 146.469,
+   "e": 146.744
+  },
+  {
+   "w": "called",
+   "s": 146.744,
+   "e": 147.044
+  },
+  {
+   "w": "Boussac",
+   "s": 147.044,
+   "e": 147.482
+  },
+  {
+   "w": "was",
+   "s": 147.482,
+   "e": 147.644
+  },
+  {
+   "w": "dying.",
+   "s": 147.644,
+   "e": 148.143
+  },
+  {
+   "w": "It",
+   "s": 148.381,
+   "e": 148.484
+  },
+  {
+   "w": "had",
+   "s": 148.484,
+   "e": 148.596
+  },
+  {
+   "w": "been",
+   "s": 148.596,
+   "e": 148.759
+  },
+  {
+   "w": "the",
+   "s": 148.759,
+   "e": 148.884
+  },
+  {
+   "w": "empire",
+   "s": 148.884,
+   "e": 149.446
+  },
+  {
+   "w": "of",
+   "s": 149.446,
+   "e": 149.546
+  },
+  {
+   "w": "Marcel",
+   "s": 149.546,
+   "e": 149.996
+  },
+  {
+   "w": "Boussac,",
+   "s": 149.996,
+   "e": 150.571
+  },
+  {
+   "w": "the",
+   "s": 150.646,
+   "e": 150.771
+  },
+  {
+   "w": "king",
+   "s": 150.771,
+   "e": 151.009
+  },
+  {
+   "w": "of",
+   "s": 151.009,
+   "e": 151.121
+  },
+  {
+   "w": "cotton.",
+   "s": 151.121,
+   "e": 151.592
+  },
+  {
+   "w": "Textile",
+   "s": 151.896,
+   "e": 152.372
+  },
+  {
+   "w": "factories.",
+   "s": 152.372,
+   "e": 153.136
+  },
+  {
+   "w": "Shops.",
+   "s": 153.679,
+   "e": 154.246
+  },
+  {
+   "w": "A",
+   "s": 154.658,
+   "e": 154.745
+  },
+  {
+   "w": "furniture",
+   "s": 154.745,
+   "e": 155.158
+  },
+  {
+   "w": "chain",
+   "s": 155.158,
+   "e": 155.458
+  },
+  {
+   "w": "called",
+   "s": 155.458,
+   "e": 155.708
+  },
+  {
+   "w": "Conforama.",
+   "s": 155.708,
+   "e": 156.516
+  },
+  {
+   "w": "A",
+   "s": 157.01,
+   "e": 157.085
+  },
+  {
+   "w": "diaper",
+   "s": 157.085,
+   "e": 157.447
+  },
+  {
+   "w": "maker",
+   "s": 157.447,
+   "e": 157.76
+  },
+  {
+   "w": "called",
+   "s": 157.76,
+   "e": 158.035
+  },
+  {
+   "w": "Peaudouce.",
+   "s": 158.035,
+   "e": 158.656
+  },
+  {
+   "w": "The",
+   "s": 159.041,
+   "e": 159.144
+  },
+  {
+   "w": "famous",
+   "s": 159.144,
+   "e": 159.532
+  },
+  {
+   "w": "Paris",
+   "s": 159.532,
+   "e": 159.882
+  },
+  {
+   "w": "department",
+   "s": 159.882,
+   "e": 160.357
+  },
+  {
+   "w": "store,",
+   "s": 160.357,
+   "e": 160.632
+  },
+  {
+   "w": "Le",
+   "s": 160.682,
+   "e": 160.782
+  },
+  {
+   "w": "Bon",
+   "s": 160.782,
+   "e": 161.057
+  },
+  {
+   "w": "Marché.",
+   "s": 161.057,
+   "e": 161.666
+  },
+  {
+   "w": "And",
+   "s": 162.316,
+   "e": 162.459
+  },
+  {
+   "w": "hidden",
+   "s": 162.459,
+   "e": 162.747
+  },
+  {
+   "w": "in",
+   "s": 162.747,
+   "e": 162.822
+  },
+  {
+   "w": "the",
+   "s": 162.822,
+   "e": 162.909
+  },
+  {
+   "w": "middle",
+   "s": 162.909,
+   "e": 163.147
+  },
+  {
+   "w": "of",
+   "s": 163.147,
+   "e": 163.222
+  },
+  {
+   "w": "all",
+   "s": 163.222,
+   "e": 163.409
+  },
+  {
+   "w": "that,",
+   "s": 163.409,
+   "e": 163.734
+  },
+  {
+   "w": "a",
+   "s": 163.809,
+   "e": 163.922
+  },
+  {
+   "w": "fashion",
+   "s": 163.922,
+   "e": 164.359
+  },
+  {
+   "w": "house.",
+   "s": 164.359,
+   "e": 164.84
+  },
+  {
+   "w": "Christian",
+   "s": 165.114,
+   "e": 165.539
+  },
+  {
+   "w": "Dior.",
+   "s": 165.539,
+   "e": 166.071
+  },
+  {
+   "w": "The",
+   "s": 166.721,
+   "e": 166.792
+  },
+  {
+   "w": "group",
+   "s": 166.792,
+   "e": 167.054
+  },
+  {
+   "w": "had",
+   "s": 167.054,
+   "e": 167.167
+  },
+  {
+   "w": "collapsed",
+   "s": 167.167,
+   "e": 167.604
+  },
+  {
+   "w": "into",
+   "s": 167.604,
+   "e": 167.842
+  },
+  {
+   "w": "bankruptcy.",
+   "s": 167.842,
+   "e": 168.575
+  },
+  {
+   "w": "Thousands",
+   "s": 168.848,
+   "e": 169.198
+  },
+  {
+   "w": "of",
+   "s": 169.198,
+   "e": 169.285
+  },
+  {
+   "w": "jobs",
+   "s": 169.285,
+   "e": 169.623
+  },
+  {
+   "w": "were",
+   "s": 169.623,
+   "e": 169.735
+  },
+  {
+   "w": "at",
+   "s": 169.735,
+   "e": 169.86
+  },
+  {
+   "w": "risk.",
+   "s": 169.86,
+   "e": 170.302
+  },
+  {
+   "w": "The",
+   "s": 170.528,
+   "e": 170.637
+  },
+  {
+   "w": "French",
+   "s": 170.637,
+   "e": 170.999
+  },
+  {
+   "w": "government",
+   "s": 170.999,
+   "e": 171.549
+  },
+  {
+   "w": "was",
+   "s": 171.549,
+   "e": 171.724
+  },
+  {
+   "w": "looking",
+   "s": 171.724,
+   "e": 172.049
+  },
+  {
+   "w": "for",
+   "s": 172.049,
+   "e": 172.212
+  },
+  {
+   "w": "someone",
+   "s": 172.212,
+   "e": 172.574
+  },
+  {
+   "w": "to",
+   "s": 172.574,
+   "e": 172.712
+  },
+  {
+   "w": "save",
+   "s": 172.712,
+   "e": 173.049
+  },
+  {
+   "w": "it.",
+   "s": 173.049,
+   "e": 173.201
+  },
+  {
+   "w": "Arnault",
+   "s": 173.866,
+   "e": 174.178
+  },
+  {
+   "w": "was",
+   "s": 174.178,
+   "e": 174.278
+  },
+  {
+   "w": "only",
+   "s": 174.278,
+   "e": 174.566
+  },
+  {
+   "w": "thirty",
+   "s": 174.566,
+   "e": 174.903
+  },
+  {
+   "w": "five.",
+   "s": 174.903,
+   "e": 175.431
+  },
+  {
+   "w": "Almost",
+   "s": 175.851,
+   "e": 176.171
+  },
+  {
+   "w": "nobody",
+   "s": 176.171,
+   "e": 176.508
+  },
+  {
+   "w": "in",
+   "s": 176.508,
+   "e": 176.596
+  },
+  {
+   "w": "Paris",
+   "s": 176.596,
+   "e": 176.946
+  },
+  {
+   "w": "knew",
+   "s": 176.946,
+   "e": 177.133
+  },
+  {
+   "w": "his",
+   "s": 177.133,
+   "e": 177.321
+  },
+  {
+   "w": "name.",
+   "s": 177.321,
+   "e": 177.745
+  },
+  {
+   "w": "But",
+   "s": 177.998,
+   "e": 178.093
+  },
+  {
+   "w": "he",
+   "s": 178.093,
+   "e": 178.18
+  },
+  {
+   "w": "came",
+   "s": 178.18,
+   "e": 178.48
+  },
+  {
+   "w": "back",
+   "s": 178.48,
+   "e": 178.755
+  },
+  {
+   "w": "to",
+   "s": 178.755,
+   "e": 178.893
+  },
+  {
+   "w": "France,",
+   "s": 178.893,
+   "e": 179.43
+  },
+  {
+   "w": "teamed",
+   "s": 179.543,
+   "e": 179.868
+  },
+  {
+   "w": "up",
+   "s": 179.868,
+   "e": 180.043
+  },
+  {
+   "w": "with",
+   "s": 180.043,
+   "e": 180.168
+  },
+  {
+   "w": "the",
+   "s": 180.168,
+   "e": 180.305
+  },
+  {
+   "w": "investment",
+   "s": 180.305,
+   "e": 180.88
+  },
+  {
+   "w": "bank",
+   "s": 180.88,
+   "e": 181.218
+  },
+  {
+   "w": "Lazard,",
+   "s": 181.218,
+   "e": 181.78
+  },
+  {
+   "w": "and",
+   "s": 181.83,
+   "e": 181.955
+  },
+  {
+   "w": "put",
+   "s": 181.955,
+   "e": 182.143
+  },
+  {
+   "w": "his",
+   "s": 182.143,
+   "e": 182.305
+  },
+  {
+   "w": "family's",
+   "s": 182.305,
+   "e": 182.818
+  },
+  {
+   "w": "money",
+   "s": 182.818,
+   "e": 183.155
+  },
+  {
+   "w": "on",
+   "s": 183.155,
+   "e": 183.293
+  },
+  {
+   "w": "the",
+   "s": 183.293,
+   "e": 183.38
+  },
+  {
+   "w": "table.",
+   "s": 183.38,
+   "e": 183.849
+  },
+  {
+   "w": "He",
+   "s": 184.513,
+   "e": 184.688
+  },
+  {
+   "w": "won.",
+   "s": 184.688,
+   "e": 185.13
+  },
+  {
+   "w": "And",
+   "s": 185.629,
+   "e": 185.737
+  },
+  {
+   "w": "officially,",
+   "s": 185.737,
+   "e": 186.299
+  },
+  {
+   "w": "he",
+   "s": 186.374,
+   "e": 186.524
+  },
+  {
+   "w": "paid",
+   "s": 186.524,
+   "e": 186.812
+  },
+  {
+   "w": "one",
+   "s": 186.812,
+   "e": 187.112
+  },
+  {
+   "w": "symbolic",
+   "s": 187.112,
+   "e": 187.687
+  },
+  {
+   "w": "franc",
+   "s": 187.687,
+   "e": 188.074
+  },
+  {
+   "w": "for",
+   "s": 188.074,
+   "e": 188.187
+  },
+  {
+   "w": "the",
+   "s": 188.187,
+   "e": 188.274
+  },
+  {
+   "w": "whole",
+   "s": 188.274,
+   "e": 188.499
+  },
+  {
+   "w": "group.",
+   "s": 188.499,
+   "e": 188.923
+  },
+  {
+   "w": "The",
+   "s": 189.573,
+   "e": 189.641
+  },
+  {
+   "w": "government",
+   "s": 189.641,
+   "e": 190.103
+  },
+  {
+   "w": "thought",
+   "s": 190.103,
+   "e": 190.353
+  },
+  {
+   "w": "it",
+   "s": 190.353,
+   "e": 190.428
+  },
+  {
+   "w": "had",
+   "s": 190.428,
+   "e": 190.566
+  },
+  {
+   "w": "found",
+   "s": 190.566,
+   "e": 190.828
+  },
+  {
+   "w": "a",
+   "s": 190.828,
+   "e": 190.903
+  },
+  {
+   "w": "saviour.",
+   "s": 190.903,
+   "e": 191.473
+  },
+  {
+   "w": "It",
+   "s": 191.787,
+   "e": 191.89
+  },
+  {
+   "w": "was",
+   "s": 191.89,
+   "e": 192.053
+  },
+  {
+   "w": "wrong.",
+   "s": 192.053,
+   "e": 192.584
+  },
+  {
+   "w": "Arnault",
+   "s": 193.634,
+   "e": 193.967
+  },
+  {
+   "w": "did",
+   "s": 193.967,
+   "e": 194.092
+  },
+  {
+   "w": "not",
+   "s": 194.092,
+   "e": 194.279
+  },
+  {
+   "w": "try",
+   "s": 194.279,
+   "e": 194.492
+  },
+  {
+   "w": "to",
+   "s": 194.492,
+   "e": 194.617
+  },
+  {
+   "w": "save",
+   "s": 194.617,
+   "e": 194.892
+  },
+  {
+   "w": "the",
+   "s": 194.892,
+   "e": 195.004
+  },
+  {
+   "w": "old",
+   "s": 195.004,
+   "e": 195.229
+  },
+  {
+   "w": "empire.",
+   "s": 195.229,
+   "e": 195.895
+  },
+  {
+   "w": "He",
+   "s": 196.187,
+   "e": 196.312
+  },
+  {
+   "w": "took",
+   "s": 196.312,
+   "e": 196.524
+  },
+  {
+   "w": "it",
+   "s": 196.524,
+   "e": 196.599
+  },
+  {
+   "w": "apart.",
+   "s": 196.599,
+   "e": 197.165
+  },
+  {
+   "w": "In",
+   "s": 197.815,
+   "e": 197.908
+  },
+  {
+   "w": "just",
+   "s": 197.908,
+   "e": 198.108
+  },
+  {
+   "w": "two",
+   "s": 198.108,
+   "e": 198.308
+  },
+  {
+   "w": "years,",
+   "s": 198.308,
+   "e": 198.683
+  },
+  {
+   "w": "around",
+   "s": 198.758,
+   "e": 199.146
+  },
+  {
+   "w": "nine",
+   "s": 199.146,
+   "e": 199.496
+  },
+  {
+   "w": "thousand",
+   "s": 199.496,
+   "e": 199.908
+  },
+  {
+   "w": "workers",
+   "s": 199.908,
+   "e": 200.333
+  },
+  {
+   "w": "lost",
+   "s": 200.333,
+   "e": 200.621
+  },
+  {
+   "w": "their",
+   "s": 200.621,
+   "e": 200.821
+  },
+  {
+   "w": "jobs.",
+   "s": 200.821,
+   "e": 201.368
+  },
+  {
+   "w": "He",
+   "s": 201.682,
+   "e": 201.817
+  },
+  {
+   "w": "sold",
+   "s": 201.817,
+   "e": 202.067
+  },
+  {
+   "w": "the",
+   "s": 202.067,
+   "e": 202.154
+  },
+  {
+   "w": "diaper",
+   "s": 202.154,
+   "e": 202.554
+  },
+  {
+   "w": "business.",
+   "s": 202.554,
+   "e": 203.161
+  },
+  {
+   "w": "He",
+   "s": 203.618,
+   "e": 203.743
+  },
+  {
+   "w": "sold",
+   "s": 203.743,
+   "e": 203.993
+  },
+  {
+   "w": "the",
+   "s": 203.993,
+   "e": 204.081
+  },
+  {
+   "w": "furniture",
+   "s": 204.081,
+   "e": 204.518
+  },
+  {
+   "w": "chain.",
+   "s": 204.518,
+   "e": 205.047
+  },
+  {
+   "w": "He",
+   "s": 205.557,
+   "e": 205.674
+  },
+  {
+   "w": "sold",
+   "s": 205.674,
+   "e": 206.012
+  },
+  {
+   "w": "most",
+   "s": 206.012,
+   "e": 206.299
+  },
+  {
+   "w": "of",
+   "s": 206.299,
+   "e": 206.374
+  },
+  {
+   "w": "the",
+   "s": 206.374,
+   "e": 206.462
+  },
+  {
+   "w": "textile",
+   "s": 206.462,
+   "e": 206.962
+  },
+  {
+   "w": "factories.",
+   "s": 206.962,
+   "e": 207.694
+  },
+  {
+   "w": "Hundreds",
+   "s": 207.974,
+   "e": 208.414
+  },
+  {
+   "w": "of",
+   "s": 208.414,
+   "e": 208.551
+  },
+  {
+   "w": "millions",
+   "s": 208.551,
+   "e": 208.951
+  },
+  {
+   "w": "of",
+   "s": 208.951,
+   "e": 209.039
+  },
+  {
+   "w": "dollars",
+   "s": 209.039,
+   "e": 209.464
+  },
+  {
+   "w": "came",
+   "s": 209.464,
+   "e": 209.689
+  },
+  {
+   "w": "back",
+   "s": 209.689,
+   "e": 209.964
+  },
+  {
+   "w": "in.",
+   "s": 209.964,
+   "e": 210.264
+  },
+  {
+   "w": "He",
+   "s": 210.914,
+   "e": 211.001
+  },
+  {
+   "w": "kept",
+   "s": 211.001,
+   "e": 211.264
+  },
+  {
+   "w": "only",
+   "s": 211.264,
+   "e": 211.514
+  },
+  {
+   "w": "two",
+   "s": 211.514,
+   "e": 211.726
+  },
+  {
+   "w": "things.",
+   "s": 211.726,
+   "e": 212.247
+  },
+  {
+   "w": "Le",
+   "s": 212.75,
+   "e": 212.875
+  },
+  {
+   "w": "Bon",
+   "s": 212.875,
+   "e": 213.15
+  },
+  {
+   "w": "Marché.",
+   "s": 213.15,
+   "e": 213.754
+  },
+  {
+   "w": "And",
+   "s": 214.188,
+   "e": 214.331
+  },
+  {
+   "w": "Christian",
+   "s": 214.331,
+   "e": 214.781
+  },
+  {
+   "w": "Dior.",
+   "s": 214.781,
+   "e": 215.338
+  },
+  {
+   "w": "When",
+   "s": 216.003,
+   "e": 216.128
+  },
+  {
+   "w": "officials",
+   "s": 216.128,
+   "e": 216.716
+  },
+  {
+   "w": "said",
+   "s": 216.716,
+   "e": 217.003
+  },
+  {
+   "w": "he",
+   "s": 217.003,
+   "e": 217.153
+  },
+  {
+   "w": "had",
+   "s": 217.153,
+   "e": 217.341
+  },
+  {
+   "w": "promised",
+   "s": 217.341,
+   "e": 217.766
+  },
+  {
+   "w": "to",
+   "s": 217.766,
+   "e": 217.891
+  },
+  {
+   "w": "save",
+   "s": 217.891,
+   "e": 218.241
+  },
+  {
+   "w": "jobs,",
+   "s": 218.241,
+   "e": 218.903
+  },
+  {
+   "w": "he",
+   "s": 219.003,
+   "e": 219.166
+  },
+  {
+   "w": "answered",
+   "s": 219.166,
+   "e": 219.628
+  },
+  {
+   "w": "that",
+   "s": 219.628,
+   "e": 219.778
+  },
+  {
+   "w": "his",
+   "s": 219.778,
+   "e": 220.016
+  },
+  {
+   "w": "only",
+   "s": 220.016,
+   "e": 220.391
+  },
+  {
+   "w": "promise",
+   "s": 220.391,
+   "e": 220.903
+  },
+  {
+   "w": "was",
+   "s": 220.903,
+   "e": 221.103
+  },
+  {
+   "w": "to",
+   "s": 221.103,
+   "e": 221.228
+  },
+  {
+   "w": "make",
+   "s": 221.228,
+   "e": 221.453
+  },
+  {
+   "w": "the",
+   "s": 221.453,
+   "e": 221.553
+  },
+  {
+   "w": "company",
+   "s": 221.553,
+   "e": 222.041
+  },
+  {
+   "w": "profitable.",
+   "s": 222.041,
+   "e": 222.766
+  },
+  {
+   "w": "And",
+   "s": 222.994,
+   "e": 223.194
+  },
+  {
+   "w": "he",
+   "s": 223.194,
+   "e": 223.344
+  },
+  {
+   "w": "did.",
+   "s": 223.344,
+   "e": 223.823
+  },
+  {
+   "w": "By",
+   "s": 224.333,
+   "e": 224.492
+  },
+  {
+   "w": "nineteen",
+   "s": 224.492,
+   "e": 224.942
+  },
+  {
+   "w": "eighty",
+   "s": 224.942,
+   "e": 225.292
+  },
+  {
+   "w": "seven,",
+   "s": 225.292,
+   "e": 225.817
+  },
+  {
+   "w": "the",
+   "s": 225.917,
+   "e": 226.054
+  },
+  {
+   "w": "group",
+   "s": 226.054,
+   "e": 226.342
+  },
+  {
+   "w": "that",
+   "s": 226.342,
+   "e": 226.479
+  },
+  {
+   "w": "had",
+   "s": 226.479,
+   "e": 226.592
+  },
+  {
+   "w": "been",
+   "s": 226.592,
+   "e": 226.792
+  },
+  {
+   "w": "bankrupt",
+   "s": 226.792,
+   "e": 227.342
+  },
+  {
+   "w": "was",
+   "s": 227.342,
+   "e": 227.542
+  },
+  {
+   "w": "making",
+   "s": 227.542,
+   "e": 227.917
+  },
+  {
+   "w": "money",
+   "s": 227.917,
+   "e": 228.217
+  },
+  {
+   "w": "again.",
+   "s": 228.217,
+   "e": 228.642
+  },
+  {
+   "w": "The",
+   "s": 229.292,
+   "e": 229.367
+  },
+  {
+   "w": "French",
+   "s": 229.367,
+   "e": 229.642
+  },
+  {
+   "w": "press",
+   "s": 229.642,
+   "e": 229.942
+  },
+  {
+   "w": "gave",
+   "s": 229.942,
+   "e": 230.155
+  },
+  {
+   "w": "him",
+   "s": 230.155,
+   "e": 230.28
+  },
+  {
+   "w": "a",
+   "s": 230.28,
+   "e": 230.342
+  },
+  {
+   "w": "nickname.",
+   "s": 230.342,
+   "e": 230.933
+  },
+  {
+   "w": "The",
+   "s": 231.199,
+   "e": 231.289
+  },
+  {
+   "w": "Terminator.",
+   "s": 231.289,
+   "e": 232.067
+  },
+  {
+   "w": "But",
+   "s": 233.117,
+   "e": 233.233
+  },
+  {
+   "w": "Dior",
+   "s": 233.233,
+   "e": 233.545
+  },
+  {
+   "w": "was",
+   "s": 233.545,
+   "e": 233.708
+  },
+  {
+   "w": "only",
+   "s": 233.708,
+   "e": 233.995
+  },
+  {
+   "w": "the",
+   "s": 233.995,
+   "e": 234.07
+  },
+  {
+   "w": "beginning.",
+   "s": 234.07,
+   "e": 234.634
+  },
+  {
+   "w": "In",
+   "s": 235.302,
+   "e": 235.402
+  },
+  {
+   "w": "nineteen",
+   "s": 235.402,
+   "e": 235.827
+  },
+  {
+   "w": "eighty",
+   "s": 235.827,
+   "e": 236.139
+  },
+  {
+   "w": "seven,",
+   "s": 236.139,
+   "e": 236.652
+  },
+  {
+   "w": "two",
+   "s": 236.764,
+   "e": 237.002
+  },
+  {
+   "w": "of",
+   "s": 237.002,
+   "e": 237.089
+  },
+  {
+   "w": "the",
+   "s": 237.089,
+   "e": 237.214
+  },
+  {
+   "w": "oldest",
+   "s": 237.214,
+   "e": 237.627
+  },
+  {
+   "w": "names",
+   "s": 237.627,
+   "e": 238.027
+  },
+  {
+   "w": "in",
+   "s": 238.027,
+   "e": 238.189
+  },
+  {
+   "w": "French",
+   "s": 238.189,
+   "e": 238.527
+  },
+  {
+   "w": "luxury",
+   "s": 238.527,
+   "e": 239.039
+  },
+  {
+   "w": "joined",
+   "s": 239.039,
+   "e": 239.464
+  },
+  {
+   "w": "forces.",
+   "s": 239.464,
+   "e": 240.086
+  },
+  {
+   "w": "Louis",
+   "s": 240.309,
+   "e": 240.534
+  },
+  {
+   "w": "Vuitton,",
+   "s": 240.534,
+   "e": 240.859
+  },
+  {
+   "w": "the",
+   "s": 240.897,
+   "e": 240.984
+  },
+  {
+   "w": "trunk",
+   "s": 240.984,
+   "e": 241.284
+  },
+  {
+   "w": "maker.",
+   "s": 241.284,
+   "e": 241.821
+  },
+  {
+   "w": "And",
+   "s": 242.247,
+   "e": 242.367
+  },
+  {
+   "w": "Moët",
+   "s": 242.367,
+   "e": 242.667
+  },
+  {
+   "w": "Hennessy,",
+   "s": 242.667,
+   "e": 243.242
+  },
+  {
+   "w": "the",
+   "s": 243.317,
+   "e": 243.442
+  },
+  {
+   "w": "champagne",
+   "s": 243.442,
+   "e": 243.955
+  },
+  {
+   "w": "and",
+   "s": 243.955,
+   "e": 244.067
+  },
+  {
+   "w": "cognac",
+   "s": 244.067,
+   "e": 244.542
+  },
+  {
+   "w": "giant.",
+   "s": 244.542,
+   "e": 245.016
+  },
+  {
+   "w": "Together",
+   "s": 245.311,
+   "e": 245.686
+  },
+  {
+   "w": "they",
+   "s": 245.686,
+   "e": 245.824
+  },
+  {
+   "w": "became",
+   "s": 245.824,
+   "e": 246.211
+  },
+  {
+   "w": "LVMH.",
+   "s": 246.211,
+   "e": 247.172
+  },
+  {
+   "w": "Very",
+   "s": 247.822,
+   "e": 248.085
+  },
+  {
+   "w": "quickly,",
+   "s": 248.085,
+   "e": 248.51
+  },
+  {
+   "w": "the",
+   "s": 248.547,
+   "e": 248.635
+  },
+  {
+   "w": "two",
+   "s": 248.635,
+   "e": 248.835
+  },
+  {
+   "w": "bosses",
+   "s": 248.835,
+   "e": 249.235
+  },
+  {
+   "w": "started",
+   "s": 249.235,
+   "e": 249.522
+  },
+  {
+   "w": "to",
+   "s": 249.522,
+   "e": 249.647
+  },
+  {
+   "w": "fight.",
+   "s": 249.647,
+   "e": 250.069
+  },
+  {
+   "w": "Henry",
+   "s": 250.377,
+   "e": 250.677
+  },
+  {
+   "w": "Racamier,",
+   "s": 250.677,
+   "e": 251.252
+  },
+  {
+   "w": "who",
+   "s": 251.302,
+   "e": 251.465
+  },
+  {
+   "w": "ran",
+   "s": 251.465,
+   "e": 251.777
+  },
+  {
+   "w": "Louis",
+   "s": 251.777,
+   "e": 252.027
+  },
+  {
+   "w": "Vuitton,",
+   "s": 252.027,
+   "e": 252.552
+  },
+  {
+   "w": "wanted",
+   "s": 252.665,
+   "e": 253.077
+  },
+  {
+   "w": "help",
+   "s": 253.077,
+   "e": 253.377
+  },
+  {
+   "w": "against",
+   "s": 253.377,
+   "e": 253.715
+  },
+  {
+   "w": "his",
+   "s": 253.715,
+   "e": 253.877
+  },
+  {
+   "w": "rival.",
+   "s": 253.877,
+   "e": 254.364
+  },
+  {
+   "w": "So",
+   "s": 254.696,
+   "e": 254.796
+  },
+  {
+   "w": "he",
+   "s": 254.796,
+   "e": 254.908
+  },
+  {
+   "w": "invited",
+   "s": 254.908,
+   "e": 255.308
+  },
+  {
+   "w": "a",
+   "s": 255.308,
+   "e": 255.371
+  },
+  {
+   "w": "young",
+   "s": 255.371,
+   "e": 255.583
+  },
+  {
+   "w": "investor",
+   "s": 255.583,
+   "e": 256.121
+  },
+  {
+   "w": "in.",
+   "s": 256.121,
+   "e": 256.42
+  },
+  {
+   "w": "Bernard",
+   "s": 257.07,
+   "e": 257.465
+  },
+  {
+   "w": "Arnault.",
+   "s": 257.465,
+   "e": 258.055
+  },
+  {
+   "w": "It",
+   "s": 258.705,
+   "e": 258.808
+  },
+  {
+   "w": "was",
+   "s": 258.808,
+   "e": 258.933
+  },
+  {
+   "w": "a",
+   "s": 258.933,
+   "e": 259.033
+  },
+  {
+   "w": "huge",
+   "s": 259.033,
+   "e": 259.358
+  },
+  {
+   "w": "mistake.",
+   "s": 259.358,
+   "e": 259.988
+  },
+  {
+   "w": "Arnault",
+   "s": 260.654,
+   "e": 260.979
+  },
+  {
+   "w": "began",
+   "s": 260.979,
+   "e": 261.329
+  },
+  {
+   "w": "buying",
+   "s": 261.329,
+   "e": 261.654
+  },
+  {
+   "w": "LVMH",
+   "s": 261.654,
+   "e": 262.392
+  },
+  {
+   "w": "shares.",
+   "s": 262.392,
+   "e": 262.913
+  },
+  {
+   "w": "Hundreds",
+   "s": 263.341,
+   "e": 263.791
+  },
+  {
+   "w": "of",
+   "s": 263.791,
+   "e": 263.916
+  },
+  {
+   "w": "millions",
+   "s": 263.916,
+   "e": 264.341
+  },
+  {
+   "w": "of",
+   "s": 264.341,
+   "e": 264.491
+  },
+  {
+   "w": "dollars.",
+   "s": 264.491,
+   "e": 265.151
+  },
+  {
+   "w": "Then",
+   "s": 265.554,
+   "e": 265.779
+  },
+  {
+   "w": "more.",
+   "s": 265.779,
+   "e": 266.257
+  },
+  {
+   "w": "First",
+   "s": 266.646,
+   "e": 266.896
+  },
+  {
+   "w": "he",
+   "s": 266.896,
+   "e": 266.984
+  },
+  {
+   "w": "helped",
+   "s": 266.984,
+   "e": 267.209
+  },
+  {
+   "w": "push",
+   "s": 267.209,
+   "e": 267.446
+  },
+  {
+   "w": "out",
+   "s": 267.446,
+   "e": 267.596
+  },
+  {
+   "w": "the",
+   "s": 267.596,
+   "e": 267.684
+  },
+  {
+   "w": "boss",
+   "s": 267.684,
+   "e": 268.009
+  },
+  {
+   "w": "of",
+   "s": 268.009,
+   "e": 268.134
+  },
+  {
+   "w": "Moët",
+   "s": 268.134,
+   "e": 268.434
+  },
+  {
+   "w": "Hennessy.",
+   "s": 268.434,
+   "e": 269.073
+  },
+  {
+   "w": "And",
+   "s": 269.358,
+   "e": 269.467
+  },
+  {
+   "w": "then,",
+   "s": 269.467,
+   "e": 269.779
+  },
+  {
+   "w": "he",
+   "s": 269.854,
+   "e": 270.017
+  },
+  {
+   "w": "turned",
+   "s": 270.017,
+   "e": 270.342
+  },
+  {
+   "w": "against",
+   "s": 270.342,
+   "e": 270.667
+  },
+  {
+   "w": "the",
+   "s": 270.667,
+   "e": 270.754
+  },
+  {
+   "w": "man",
+   "s": 270.754,
+   "e": 271.104
+  },
+  {
+   "w": "who",
+   "s": 271.104,
+   "e": 271.242
+  },
+  {
+   "w": "had",
+   "s": 271.242,
+   "e": 271.342
+  },
+  {
+   "w": "invited",
+   "s": 271.342,
+   "e": 271.817
+  },
+  {
+   "w": "him.",
+   "s": 271.817,
+   "e": 272.104
+  },
+  {
+   "w": "By",
+   "s": 272.754,
+   "e": 272.945
+  },
+  {
+   "w": "January",
+   "s": 272.945,
+   "e": 273.507
+  },
+  {
+   "w": "nineteen",
+   "s": 273.507,
+   "e": 273.932
+  },
+  {
+   "w": "eighty",
+   "s": 273.932,
+   "e": 274.232
+  },
+  {
+   "w": "nine,",
+   "s": 274.232,
+   "e": 274.707
+  },
+  {
+   "w": "Arnault",
+   "s": 274.807,
+   "e": 275.257
+  },
+  {
+   "w": "controlled",
+   "s": 275.257,
+   "e": 275.857
+  },
+  {
+   "w": "forty",
+   "s": 275.857,
+   "e": 276.257
+  },
+  {
+   "w": "three",
+   "s": 276.257,
+   "e": 276.495
+  },
+  {
+   "w": "and",
+   "s": 276.495,
+   "e": 276.595
+  },
+  {
+   "w": "a",
+   "s": 276.595,
+   "e": 276.657
+  },
+  {
+   "w": "half",
+   "s": 276.657,
+   "e": 276.907
+  },
+  {
+   "w": "percent",
+   "s": 276.907,
+   "e": 277.357
+  },
+  {
+   "w": "of",
+   "s": 277.357,
+   "e": 277.52
+  },
+  {
+   "w": "LVMH.",
+   "s": 277.52,
+   "e": 278.497
+  },
+  {
+   "w": "On",
+   "s": 278.773,
+   "e": 278.916
+  },
+  {
+   "w": "January",
+   "s": 278.916,
+   "e": 279.453
+  },
+  {
+   "w": "thirteenth,",
+   "s": 279.453,
+   "e": 280.041
+  },
+  {
+   "w": "nineteen",
+   "s": 280.116,
+   "e": 280.541
+  },
+  {
+   "w": "eighty",
+   "s": 280.541,
+   "e": 280.841
+  },
+  {
+   "w": "nine,",
+   "s": 280.841,
+   "e": 281.191
+  },
+  {
+   "w": "he",
+   "s": 281.266,
+   "e": 281.416
+  },
+  {
+   "w": "became",
+   "s": 281.416,
+   "e": 281.778
+  },
+  {
+   "w": "its",
+   "s": 281.778,
+   "e": 281.978
+  },
+  {
+   "w": "chairman.",
+   "s": 281.978,
+   "e": 282.49
+  },
+  {
+   "w": "He",
+   "s": 282.692,
+   "e": 282.756
+  },
+  {
+   "w": "was",
+   "s": 282.756,
+   "e": 282.868
+  },
+  {
+   "w": "not",
+   "s": 282.868,
+   "e": 283.093
+  },
+  {
+   "w": "even",
+   "s": 283.093,
+   "e": 283.406
+  },
+  {
+   "w": "forty.",
+   "s": 283.406,
+   "e": 283.967
+  },
+  {
+   "w": "Racamier",
+   "s": 284.636,
+   "e": 285.136
+  },
+  {
+   "w": "fought",
+   "s": 285.136,
+   "e": 285.374
+  },
+  {
+   "w": "back",
+   "s": 285.374,
+   "e": 285.599
+  },
+  {
+   "w": "in",
+   "s": 285.599,
+   "e": 285.736
+  },
+  {
+   "w": "court.",
+   "s": 285.736,
+   "e": 286.191
+  },
+  {
+   "w": "He",
+   "s": 286.617,
+   "e": 286.781
+  },
+  {
+   "w": "lost.",
+   "s": 286.781,
+   "e": 287.32
+  },
+  {
+   "w": "And",
+   "s": 287.827,
+   "e": 287.957
+  },
+  {
+   "w": "he",
+   "s": 287.957,
+   "e": 288.07
+  },
+  {
+   "w": "was",
+   "s": 288.07,
+   "e": 288.257
+  },
+  {
+   "w": "pushed",
+   "s": 288.257,
+   "e": 288.557
+  },
+  {
+   "w": "out",
+   "s": 288.557,
+   "e": 288.732
+  },
+  {
+   "w": "of",
+   "s": 288.732,
+   "e": 288.845
+  },
+  {
+   "w": "Louis",
+   "s": 288.845,
+   "e": 289.12
+  },
+  {
+   "w": "Vuitton,",
+   "s": 289.12,
+   "e": 289.645
+  },
+  {
+   "w": "the",
+   "s": 289.72,
+   "e": 289.845
+  },
+  {
+   "w": "company",
+   "s": 289.845,
+   "e": 290.32
+  },
+  {
+   "w": "his",
+   "s": 290.32,
+   "e": 290.557
+  },
+  {
+   "w": "own",
+   "s": 290.557,
+   "e": 290.832
+  },
+  {
+   "w": "family",
+   "s": 290.832,
+   "e": 291.32
+  },
+  {
+   "w": "had",
+   "s": 291.32,
+   "e": 291.52
+  },
+  {
+   "w": "built.",
+   "s": 291.52,
+   "e": 291.989
+  },
+  {
+   "w": "It",
+   "s": 292.639,
+   "e": 292.744
+  },
+  {
+   "w": "was",
+   "s": 292.744,
+   "e": 292.907
+  },
+  {
+   "w": "one",
+   "s": 292.907,
+   "e": 293.044
+  },
+  {
+   "w": "of",
+   "s": 293.044,
+   "e": 293.119
+  },
+  {
+   "w": "the",
+   "s": 293.119,
+   "e": 293.244
+  },
+  {
+   "w": "toughest",
+   "s": 293.244,
+   "e": 293.707
+  },
+  {
+   "w": "takeovers",
+   "s": 293.707,
+   "e": 294.407
+  },
+  {
+   "w": "in",
+   "s": 294.407,
+   "e": 294.569
+  },
+  {
+   "w": "French",
+   "s": 294.569,
+   "e": 294.882
+  },
+  {
+   "w": "business",
+   "s": 294.882,
+   "e": 295.257
+  },
+  {
+   "w": "history.",
+   "s": 295.257,
+   "e": 295.81
+  },
+  {
+   "w": "And",
+   "s": 296.044,
+   "e": 296.187
+  },
+  {
+   "w": "that",
+   "s": 296.187,
+   "e": 296.499
+  },
+  {
+   "w": "is",
+   "s": 296.499,
+   "e": 296.662
+  },
+  {
+   "w": "when",
+   "s": 296.662,
+   "e": 296.837
+  },
+  {
+   "w": "people",
+   "s": 296.837,
+   "e": 297.212
+  },
+  {
+   "w": "started",
+   "s": 297.212,
+   "e": 297.537
+  },
+  {
+   "w": "to",
+   "s": 297.537,
+   "e": 297.662
+  },
+  {
+   "w": "call",
+   "s": 297.662,
+   "e": 297.999
+  },
+  {
+   "w": "Arnault",
+   "s": 297.999,
+   "e": 298.462
+  },
+  {
+   "w": "the",
+   "s": 298.462,
+   "e": 298.599
+  },
+  {
+   "w": "wolf",
+   "s": 298.599,
+   "e": 298.937
+  },
+  {
+   "w": "in",
+   "s": 298.937,
+   "e": 299.099
+  },
+  {
+   "w": "cashmere.",
+   "s": 299.099,
+   "e": 299.76
+  },
+  {
+   "w": "Elegant",
+   "s": 300.044,
+   "e": 300.382
+  },
+  {
+   "w": "on",
+   "s": 300.382,
+   "e": 300.481
+  },
+  {
+   "w": "the",
+   "s": 300.481,
+   "e": 300.569
+  },
+  {
+   "w": "outside.",
+   "s": 300.569,
+   "e": 301.251
+  },
+  {
+   "w": "Ruthless",
+   "s": 301.744,
+   "e": 302.156
+  },
+  {
+   "w": "underneath.",
+   "s": 302.156,
+   "e": 302.797
+  },
+  {
+   "w": "Now",
+   "s": 303.862,
+   "e": 304.062
+  },
+  {
+   "w": "he",
+   "s": 304.062,
+   "e": 304.162
+  },
+  {
+   "w": "had",
+   "s": 304.162,
+   "e": 304.299
+  },
+  {
+   "w": "the",
+   "s": 304.299,
+   "e": 304.374
+  },
+  {
+   "w": "machine.",
+   "s": 304.374,
+   "e": 304.989
+  },
+  {
+   "w": "And",
+   "s": 305.424,
+   "e": 305.534
+  },
+  {
+   "w": "he",
+   "s": 305.534,
+   "e": 305.671
+  },
+  {
+   "w": "used",
+   "s": 305.671,
+   "e": 305.934
+  },
+  {
+   "w": "it",
+   "s": 305.934,
+   "e": 306.021
+  },
+  {
+   "w": "to",
+   "s": 306.021,
+   "e": 306.121
+  },
+  {
+   "w": "buy.",
+   "s": 306.121,
+   "e": 306.546
+  },
+  {
+   "w": "Givenchy.",
+   "s": 307.196,
+   "e": 307.956
+  },
+  {
+   "w": "Celine.",
+   "s": 308.433,
+   "e": 308.984
+  },
+  {
+   "w": "Kenzo.",
+   "s": 309.479,
+   "e": 310.162
+  },
+  {
+   "w": "Sephora.",
+   "s": 310.713,
+   "e": 311.355
+  },
+  {
+   "w": "Marc",
+   "s": 311.881,
+   "e": 312.156
+  },
+  {
+   "w": "Jacobs.",
+   "s": 312.156,
+   "e": 312.796
+  },
+  {
+   "w": "Fendi.",
+   "s": 313.231,
+   "e": 313.804
+  },
+  {
+   "w": "Bulgari.",
+   "s": 314.22,
+   "e": 314.964
+  },
+  {
+   "w": "Loro",
+   "s": 315.468,
+   "e": 315.768
+  },
+  {
+   "w": "Piana.",
+   "s": 315.768,
+   "e": 316.31
+  },
+  {
+   "w": "Rimowa.",
+   "s": 316.762,
+   "e": 317.393
+  },
+  {
+   "w": "Year",
+   "s": 317.905,
+   "e": 318.13
+  },
+  {
+   "w": "after",
+   "s": 318.13,
+   "e": 318.405
+  },
+  {
+   "w": "year,",
+   "s": 318.405,
+   "e": 318.655
+  },
+  {
+   "w": "brand",
+   "s": 318.705,
+   "e": 319.017
+  },
+  {
+   "w": "after",
+   "s": 319.017,
+   "e": 319.28
+  },
+  {
+   "w": "brand.",
+   "s": 319.28,
+   "e": 319.793
+  },
+  {
+   "w": "Today,",
+   "s": 320.443,
+   "e": 320.767
+  },
+  {
+   "w": "LVMH",
+   "s": 320.842,
+   "e": 321.592
+  },
+  {
+   "w": "owns",
+   "s": 321.592,
+   "e": 321.867
+  },
+  {
+   "w": "more",
+   "s": 321.867,
+   "e": 322.054
+  },
+  {
+   "w": "than",
+   "s": 322.054,
+   "e": 322.229
+  },
+  {
+   "w": "seventy",
+   "s": 322.229,
+   "e": 322.592
+  },
+  {
+   "w": "five",
+   "s": 322.592,
+   "e": 322.867
+  },
+  {
+   "w": "houses.",
+   "s": 322.867,
+   "e": 323.455
+  },
+  {
+   "w": "And",
+   "s": 323.724,
+   "e": 323.844
+  },
+  {
+   "w": "Arnault",
+   "s": 323.844,
+   "e": 324.194
+  },
+  {
+   "w": "has",
+   "s": 324.194,
+   "e": 324.357
+  },
+  {
+   "w": "a",
+   "s": 324.357,
+   "e": 324.457
+  },
+  {
+   "w": "simple",
+   "s": 324.457,
+   "e": 324.819
+  },
+  {
+   "w": "method.",
+   "s": 324.819,
+   "e": 325.323
+  },
+  {
+   "w": "Take",
+   "s": 325.598,
+   "e": 325.781
+  },
+  {
+   "w": "a",
+   "s": 325.781,
+   "e": 325.856
+  },
+  {
+   "w": "famous",
+   "s": 325.856,
+   "e": 326.244
+  },
+  {
+   "w": "old",
+   "s": 326.244,
+   "e": 326.469
+  },
+  {
+   "w": "name.",
+   "s": 326.469,
+   "e": 326.912
+  },
+  {
+   "w": "Give",
+   "s": 327.317,
+   "e": 327.43
+  },
+  {
+   "w": "it",
+   "s": 327.43,
+   "e": 327.505
+  },
+  {
+   "w": "a",
+   "s": 327.505,
+   "e": 327.567
+  },
+  {
+   "w": "star",
+   "s": 327.567,
+   "e": 327.83
+  },
+  {
+   "w": "designer.",
+   "s": 327.83,
+   "e": 328.399
+  },
+  {
+   "w": "Open",
+   "s": 328.903,
+   "e": 329.178
+  },
+  {
+   "w": "spectacular",
+   "s": 329.178,
+   "e": 329.903
+  },
+  {
+   "w": "stores.",
+   "s": 329.903,
+   "e": 330.509
+  },
+  {
+   "w": "Raise",
+   "s": 330.997,
+   "e": 331.26
+  },
+  {
+   "w": "the",
+   "s": 331.26,
+   "e": 331.347
+  },
+  {
+   "w": "prices.",
+   "s": 331.347,
+   "e": 332.061
+  },
+  {
+   "w": "And",
+   "s": 332.54,
+   "e": 332.66
+  },
+  {
+   "w": "never,",
+   "s": 332.66,
+   "e": 332.985
+  },
+  {
+   "w": "ever",
+   "s": 333.035,
+   "e": 333.26
+  },
+  {
+   "w": "sell",
+   "s": 333.26,
+   "e": 333.522
+  },
+  {
+   "w": "cheap.",
+   "s": 333.522,
+   "e": 333.962
+  },
+  {
+   "w": "But",
+   "s": 334.612,
+   "e": 334.728
+  },
+  {
+   "w": "not",
+   "s": 334.728,
+   "e": 335.015
+  },
+  {
+   "w": "everyone",
+   "s": 335.015,
+   "e": 335.503
+  },
+  {
+   "w": "wanted",
+   "s": 335.503,
+   "e": 335.74
+  },
+  {
+   "w": "to",
+   "s": 335.74,
+   "e": 335.815
+  },
+  {
+   "w": "be",
+   "s": 335.815,
+   "e": 335.953
+  },
+  {
+   "w": "bought.",
+   "s": 335.953,
+   "e": 336.428
+  },
+  {
+   "w": "In",
+   "s": 337.478,
+   "e": 337.576
+  },
+  {
+   "w": "October",
+   "s": 337.576,
+   "e": 338.026
+  },
+  {
+   "w": "twenty",
+   "s": 338.026,
+   "e": 338.326
+  },
+  {
+   "w": "ten,",
+   "s": 338.326,
+   "e": 338.701
+  },
+  {
+   "w": "the",
+   "s": 338.776,
+   "e": 338.901
+  },
+  {
+   "w": "luxury",
+   "s": 338.901,
+   "e": 339.351
+  },
+  {
+   "w": "world",
+   "s": 339.351,
+   "e": 339.701
+  },
+  {
+   "w": "woke",
+   "s": 339.701,
+   "e": 339.888
+  },
+  {
+   "w": "up",
+   "s": 339.888,
+   "e": 340.076
+  },
+  {
+   "w": "to",
+   "s": 340.076,
+   "e": 340.201
+  },
+  {
+   "w": "a",
+   "s": 340.201,
+   "e": 340.313
+  },
+  {
+   "w": "shock.",
+   "s": 340.313,
+   "e": 340.76
+  },
+  {
+   "w": "LVMH",
+   "s": 341.438,
+   "e": 342.375
+  },
+  {
+   "w": "announced",
+   "s": 342.375,
+   "e": 342.863
+  },
+  {
+   "w": "that",
+   "s": 342.863,
+   "e": 343.013
+  },
+  {
+   "w": "it",
+   "s": 343.013,
+   "e": 343.188
+  },
+  {
+   "w": "suddenly",
+   "s": 343.188,
+   "e": 343.65
+  },
+  {
+   "w": "owned",
+   "s": 343.65,
+   "e": 344.013
+  },
+  {
+   "w": "about",
+   "s": 344.013,
+   "e": 344.363
+  },
+  {
+   "w": "seventeen",
+   "s": 344.363,
+   "e": 345.013
+  },
+  {
+   "w": "percent",
+   "s": 345.013,
+   "e": 345.35
+  },
+  {
+   "w": "of",
+   "s": 345.35,
+   "e": 345.438
+  },
+  {
+   "w": "Hermès,",
+   "s": 345.438,
+   "e": 346.013
+  },
+  {
+   "w": "the",
+   "s": 346.113,
+   "e": 346.25
+  },
+  {
+   "w": "family",
+   "s": 346.25,
+   "e": 346.713
+  },
+  {
+   "w": "company",
+   "s": 346.713,
+   "e": 347.213
+  },
+  {
+   "w": "behind",
+   "s": 347.213,
+   "e": 347.65
+  },
+  {
+   "w": "the",
+   "s": 347.65,
+   "e": 347.788
+  },
+  {
+   "w": "famous",
+   "s": 347.788,
+   "e": 348.275
+  },
+  {
+   "w": "Birkin",
+   "s": 348.275,
+   "e": 348.688
+  },
+  {
+   "w": "bag.",
+   "s": 348.688,
+   "e": 349.153
+  },
+  {
+   "w": "For",
+   "s": 349.803,
+   "e": 349.95
+  },
+  {
+   "w": "years,",
+   "s": 349.95,
+   "e": 350.413
+  },
+  {
+   "w": "LVMH",
+   "s": 350.5,
+   "e": 351.438
+  },
+  {
+   "w": "had",
+   "s": 351.438,
+   "e": 351.613
+  },
+  {
+   "w": "used",
+   "s": 351.613,
+   "e": 351.95
+  },
+  {
+   "w": "complex",
+   "s": 351.95,
+   "e": 352.538
+  },
+  {
+   "w": "financial",
+   "s": 352.538,
+   "e": 353.038
+  },
+  {
+   "w": "contracts",
+   "s": 353.038,
+   "e": 353.625
+  },
+  {
+   "w": "with",
+   "s": 353.625,
+   "e": 353.788
+  },
+  {
+   "w": "banks,",
+   "s": 353.788,
+   "e": 354.213
+  },
+  {
+   "w": "called",
+   "s": 354.288,
+   "e": 354.6
+  },
+  {
+   "w": "equity",
+   "s": 354.6,
+   "e": 354.975
+  },
+  {
+   "w": "swaps.",
+   "s": 354.975,
+   "e": 355.575
+  },
+  {
+   "w": "On",
+   "s": 355.792,
+   "e": 355.913
+  },
+  {
+   "w": "paper,",
+   "s": 355.913,
+   "e": 356.288
+  },
+  {
+   "w": "they",
+   "s": 356.338,
+   "e": 356.475
+  },
+  {
+   "w": "did",
+   "s": 356.475,
+   "e": 356.613
+  },
+  {
+   "w": "not",
+   "s": 356.613,
+   "e": 356.838
+  },
+  {
+   "w": "have",
+   "s": 356.838,
+   "e": 357.063
+  },
+  {
+   "w": "to",
+   "s": 357.063,
+   "e": 357.15
+  },
+  {
+   "w": "be",
+   "s": 357.15,
+   "e": 357.288
+  },
+  {
+   "w": "declared.",
+   "s": 357.288,
+   "e": 357.931
+  },
+  {
+   "w": "Then,",
+   "s": 358.149,
+   "e": 358.314
+  },
+  {
+   "w": "almost",
+   "s": 358.364,
+   "e": 358.764
+  },
+  {
+   "w": "overnight,",
+   "s": 358.764,
+   "e": 359.289
+  },
+  {
+   "w": "they",
+   "s": 359.364,
+   "e": 359.502
+  },
+  {
+   "w": "were",
+   "s": 359.502,
+   "e": 359.652
+  },
+  {
+   "w": "turned",
+   "s": 359.652,
+   "e": 359.977
+  },
+  {
+   "w": "into",
+   "s": 359.977,
+   "e": 360.214
+  },
+  {
+   "w": "real",
+   "s": 360.214,
+   "e": 360.527
+  },
+  {
+   "w": "shares.",
+   "s": 360.527,
+   "e": 361.08
+  },
+  {
+   "w": "The",
+   "s": 361.73,
+   "e": 361.799
+  },
+  {
+   "w": "Hermès",
+   "s": 361.799,
+   "e": 362.124
+  },
+  {
+   "w": "family",
+   "s": 362.124,
+   "e": 362.487
+  },
+  {
+   "w": "was",
+   "s": 362.487,
+   "e": 362.662
+  },
+  {
+   "w": "furious.",
+   "s": 362.662,
+   "e": 363.314
+  },
+  {
+   "w": "They",
+   "s": 363.764,
+   "e": 363.906
+  },
+  {
+   "w": "felt",
+   "s": 363.906,
+   "e": 364.144
+  },
+  {
+   "w": "they",
+   "s": 364.144,
+   "e": 364.244
+  },
+  {
+   "w": "had",
+   "s": 364.244,
+   "e": 364.344
+  },
+  {
+   "w": "been",
+   "s": 364.344,
+   "e": 364.444
+  },
+  {
+   "w": "attacked",
+   "s": 364.444,
+   "e": 364.856
+  },
+  {
+   "w": "in",
+   "s": 364.856,
+   "e": 365.006
+  },
+  {
+   "w": "secret.",
+   "s": 365.006,
+   "e": 365.58
+  },
+  {
+   "w": "The",
+   "s": 366.23,
+   "e": 366.298
+  },
+  {
+   "w": "battle",
+   "s": 366.298,
+   "e": 366.61
+  },
+  {
+   "w": "went",
+   "s": 366.61,
+   "e": 366.76
+  },
+  {
+   "w": "on",
+   "s": 366.76,
+   "e": 366.973
+  },
+  {
+   "w": "for",
+   "s": 366.973,
+   "e": 367.123
+  },
+  {
+   "w": "years.",
+   "s": 367.123,
+   "e": 367.678
+  },
+  {
+   "w": "In",
+   "s": 367.929,
+   "e": 368.029
+  },
+  {
+   "w": "twenty",
+   "s": 368.029,
+   "e": 368.329
+  },
+  {
+   "w": "thirteen,",
+   "s": 368.329,
+   "e": 368.929
+  },
+  {
+   "w": "the",
+   "s": 368.979,
+   "e": 369.117
+  },
+  {
+   "w": "French",
+   "s": 369.117,
+   "e": 369.504
+  },
+  {
+   "w": "market",
+   "s": 369.504,
+   "e": 369.879
+  },
+  {
+   "w": "regulator",
+   "s": 369.879,
+   "e": 370.542
+  },
+  {
+   "w": "fined",
+   "s": 370.542,
+   "e": 370.979
+  },
+  {
+   "w": "LVMH",
+   "s": 370.979,
+   "e": 372.017
+  },
+  {
+   "w": "eight",
+   "s": 372.017,
+   "e": 372.292
+  },
+  {
+   "w": "million",
+   "s": 372.292,
+   "e": 372.704
+  },
+  {
+   "w": "euros,",
+   "s": 372.704,
+   "e": 373.304
+  },
+  {
+   "w": "a",
+   "s": 373.379,
+   "e": 373.492
+  },
+  {
+   "w": "record",
+   "s": 373.492,
+   "e": 373.879
+  },
+  {
+   "w": "at",
+   "s": 373.879,
+   "e": 373.967
+  },
+  {
+   "w": "the",
+   "s": 373.967,
+   "e": 374.067
+  },
+  {
+   "w": "time,",
+   "s": 374.067,
+   "e": 374.529
+  },
+  {
+   "w": "for",
+   "s": 374.604,
+   "e": 374.792
+  },
+  {
+   "w": "hiding",
+   "s": 374.792,
+   "e": 375.192
+  },
+  {
+   "w": "each",
+   "s": 375.192,
+   "e": 375.442
+  },
+  {
+   "w": "stage",
+   "s": 375.442,
+   "e": 375.867
+  },
+  {
+   "w": "of",
+   "s": 375.867,
+   "e": 375.942
+  },
+  {
+   "w": "its",
+   "s": 375.942,
+   "e": 376.117
+  },
+  {
+   "w": "stake",
+   "s": 376.117,
+   "e": 376.492
+  },
+  {
+   "w": "building",
+   "s": 376.492,
+   "e": 376.904
+  },
+  {
+   "w": "in",
+   "s": 376.904,
+   "e": 377.054
+  },
+  {
+   "w": "Hermès.",
+   "s": 377.054,
+   "e": 377.628
+  },
+  {
+   "w": "And",
+   "s": 378.278,
+   "e": 378.408
+  },
+  {
+   "w": "in",
+   "s": 378.408,
+   "e": 378.496
+  },
+  {
+   "w": "twenty",
+   "s": 378.496,
+   "e": 378.796
+  },
+  {
+   "w": "fourteen,",
+   "s": 378.796,
+   "e": 379.471
+  },
+  {
+   "w": "LVMH",
+   "s": 379.583,
+   "e": 380.421
+  },
+  {
+   "w": "finally",
+   "s": 380.421,
+   "e": 380.871
+  },
+  {
+   "w": "agreed",
+   "s": 380.871,
+   "e": 381.296
+  },
+  {
+   "w": "to",
+   "s": 381.296,
+   "e": 381.396
+  },
+  {
+   "w": "give",
+   "s": 381.396,
+   "e": 381.583
+  },
+  {
+   "w": "up",
+   "s": 381.583,
+   "e": 381.771
+  },
+  {
+   "w": "most",
+   "s": 381.771,
+   "e": 382.058
+  },
+  {
+   "w": "of",
+   "s": 382.058,
+   "e": 382.133
+  },
+  {
+   "w": "its",
+   "s": 382.133,
+   "e": 382.308
+  },
+  {
+   "w": "shares.",
+   "s": 382.308,
+   "e": 382.919
+  },
+  {
+   "w": "The",
+   "s": 383.194,
+   "e": 383.265
+  },
+  {
+   "w": "wolf",
+   "s": 383.265,
+   "e": 383.478
+  },
+  {
+   "w": "had",
+   "s": 383.478,
+   "e": 383.59
+  },
+  {
+   "w": "lost",
+   "s": 383.59,
+   "e": 383.89
+  },
+  {
+   "w": "this",
+   "s": 383.89,
+   "e": 384.09
+  },
+  {
+   "w": "one.",
+   "s": 384.09,
+   "e": 384.469
+  },
+  {
+   "w": "But",
+   "s": 385.119,
+   "e": 385.219
+  },
+  {
+   "w": "he",
+   "s": 385.219,
+   "e": 385.307
+  },
+  {
+   "w": "kept",
+   "s": 385.307,
+   "e": 385.582
+  },
+  {
+   "w": "hunting.",
+   "s": 385.582,
+   "e": 386.244
+  },
+  {
+   "w": "And",
+   "s": 387.294,
+   "e": 387.394
+  },
+  {
+   "w": "sometimes,",
+   "s": 387.394,
+   "e": 388.019
+  },
+  {
+   "w": "France",
+   "s": 388.069,
+   "e": 388.444
+  },
+  {
+   "w": "turned",
+   "s": 388.444,
+   "e": 388.657
+  },
+  {
+   "w": "against",
+   "s": 388.657,
+   "e": 388.982
+  },
+  {
+   "w": "him.",
+   "s": 388.982,
+   "e": 389.282
+  },
+  {
+   "w": "In",
+   "s": 389.95,
+   "e": 390.075
+  },
+  {
+   "w": "September",
+   "s": 390.075,
+   "e": 390.65
+  },
+  {
+   "w": "twenty",
+   "s": 390.65,
+   "e": 390.95
+  },
+  {
+   "w": "twelve,",
+   "s": 390.95,
+   "e": 391.475
+  },
+  {
+   "w": "news",
+   "s": 391.587,
+   "e": 391.925
+  },
+  {
+   "w": "broke",
+   "s": 391.925,
+   "e": 392.225
+  },
+  {
+   "w": "that",
+   "s": 392.225,
+   "e": 392.412
+  },
+  {
+   "w": "Arnault",
+   "s": 392.412,
+   "e": 392.837
+  },
+  {
+   "w": "had",
+   "s": 392.837,
+   "e": 392.987
+  },
+  {
+   "w": "asked",
+   "s": 392.987,
+   "e": 393.4
+  },
+  {
+   "w": "for",
+   "s": 393.4,
+   "e": 393.562
+  },
+  {
+   "w": "Belgian",
+   "s": 393.562,
+   "e": 394.025
+  },
+  {
+   "w": "nationality.",
+   "s": 394.025,
+   "e": 394.871
+  },
+  {
+   "w": "At",
+   "s": 395.147,
+   "e": 395.297
+  },
+  {
+   "w": "that",
+   "s": 395.297,
+   "e": 395.547
+  },
+  {
+   "w": "moment,",
+   "s": 395.547,
+   "e": 395.947
+  },
+  {
+   "w": "the",
+   "s": 396.009,
+   "e": 396.134
+  },
+  {
+   "w": "new",
+   "s": 396.134,
+   "e": 396.384
+  },
+  {
+   "w": "government",
+   "s": 396.384,
+   "e": 396.922
+  },
+  {
+   "w": "was",
+   "s": 396.922,
+   "e": 397.109
+  },
+  {
+   "w": "planning",
+   "s": 397.109,
+   "e": 397.547
+  },
+  {
+   "w": "a",
+   "s": 397.547,
+   "e": 397.684
+  },
+  {
+   "w": "seventy",
+   "s": 397.684,
+   "e": 398.134
+  },
+  {
+   "w": "five",
+   "s": 398.134,
+   "e": 398.497
+  },
+  {
+   "w": "percent",
+   "s": 398.497,
+   "e": 398.934
+  },
+  {
+   "w": "tax",
+   "s": 398.934,
+   "e": 399.372
+  },
+  {
+   "w": "on",
+   "s": 399.372,
+   "e": 399.584
+  },
+  {
+   "w": "incomes",
+   "s": 399.584,
+   "e": 400.222
+  },
+  {
+   "w": "above",
+   "s": 400.222,
+   "e": 400.572
+  },
+  {
+   "w": "one",
+   "s": 400.572,
+   "e": 400.884
+  },
+  {
+   "w": "million",
+   "s": 400.884,
+   "e": 401.297
+  },
+  {
+   "w": "euros.",
+   "s": 401.297,
+   "e": 401.953
+  },
+  {
+   "w": "The",
+   "s": 402.605,
+   "e": 402.717
+  },
+  {
+   "w": "left-wing",
+   "s": 402.717,
+   "e": 403.317
+  },
+  {
+   "w": "newspaper",
+   "s": 403.317,
+   "e": 403.955
+  },
+  {
+   "w": "Libération",
+   "s": 403.955,
+   "e": 404.592
+  },
+  {
+   "w": "put",
+   "s": 404.592,
+   "e": 404.742
+  },
+  {
+   "w": "his",
+   "s": 404.742,
+   "e": 404.942
+  },
+  {
+   "w": "photo",
+   "s": 404.942,
+   "e": 405.455
+  },
+  {
+   "w": "on",
+   "s": 405.455,
+   "e": 405.592
+  },
+  {
+   "w": "its",
+   "s": 405.592,
+   "e": 405.792
+  },
+  {
+   "w": "front",
+   "s": 405.792,
+   "e": 406.117
+  },
+  {
+   "w": "page,",
+   "s": 406.117,
+   "e": 406.655
+  },
+  {
+   "w": "smiling,",
+   "s": 406.805,
+   "e": 407.38
+  },
+  {
+   "w": "with",
+   "s": 407.455,
+   "e": 407.592
+  },
+  {
+   "w": "a",
+   "s": 407.592,
+   "e": 407.705
+  },
+  {
+   "w": "suitcase",
+   "s": 407.705,
+   "e": 408.255
+  },
+  {
+   "w": "in",
+   "s": 408.255,
+   "e": 408.342
+  },
+  {
+   "w": "his",
+   "s": 408.342,
+   "e": 408.505
+  },
+  {
+   "w": "hand.",
+   "s": 408.505,
+   "e": 409.016
+  },
+  {
+   "w": "The",
+   "s": 409.285,
+   "e": 409.35
+  },
+  {
+   "w": "headline",
+   "s": 409.35,
+   "e": 409.85
+  },
+  {
+   "w": "was",
+   "s": 409.85,
+   "e": 409.987
+  },
+  {
+   "w": "an",
+   "s": 409.987,
+   "e": 410.075
+  },
+  {
+   "w": "insult.",
+   "s": 410.075,
+   "e": 410.695
+  },
+  {
+   "w": "Get",
+   "s": 411.107,
+   "e": 411.282
+  },
+  {
+   "w": "lost,",
+   "s": 411.282,
+   "e": 411.582
+  },
+  {
+   "w": "rich",
+   "s": 411.632,
+   "e": 411.832
+  },
+  {
+   "w": "idiot.",
+   "s": 411.832,
+   "e": 412.413
+  },
+  {
+   "w": "Arnault",
+   "s": 413.081,
+   "e": 413.431
+  },
+  {
+   "w": "sued",
+   "s": 413.431,
+   "e": 413.618
+  },
+  {
+   "w": "the",
+   "s": 413.618,
+   "e": 413.706
+  },
+  {
+   "w": "newspaper.",
+   "s": 413.706,
+   "e": 414.446
+  },
+  {
+   "w": "He",
+   "s": 414.832,
+   "e": 414.95
+  },
+  {
+   "w": "swore",
+   "s": 414.95,
+   "e": 415.287
+  },
+  {
+   "w": "he",
+   "s": 415.287,
+   "e": 415.425
+  },
+  {
+   "w": "was",
+   "s": 415.425,
+   "e": 415.537
+  },
+  {
+   "w": "not",
+   "s": 415.537,
+   "e": 415.762
+  },
+  {
+   "w": "trying",
+   "s": 415.762,
+   "e": 416.062
+  },
+  {
+   "w": "to",
+   "s": 416.062,
+   "e": 416.187
+  },
+  {
+   "w": "escape",
+   "s": 416.187,
+   "e": 416.587
+  },
+  {
+   "w": "French",
+   "s": 416.587,
+   "e": 416.887
+  },
+  {
+   "w": "taxes.",
+   "s": 416.887,
+   "e": 417.538
+  },
+  {
+   "w": "And",
+   "s": 417.828,
+   "e": 417.959
+  },
+  {
+   "w": "in",
+   "s": 417.959,
+   "e": 418.071
+  },
+  {
+   "w": "April",
+   "s": 418.071,
+   "e": 418.446
+  },
+  {
+   "w": "twenty",
+   "s": 418.446,
+   "e": 418.746
+  },
+  {
+   "w": "thirteen,",
+   "s": 418.746,
+   "e": 419.346
+  },
+  {
+   "w": "he",
+   "s": 419.421,
+   "e": 419.571
+  },
+  {
+   "w": "withdrew",
+   "s": 419.571,
+   "e": 420.046
+  },
+  {
+   "w": "his",
+   "s": 420.046,
+   "e": 420.246
+  },
+  {
+   "w": "request.",
+   "s": 420.246,
+   "e": 420.895
+  },
+  {
+   "w": "Then,",
+   "s": 421.545,
+   "e": 421.795
+  },
+  {
+   "w": "in",
+   "s": 421.845,
+   "e": 421.995
+  },
+  {
+   "w": "April",
+   "s": 421.995,
+   "e": 422.37
+  },
+  {
+   "w": "twenty",
+   "s": 422.37,
+   "e": 422.67
+  },
+  {
+   "w": "nineteen,",
+   "s": 422.67,
+   "e": 423.345
+  },
+  {
+   "w": "the",
+   "s": 423.445,
+   "e": 423.582
+  },
+  {
+   "w": "whole",
+   "s": 423.582,
+   "e": 423.957
+  },
+  {
+   "w": "world",
+   "s": 423.957,
+   "e": 424.332
+  },
+  {
+   "w": "watched",
+   "s": 424.332,
+   "e": 424.757
+  },
+  {
+   "w": "Notre-Dame",
+   "s": 424.757,
+   "e": 425.42
+  },
+  {
+   "w": "de",
+   "s": 425.42,
+   "e": 425.545
+  },
+  {
+   "w": "Paris",
+   "s": 425.545,
+   "e": 425.932
+  },
+  {
+   "w": "burn.",
+   "s": 425.932,
+   "e": 426.365
+  },
+  {
+   "w": "The",
+   "s": 427.015,
+   "e": 427.115
+  },
+  {
+   "w": "night",
+   "s": 427.115,
+   "e": 427.328
+  },
+  {
+   "w": "of",
+   "s": 427.328,
+   "e": 427.403
+  },
+  {
+   "w": "the",
+   "s": 427.403,
+   "e": 427.528
+  },
+  {
+   "w": "fire,",
+   "s": 427.528,
+   "e": 427.94
+  },
+  {
+   "w": "his",
+   "s": 427.99,
+   "e": 428.203
+  },
+  {
+   "w": "great",
+   "s": 428.203,
+   "e": 428.578
+  },
+  {
+   "w": "rival,",
+   "s": 428.578,
+   "e": 429.04
+  },
+  {
+   "w": "the",
+   "s": 429.09,
+   "e": 429.19
+  },
+  {
+   "w": "Pinault",
+   "s": 429.19,
+   "e": 429.653
+  },
+  {
+   "w": "family,",
+   "s": 429.653,
+   "e": 430.24
+  },
+  {
+   "w": "pledged",
+   "s": 430.353,
+   "e": 430.753
+  },
+  {
+   "w": "one",
+   "s": 430.753,
+   "e": 430.99
+  },
+  {
+   "w": "hundred",
+   "s": 430.99,
+   "e": 431.428
+  },
+  {
+   "w": "million",
+   "s": 431.428,
+   "e": 431.853
+  },
+  {
+   "w": "euros",
+   "s": 431.853,
+   "e": 432.315
+  },
+  {
+   "w": "to",
+   "s": 432.315,
+   "e": 432.44
+  },
+  {
+   "w": "rebuild",
+   "s": 432.44,
+   "e": 432.89
+  },
+  {
+   "w": "it.",
+   "s": 432.89,
+   "e": 433.146
+  },
+  {
+   "w": "The",
+   "s": 433.458,
+   "e": 433.51
+  },
+  {
+   "w": "next",
+   "s": 433.51,
+   "e": 433.772
+  },
+  {
+   "w": "morning,",
+   "s": 433.772,
+   "e": 434.072
+  },
+  {
+   "w": "the",
+   "s": 434.11,
+   "e": 434.222
+  },
+  {
+   "w": "Arnault",
+   "s": 434.222,
+   "e": 434.597
+  },
+  {
+   "w": "family",
+   "s": 434.597,
+   "e": 435.085
+  },
+  {
+   "w": "and",
+   "s": 435.085,
+   "e": 435.26
+  },
+  {
+   "w": "LVMH",
+   "s": 435.26,
+   "e": 436.035
+  },
+  {
+   "w": "answered.",
+   "s": 436.035,
+   "e": 436.608
+  },
+  {
+   "w": "Two",
+   "s": 436.901,
+   "e": 437.076
+  },
+  {
+   "w": "hundred",
+   "s": 437.076,
+   "e": 437.401
+  },
+  {
+   "w": "million",
+   "s": 437.401,
+   "e": 437.776
+  },
+  {
+   "w": "euros.",
+   "s": 437.776,
+   "e": 438.375
+  },
+  {
+   "w": "Twice",
+   "s": 438.792,
+   "e": 439.11
+  },
+  {
+   "w": "as",
+   "s": 439.11,
+   "e": 439.26
+  },
+  {
+   "w": "much.",
+   "s": 439.26,
+   "e": 439.699
+  },
+  {
+   "w": "Even",
+   "s": 440.349,
+   "e": 440.617
+  },
+  {
+   "w": "in",
+   "s": 440.617,
+   "e": 440.767
+  },
+  {
+   "w": "generosity,",
+   "s": 440.767,
+   "e": 441.567
+  },
+  {
+   "w": "he",
+   "s": 441.667,
+   "e": 441.817
+  },
+  {
+   "w": "wanted",
+   "s": 441.817,
+   "e": 442.08
+  },
+  {
+   "w": "to",
+   "s": 442.08,
+   "e": 442.155
+  },
+  {
+   "w": "be",
+   "s": 442.155,
+   "e": 442.292
+  },
+  {
+   "w": "number",
+   "s": 442.292,
+   "e": 442.605
+  },
+  {
+   "w": "one.",
+   "s": 442.605,
+   "e": 442.992
+  },
+  {
+   "w": "In",
+   "s": 444.06,
+   "e": 444.185
+  },
+  {
+   "w": "twenty",
+   "s": 444.185,
+   "e": 444.51
+  },
+  {
+   "w": "twenty",
+   "s": 444.51,
+   "e": 444.823
+  },
+  {
+   "w": "one,",
+   "s": 444.823,
+   "e": 445.285
+  },
+  {
+   "w": "LVMH",
+   "s": 445.398,
+   "e": 446.335
+  },
+  {
+   "w": "completed",
+   "s": 446.335,
+   "e": 446.848
+  },
+  {
+   "w": "the",
+   "s": 446.848,
+   "e": 446.973
+  },
+  {
+   "w": "biggest",
+   "s": 446.973,
+   "e": 447.36
+  },
+  {
+   "w": "deal",
+   "s": 447.36,
+   "e": 447.685
+  },
+  {
+   "w": "in",
+   "s": 447.685,
+   "e": 447.773
+  },
+  {
+   "w": "the",
+   "s": 447.773,
+   "e": 447.86
+  },
+  {
+   "w": "history",
+   "s": 447.86,
+   "e": 448.36
+  },
+  {
+   "w": "of",
+   "s": 448.36,
+   "e": 448.51
+  },
+  {
+   "w": "luxury.",
+   "s": 448.51,
+   "e": 449.07
+  },
+  {
+   "w": "It",
+   "s": 449.288,
+   "e": 449.431
+  },
+  {
+   "w": "bought",
+   "s": 449.431,
+   "e": 449.706
+  },
+  {
+   "w": "the",
+   "s": 449.706,
+   "e": 449.856
+  },
+  {
+   "w": "American",
+   "s": 449.856,
+   "e": 450.419
+  },
+  {
+   "w": "jeweller",
+   "s": 450.419,
+   "e": 450.844
+  },
+  {
+   "w": "Tiffany",
+   "s": 450.844,
+   "e": 451.306
+  },
+  {
+   "w": "and",
+   "s": 451.306,
+   "e": 451.431
+  },
+  {
+   "w": "Company,",
+   "s": 451.431,
+   "e": 452.031
+  },
+  {
+   "w": "for",
+   "s": 452.131,
+   "e": 452.331
+  },
+  {
+   "w": "fifteen",
+   "s": 452.331,
+   "e": 452.881
+  },
+  {
+   "w": "point",
+   "s": 452.881,
+   "e": 453.206
+  },
+  {
+   "w": "eight",
+   "s": 453.206,
+   "e": 453.469
+  },
+  {
+   "w": "billion",
+   "s": 453.469,
+   "e": 453.906
+  },
+  {
+   "w": "dollars.",
+   "s": 453.906,
+   "e": 454.568
+  },
+  {
+   "w": "Even",
+   "s": 455.218,
+   "e": 455.426
+  },
+  {
+   "w": "that",
+   "s": 455.426,
+   "e": 455.614
+  },
+  {
+   "w": "deal",
+   "s": 455.614,
+   "e": 455.839
+  },
+  {
+   "w": "had",
+   "s": 455.839,
+   "e": 455.976
+  },
+  {
+   "w": "a",
+   "s": 455.976,
+   "e": 456.039
+  },
+  {
+   "w": "twist.",
+   "s": 456.039,
+   "e": 456.565
+  },
+  {
+   "w": "In",
+   "s": 456.879,
+   "e": 456.963
+  },
+  {
+   "w": "the",
+   "s": 456.963,
+   "e": 457.05
+  },
+  {
+   "w": "middle",
+   "s": 457.05,
+   "e": 457.288
+  },
+  {
+   "w": "of",
+   "s": 457.288,
+   "e": 457.363
+  },
+  {
+   "w": "the",
+   "s": 457.363,
+   "e": 457.45
+  },
+  {
+   "w": "pandemic,",
+   "s": 457.45,
+   "e": 458.075
+  },
+  {
+   "w": "LVMH",
+   "s": 458.188,
+   "e": 458.95
+  },
+  {
+   "w": "tried",
+   "s": 458.95,
+   "e": 459.213
+  },
+  {
+   "w": "to",
+   "s": 459.213,
+   "e": 459.3
+  },
+  {
+   "w": "walk",
+   "s": 459.3,
+   "e": 459.575
+  },
+  {
+   "w": "away.",
+   "s": 459.575,
+   "e": 460.014
+  },
+  {
+   "w": "Tiffany",
+   "s": 460.295,
+   "e": 460.683
+  },
+  {
+   "w": "sued.",
+   "s": 460.683,
+   "e": 461.186
+  },
+  {
+   "w": "And",
+   "s": 461.704,
+   "e": 461.835
+  },
+  {
+   "w": "in",
+   "s": 461.835,
+   "e": 461.91
+  },
+  {
+   "w": "the",
+   "s": 461.91,
+   "e": 462.06
+  },
+  {
+   "w": "end,",
+   "s": 462.06,
+   "e": 462.423
+  },
+  {
+   "w": "Arnault",
+   "s": 462.535,
+   "e": 462.973
+  },
+  {
+   "w": "got",
+   "s": 462.973,
+   "e": 463.135
+  },
+  {
+   "w": "the",
+   "s": 463.135,
+   "e": 463.223
+  },
+  {
+   "w": "company",
+   "s": 463.223,
+   "e": 463.723
+  },
+  {
+   "w": "for",
+   "s": 463.723,
+   "e": 463.935
+  },
+  {
+   "w": "four",
+   "s": 463.935,
+   "e": 464.273
+  },
+  {
+   "w": "hundred",
+   "s": 464.273,
+   "e": 464.698
+  },
+  {
+   "w": "and",
+   "s": 464.698,
+   "e": 464.835
+  },
+  {
+   "w": "twenty",
+   "s": 464.835,
+   "e": 465.185
+  },
+  {
+   "w": "five",
+   "s": 465.185,
+   "e": 465.535
+  },
+  {
+   "w": "million",
+   "s": 465.535,
+   "e": 465.948
+  },
+  {
+   "w": "dollars",
+   "s": 465.948,
+   "e": 466.435
+  },
+  {
+   "w": "less",
+   "s": 466.435,
+   "e": 466.773
+  },
+  {
+   "w": "than",
+   "s": 466.773,
+   "e": 466.885
+  },
+  {
+   "w": "the",
+   "s": 466.885,
+   "e": 467.023
+  },
+  {
+   "w": "original",
+   "s": 467.023,
+   "e": 467.473
+  },
+  {
+   "w": "price.",
+   "s": 467.473,
+   "e": 468.032
+  },
+  {
+   "w": "And",
+   "s": 469.082,
+   "e": 469.191
+  },
+  {
+   "w": "then",
+   "s": 469.191,
+   "e": 469.379
+  },
+  {
+   "w": "came",
+   "s": 469.379,
+   "e": 469.616
+  },
+  {
+   "w": "the",
+   "s": 469.616,
+   "e": 469.704
+  },
+  {
+   "w": "top",
+   "s": 469.704,
+   "e": 469.941
+  },
+  {
+   "w": "of",
+   "s": 469.941,
+   "e": 470.016
+  },
+  {
+   "w": "the",
+   "s": 470.016,
+   "e": 470.104
+  },
+  {
+   "w": "world.",
+   "s": 470.104,
+   "e": 470.593
+  },
+  {
+   "w": "In",
+   "s": 471.261,
+   "e": 471.386
+  },
+  {
+   "w": "December",
+   "s": 471.386,
+   "e": 471.948
+  },
+  {
+   "w": "twenty",
+   "s": 471.948,
+   "e": 472.261
+  },
+  {
+   "w": "twenty",
+   "s": 472.261,
+   "e": 472.573
+  },
+  {
+   "w": "two,",
+   "s": 472.573,
+   "e": 472.986
+  },
+  {
+   "w": "Bernard",
+   "s": 473.086,
+   "e": 473.598
+  },
+  {
+   "w": "Arnault",
+   "s": 473.598,
+   "e": 474.073
+  },
+  {
+   "w": "passed",
+   "s": 474.073,
+   "e": 474.473
+  },
+  {
+   "w": "Elon",
+   "s": 474.473,
+   "e": 474.873
+  },
+  {
+   "w": "Musk",
+   "s": 474.873,
+   "e": 475.261
+  },
+  {
+   "w": "to",
+   "s": 475.261,
+   "e": 475.348
+  },
+  {
+   "w": "become",
+   "s": 475.348,
+   "e": 475.711
+  },
+  {
+   "w": "the",
+   "s": 475.711,
+   "e": 475.848
+  },
+  {
+   "w": "richest",
+   "s": 475.848,
+   "e": 476.286
+  },
+  {
+   "w": "person",
+   "s": 476.286,
+   "e": 476.736
+  },
+  {
+   "w": "on",
+   "s": 476.736,
+   "e": 476.873
+  },
+  {
+   "w": "the",
+   "s": 476.873,
+   "e": 476.961
+  },
+  {
+   "w": "planet.",
+   "s": 476.961,
+   "e": 477.492
+  },
+  {
+   "w": "In",
+   "s": 478.161,
+   "e": 478.286
+  },
+  {
+   "w": "twenty",
+   "s": 478.286,
+   "e": 478.611
+  },
+  {
+   "w": "twenty",
+   "s": 478.611,
+   "e": 478.923
+  },
+  {
+   "w": "three,",
+   "s": 478.923,
+   "e": 479.336
+  },
+  {
+   "w": "his",
+   "s": 479.411,
+   "e": 479.648
+  },
+  {
+   "w": "fortune",
+   "s": 479.648,
+   "e": 480.086
+  },
+  {
+   "w": "went",
+   "s": 480.086,
+   "e": 480.248
+  },
+  {
+   "w": "above",
+   "s": 480.248,
+   "e": 480.561
+  },
+  {
+   "w": "two",
+   "s": 480.561,
+   "e": 480.786
+  },
+  {
+   "w": "hundred",
+   "s": 480.786,
+   "e": 481.198
+  },
+  {
+   "w": "billion",
+   "s": 481.198,
+   "e": 481.636
+  },
+  {
+   "w": "dollars.",
+   "s": 481.636,
+   "e": 482.284
+  },
+  {
+   "w": "LVMH",
+   "s": 482.5,
+   "e": 483.221
+  },
+  {
+   "w": "became",
+   "s": 483.221,
+   "e": 483.583
+  },
+  {
+   "w": "the",
+   "s": 483.583,
+   "e": 483.671
+  },
+  {
+   "w": "most",
+   "s": 483.671,
+   "e": 483.958
+  },
+  {
+   "w": "valuable",
+   "s": 483.958,
+   "e": 484.496
+  },
+  {
+   "w": "company",
+   "s": 484.496,
+   "e": 484.946
+  },
+  {
+   "w": "in",
+   "s": 484.946,
+   "e": 485.096
+  },
+  {
+   "w": "Europe.",
+   "s": 485.096,
+   "e": 485.526
+  },
+  {
+   "w": "His",
+   "s": 486.176,
+   "e": 486.33
+  },
+  {
+   "w": "five",
+   "s": 486.33,
+   "e": 486.63
+  },
+  {
+   "w": "children",
+   "s": 486.63,
+   "e": 487.092
+  },
+  {
+   "w": "all",
+   "s": 487.092,
+   "e": 487.33
+  },
+  {
+   "w": "work",
+   "s": 487.33,
+   "e": 487.58
+  },
+  {
+   "w": "inside",
+   "s": 487.58,
+   "e": 488.017
+  },
+  {
+   "w": "the",
+   "s": 488.017,
+   "e": 488.13
+  },
+  {
+   "w": "empire.",
+   "s": 488.13,
+   "e": 488.773
+  },
+  {
+   "w": "His",
+   "s": 489.082,
+   "e": 489.234
+  },
+  {
+   "w": "daughter",
+   "s": 489.234,
+   "e": 489.584
+  },
+  {
+   "w": "Delphine",
+   "s": 489.584,
+   "e": 490.059
+  },
+  {
+   "w": "runs",
+   "s": 490.059,
+   "e": 490.396
+  },
+  {
+   "w": "Dior,",
+   "s": 490.396,
+   "e": 490.909
+  },
+  {
+   "w": "the",
+   "s": 491.009,
+   "e": 491.146
+  },
+  {
+   "w": "very",
+   "s": 491.146,
+   "e": 491.484
+  },
+  {
+   "w": "house",
+   "s": 491.484,
+   "e": 491.784
+  },
+  {
+   "w": "that",
+   "s": 491.784,
+   "e": 491.934
+  },
+  {
+   "w": "started",
+   "s": 491.934,
+   "e": 492.271
+  },
+  {
+   "w": "it",
+   "s": 492.271,
+   "e": 492.359
+  },
+  {
+   "w": "all.",
+   "s": 492.359,
+   "e": 492.663
+  },
+  {
+   "w": "His",
+   "s": 492.925,
+   "e": 493.085
+  },
+  {
+   "w": "four",
+   "s": 493.085,
+   "e": 493.31
+  },
+  {
+   "w": "sons",
+   "s": 493.31,
+   "e": 493.585
+  },
+  {
+   "w": "hold",
+   "s": 493.585,
+   "e": 493.848
+  },
+  {
+   "w": "top",
+   "s": 493.848,
+   "e": 494.148
+  },
+  {
+   "w": "jobs",
+   "s": 494.148,
+   "e": 494.523
+  },
+  {
+   "w": "across",
+   "s": 494.523,
+   "e": 494.86
+  },
+  {
+   "w": "the",
+   "s": 494.86,
+   "e": 494.96
+  },
+  {
+   "w": "group.",
+   "s": 494.96,
+   "e": 495.383
+  },
+  {
+   "w": "Everyone",
+   "s": 495.697,
+   "e": 496.077
+  },
+  {
+   "w": "in",
+   "s": 496.077,
+   "e": 496.215
+  },
+  {
+   "w": "Paris",
+   "s": 496.215,
+   "e": 496.615
+  },
+  {
+   "w": "is",
+   "s": 496.615,
+   "e": 496.777
+  },
+  {
+   "w": "asking",
+   "s": 496.777,
+   "e": 497.127
+  },
+  {
+   "w": "the",
+   "s": 497.127,
+   "e": 497.215
+  },
+  {
+   "w": "same",
+   "s": 497.215,
+   "e": 497.49
+  },
+  {
+   "w": "question.",
+   "s": 497.49,
+   "e": 498.065
+  },
+  {
+   "w": "Who",
+   "s": 498.291,
+   "e": 498.357
+  },
+  {
+   "w": "will",
+   "s": 498.357,
+   "e": 498.47
+  },
+  {
+   "w": "take",
+   "s": 498.47,
+   "e": 498.707
+  },
+  {
+   "w": "the",
+   "s": 498.707,
+   "e": 498.795
+  },
+  {
+   "w": "crown",
+   "s": 498.795,
+   "e": 499.082
+  },
+  {
+   "w": "when",
+   "s": 499.082,
+   "e": 499.207
+  },
+  {
+   "w": "he",
+   "s": 499.207,
+   "e": 499.295
+  },
+  {
+   "w": "steps",
+   "s": 499.295,
+   "e": 499.645
+  },
+  {
+   "w": "down?",
+   "s": 499.645,
+   "e": 500.103
+  },
+  {
+   "w": "But",
+   "s": 500.753,
+   "e": 500.869
+  },
+  {
+   "w": "power",
+   "s": 500.869,
+   "e": 501.156
+  },
+  {
+   "w": "at",
+   "s": 501.156,
+   "e": 501.244
+  },
+  {
+   "w": "that",
+   "s": 501.244,
+   "e": 501.431
+  },
+  {
+   "w": "level",
+   "s": 501.431,
+   "e": 501.744
+  },
+  {
+   "w": "brings",
+   "s": 501.744,
+   "e": 502.044
+  },
+  {
+   "w": "questions",
+   "s": 502.044,
+   "e": 502.631
+  },
+  {
+   "w": "too.",
+   "s": 502.631,
+   "e": 503.03
+  },
+  {
+   "w": "In",
+   "s": 504.124,
+   "e": 504.287
+  },
+  {
+   "w": "January",
+   "s": 504.287,
+   "e": 504.887
+  },
+  {
+   "w": "twenty",
+   "s": 504.887,
+   "e": 505.199
+  },
+  {
+   "w": "twenty",
+   "s": 505.199,
+   "e": 505.512
+  },
+  {
+   "w": "two,",
+   "s": 505.512,
+   "e": 505.949
+  },
+  {
+   "w": "Arnault",
+   "s": 506.087,
+   "e": 506.574
+  },
+  {
+   "w": "was",
+   "s": 506.574,
+   "e": 506.762
+  },
+  {
+   "w": "called",
+   "s": 506.762,
+   "e": 507.124
+  },
+  {
+   "w": "before",
+   "s": 507.124,
+   "e": 507.549
+  },
+  {
+   "w": "a",
+   "s": 507.549,
+   "e": 507.674
+  },
+  {
+   "w": "French",
+   "s": 507.674,
+   "e": 508.074
+  },
+  {
+   "w": "Senate",
+   "s": 508.074,
+   "e": 508.449
+  },
+  {
+   "w": "committee",
+   "s": 508.449,
+   "e": 508.937
+  },
+  {
+   "w": "investigating",
+   "s": 508.937,
+   "e": 509.824
+  },
+  {
+   "w": "who",
+   "s": 509.824,
+   "e": 510.049
+  },
+  {
+   "w": "owns",
+   "s": 510.049,
+   "e": 510.449
+  },
+  {
+   "w": "the",
+   "s": 510.449,
+   "e": 510.549
+  },
+  {
+   "w": "country's",
+   "s": 510.549,
+   "e": 511.062
+  },
+  {
+   "w": "newspapers.",
+   "s": 511.062,
+   "e": 511.958
+  },
+  {
+   "w": "LVMH",
+   "s": 512.192,
+   "e": 512.867
+  },
+  {
+   "w": "owns",
+   "s": 512.867,
+   "e": 513.129
+  },
+  {
+   "w": "several",
+   "s": 513.129,
+   "e": 513.479
+  },
+  {
+   "w": "of",
+   "s": 513.479,
+   "e": 513.554
+  },
+  {
+   "w": "them.",
+   "s": 513.554,
+   "e": 513.852
+  },
+  {
+   "w": "He",
+   "s": 514.502,
+   "e": 514.588
+  },
+  {
+   "w": "had",
+   "s": 514.588,
+   "e": 514.725
+  },
+  {
+   "w": "to",
+   "s": 514.725,
+   "e": 514.813
+  },
+  {
+   "w": "swear",
+   "s": 514.813,
+   "e": 515.1
+  },
+  {
+   "w": "to",
+   "s": 515.1,
+   "e": 515.188
+  },
+  {
+   "w": "tell",
+   "s": 515.188,
+   "e": 515.4
+  },
+  {
+   "w": "the",
+   "s": 515.4,
+   "e": 515.488
+  },
+  {
+   "w": "truth.",
+   "s": 515.488,
+   "e": 515.966
+  },
+  {
+   "w": "And",
+   "s": 516.228,
+   "e": 516.359
+  },
+  {
+   "w": "when",
+   "s": 516.359,
+   "e": 516.534
+  },
+  {
+   "w": "senators",
+   "s": 516.534,
+   "e": 517.034
+  },
+  {
+   "w": "pressed",
+   "s": 517.034,
+   "e": 517.359
+  },
+  {
+   "w": "him,",
+   "s": 517.359,
+   "e": 517.647
+  },
+  {
+   "w": "he",
+   "s": 517.722,
+   "e": 517.872
+  },
+  {
+   "w": "defended",
+   "s": 517.872,
+   "e": 518.334
+  },
+  {
+   "w": "himself.",
+   "s": 518.334,
+   "e": 518.928
+  },
+  {
+   "w": "He",
+   "s": 519.578,
+   "e": 519.737
+  },
+  {
+   "w": "said,",
+   "s": 519.737,
+   "e": 520.025
+  },
+  {
+   "w": "we",
+   "s": 520.1,
+   "e": 520.25
+  },
+  {
+   "w": "are",
+   "s": 520.25,
+   "e": 520.412
+  },
+  {
+   "w": "criticised",
+   "s": 520.412,
+   "e": 521.162
+  },
+  {
+   "w": "even",
+   "s": 521.162,
+   "e": 521.475
+  },
+  {
+   "w": "though",
+   "s": 521.475,
+   "e": 521.65
+  },
+  {
+   "w": "we",
+   "s": 521.65,
+   "e": 521.8
+  },
+  {
+   "w": "employ",
+   "s": 521.8,
+   "e": 522.275
+  },
+  {
+   "w": "a",
+   "s": 522.275,
+   "e": 522.375
+  },
+  {
+   "w": "lot",
+   "s": 522.375,
+   "e": 522.562
+  },
+  {
+   "w": "of",
+   "s": 522.562,
+   "e": 522.65
+  },
+  {
+   "w": "people,",
+   "s": 522.65,
+   "e": 523.175
+  },
+  {
+   "w": "and",
+   "s": 523.25,
+   "e": 523.387
+  },
+  {
+   "w": "even",
+   "s": 523.387,
+   "e": 523.7
+  },
+  {
+   "w": "though",
+   "s": 523.7,
+   "e": 523.937
+  },
+  {
+   "w": "we",
+   "s": 523.937,
+   "e": 524.162
+  },
+  {
+   "w": "are",
+   "s": 524.162,
+   "e": 524.325
+  },
+  {
+   "w": "the",
+   "s": 524.325,
+   "e": 524.475
+  },
+  {
+   "w": "biggest",
+   "s": 524.475,
+   "e": 524.875
+  },
+  {
+   "w": "contributor",
+   "s": 524.875,
+   "e": 525.475
+  },
+  {
+   "w": "of",
+   "s": 525.475,
+   "e": 525.612
+  },
+  {
+   "w": "taxes",
+   "s": 525.612,
+   "e": 526.175
+  },
+  {
+   "w": "in",
+   "s": 526.175,
+   "e": 526.337
+  },
+  {
+   "w": "France.",
+   "s": 526.337,
+   "e": 526.965
+  },
+  {
+   "w": "To",
+   "s": 527.615,
+   "e": 527.724
+  },
+  {
+   "w": "his",
+   "s": 527.724,
+   "e": 527.862
+  },
+  {
+   "w": "supporters,",
+   "s": 527.862,
+   "e": 528.487
+  },
+  {
+   "w": "he",
+   "s": 528.537,
+   "e": 528.687
+  },
+  {
+   "w": "is",
+   "s": 528.687,
+   "e": 528.799
+  },
+  {
+   "w": "a",
+   "s": 528.799,
+   "e": 528.862
+  },
+  {
+   "w": "national",
+   "s": 528.862,
+   "e": 529.337
+  },
+  {
+   "w": "champion.",
+   "s": 529.337,
+   "e": 529.941
+  },
+  {
+   "w": "To",
+   "s": 530.157,
+   "e": 530.245
+  },
+  {
+   "w": "his",
+   "s": 530.245,
+   "e": 530.407
+  },
+  {
+   "w": "critics,",
+   "s": 530.407,
+   "e": 530.782
+  },
+  {
+   "w": "he",
+   "s": 530.832,
+   "e": 530.982
+  },
+  {
+   "w": "is",
+   "s": 530.982,
+   "e": 531.095
+  },
+  {
+   "w": "a",
+   "s": 531.095,
+   "e": 531.157
+  },
+  {
+   "w": "man",
+   "s": 531.157,
+   "e": 531.42
+  },
+  {
+   "w": "with",
+   "s": 531.42,
+   "e": 531.595
+  },
+  {
+   "w": "too",
+   "s": 531.595,
+   "e": 531.807
+  },
+  {
+   "w": "much",
+   "s": 531.807,
+   "e": 532.032
+  },
+  {
+   "w": "power.",
+   "s": 532.032,
+   "e": 532.555
+  },
+  {
+   "w": "Both",
+   "s": 532.811,
+   "e": 533.02
+  },
+  {
+   "w": "sides",
+   "s": 533.02,
+   "e": 533.307
+  },
+  {
+   "w": "agree",
+   "s": 533.307,
+   "e": 533.532
+  },
+  {
+   "w": "on",
+   "s": 533.532,
+   "e": 533.645
+  },
+  {
+   "w": "one",
+   "s": 533.645,
+   "e": 533.895
+  },
+  {
+   "w": "thing.",
+   "s": 533.895,
+   "e": 534.249
+  },
+  {
+   "w": "Nobody",
+   "s": 534.566,
+   "e": 534.966
+  },
+  {
+   "w": "in",
+   "s": 534.966,
+   "e": 535.092
+  },
+  {
+   "w": "France",
+   "s": 535.092,
+   "e": 535.492
+  },
+  {
+   "w": "has",
+   "s": 535.492,
+   "e": 535.73
+  },
+  {
+   "w": "ever",
+   "s": 535.73,
+   "e": 535.992
+  },
+  {
+   "w": "built",
+   "s": 535.992,
+   "e": 536.28
+  },
+  {
+   "w": "anything",
+   "s": 536.28,
+   "e": 536.716
+  },
+  {
+   "w": "like",
+   "s": 536.716,
+   "e": 537.016
+  },
+  {
+   "w": "it.",
+   "s": 537.016,
+   "e": 537.167
+  },
+  {
+   "w": "And",
+   "s": 538.217,
+   "e": 538.36
+  },
+  {
+   "w": "now,",
+   "s": 538.36,
+   "e": 538.585
+  },
+  {
+   "w": "the",
+   "s": 538.622,
+   "e": 538.71
+  },
+  {
+   "w": "twist.",
+   "s": 538.71,
+   "e": 539.262
+  },
+  {
+   "w": "Twenty",
+   "s": 539.914,
+   "e": 540.189
+  },
+  {
+   "w": "twenty",
+   "s": 540.189,
+   "e": 540.514
+  },
+  {
+   "w": "six",
+   "s": 540.514,
+   "e": 540.939
+  },
+  {
+   "w": "has",
+   "s": 540.939,
+   "e": 541.139
+  },
+  {
+   "w": "been",
+   "s": 541.139,
+   "e": 541.302
+  },
+  {
+   "w": "the",
+   "s": 541.302,
+   "e": 541.427
+  },
+  {
+   "w": "worst",
+   "s": 541.427,
+   "e": 541.764
+  },
+  {
+   "w": "year",
+   "s": 541.764,
+   "e": 542.039
+  },
+  {
+   "w": "of",
+   "s": 542.039,
+   "e": 542.202
+  },
+  {
+   "w": "Bernard",
+   "s": 542.202,
+   "e": 542.752
+  },
+  {
+   "w": "Arnault's",
+   "s": 542.752,
+   "e": 543.264
+  },
+  {
+   "w": "career.",
+   "s": 543.264,
+   "e": 543.78
+  },
+  {
+   "w": "In",
+   "s": 544.447,
+   "e": 544.534
+  },
+  {
+   "w": "the",
+   "s": 544.534,
+   "e": 544.634
+  },
+  {
+   "w": "first",
+   "s": 544.634,
+   "e": 544.947
+  },
+  {
+   "w": "three",
+   "s": 544.947,
+   "e": 545.172
+  },
+  {
+   "w": "months",
+   "s": 545.172,
+   "e": 545.447
+  },
+  {
+   "w": "alone,",
+   "s": 545.447,
+   "e": 545.972
+  },
+  {
+   "w": "LVMH",
+   "s": 546.084,
+   "e": 546.959
+  },
+  {
+   "w": "shares",
+   "s": 546.959,
+   "e": 547.347
+  },
+  {
+   "w": "fell",
+   "s": 547.347,
+   "e": 547.584
+  },
+  {
+   "w": "twenty",
+   "s": 547.584,
+   "e": 547.922
+  },
+  {
+   "w": "eight",
+   "s": 547.922,
+   "e": 548.097
+  },
+  {
+   "w": "percent.",
+   "s": 548.097,
+   "e": 548.641
+  },
+  {
+   "w": "It",
+   "s": 548.896,
+   "e": 549.0
+  },
+  {
+   "w": "was",
+   "s": 549.0,
+   "e": 549.162
+  },
+  {
+   "w": "the",
+   "s": 549.162,
+   "e": 549.3
+  },
+  {
+   "w": "worst",
+   "s": 549.3,
+   "e": 549.662
+  },
+  {
+   "w": "quarter",
+   "s": 549.662,
+   "e": 550.087
+  },
+  {
+   "w": "in",
+   "s": 550.087,
+   "e": 550.175
+  },
+  {
+   "w": "the",
+   "s": 550.175,
+   "e": 550.262
+  },
+  {
+   "w": "company's",
+   "s": 550.262,
+   "e": 550.787
+  },
+  {
+   "w": "history.",
+   "s": 550.787,
+   "e": 551.327
+  },
+  {
+   "w": "Worse",
+   "s": 551.66,
+   "e": 551.96
+  },
+  {
+   "w": "than",
+   "s": 551.96,
+   "e": 552.072
+  },
+  {
+   "w": "the",
+   "s": 552.072,
+   "e": 552.16
+  },
+  {
+   "w": "financial",
+   "s": 552.16,
+   "e": 552.66
+  },
+  {
+   "w": "crisis.",
+   "s": 552.66,
+   "e": 553.341
+  },
+  {
+   "w": "Worse",
+   "s": 553.782,
+   "e": 554.069
+  },
+  {
+   "w": "than",
+   "s": 554.069,
+   "e": 554.169
+  },
+  {
+   "w": "the",
+   "s": 554.169,
+   "e": 554.257
+  },
+  {
+   "w": "pandemic.",
+   "s": 554.257,
+   "e": 554.97
+  },
+  {
+   "w": "Sales",
+   "s": 555.652,
+   "e": 555.939
+  },
+  {
+   "w": "of",
+   "s": 555.939,
+   "e": 556.027
+  },
+  {
+   "w": "Louis",
+   "s": 556.027,
+   "e": 556.252
+  },
+  {
+   "w": "Vuitton",
+   "s": 556.252,
+   "e": 556.627
+  },
+  {
+   "w": "and",
+   "s": 556.627,
+   "e": 556.752
+  },
+  {
+   "w": "Dior",
+   "s": 556.752,
+   "e": 557.064
+  },
+  {
+   "w": "slowed",
+   "s": 557.064,
+   "e": 557.414
+  },
+  {
+   "w": "in",
+   "s": 557.414,
+   "e": 557.552
+  },
+  {
+   "w": "China.",
+   "s": 557.552,
+   "e": 557.986
+  },
+  {
+   "w": "And",
+   "s": 558.28,
+   "e": 558.423
+  },
+  {
+   "w": "investors",
+   "s": 558.423,
+   "e": 559.023
+  },
+  {
+   "w": "started",
+   "s": 559.023,
+   "e": 559.373
+  },
+  {
+   "w": "to",
+   "s": 559.373,
+   "e": 559.51
+  },
+  {
+   "w": "wonder",
+   "s": 559.51,
+   "e": 560.01
+  },
+  {
+   "w": "if",
+   "s": 560.01,
+   "e": 560.173
+  },
+  {
+   "w": "the",
+   "s": 560.173,
+   "e": 560.31
+  },
+  {
+   "w": "luxury",
+   "s": 560.31,
+   "e": 560.835
+  },
+  {
+   "w": "boom",
+   "s": 560.835,
+   "e": 561.148
+  },
+  {
+   "w": "was",
+   "s": 561.148,
+   "e": 561.323
+  },
+  {
+   "w": "over.",
+   "s": 561.323,
+   "e": 561.764
+  },
+  {
+   "w": "In",
+   "s": 562.451,
+   "e": 562.613
+  },
+  {
+   "w": "September,",
+   "s": 562.613,
+   "e": 563.251
+  },
+  {
+   "w": "for",
+   "s": 563.301,
+   "e": 563.413
+  },
+  {
+   "w": "the",
+   "s": 563.413,
+   "e": 563.538
+  },
+  {
+   "w": "first",
+   "s": 563.538,
+   "e": 563.851
+  },
+  {
+   "w": "time",
+   "s": 563.851,
+   "e": 564.201
+  },
+  {
+   "w": "since",
+   "s": 564.201,
+   "e": 564.438
+  },
+  {
+   "w": "twenty",
+   "s": 564.438,
+   "e": 564.751
+  },
+  {
+   "w": "seventeen,",
+   "s": 564.751,
+   "e": 565.601
+  },
+  {
+   "w": "Arnault",
+   "s": 565.713,
+   "e": 566.213
+  },
+  {
+   "w": "dropped",
+   "s": 566.213,
+   "e": 566.601
+  },
+  {
+   "w": "out",
+   "s": 566.601,
+   "e": 566.788
+  },
+  {
+   "w": "of",
+   "s": 566.788,
+   "e": 566.863
+  },
+  {
+   "w": "the",
+   "s": 566.863,
+   "e": 566.988
+  },
+  {
+   "w": "ten",
+   "s": 566.988,
+   "e": 567.363
+  },
+  {
+   "w": "richest",
+   "s": 567.363,
+   "e": 567.826
+  },
+  {
+   "w": "people",
+   "s": 567.826,
+   "e": 568.201
+  },
+  {
+   "w": "in",
+   "s": 568.201,
+   "e": 568.288
+  },
+  {
+   "w": "the",
+   "s": 568.288,
+   "e": 568.376
+  },
+  {
+   "w": "world.",
+   "s": 568.376,
+   "e": 568.829
+  },
+  {
+   "w": "And",
+   "s": 569.479,
+   "e": 569.587
+  },
+  {
+   "w": "according",
+   "s": 569.587,
+   "e": 569.999
+  },
+  {
+   "w": "to",
+   "s": 569.999,
+   "e": 570.149
+  },
+  {
+   "w": "Forbes,",
+   "s": 570.149,
+   "e": 570.674
+  },
+  {
+   "w": "between",
+   "s": 570.724,
+   "e": 571.137
+  },
+  {
+   "w": "March",
+   "s": 571.137,
+   "e": 571.524
+  },
+  {
+   "w": "and",
+   "s": 571.524,
+   "e": 571.662
+  },
+  {
+   "w": "Christmas,",
+   "s": 571.662,
+   "e": 572.249
+  },
+  {
+   "w": "his",
+   "s": 572.324,
+   "e": 572.562
+  },
+  {
+   "w": "family's",
+   "s": 572.562,
+   "e": 573.162
+  },
+  {
+   "w": "fortune",
+   "s": 573.162,
+   "e": 573.637
+  },
+  {
+   "w": "fell",
+   "s": 573.637,
+   "e": 573.949
+  },
+  {
+   "w": "from",
+   "s": 573.949,
+   "e": 574.162
+  },
+  {
+   "w": "one",
+   "s": 574.162,
+   "e": 574.399
+  },
+  {
+   "w": "hundred",
+   "s": 574.399,
+   "e": 574.824
+  },
+  {
+   "w": "and",
+   "s": 574.824,
+   "e": 574.962
+  },
+  {
+   "w": "seventy",
+   "s": 574.962,
+   "e": 575.349
+  },
+  {
+   "w": "one",
+   "s": 575.349,
+   "e": 575.587
+  },
+  {
+   "w": "billion",
+   "s": 575.587,
+   "e": 575.999
+  },
+  {
+   "w": "dollars,",
+   "s": 575.999,
+   "e": 576.574
+  },
+  {
+   "w": "to",
+   "s": 576.649,
+   "e": 576.799
+  },
+  {
+   "w": "around",
+   "s": 576.799,
+   "e": 577.237
+  },
+  {
+   "w": "one",
+   "s": 577.237,
+   "e": 577.474
+  },
+  {
+   "w": "hundred",
+   "s": 577.474,
+   "e": 577.937
+  },
+  {
+   "w": "and",
+   "s": 577.937,
+   "e": 578.074
+  },
+  {
+   "w": "nine",
+   "s": 578.074,
+   "e": 578.399
+  },
+  {
+   "w": "billion.",
+   "s": 578.399,
+   "e": 578.899
+  },
+  {
+   "w": "That",
+   "s": 579.549,
+   "e": 579.686
+  },
+  {
+   "w": "is",
+   "s": 579.686,
+   "e": 579.836
+  },
+  {
+   "w": "more",
+   "s": 579.836,
+   "e": 580.023
+  },
+  {
+   "w": "than",
+   "s": 580.023,
+   "e": 580.211
+  },
+  {
+   "w": "sixty",
+   "s": 580.211,
+   "e": 580.623
+  },
+  {
+   "w": "two",
+   "s": 580.623,
+   "e": 580.848
+  },
+  {
+   "w": "billion",
+   "s": 580.848,
+   "e": 581.286
+  },
+  {
+   "w": "dollars",
+   "s": 581.286,
+   "e": 581.711
+  },
+  {
+   "w": "gone.",
+   "s": 581.711,
+   "e": 582.14
+  },
+  {
+   "w": "Around",
+   "s": 582.453,
+   "e": 582.758
+  },
+  {
+   "w": "two",
+   "s": 582.758,
+   "e": 582.971
+  },
+  {
+   "w": "hundred",
+   "s": 582.971,
+   "e": 583.296
+  },
+  {
+   "w": "million",
+   "s": 583.296,
+   "e": 583.671
+  },
+  {
+   "w": "dollars",
+   "s": 583.671,
+   "e": 584.058
+  },
+  {
+   "w": "a",
+   "s": 584.058,
+   "e": 584.121
+  },
+  {
+   "w": "day.",
+   "s": 584.121,
+   "e": 584.504
+  },
+  {
+   "w": "By",
+   "s": 585.154,
+   "e": 585.308
+  },
+  {
+   "w": "Forbes'",
+   "s": 585.308,
+   "e": 585.67
+  },
+  {
+   "w": "count,",
+   "s": 585.67,
+   "e": 585.97
+  },
+  {
+   "w": "no",
+   "s": 586.045,
+   "e": 586.27
+  },
+  {
+   "w": "one",
+   "s": 586.27,
+   "e": 586.408
+  },
+  {
+   "w": "on",
+   "s": 586.408,
+   "e": 586.57
+  },
+  {
+   "w": "Earth",
+   "s": 586.57,
+   "e": 586.87
+  },
+  {
+   "w": "lost",
+   "s": 586.87,
+   "e": 587.195
+  },
+  {
+   "w": "more",
+   "s": 587.195,
+   "e": 587.42
+  },
+  {
+   "w": "money",
+   "s": 587.42,
+   "e": 587.72
+  },
+  {
+   "w": "this",
+   "s": 587.72,
+   "e": 587.92
+  },
+  {
+   "w": "year.",
+   "s": 587.92,
+   "e": 588.263
+  },
+  {
+   "w": "But",
+   "s": 589.313,
+   "e": 589.398
+  },
+  {
+   "w": "do",
+   "s": 589.398,
+   "e": 589.498
+  },
+  {
+   "w": "not",
+   "s": 589.498,
+   "e": 589.711
+  },
+  {
+   "w": "feel",
+   "s": 589.711,
+   "e": 589.936
+  },
+  {
+   "w": "too",
+   "s": 589.936,
+   "e": 590.148
+  },
+  {
+   "w": "sorry",
+   "s": 590.148,
+   "e": 590.486
+  },
+  {
+   "w": "for",
+   "s": 590.486,
+   "e": 590.661
+  },
+  {
+   "w": "him.",
+   "s": 590.661,
+   "e": 591.004
+  },
+  {
+   "w": "Even",
+   "s": 591.662,
+   "e": 591.975
+  },
+  {
+   "w": "after",
+   "s": 591.975,
+   "e": 592.275
+  },
+  {
+   "w": "the",
+   "s": 592.275,
+   "e": 592.375
+  },
+  {
+   "w": "fall,",
+   "s": 592.375,
+   "e": 592.762
+  },
+  {
+   "w": "Arnault",
+   "s": 592.85,
+   "e": 593.312
+  },
+  {
+   "w": "and",
+   "s": 593.312,
+   "e": 593.425
+  },
+  {
+   "w": "his",
+   "s": 593.425,
+   "e": 593.587
+  },
+  {
+   "w": "family",
+   "s": 593.587,
+   "e": 594.1
+  },
+  {
+   "w": "are",
+   "s": 594.1,
+   "e": 594.275
+  },
+  {
+   "w": "still",
+   "s": 594.275,
+   "e": 594.562
+  },
+  {
+   "w": "worth",
+   "s": 594.562,
+   "e": 594.9
+  },
+  {
+   "w": "more",
+   "s": 594.9,
+   "e": 595.137
+  },
+  {
+   "w": "than",
+   "s": 595.137,
+   "e": 595.312
+  },
+  {
+   "w": "one",
+   "s": 595.312,
+   "e": 595.537
+  },
+  {
+   "w": "hundred",
+   "s": 595.537,
+   "e": 595.975
+  },
+  {
+   "w": "billion",
+   "s": 595.975,
+   "e": 596.412
+  },
+  {
+   "w": "dollars.",
+   "s": 596.412,
+   "e": 597.086
+  },
+  {
+   "w": "LVMH",
+   "s": 597.314,
+   "e": 598.151
+  },
+  {
+   "w": "still",
+   "s": 598.151,
+   "e": 598.439
+  },
+  {
+   "w": "made",
+   "s": 598.439,
+   "e": 598.714
+  },
+  {
+   "w": "more",
+   "s": 598.714,
+   "e": 598.939
+  },
+  {
+   "w": "than",
+   "s": 598.939,
+   "e": 599.164
+  },
+  {
+   "w": "eighty",
+   "s": 599.164,
+   "e": 599.551
+  },
+  {
+   "w": "billion",
+   "s": 599.551,
+   "e": 599.964
+  },
+  {
+   "w": "euros",
+   "s": 599.964,
+   "e": 600.414
+  },
+  {
+   "w": "in",
+   "s": 600.414,
+   "e": 600.576
+  },
+  {
+   "w": "sales",
+   "s": 600.576,
+   "e": 601.014
+  },
+  {
+   "w": "last",
+   "s": 601.014,
+   "e": 601.364
+  },
+  {
+   "w": "year,",
+   "s": 601.364,
+   "e": 601.689
+  },
+  {
+   "w": "and",
+   "s": 601.764,
+   "e": 601.901
+  },
+  {
+   "w": "almost",
+   "s": 601.901,
+   "e": 602.401
+  },
+  {
+   "w": "eleven",
+   "s": 602.401,
+   "e": 602.876
+  },
+  {
+   "w": "billion",
+   "s": 602.876,
+   "e": 603.289
+  },
+  {
+   "w": "euros",
+   "s": 603.289,
+   "e": 603.714
+  },
+  {
+   "w": "in",
+   "s": 603.714,
+   "e": 603.864
+  },
+  {
+   "w": "profit.",
+   "s": 603.864,
+   "e": 604.42
+  },
+  {
+   "w": "It",
+   "s": 604.684,
+   "e": 604.8
+  },
+  {
+   "w": "still",
+   "s": 604.8,
+   "e": 605.063
+  },
+  {
+   "w": "employs",
+   "s": 605.063,
+   "e": 605.6
+  },
+  {
+   "w": "more",
+   "s": 605.6,
+   "e": 605.788
+  },
+  {
+   "w": "than",
+   "s": 605.788,
+   "e": 605.963
+  },
+  {
+   "w": "two",
+   "s": 605.963,
+   "e": 606.25
+  },
+  {
+   "w": "hundred",
+   "s": 606.25,
+   "e": 606.763
+  },
+  {
+   "w": "and",
+   "s": 606.763,
+   "e": 606.9
+  },
+  {
+   "w": "eleven",
+   "s": 606.9,
+   "e": 607.338
+  },
+  {
+   "w": "thousand",
+   "s": 607.338,
+   "e": 607.75
+  },
+  {
+   "w": "people.",
+   "s": 607.75,
+   "e": 608.187
+  },
+  {
+   "w": "And",
+   "s": 608.837,
+   "e": 608.943
+  },
+  {
+   "w": "the",
+   "s": 608.943,
+   "e": 609.03
+  },
+  {
+   "w": "man",
+   "s": 609.03,
+   "e": 609.318
+  },
+  {
+   "w": "who",
+   "s": 609.318,
+   "e": 609.455
+  },
+  {
+   "w": "bought",
+   "s": 609.455,
+   "e": 609.668
+  },
+  {
+   "w": "a",
+   "s": 609.668,
+   "e": 609.768
+  },
+  {
+   "w": "bankrupt",
+   "s": 609.768,
+   "e": 610.318
+  },
+  {
+   "w": "empire",
+   "s": 610.318,
+   "e": 610.905
+  },
+  {
+   "w": "for",
+   "s": 610.905,
+   "e": 611.093
+  },
+  {
+   "w": "one",
+   "s": 611.093,
+   "e": 611.343
+  },
+  {
+   "w": "franc",
+   "s": 611.343,
+   "e": 611.718
+  },
+  {
+   "w": "is",
+   "s": 611.718,
+   "e": 611.905
+  },
+  {
+   "w": "seventy",
+   "s": 611.905,
+   "e": 612.318
+  },
+  {
+   "w": "seven",
+   "s": 612.318,
+   "e": 612.63
+  },
+  {
+   "w": "years",
+   "s": 612.63,
+   "e": 612.93
+  },
+  {
+   "w": "old,",
+   "s": 612.93,
+   "e": 613.305
+  },
+  {
+   "w": "and",
+   "s": 613.355,
+   "e": 613.493
+  },
+  {
+   "w": "still",
+   "s": 613.493,
+   "e": 613.78
+  },
+  {
+   "w": "running",
+   "s": 613.78,
+   "e": 614.155
+  },
+  {
+   "w": "it.",
+   "s": 614.155,
+   "e": 614.387
+  },
+  {
+   "w": "So",
+   "s": 615.068,
+   "e": 615.243
+  },
+  {
+   "w": "what",
+   "s": 615.243,
+   "e": 615.393
+  },
+  {
+   "w": "is",
+   "s": 615.393,
+   "e": 615.53
+  },
+  {
+   "w": "the",
+   "s": 615.53,
+   "e": 615.643
+  },
+  {
+   "w": "real",
+   "s": 615.643,
+   "e": 615.955
+  },
+  {
+   "w": "secret",
+   "s": 615.955,
+   "e": 616.393
+  },
+  {
+   "w": "of",
+   "s": 616.393,
+   "e": 616.493
+  },
+  {
+   "w": "Bernard",
+   "s": 616.493,
+   "e": 616.943
+  },
+  {
+   "w": "Arnault?",
+   "s": 616.943,
+   "e": 617.476
+  },
+  {
+   "w": "Maybe",
+   "s": 618.144,
+   "e": 618.407
+  },
+  {
+   "w": "it",
+   "s": 618.407,
+   "e": 618.494
+  },
+  {
+   "w": "is",
+   "s": 618.494,
+   "e": 618.607
+  },
+  {
+   "w": "that",
+   "s": 618.607,
+   "e": 618.744
+  },
+  {
+   "w": "taxi",
+   "s": 618.744,
+   "e": 619.144
+  },
+  {
+   "w": "ride.",
+   "s": 619.144,
+   "e": 619.547
+  },
+  {
+   "w": "He",
+   "s": 619.845,
+   "e": 619.98
+  },
+  {
+   "w": "understood,",
+   "s": 619.98,
+   "e": 620.63
+  },
+  {
+   "w": "long",
+   "s": 620.717,
+   "e": 621.055
+  },
+  {
+   "w": "before",
+   "s": 621.055,
+   "e": 621.442
+  },
+  {
+   "w": "anyone",
+   "s": 621.442,
+   "e": 621.755
+  },
+  {
+   "w": "else,",
+   "s": 621.755,
+   "e": 622.155
+  },
+  {
+   "w": "that",
+   "s": 622.23,
+   "e": 622.38
+  },
+  {
+   "w": "a",
+   "s": 622.38,
+   "e": 622.492
+  },
+  {
+   "w": "name",
+   "s": 622.492,
+   "e": 622.88
+  },
+  {
+   "w": "can",
+   "s": 622.88,
+   "e": 623.055
+  },
+  {
+   "w": "be",
+   "s": 623.055,
+   "e": 623.217
+  },
+  {
+   "w": "worth",
+   "s": 623.217,
+   "e": 623.567
+  },
+  {
+   "w": "more",
+   "s": 623.567,
+   "e": 623.855
+  },
+  {
+   "w": "than",
+   "s": 623.855,
+   "e": 623.967
+  },
+  {
+   "w": "a",
+   "s": 623.967,
+   "e": 624.067
+  },
+  {
+   "w": "factory.",
+   "s": 624.067,
+   "e": 624.692
+  },
+  {
+   "w": "Presidents",
+   "s": 624.958,
+   "e": 625.449
+  },
+  {
+   "w": "come",
+   "s": 625.449,
+   "e": 625.699
+  },
+  {
+   "w": "and",
+   "s": 625.699,
+   "e": 625.824
+  },
+  {
+   "w": "go.",
+   "s": 625.824,
+   "e": 626.26
+  },
+  {
+   "w": "Dior",
+   "s": 626.753,
+   "e": 627.049
+  },
+  {
+   "w": "stays.",
+   "s": 627.049,
+   "e": 627.61
+  },
+  {
+   "w": "The",
+   "s": 628.26,
+   "e": 628.329
+  },
+  {
+   "w": "question",
+   "s": 628.329,
+   "e": 628.829
+  },
+  {
+   "w": "now",
+   "s": 628.829,
+   "e": 629.167
+  },
+  {
+   "w": "is",
+   "s": 629.167,
+   "e": 629.342
+  },
+  {
+   "w": "whether",
+   "s": 629.342,
+   "e": 629.654
+  },
+  {
+   "w": "that",
+   "s": 629.654,
+   "e": 629.929
+  },
+  {
+   "w": "name",
+   "s": 629.929,
+   "e": 630.254
+  },
+  {
+   "w": "is",
+   "s": 630.254,
+   "e": 630.392
+  },
+  {
+   "w": "strong",
+   "s": 630.392,
+   "e": 630.767
+  },
+  {
+   "w": "enough",
+   "s": 630.767,
+   "e": 631.054
+  },
+  {
+   "w": "to",
+   "s": 631.054,
+   "e": 631.179
+  },
+  {
+   "w": "survive",
+   "s": 631.179,
+   "e": 631.754
+  },
+  {
+   "w": "the",
+   "s": 631.754,
+   "e": 631.892
+  },
+  {
+   "w": "worst",
+   "s": 631.892,
+   "e": 632.229
+  },
+  {
+   "w": "year",
+   "s": 632.229,
+   "e": 632.442
+  },
+  {
+   "w": "of",
+   "s": 632.442,
+   "e": 632.517
+  },
+  {
+   "w": "his",
+   "s": 632.517,
+   "e": 632.679
+  },
+  {
+   "w": "life.",
+   "s": 632.679,
+   "e": 633.108
+  },
+  {
+   "w": "What",
+   "s": 634.158,
+   "e": 634.27
+  },
+  {
+   "w": "do",
+   "s": 634.27,
+   "e": 634.37
+  },
+  {
+   "w": "you",
+   "s": 634.37,
+   "e": 634.483
+  },
+  {
+   "w": "think?",
+   "s": 634.483,
+   "e": 634.989
+  },
+  {
+   "w": "Is",
+   "s": 635.631,
+   "e": 635.797
+  },
+  {
+   "w": "the",
+   "s": 635.797,
+   "e": 635.934
+  },
+  {
+   "w": "wolf",
+   "s": 635.934,
+   "e": 636.247
+  },
+  {
+   "w": "in",
+   "s": 636.247,
+   "e": 636.397
+  },
+  {
+   "w": "cashmere",
+   "s": 636.397,
+   "e": 636.934
+  },
+  {
+   "w": "finished,",
+   "s": 636.934,
+   "e": 637.497
+  },
+  {
+   "w": "or",
+   "s": 637.609,
+   "e": 637.859
+  },
+  {
+   "w": "is",
+   "s": 637.859,
+   "e": 637.997
+  },
+  {
+   "w": "he",
+   "s": 637.997,
+   "e": 638.147
+  },
+  {
+   "w": "about",
+   "s": 638.147,
+   "e": 638.434
+  },
+  {
+   "w": "to",
+   "s": 638.434,
+   "e": 638.547
+  },
+  {
+   "w": "strike",
+   "s": 638.547,
+   "e": 638.872
+  },
+  {
+   "w": "again?",
+   "s": 638.872,
+   "e": 639.321
+  },
+  {
+   "w": "Tell",
+   "s": 639.739,
+   "e": 639.926
+  },
+  {
+   "w": "us",
+   "s": 639.926,
+   "e": 640.076
+  },
+  {
+   "w": "in",
+   "s": 640.076,
+   "e": 640.151
+  },
+  {
+   "w": "the",
+   "s": 640.151,
+   "e": 640.239
+  },
+  {
+   "w": "comments.",
+   "s": 640.239,
+   "e": 640.894
+  },
+  {
+   "w": "And",
+   "s": 641.363,
+   "e": 641.46
+  },
+  {
+   "w": "tell",
+   "s": 641.46,
+   "e": 641.673
+  },
+  {
+   "w": "us",
+   "s": 641.673,
+   "e": 641.823
+  },
+  {
+   "w": "which",
+   "s": 641.823,
+   "e": 642.048
+  },
+  {
+   "w": "empire",
+   "s": 642.048,
+   "e": 642.61
+  },
+  {
+   "w": "we",
+   "s": 642.61,
+   "e": 642.76
+  },
+  {
+   "w": "should",
+   "s": 642.76,
+   "e": 642.91
+  },
+  {
+   "w": "uncover",
+   "s": 642.91,
+   "e": 643.41
+  },
+  {
+   "w": "next.",
+   "s": 643.41,
+   "e": 643.938
+  },
+  {
+   "w": "If",
+   "s": 644.228,
+   "e": 644.369
+  },
+  {
+   "w": "you",
+   "s": 644.369,
+   "e": 644.494
+  },
+  {
+   "w": "enjoyed",
+   "s": 644.494,
+   "e": 644.894
+  },
+  {
+   "w": "this",
+   "s": 644.894,
+   "e": 645.069
+  },
+  {
+   "w": "story,",
+   "s": 645.069,
+   "e": 645.519
+  },
+  {
+   "w": "subscribe",
+   "s": 645.594,
+   "e": 646.169
+  },
+  {
+   "w": "to",
+   "s": 646.169,
+   "e": 646.294
+  },
+  {
+   "w": "Hidden",
+   "s": 646.294,
+   "e": 646.569
+  },
+  {
+   "w": "Empires.",
+   "s": 646.569,
+   "e": 647.284
+  },
+  {
+   "w": "There",
+   "s": 647.597,
+   "e": 647.699
+  },
+  {
+   "w": "is",
+   "s": 647.699,
+   "e": 647.837
+  },
+  {
+   "w": "always",
+   "s": 647.837,
+   "e": 648.174
+  },
+  {
+   "w": "a",
+   "s": 648.174,
+   "e": 648.274
+  },
+  {
+   "w": "secret",
+   "s": 648.274,
+   "e": 648.687
+  },
+  {
+   "w": "behind",
+   "s": 648.687,
+   "e": 649.074
+  },
+  {
+   "w": "the",
+   "s": 649.074,
+   "e": 649.162
+  },
+  {
+   "w": "biggest",
+   "s": 649.162,
+   "e": 649.512
+  },
+  {
+   "w": "names.",
+   "s": 649.512,
+   "e": 650.068
+  }
+ ]
+}
