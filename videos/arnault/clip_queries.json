@@ -1,0 +1,16 @@
+{
+ "taxi": ["new york taxi", "yellow cab city"],
+ "fashion": ["fashion runway", "fashion show catwalk"],
+ "luxury": ["luxury store", "luxury handbag"],
+ "champagne": ["champagne pouring", "champagne bottle"],
+ "factory": ["textile factory", "sewing machines factory"],
+ "money": ["money counting", "euro banknotes"],
+ "stockdown": ["stock market screen red", "trading screen"],
+ "office": ["business meeting", "boardroom"],
+ "paris": ["paris aerial", "paris eiffel tower night"],
+ "newspaper": ["newspaper printing", "reading newspaper"],
+ "court": ["courthouse", "gavel judge"],
+ "jewelry": ["diamond ring", "jewelry close up"],
+ "storm": ["storm clouds", "dark clouds timelapse"],
+ "construction": ["construction site", "building construction crane"]
+}

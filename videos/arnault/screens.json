@@ -1,0 +1,9 @@
+[
+ {"key": "fortune_franc", "url": "https://fortune.com/europe/2024/12/11/bernard-arnault-one-franc-dior-deal-lvmh/", "mark": "for one franc", "domain": "fortune.com"},
+ {"key": "bof_belgian", "url": "https://www.businessoffashion.com/news/news-analysis/frances-richest-man-ends-belgian-move-after-tax-furore/", "mark": "he withdrew his request", "domain": "businessoffashion.com"},
+ {"key": "iw_amf", "url": "https://www.industryweek.com/governance-risk-amp-compliance/french-regulators-fine-lvmh-hermes-stake", "mark": "eight million euros", "domain": "industryweek.com"},
+ {"key": "rte_tiffany", "url": "https://www.rte.ie/news/business/2021/0107/1188279-tiffany-lmvh-deal", "mark": "fifteen point eight billion dollars", "domain": "rte.ie"},
+ {"key": "gcn_top10", "url": "https://www.globalcosmeticsnews.com/bernard-arnault-drops-out-of-worlds-top-10-richest-as-lvmh-faces-luxury-slowdown/", "mark": "ten richest people in the world", "domain": "globalcosmeticsnews.com"},
+ {"key": "rte_notredame", "url": "https://www.rte.ie/news/business/2019/0416/1042851-notre-dame-fire", "mark": "Two hundred million euros", "domain": "rte.ie"},
+ {"key": "upi_racamier", "url": "https://www.upi.com/Archives/1989/11/14/Racamier-fired-by-Vuitton/6017627022800/", "mark": "He lost", "domain": "upi.com"}
+]

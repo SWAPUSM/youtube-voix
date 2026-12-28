@@ -1,0 +1,22 @@
+{
+ "arnault_pt": ["Bernard Arnault", "Bernard Arnault LVMH", "Bernard Arnault 2017"],
+ "roubaix": ["Roubaix", "Roubaix Grand Place", "Roubaix textile mill"],
+ "polytechnique": ["École polytechnique Palaiseau", "École polytechnique"],
+ "newyork": ["New York yellow taxi 1970s", "New York City 1971", "JFK airport"],
+ "palmbeach": ["Palm Beach Florida", "Palm Beach condominiums"],
+ "dior": ["Christian Dior avenue Montaigne", "30 avenue Montaigne Dior", "Dior boutique Paris"],
+ "dior2": ["House of Dior", "Christian Dior 1947"],
+ "boussac": ["Marcel Boussac", "Boussac textile factory"],
+ "bonmarche": ["Le Bon Marché Paris", "Le Bon Marché Rive Gauche"],
+ "vuitton": ["Louis Vuitton Champs-Élysées", "Louis Vuitton Maison Champs-Élysées", "Louis Vuitton store"],
+ "lvmh_hq": ["LVMH headquarters avenue Montaigne", "LVMH 22 avenue Montaigne"],
+ "moet": ["Moët et Chandon Épernay", "Moët Hennessy"],
+ "hermes": ["Hermès Faubourg Saint-Honoré", "Hermès store Paris", "Hermès 24 Faubourg"],
+ "notredame": ["Notre-Dame de Paris fire 2019", "Notre-Dame de Paris restoration", "Notre-Dame de Paris"],
+ "tiffany": ["Tiffany Fifth Avenue", "Tiffany & Co. flagship New York"],
+ "fondation": ["Fondation Louis Vuitton", "Fondation Louis Vuitton Gehry"],
+ "senat": ["Palais du Luxembourg Sénat", "Sénat français hémicycle"],
+ "brussels": ["Brussels Grand Place", "Brussels"],
+ "paris": ["Avenue Montaigne Paris", "Paris Champs-Élysées night"],
+ "brands": ["Sephora store", "Bulgari store", "Fendi Rome Palazzo"]
+}
