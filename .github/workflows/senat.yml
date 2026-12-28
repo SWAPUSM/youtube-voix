@@ -1,0 +1,34 @@
+name: Extrait Senat
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        required: true
+      srt:
+        required: true
+      mp4:
+        required: false
+        default: ""
+      start:
+        required: false
+        default: ""
+      end:
+        required: false
+        default: ""
+permissions:
+  contents: write
+jobs:
+  senat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p videos/${{ inputs.video }}/senat
+          curl -sSL -A "Mozilla/5.0" "${{ inputs.srt }}" -o videos/${{ inputs.video }}/senat/transcript.srt
+          if [ -n "${{ inputs.mp4 }}" ] && [ -n "${{ inputs.start }}" ]; then
+            sudo apt-get -qq install -y ffmpeg >/dev/null
+            ffmpeg -v error -y -ss "${{ inputs.start }}" -to "${{ inputs.end }}" -i "${{ inputs.mp4 }}" -c:v libx264 -preset veryfast -crf 18 -c:a aac -b:a 192k videos/${{ inputs.video }}/senat/clip.mp4
+            ffprobe -v error -show_entries stream=width,height,duration -of csv=p=0 videos/${{ inputs.video }}/senat/clip.mp4
+          fi
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add videos; git commit -m "Extrait Senat [skip ci]" || true; git pull --rebase; git push
