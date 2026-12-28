@@ -247,7 +247,7 @@ P[73] = [hero(28, "fell twenty eight percent", pick="clips:stockdown:1", prefix=
          words(["Worse than", "*2008 and 2020*"], at="Worse than the", cues=["Worse than the financial crisis", "Worse than the pandemic"], size=140)]
 P[74] = [real("vuitton:3", big="Sales slowed in China", cues={"big": "slowed in China"}),
          clip("storm:3", 6, at="And investors started", big="Is the boom over?", cues={"big": "the luxury boom was over"})]
-P[75] = [clip("stockdown:1", 4, big="September 2026", cues={"big": "In September"}),
+P[75] = [clip("storm:4", 1, big="September 2026", cues={"big": "In September"}),
          words(["Out of", "*the top 10*"], at="Arnault dropped out", cues=["dropped out"], size=170, style="stamp")]
 P[76] = [hero(171, "one hundred and seventy one billion dollars", pick="clips:money:0", prefix="$", suffix="B", kicker="Forbes, March 2026", sub="Arnault family"),
          hero(109, "around one hundred and nine billion", at="to around one", pick="clips:storm:0", prefix="$", suffix="B", kicker="Forbes, December 2026", sub="Arnault family")]

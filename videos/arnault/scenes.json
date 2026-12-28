@@ -2077,8 +2077,8 @@
    "p": 75,
    "shots": [
     {
-     "clip": "clips:stockdown:1",
-     "start": 4,
+     "clip": "clips:storm:4",
+     "start": 1,
      "big": "September 2026",
      "cues": {
       "big": "In September"
