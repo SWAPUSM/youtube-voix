@@ -1,0 +1,4496 @@
+1
+00:00:01,000 --> 00:00:04,83999999999990
+jour Monsieur Bernard Arnault, Arnaud, pardon, je rappelle que cette commission d'enquête a été constituée à la demande du
+
+2
+00:00:04,88000000000010 --> 00:00:10,170
+groupe socialiste, écologiste et républicain et a pour rapporteur David Assouline.
+
+3
+00:00:11,030 --> 00:00:17,450
+Monsieur Bernard Arnault, votre parole publique et et et rare et notamment sur
+
+4
+00:00:17,460 --> 00:00:23,810
+la question des économique des médias, la commission apprécie donc que vous auriez pu vous rendre disponible dans
+
+5
+00:00:23,840 --> 00:00:28,040
+des délais relativement brefs pour témoigner devant elle,
+
+6
+00:00:28,040 --> 00:00:33,640
+vous êtes président directeur général et actionnaire majoritaire du groupe LVMH,
+
+7
+00:00:33,640 --> 00:00:39,920
+leader mondial de l'industrie du luxe, je ne peux pas citer l'ensemble des marques que vous détenez et qui incarne la
+
+8
+00:00:39,920 --> 00:00:43,990
+France à l'international, peut-être juste Louis Vuitton,
+
+9
+00:00:43,990 --> 00:00:50,070
+Dior, Tiffany mais également le Château Ikem, l'un des vins les plus prestigieux du monde ce n'est cependant pas pour cette raison peut-être
+
+10
+00:00:50,910 --> 00:01:00,390
+malheureusement, que nous allons que nous nous réunissons ce matin mais
+
+11
+00:01:00,040 --> 00:01:05,090
+nous vous avons demandé de venir ce jour pour votre engagement dans les médias,
+
+12
+00:01:05,090 --> 00:01:10,460
+il remonte à à 19193 avec le rachat du quotidien économique La Tribune,
+
+13
+00:01:10,460 --> 00:01:13,490
+puis l'hebdomadaire Investir en 2007,
+
+14
+00:01:13,490 --> 00:01:20,290
+vous avez cédé la Tribune et fait l'acquisition des Échos puis du Parisien du Parisien Magazine en en 2015 pour
+
+15
+00:01:20,290 --> 00:01:24,050
+constituer la Holding Les Échos, Le Parisien,
+
+16
+00:01:24,050 --> 00:01:31,540
+présidée par Pierre Louette, que nous avons entendu le 2 décembre dernier en plus des titre éponyme,
+
+17
+00:01:31,540 --> 00:01:37,260
+le groupe détient Radio Classique et le mensuel Connaissance des Arts,
+
+18
+00:01:37,260 --> 00:01:40,660
+je ne suis pas exhaustif dans la présentation des des titres,
+
+19
+00:01:40,660 --> 00:01:46,450
+mais peut-être que le rapporteur il y reviendra, si nous avons souhaité vous entendre monsieur Arnault,
+
+20
+00:01:46,450 --> 00:01:53,250
+c'est parce que vous incarnez, avec quelques autres, les grands capitaines d'industrie extérieurs aux médias qui choisissent d'y
+
+21
+00:01:53,250 --> 00:01:57,630
+investir, ce qui constitue une spécificité française,
+
+22
+00:01:57,630 --> 00:02:04,680
+ce qui n'est pas nouvelle qui est assez ancienne, mais qui est évidemment mérite d'être de notre part étudier la
+
+23
+00:02:04,680 --> 00:02:10,740
+commission est donc très impatiente de de vous entendre aujourd'hui je vous propose l'organisation qui est
+
+24
+00:02:10,740 --> 00:02:17,020
+celle que nous suivons en fait à toutes nos auditions, je vais vous donner la parole pendant 10 minutes en vous demandant de respecter les
+
+25
+00:02:17,020 --> 00:02:24,040
+10 minutes tout simplement parce que, après, nous avons un certain nombre de de questions à vous poser et en
+
+26
+00:02:24,160 --> 00:02:30,350
+fonctionnant sous forme de questions-réponses de dialogue sera sans doute plus vif et plus animée et ce
+
+27
+00:02:30,360 --> 00:02:34,630
+qui vous permettra, à travers de bien sûr nos questions de d'aborder des points que vous n'auriez pas pu aborder dans les,
+
+28
+00:02:34,630 --> 00:02:41,110
+dans les 10 minutes les liminaire, je précise que cette douce dit audition et diffusée en Direct sur
+
+29
+00:02:41,110 --> 00:02:46,310
+le site internet du Sénat et elle fera également l'objet d'un compte rendu qui sera publié,
+
+30
+00:02:46,310 --> 00:02:52,580
+enfin je rappelle pour la forme, qu'un faux témoignage devant notre commission d'enquête serait passible des peines prévues aux articles
+
+31
+00:02:52,580 --> 00:02:56,150
+434 13 14 15 du code pénal,
+
+32
+00:02:56,150 --> 00:03:01,430
+je vous précise également qu'il vous appartient, le cas échéant d'indiquer vos éventuels Liens d'intérêts ou conflit d'intérêts,
+
+33
+00:03:01,430 --> 00:03:03,190
+en relation avec l'objet de la commission d'enquête.
+
+34
+00:03:04,710 --> 00:03:07,910
+Je vous invite monsieur Arnault a prêté serment de dire toute la vérité,
+
+35
+00:03:07,910 --> 00:03:12,850
+rien que la vérité en levant la main droite et en disant je le jure,
+
+36
+00:03:12,850 --> 00:03:17,430
+je vous remercie et je vous donne donc la la parole pendant 10000.
+
+37
+00:03:19,470 --> 00:03:24,620
+Monsieur le président, Mesdames et messieurs les sénatrices et le sénateur.
+
+38
+00:03:25,970 --> 00:03:32,550
+On me fait parvenir cette invitation pour vous parler d'un sujet et je vous en remercie,
+
+39
+00:03:32,550 --> 00:03:37,160
+qui sont les médias et leur organisation capitalistique,
+
+40
+00:03:37,160 --> 00:03:43,760
+ce sujet est assez marginal, je dois dire pour commencer pour le groupe que je dirige,
+
+41
+00:03:43,760 --> 00:03:51,000
+j'espère donc que mes propos pourront vous éclairer suffisamment car
+
+42
+00:03:51,000 --> 00:03:57,290
+cette activité n'est pas ma spécialité, et je n'contraire que vous consacrent qu'assez peu de temps,
+
+43
+00:03:57,290 --> 00:04:03,490
+néanmoins depuis le début des années 90 comme le président vient de le rappeler lorsque j'ai
+
+44
+00:04:03,490 --> 00:04:07,010
+pris la direction du groupe LVMH, j'ai pu,
+
+45
+00:04:07,010 --> 00:04:10,990
+d'une part, approcher la réalité économique de leur fonctionnement,
+
+46
+00:04:10,990 --> 00:04:17,830
+mais aussi leurs difficultés lorsque la conjoncture est délicate ou que leur position concurrentielle et
+
+47
+00:04:17,880 --> 00:04:21,580
+moins pertinente, j'ai pu tirer de ces constatations,
+
+48
+00:04:21,580 --> 00:04:28,760
+quelques idées quant au rôle de l'actionnaire que je suis heureux de vous présenter brièvement
+
+49
+00:04:28,990 --> 00:04:33,420
+avec mon oeil d'entrepreneurs avant de répondre à vos questions,
+
+50
+00:04:33,420 --> 00:04:37,940
+d'abord, quels sont les contours du groupe de presse, propriété de LVMH,
+
+51
+00:04:37,940 --> 00:04:42,850
+vous l'avez rappelé c'est essentiellement 4 titres de presse écrite,
+
+52
+00:04:42,850 --> 00:04:46,840
+Les Échos Le Parisien investir sens des déjà,
+
+53
+00:04:46,840 --> 00:04:51,920
+mais aussi des médias ou division audiovisuelle autour de Radio Classique,
+
+54
+00:04:51,920 --> 00:04:56,230
+essentiellement autour de la musique classique avec Mezzo mais dis tu TV,
+
+55
+00:04:56,230 --> 00:05:01,080
+entre autres, ce sont aussi quelques grands salons par exemple Viva Tech,
+
+56
+00:05:01,080 --> 00:05:08,750
+qui donne à la Tech française un rayonnement mondial et ce sont en tout plus de 1600 salariés
+
+57
+00:05:08,970 --> 00:05:15,710
+dont 644 carte de presse, et le chiffre d'affaires tourne autour de 400 millions
+
+58
+00:05:16,190 --> 00:05:20,030
+et malheureusement, les pertes sont substantielles.
+
+59
+00:05:21,340 --> 00:05:27,810
+Cet ensemble s'est constituer lentement et sans plan concerté les titres concernés ont
+
+60
+00:05:27,810 --> 00:05:32,480
+été le plus souvent proposés au groupe par leurs propriétaires, qui souhaitait s'en défaire,
+
+61
+00:05:32,480 --> 00:05:38,940
+soit parce qu'ils avaient échoué à trouver des repreneurs aussi passionné que soit parce qu'ils ne pouvaient plus faire face
+
+62
+00:05:39,210 --> 00:05:41,770
+aux besoins réguliers de liquidités.
+
+63
+00:05:43,190 --> 00:05:48,350
+LVMH a ainsi acquis Radio Classique en 99 alors que Pierre Faure,
+
+64
+00:05:48,350 --> 00:05:52,390
+le président de la Sagem qui l'avait qui en était propriétaire,
+
+65
+00:05:52,390 --> 00:05:59,420
+qui était un ingénieur et pas sur d'une musique classique chercher un repreneur Connaissance des Arts en 2000,
+
+66
+00:05:59,420 --> 00:06:03,180
+lorsque la famille qui le détenait souhaité s'en séparer,
+
+67
+00:06:03,180 --> 00:06:09,620
+Les Échos en 2007 quand le groupe anglais personne voulait le vendre qu'il était alors possible de faire revenir
+
+68
+00:06:09,690 --> 00:06:14,460
+en France, ce qui est le 1er journal économique français,
+
+69
+00:06:14,460 --> 00:06:21,470
+Le Parisien en 2016 lorsque la famille Amaury a estimé ne plus pouvoir en assumer la charge particulièrement lourde
+
+70
+00:06:21,080 --> 00:06:25,320
+pour l'avenir, il a récemment lance donc,
+
+71
+00:06:25,320 --> 00:06:29,360
+Claude Perdriel, un ingénieur comme moi qui a fait de la presse,
+
+72
+00:06:29,360 --> 00:06:35,510
+une des passions de sa vie et qui est très soucieux de voir son oeuvre de presse s'appuyer sur des soutiens solides,
+
+73
+00:06:35,510 --> 00:06:41,990
+a souhaité que LVMH reprennent la part minoritaire appartenant au groupe Renault qui voulait la revente.
+
+74
+00:06:45,760 --> 00:06:49,850
+Alors pourquoi me direz-vous, le groupe LVMH qui tous ces titres.
+
+75
+00:06:51,060 --> 00:06:54,510
+Les Échos Le Parisien Connaissance des Arts, Radio Classique,
+
+76
+00:06:54,510 --> 00:07:01,190
+investir et les autres sont dans leur domaine de fleurons des titres dont le nom résonne
+
+77
+00:07:01,190 --> 00:07:06,350
+dans la culture collective depuis plus de 50 voire de son temps,
+
+78
+00:07:06,350 --> 00:07:12,650
+ce sont des références plurielle, diverse qui sont indissociables des
+
+79
+00:07:12,750 --> 00:07:19,160
+domaines de vie qu'il couvre la vie économique et sa compréhension ne serait pas le même je crois sans
+
+80
+00:07:19,160 --> 00:07:23,710
+Les Échos la vie quotidienne locale et nationale ne serait pas le même sens,
+
+81
+00:07:23,710 --> 00:07:27,670
+Le Parisien aujourd'hui en France qui en assure la couverture,
+
+82
+00:07:27,670 --> 00:07:34,090
+la culture des marchés financiers et l'attractivité des entreprises ne serait pas aussi diffusé en France sans investir et
+
+83
+00:07:34,090 --> 00:07:41,470
+la couverture des événements artistiques ou musicaux ne serait pas aussi riche sans Connaissance des arts ou
+
+84
+00:07:41,530 --> 00:07:47,230
+Radio Classique, ils sont dans des domaines différents irremplaçable,
+
+85
+00:07:47,230 --> 00:07:51,220
+c'est pour cela que le groupe LVMH a accepté de temps à autre,
+
+86
+00:07:51,220 --> 00:07:56,790
+de conforter telle ou telle titres s'il était une référence incontournable,
+
+87
+00:07:56,790 --> 00:08:00,990
+il nous paraissait en effet nécessaire et dans l'intérêt général,
+
+88
+00:08:00,990 --> 00:08:07,230
+devrait à sa pérennité aurait-il survécu s'il n'avait pas reçu l'investissement d'un actionnaire comme
+
+89
+00:08:07,230 --> 00:08:10,770
+LVMH, vous me permettrez d'en douter,
+
+90
+00:08:10,770 --> 00:08:18,050
+compte tenu du nombre de médias qui ont disparu depuis 20 ans et de l'ampleur de révolutions technologiques actuelle leur
+
+91
+00:08:18,680 --> 00:08:22,160
+avenir en dépit de leur qualité étaient pour le moins,
+
+92
+00:08:22,160 --> 00:08:23,320
+à mon avis, incertain.
+
+93
+00:08:25,030 --> 00:08:31,620
+On assiste en effet depuis une dizaine d'années un bouleversement mondial et majeur dans
+
+94
+00:08:31,620 --> 00:08:36,750
+le domaine des médias, de plus en plus de personnes, en particulier chez les jeunes,
+
+95
+00:08:36,750 --> 00:08:40,830
+je vois chez mes enfants remplace la lecture des journaux,
+
+96
+00:08:40,830 --> 00:08:47,250
+des magazines ou la télévision par le regard quotidien sur les écrans sociaux planétaire à travers
+
+97
+00:08:47,250 --> 00:08:53,820
+leur smartphone ou encore des écrans de Netflix et consorts de plus la
+
+98
+00:08:53,820 --> 00:08:59,910
+publicité dépensé dans les médias traditionnels est en chute au profit de ce nouveau média,
+
+99
+00:08:59,910 --> 00:09:06,670
+à l'audience croissante et mondial la pérennité des titres traditionnels dont nous parlons aujourd'hui est
+
+100
+00:09:06,670 --> 00:09:11,020
+donc loin d'être assurée à terme, elle le serait encore moins,
+
+101
+00:09:11,020 --> 00:09:17,730
+je pense, si ces médias n'avait pas d'actionnaires puissants capables de les aider pour faire face à
+
+102
+00:09:17,730 --> 00:09:24,820
+ce défi structurel absolument fondamental qu'il n'est pas évidente surmonter et qui nécessite pour
+
+103
+00:09:24,870 --> 00:09:27,690
+l'affronter des investissements considérables.
+
+104
+00:09:29,020 --> 00:09:33,260
+Permettre à des fleurons français de briller, c'est ce qui anime depuis toujours,
+
+105
+00:09:33,260 --> 00:09:39,540
+LVMH, vous connaissez les maisons du groupe président de mobilité d'en citer
+
+106
+00:09:39,060 --> 00:09:45,840
+quelques-unes, je ne vais pas allonger la liste il y en a 70 depuis la création du groupe
+
+107
+00:09:45,840 --> 00:09:52,190
+LVMH, mon équipe a concentré toute son ascension pour bâtir le 1er groupe de luxe mondial autour
+
+108
+00:09:52,270 --> 00:09:55,990
+de ces maisons artisanale prestigieuse pour l'essentiel française.
+
+109
+00:09:57,850 --> 00:10:01,220
+Nous employons aujourd'hui 175000 personnes dans le monde,
+
+110
+00:10:01,220 --> 00:10:03,510
+dont un peu plus de 40000 en France.
+
+111
+00:10:04,650 --> 00:10:10,490
+Le groupe année plus de 100 sites de productions des manufactures artisanale en France,
+
+112
+00:10:10,490 --> 00:10:14,670
+il est le 1er contributeur à l'impôt sur les sociétés, dans notre pays,
+
+113
+00:10:14,670 --> 00:10:18,560
+bien que son chiffre d'affaires, soit pour l'essentiel,
+
+114
+00:10:18,560 --> 00:10:22,340
+plus de 90 % réalisé hors de France,
+
+115
+00:10:22,340 --> 00:10:26,330
+LVMH a également une place importante dans le mécénat,
+
+116
+00:10:26,330 --> 00:10:31,570
+avec notamment la Fondation Louis Vuitton, tout cela était possible,
+
+117
+00:10:31,570 --> 00:10:35,850
+en s'appuyant sur les valeurs qui animent notre groupe et qui sont au nombre de quatre,
+
+118
+00:10:35,850 --> 00:10:41,230
+je le cite succinctement pour évidemment développer ces thèmes qui sont passionnants,
+
+119
+00:10:41,230 --> 00:10:47,090
+d'abord, la créativité et l'innovation ensuite la recherche permanente de la plus haute qualité.
+
+120
+00:10:49,640 --> 00:10:54,380
+L'esprit entrepreneurial indispensable au succès économique,
+
+121
+00:10:54,380 --> 00:10:58,670
+la motivation personnelle et enfin l'engagement sociétal,
+
+122
+00:10:58,670 --> 00:11:04,150
+social, environnemental qui donnent un sens à notre action,
+
+123
+00:11:04,150 --> 00:11:11,460
+notre relation aux médias, s'inscrit dans cette démarche, investir dans les talents dans l'innovation insuffler
+
+124
+00:11:11,460 --> 00:11:18,430
+de la créativité dans leur héritage patrimonial et un esprit de responsabilité dans leur gestion,
+
+125
+00:11:18,430 --> 00:11:25,010
+alors même si l'activité Meda II constitue qu'une toute petite partie de la réalité économique du groupe,
+
+126
+00:11:25,010 --> 00:11:29,310
+nos valeurs, s'applique-t-elle et c'est sans doute pour cela,
+
+127
+00:11:29,310 --> 00:11:32,490
+c'est ce que je pense qu'à travers les dernières décennies,
+
+128
+00:11:32,490 --> 00:11:36,520
+nous avons été à plusieurs reprises sollicité les vendeurs,
+
+129
+00:11:36,520 --> 00:11:41,050
+les caves et les journalistes concernés voyons sans doute chez LVMH,
+
+130
+00:11:41,050 --> 00:11:43,930
+un ensemble de valeurs qui leur correspond.
+
+131
+00:11:45,850 --> 00:11:52,480
+Pour conclure cette introduction par un mot sur le rôle de LVMH en tant qu'actionnaire du groupe de presse Les
+
+132
+00:11:52,540 --> 00:11:59,790
+Échos-le Parisien, je dirais qu'il consiste essentiellement à accompagner l'adaptation de cette entité face
+
+133
+00:11:59,990 --> 00:12:06,610
+face à la concurrence de plus en plus forte des médias numériques planétaire qui prennent chaque jour plus d'importance pour
+
+134
+00:12:06,620 --> 00:12:13,050
+les Lecteurs, les auditeurs, les annonceurs au détriment des médias plus traditionnels que
+
+135
+00:12:13,050 --> 00:12:17,530
+sont le prêtre, presse écrite, radio ou la télévision,
+
+136
+00:12:17,530 --> 00:12:23,970
+le rôle fondamental de l'actionnaire LVMH pour se faire consiste à aider le groupe Les Échos-le
+
+137
+00:12:23,980 --> 00:12:27,590
+Parisien investir puissamment dans les outils d'avenir,
+
+138
+00:12:27,590 --> 00:12:34,130
+le web, le mobile les nouveaux formats afin de ne pas se laisser éclipser trop vite par les médias numériques
+
+139
+00:12:34,130 --> 00:12:40,110
+mondiaux qui sont chaque jour plus puissants et plus suivi par nos concitoyens,
+
+140
+00:12:40,110 --> 00:12:44,030
+pour y parvenir le plus efficacement possible au plan opérationnel,
+
+141
+00:12:44,030 --> 00:12:48,850
+LVMH a donné à la direction de son pôle média, dirigée par Pierre Louette,
+
+142
+00:12:48,850 --> 00:12:55,790
+que vous connaissez une totale autonomie, la même qui caractérise la méthode de gestion décentralisée
+
+143
+00:12:55,790 --> 00:12:59,180
+de notre groupe et qui s'applique à chacune de ces maisons.
+
+144
+00:13:00,330 --> 00:13:01,920
+Voilà quelques mots.
+
+145
+00:13:03,770 --> 00:13:10,010
+Aussi monsieur Arnault pour cette présentation, nous allons revenir à travers nos questions sur un certain nombre de points que vous avez
+
+146
+00:13:11,460 --> 00:13:15,350
+abordés dans votre présentation, nous allons commencer les questions par celle du rapporteur David Assouline.
+
+147
+00:13:19,120 --> 00:13:20,970
+Bonjour, monsieur.
+
+148
+00:13:23,430 --> 00:13:33,250
+Vous avez exposé les activités que vous avez dans le domaine des médias,
+
+149
+00:13:33,250 --> 00:13:39,680
+à l'inverse de d'une audition qui a eu lieu hier, ce n'est pas l'ampleur de
+
+150
+00:13:39,690 --> 00:13:46,280
+ces acquisitions qui fait l'objet de votre témoignage devant notre
+
+151
+00:13:46,480 --> 00:13:51,850
+commission d'enquête, c'est-à-dire une énorme concentration dans le domaine des médias.
+
+152
+00:13:52,590 --> 00:13:56,710
+Car la liste est relativement brève,
+
+153
+00:13:56,710 --> 00:14:00,010
+Les Échos, Le Parisien aujourd'hui en France, investir,
+
+154
+00:14:00,010 --> 00:14:03,250
+Radio Classique, connaissance des armes mais aussi Boursier point com.
+
+155
+00:14:05,130 --> 00:14:10,050
+C. D. : des prises de contrôles ciblés.
+
+156
+00:14:12,280 --> 00:14:17,080
+Et avec quand même des ambitions,
+
+157
+00:14:17,080 --> 00:14:23,660
+me dit-on et lis en ce moment dans d'autres d'un show sur
+
+158
+00:14:23,670 --> 00:14:27,980
+d'autres médias, on y reviendra, en tous les cas,
+
+159
+00:14:27,980 --> 00:14:32,280
+ce qui nous intéresse, c'est que vous êtes.
+
+160
+00:14:34,960 --> 00:14:42,420
+La l'un, un instant, on a dit, la plus grande fortune du monde votre
+
+161
+00:14:42,510 --> 00:14:48,860
+groupe est puissant, il a des activités de nombreuses employées dans le monde,
+
+162
+00:14:48,860 --> 00:14:55,740
+un succès incroyable et même dans ces moments de pandémie il il augmente ses bénéfices
+
+163
+00:14:55,750 --> 00:14:59,320
+de façon tout à fait incroyable donc.
+
+164
+00:15:03,910 --> 00:15:11,010
+On a du mal à penser que, une activité qui plutôt vous avez dû capitaliser etc
+
+165
+00:15:11,070 --> 00:15:17,020
+parce que elle n'est pas bénéficiaire du tout dans le dans le
+
+166
+00:15:17,020 --> 00:15:21,850
+domaine de médias et alors que ce n'est pas votre métier, ça vous l'assumez,
+
+167
+00:15:21,850 --> 00:15:24,620
+vous, vous avez choisi de.
+
+168
+00:15:27,510 --> 00:15:35,120
+D'investir dans des médias comme ça pour pour faire oeuvre de de d'intérêt
+
+169
+00:15:35,120 --> 00:15:39,150
+public d'intérêt général, bien entendu,
+
+170
+00:15:39,150 --> 00:15:45,520
+qu'il doit y avoir un un intérêt lié aussi à vos activités et c'est ça
+
+171
+00:15:45,590 --> 00:15:52,680
+notre interrogation, c'est comment, pourquoi des grands industriels
+
+172
+00:15:52,970 --> 00:15:59,470
+dans des domaines tout à fait différent, vous c'est le luxe, mais il y a le BTP pour la il y a l'armement pour
+
+173
+00:15:59,470 --> 00:16:04,040
+l'autre, etc, vous vous intéressez aux médias,
+
+174
+00:16:04,040 --> 00:16:10,570
+donc est-ce que vous pouvez nous préciser un peu plus cet intérêt notamment avec ce qui
+
+175
+00:16:10,980 --> 00:16:17,940
+est sûr, à la dans le débat public sur la place publique et même avec des faits que je citerai quand
+
+176
+00:16:17,940 --> 00:16:22,580
+on dit que cette un moyen d'influence que c'est un alors,
+
+177
+00:16:22,580 --> 00:16:29,310
+vous pouvez appeler ça le rayonnement pour moi d'influence est aussi un moyen
+
+178
+00:16:29,460 --> 00:16:35,960
+de contrôler un peu ce que l'on peut dire de bien ou de mal sur les activités commerciales que
+
+179
+00:16:36,010 --> 00:16:36,510
+vous avez.
+
+180
+00:16:38,790 --> 00:16:41,130
+Dans la presse, que répondez-vous à cela.
+
+181
+00:16:43,640 --> 00:16:45,360
+La trouvaille du pouvoir.
+
+182
+00:16:45,710 --> 00:16:47,450
+Le groupe LVMH.
+
+183
+00:16:49,040 --> 00:16:54,850
+S'intéresse, comme je l'ai dit dans ma petite introduction au fleuron français.
+
+184
+00:16:57,110 --> 00:17:01,080
+Ces groupes de presse en font partie, compte,
+
+185
+00:17:01,080 --> 00:17:03,720
+il s'est agi d'investir dans ces groupes de presse.
+
+186
+00:17:05,970 --> 00:17:12,530
+Qui représente certes une activité déficitaire mais extrêmement faible,
+
+187
+00:17:12,530 --> 00:17:16,910
+on va leur absolue par rapport à l'ensemble du groupe,
+
+188
+00:17:16,910 --> 00:17:19,640
+il nous est apparu nécessaire.
+
+189
+00:17:20,220 --> 00:17:20,060
+Et.
+
+190
+00:17:21,970 --> 00:17:25,150
+Dans l'intérêt général de le faire,
+
+191
+00:17:25,150 --> 00:17:31,580
+d'autant que, sinon, certains de ces titres n'aurait peut-être pas survécu et que
+
+192
+00:17:33,330 --> 00:17:34,390
+vous parlez d'influence.
+
+193
+00:17:36,740 --> 00:17:41,830
+Notre groupe n'a aucune relation économique avec les pouvoirs publics,
+
+194
+00:17:41,830 --> 00:17:48,260
+les marchés publics, nous sommes 90 % plus de 90 % de notre chiffre d'affaires se fait en dehors de France,
+
+195
+00:17:48,260 --> 00:17:49,910
+donc, on voit mal pourquoi.
+
+196
+00:17:52,040 --> 00:17:58,030
+Une activité comme celle-là que je plutôt en ce qui me concerne.
+
+197
+00:17:59,270 --> 00:18:05,640
+Je ne veux pas être péjoratif, d'ailleurs, mais du côté du mécénat peut nous donner une
+
+198
+00:18:05,640 --> 00:18:08,840
+influence quelconque en ce qui concerne la marge de nos affaires,
+
+199
+00:18:08,840 --> 00:18:11,690
+qui n'est en rien lié aux pouvoirs publics.
+
+200
+00:18:13,010 --> 00:18:19,590
+Donc si vous voulez, je sais bien qu'il y a une opinion générale qui est de dire :
+
+201
+00:18:19,590 --> 00:18:26,470
+les investisseurs dans la presse sont des hommes de médias qui veulent intervenir
+
+202
+00:18:27,050 --> 00:18:31,130
+mais dans quel but, en ce qui nous concerne, on ne voit pas l'objectif.
+
+203
+00:18:32,010 --> 00:18:34,240
+L'objectif pour nous.
+
+204
+00:18:34,750 --> 00:18:41,760
+C'est de faire en sorte que ces entreprises réussissent à redevenir rentable
+
+205
+00:18:42,080 --> 00:18:49,410
+d'ailleurs ce qui est atteint aujourd'hui cette année pour la première fois depuis 10 ans par Les Échos et de
+
+206
+00:18:49,470 --> 00:18:53,550
+faire en sorte que ce petit groupe de presse prospère.
+
+207
+00:18:53,840 --> 00:18:57,110
+Voilà le.
+
+208
+00:18:57,990 --> 00:19:00,370
+Ce c'est notre objectif ne peut pas plus loin.
+
+209
+00:19:03,890 --> 00:19:10,320
+Vous savez que, il y a eu un certain nombre de de reproches dans la
+
+210
+00:19:10,040 --> 00:19:17,330
+façon dont vous avez interféré dans des activités de presse je donne
+
+211
+00:19:18,020 --> 00:19:25,000
+plusieurs exemples, vous vous souvenez qu'à la suite de cette une de Libération vous
+
+212
+00:19:25,170 --> 00:19:32,910
+concernant, où vous avez supprimé l'ensemble de la publicité de LVMH,
+
+213
+00:19:32,910 --> 00:19:39,410
+avec 150000 euros de publicité en moins pour le quotidien de la part du groupe en
+
+214
+00:19:39,050 --> 00:19:45,920
+novembre 2 ans c'était en septembre 2012, en novembre 2017 il y avait une enquête du monde
+
+215
+00:19:46,140 --> 00:19:51,660
+etc, toujours concernant les parts des Spurs et.
+
+216
+00:19:54,750 --> 00:20:01,550
+Le monde a été privé de publicité aussi pour une hauteur estimée à 600000 euros.
+
+217
+00:20:04,920 --> 00:20:05,540
+Vous confirmez.
+
+218
+00:20:07,380 --> 00:20:08,000
+Le monde entier.
+
+219
+00:20:08,190 --> 00:20:09,230
+Que ça peut être.
+
+220
+00:20:10,070 --> 00:20:11,360
+Pour le monde, c'est.
+
+221
+00:20:13,180 --> 00:20:19,660
+En ce qui concerne Libération est ce que vous avez vu la une en question est ce que vous aviez le
+
+222
+00:20:19,740 --> 00:20:21,430
+Monsieur le Sénateur la une en question.
+
+223
+00:20:23,580 --> 00:20:31,110
+Vous avez vu ça, ça vous avez paru tout à fait normal d'avoir un titre aussi agressif contre
+
+224
+00:20:31,190 --> 00:20:37,620
+la premières entreprises françaises pour une motivation fausse hein parce que j'ai jamais eu l'intention de devenir un
+
+225
+00:20:37,070 --> 00:20:39,060
+résident fiscal belge ça c'était.
+
+226
+00:20:41,030 --> 00:20:42,110
+Fantasme encore une fois.
+
+227
+00:20:43,040 --> 00:20:49,830
+ça, ça vous aurez plus d'avoir ça et non seulement il fallait accepter cette
+
+228
+00:20:49,940 --> 00:20:50,260
+une.
+
+229
+00:20:53,990 --> 00:20:58,820
+On faisait quasiment jamais de publicité dans Libération et les Lecteurs de Libération sont polluées,
+
+230
+00:20:58,820 --> 00:20:59,630
+les clients du groupe.
+
+231
+00:21:00,750 --> 00:21:05,250
+Donc on a dit : voilà, on s'est vengé en faisant plus de publicité, mais on en faisait déjà quasiment pas,
+
+232
+00:21:05,250 --> 00:21:06,630
+donc tout ça c'est.
+
+233
+00:21:08,840 --> 00:21:12,020
+Alors je me suis plaint effectivement j'ai appelé le, le directeur de l'époque,
+
+234
+00:21:12,020 --> 00:21:15,070
+je ne sais plus qui c'était en le lisant Libération.
+
+235
+00:21:15,450 --> 00:21:19,050
+Non, c'est incroyable de pouvoir traiter.
+
+236
+00:21:20,950 --> 00:21:25,260
+Des plus grosses entreprises françaises et son actionnaire son dirigeant de de cette façon,
+
+237
+00:21:25,260 --> 00:21:27,640
+je ne sais pas, peut-être que vous trouvez ça bien mais c'est rien.
+
+238
+00:21:27,840 --> 00:21:31,140
+Mais je, je, je, je ne suis pas là pour pour vous dire si,
+
+239
+00:21:31,140 --> 00:21:37,460
+si, je trouve ça bien ou pas bien et d'ailleurs je vous avez absolument le le le
+
+240
+00:21:37,580 --> 00:21:44,870
+droit plein et entier d'être choqué d'être pas d'accord avec la façon dont la presse peut
+
+241
+00:21:45,000 --> 00:21:51,540
+traiter ou votre personne ou vos activités mais le le sujet que que l'on traite la
+
+242
+00:21:52,270 --> 00:21:58,370
+indépendamment des personnes, c'est le sujet des possibilités par la puissance économique ou
+
+243
+00:21:58,380 --> 00:22:04,820
+financière d'utiliser cela pour interférer sur la liberté de la presse parce que
+
+244
+00:22:05,130 --> 00:22:06,120
+il y a pas d'autres moyens.
+
+245
+00:22:06,320 --> 00:22:11,590
+Oui mais est ce que gazon anglais, je vous avais est ce que vous avez d'autres exemples je finis sur le monde,
+
+246
+00:22:11,590 --> 00:22:16,130
+je vous du CFO et et sur Libération, de toute façon on faisait pas de publicité,
+
+247
+00:22:16,130 --> 00:22:17,570
+alors où est le problème.
+
+248
+00:22:17,860 --> 00:22:21,240
+Bien non mais j'ai, moi je vous réponds oui je,
+
+249
+00:22:21,240 --> 00:22:23,110
+je répète, je répète.
+
+250
+00:22:23,260 --> 00:22:28,090
+Mais est-ce que vous avez d'autres monsieur le sénateur, est ce que vous êtes d'autres exemples à me à me montrer.
+
+251
+00:22:28,470 --> 00:22:35,260
+Alors ensuite il y a quelque chose qui a fait un peu plus l'actualité c'est c'est ces
+
+252
+00:22:35,260 --> 00:22:40,170
+derniers jours d'ailleurs, mais je pense que cela vous le reconnaîtrez.
+
+253
+00:22:41,230 --> 00:22:42,000
+Il y a eu.
+
+254
+00:22:44,460 --> 00:22:46,920
+D'embaucher, on va dire en tous les cas de missionner.
+
+255
+00:22:48,480 --> 00:22:55,290
+Par votre groupe Monsieur Bernard quoi Squarcini pour enquêter sur la vie privée
+
+256
+00:22:56,080 --> 00:23:02,290
+et sur la vie tout court de monsieur Ruffin qui était en train de faire un film qui va
+
+257
+00:23:02,410 --> 00:23:03,230
+ça sa primaire.
+
+258
+00:23:03,350 --> 00:23:08,510
+C'est pas trop au plus tard, je répète, je ne juge pas telle ou telle chose,
+
+259
+00:23:08,510 --> 00:23:12,560
+je je suis factuel et je vous pose la question :
+
+260
+00:23:12,560 --> 00:23:13,670
+la justice.
+
+261
+00:23:14,520 --> 00:23:21,030
+A acté le fait qu'il y avait eu cela et a proposé que
+
+262
+00:23:21,510 --> 00:23:28,360
+moyennant le versement de 10 millions que vous avez accepté l'affaire sera Close me
+
+263
+00:23:28,470 --> 00:23:35,010
+confirmer cela, pourquoi, comment, quelle suite vous avez donnés vous-même dans votre entreprise à à cette
+
+264
+00:23:35,010 --> 00:23:35,430
+affaire.
+
+265
+00:23:36,070 --> 00:23:43,110
+Non, dans cette affaire, d'abord il faut savoir que c'est la justice qui
+
+266
+00:23:43,130 --> 00:23:49,650
+a proposé au service juridique de LVMH, cette formule de C. j'ai
+
+267
+00:23:49,920 --> 00:23:57,320
+dû s'agit et enfin de de d'accord conventionnel Sion général
+
+268
+00:23:57,450 --> 00:24:05,270
+d'intérêt public, on n'avait pas demandé c'est le juge qui l'a proposé et,
+
+269
+00:24:05,270 --> 00:24:11,130
+dans ce document que vous pouvez consulter, nous n'avons reconnu aucune culpabilité.
+
+270
+00:24:12,270 --> 00:24:19,320
+Donc je réfute toute culpabilité, ce qui a été approuvé par la justice française dans ce dossier si
+
+271
+00:24:19,420 --> 00:24:23,030
+vous essayez d'insinuer qu'on est coupable, en quoi que ce soit dans cette affaire,
+
+272
+00:24:23,030 --> 00:24:27,230
+je sénateur, je vous invite à lire la décision de justice.
+
+273
+00:24:29,030 --> 00:24:34,060
+Je répète, je ne suis pas, je ne suis pas dans dans un dialogue personnel avec vous,
+
+274
+00:24:34,060 --> 00:24:39,690
+je dis ce qui est et je vous demande de réagir justement,
+
+275
+00:24:39,690 --> 00:24:45,930
+je vous donne la possibilité de donner des explications, et donc je vous avez accepté de
+
+276
+00:24:45,960 --> 00:24:50,340
+donner 10 millions pour quelque chose où il n'y a aucun sujet pour vous,
+
+277
+00:24:50,340 --> 00:24:52,070
+c'était comme ça, on a.
+
+278
+00:24:52,560 --> 00:24:59,060
+On a le le le le le juge nous a proposé cette transaction afin d'éviter que
+
+279
+00:24:59,060 --> 00:25:04,920
+nous soyons pris dans cette affaire à laquelle on n'avait rien à voir,
+
+280
+00:25:04,920 --> 00:25:07,310
+et notamment aucune responsabilité.
+
+281
+00:25:08,020 --> 00:25:08,410
+Voilà.
+
+282
+00:25:10,070 --> 00:25:14,650
+Quant à monsieur Ruffin monsieur Ruffin, tout le monde connaît,
+
+283
+00:25:14,650 --> 00:25:20,770
+c'est quelqu'un de très brillants, qui est d'extrême gauche et pour lequel le groupe LVMH depuis toujours.
+
+284
+00:25:22,650 --> 00:25:27,850
+Est un épouvantail alors pourquoi sommes-nous un épouvantail parce que nous sommes français,
+
+285
+00:25:27,850 --> 00:25:34,790
+parce qu'on embauche en France parce qu'on crée des ateliers en France et que c'est un contre-exemple tellement flagrant
+
+286
+00:25:34,980 --> 00:25:39,990
+pour sa stratégie de communication qu'il est obligé d'essayer de trouver des poux dans la tête,
+
+287
+00:25:39,990 --> 00:25:45,420
+partout, et si on a essayé d'éviter que monsieur Ruffin lors d'une assemblée générale.
+
+288
+00:25:46,350 --> 00:25:46,640
+Ou.
+
+289
+00:25:47,040 --> 00:25:50,810
+Il avait prévu de venir pour en farine et tout le monde puisse entrer dans la salle.
+
+290
+00:25:51,770 --> 00:25:55,730
+Franchement pas le problème non mais.
+
+291
+00:25:57,530 --> 00:26:03,440
+Je crois qu'on est pas sur le le le Mali, le 2 sur la même longueur donc de réflexion je,
+
+292
+00:26:03,440 --> 00:26:10,040
+je, je répète, ce qui nous intéresse ici, c'est de voir les possibles interférences de
+
+293
+00:26:10,570 --> 00:26:14,450
+de la de puissance économique sur la liberté d'expression,
+
+294
+00:26:14,450 --> 00:26:19,650
+la liberté de la presse, les faits que nous où je parle, je les invente pas c'est pas moi qui a été les chercher,
+
+295
+00:26:19,650 --> 00:26:24,510
+ils sont là, et donc ce que je sais c'est que monsieur Ruffin dans cette affaire,
+
+296
+00:26:24,510 --> 00:26:29,040
+lui, n'accepte pas le jugement, c'est-à-dire qu'il est et que vous,
+
+297
+00:26:29,040 --> 00:26:36,170
+vous vous l'acceptez-vous donner 10 millions uniquement parce que vous considérez que c'est une c'est-à-dire
+
+298
+00:26:36,170 --> 00:26:37,070
+que maintenant si quelqu'un.
+
+299
+00:26:39,650 --> 00:26:46,010
+Vous attaque, alors que les faits sont infondées, pour pas qu'il y a une affaire c'est ça pour
+
+300
+00:26:46,040 --> 00:26:50,550
+pas qu'on en parle, hé bien vous donner du 1000000, je, je, je pense pas que c'est complètement comme ça,
+
+301
+00:26:50,550 --> 00:26:54,060
+mais la presse a documenter les choses, chacun se fait une opinion,
+
+302
+00:26:54,060 --> 00:27:00,890
+mais j'ai, moi j'ai eu votre réponse et ça et c'est, on peut continuer cette audition sur
+
+303
+00:27:01,520 --> 00:27:07,040
+des questions qui touchent un peu plus à à vous,
+
+304
+00:27:07,040 --> 00:27:12,640
+vous me confirmez que que vous êtes encore une participation dans l'opinion avec l'on a l'opinion.
+
+305
+00:27:12,960 --> 00:27:13,220
+La ville.
+
+306
+00:27:13,080 --> 00:27:14,750
+Le journal L'opinion.
+
+307
+00:27:16,060 --> 00:27:19,630
+Ah oui, on a un investissement tout à fait minoritaire dans l'opinion.
+
+308
+00:27:20,340 --> 00:27:23,090
+C'est moi j'ai vannes 4 8 %.
+
+309
+00:27:25,520 --> 00:27:30,040
+Alors ensuite il y a, il y a la régie publicitaire,
+
+310
+00:27:30,040 --> 00:27:36,640
+comment la régie publicitaire du groupe Le Parisien Les Échos agit vis-à-vis des marques du groupe LVMH.
+
+311
+00:27:38,960 --> 00:27:45,060
+Comme la régie publicitaire de tout organisme de presse et là,
+
+312
+00:27:45,060 --> 00:27:51,720
+des relations avec les marques, elle essaye de les convaincre d'acheter des publicités donc
+
+313
+00:27:51,860 --> 00:27:54,950
+prendre leur dans leurs journaux et d'ailleurs, si vous voulez,
+
+314
+00:27:54,950 --> 00:28:01,450
+je ne sais pas si vous avez posé avec eux sur un Pierre Louette, mais il se plaint régulièrement du fait que nos
+
+315
+00:28:01,510 --> 00:28:05,440
+marques n'investissent pas assez et plus dans d'autres médias,
+
+316
+00:28:05,440 --> 00:28:12,120
+donc problème là c'est plutôt le fait que le groupe est sous investisseurs par
+
+317
+00:28:12,120 --> 00:28:16,410
+rapport aux autres dans les magazines du groupe et ça vous pouvez le vérifier,
+
+318
+00:28:16,410 --> 00:28:17,340
+je peux vous avez chiffre.
+
+319
+00:28:20,650 --> 00:28:26,850
+Pouvez-vous nous préciser les raisons qui vous ont poussé à dénoncer le pacte d'actionnaires qui vous vouliez,
+
+320
+00:28:26,850 --> 00:28:31,560
+Arnaud Lagardère, en septembre dernier, autre autre acteur industriel,
+
+321
+00:28:31,560 --> 00:28:34,040
+mais qui est investi dans le dans la presse.
+
+322
+00:28:38,130 --> 00:28:44,770
+Arnaud Lagardère, essayer de le soutenir, je l'ai soutenu et on arrivait
+
+323
+00:28:44,770 --> 00:28:50,960
+à un moment où il avait choisi un autre partenaire,
+
+324
+00:28:50,960 --> 00:28:55,440
+le tout pour son organisation capitalistique,
+
+325
+00:28:55,440 --> 00:29:02,310
+donc je crois qu'on a été associé dans une société en
+
+326
+00:29:02,790 --> 00:29:08,760
+commandite et qui a été ensuite transformé dans une société normale,
+
+327
+00:29:08,760 --> 00:29:15,380
+donc à partir de, il y avait plus de commandites et plus tellement d'intérêt d'avoir d'accord
+
+328
+00:29:15,520 --> 00:29:21,640
+particulier avec lui, puisqu'il devenait président directeur général d'une
+
+329
+00:29:21,640 --> 00:29:25,380
+société anonyme, si, si je me rappelle bien de la structure qui a été fait,
+
+330
+00:29:25,380 --> 00:29:25,540
+voilà.
+
+331
+00:29:27,560 --> 00:29:31,540
+Alors c'est c'est c'est sur le, sur le même sujet,
+
+332
+00:29:31,540 --> 00:29:33,930
+parce qu'il est très, très lié à.
+
+333
+00:29:37,290 --> 00:29:43,580
+Y compris à l'audition que nous avons eue hier et que nous aurons plus tard avec monsieur Lagardère pour
+
+334
+00:29:43,580 --> 00:29:47,980
+qu'on comprenne bien, il faut y compris ce qui va se passer,
+
+335
+00:29:47,980 --> 00:29:50,640
+pouvez-vous nous dire bon, vous étiez-vous.
+
+336
+00:29:52,620 --> 00:29:53,170
+Partisan.
+
+337
+00:29:53,910 --> 00:29:54,390
+De.
+
+338
+00:29:55,530 --> 00:30:01,810
+Prendre les parts chez Lagardère que finalement Bolloré monsieur Bolloré a obtenu.
+
+339
+00:30:04,070 --> 00:30:08,560
+Pouvez-vous nous raconter un petit peu ce qui s'est passé et à votre avis,
+
+340
+00:30:08,560 --> 00:30:10,070
+en tous les cas au moins, à votre avis.
+
+341
+00:30:12,120 --> 00:30:12,040
+Ce.
+
+342
+00:30:13,160 --> 00:30:13,620
+Il y a fait.
+
+343
+00:30:15,240 --> 00:30:18,000
+Un autre choix a été fait par monsieur Lagardère.
+
+344
+00:30:19,660 --> 00:30:23,930
+Pensez-vous inévitable l'OPA qui aura lieu le mois prochain,
+
+345
+00:30:23,930 --> 00:30:24,710
+probablement.
+
+346
+00:30:26,980 --> 00:30:28,390
+Le groupe Lagardère.
+
+347
+00:30:30,250 --> 00:30:31,940
+De de.
+
+348
+00:30:32,490 --> 00:30:36,350
+Du groupe Bolloré sur le groupe Lagardère,
+
+349
+00:30:36,350 --> 00:30:42,310
+Europe 1 Paris Match, Journal du dimanche et les maisons d'édition.
+
+350
+00:30:44,530 --> 00:30:51,150
+écoutez la quand Arnaud Lagardère m'a appelé il y a 2 ans,
+
+351
+00:30:51,150 --> 00:30:57,310
+c'est parce qu'il était confronté à un activiste si je me rappelle bien,
+
+352
+00:30:57,310 --> 00:31:02,670
+qui était entrée dans son capital, il m'a donc demandé si j'étais prêt,
+
+353
+00:31:02,670 --> 00:31:09,780
+ça c'est pas LVMH assez ma société familiale participez dans sa société
+
+354
+00:31:10,590 --> 00:31:15,720
+personnelle en commandite le seuil de pas me tromper,
+
+355
+00:31:15,720 --> 00:31:19,950
+enfin on était donc là pour le soutenir,
+
+356
+00:31:19,950 --> 00:31:27,160
+et face à cet actionnaire activiste ensuite les choses ont évolué et,
+
+357
+00:31:27,160 --> 00:31:33,750
+finalement, je crois que Arnaud Lagardère a passé un accord qui
+
+358
+00:31:33,080 --> 00:31:39,180
+est maintenant tout à fait public avec le groupe de Vincent Bolloré,
+
+359
+00:31:39,180 --> 00:31:45,610
+qui donc notre présence dans cette société-là était moins évidente et
+
+360
+00:31:45,680 --> 00:31:53,410
+nous sommes aujourd'hui actionnaire actionnaire je crois 10 % de la société anonyme
+
+361
+00:31:53,480 --> 00:31:55,660
+qui en résultent, alors voilà à peu près.
+
+362
+00:31:58,640 --> 00:32:05,720
+Il y a, il y a une incongruité souvent dans dans nos réflexion parce que on suit
+
+363
+00:32:05,840 --> 00:32:07,040
+sur la question des aides à la presse.
+
+364
+00:32:08,120 --> 00:32:08,350
+Oui.
+
+365
+00:32:11,010 --> 00:32:18,430
+Pensez-vous que ces aides à la presse ou distribués de façon juste ou équitable alors
+
+366
+00:32:18,430 --> 00:32:22,860
+que votre groupe qui a quand même une certaine sécurité.
+
+367
+00:32:24,090 --> 00:32:25,610
+Et le 2.
+
+368
+00:32:25,850 --> 00:32:29,710
+De loin encore le principal bénéficiaire avec.
+
+369
+00:32:33,250 --> 00:32:39,950
+Ils ont déjà un peu plus de 2 fois plus que le deuxième qui en bénéficient que Le Figaro et Le
+
+370
+00:32:40,070 --> 00:32:40,890
+Monde etc.
+
+371
+00:32:43,230 --> 00:32:46,080
+Je connais mal le calcul de la de la presse, moi le le principe.
+
+372
+00:32:47,870 --> 00:32:48,760
+Quelle journée à jouer.
+
+373
+00:32:49,930 --> 00:32:56,180
+Vous avez peut-être réfléchi qui serait de de faire de la discrimination entre telle ou telle
+
+374
+00:32:56,930 --> 00:33:03,220
+parce que son actionnaire et plus ou moins solides, ça je ne vois pas très bien comment ça
+
+375
+00:33:03,250 --> 00:33:05,740
+peut se justifier ou on fait des aides à la presse.
+
+376
+00:33:07,000 --> 00:33:12,020
+à ce moment-là, il faut que ça se fasse de manière un peu oecuménique où on n'en fait pas du tout,
+
+377
+00:33:12,020 --> 00:33:13,060
+alors ce qu'il peut aussi se défend.
+
+378
+00:33:14,060 --> 00:33:15,020
+Mais.
+
+379
+00:33:16,260 --> 00:33:20,280
+Après, comment vous allez choisir entre telle actionnaires ce qu'il est assez solide,
+
+380
+00:33:20,280 --> 00:33:23,570
+de l'autre, j'ai moins solide, donc on va donner moi, enfin,
+
+381
+00:33:23,570 --> 00:33:24,310
+on est parti.
+
+382
+00:33:25,480 --> 00:33:25,980
+Quelque chose.
+
+383
+00:33:26,930 --> 00:33:31,710
+C'est juste le principe, on va voir ce qui le plus plus à ceux qui en ont le moins,
+
+384
+00:33:31,710 --> 00:33:32,980
+peut-être qu'on peut imaginer ça.
+
+385
+00:33:34,930 --> 00:33:41,170
+Moi je suis partisan de garder un système à peu près également répartie ou de
+
+386
+00:33:41,170 --> 00:33:42,210
+le supprimer complètement.
+
+387
+00:33:43,150 --> 00:33:46,790
+Eh bien moi je voudrais revenir sur sur les conditions et économique,
+
+388
+00:33:46,790 --> 00:33:49,870
+vous avez bien décrit dans votre propos liminaire, le,
+
+389
+00:33:49,870 --> 00:33:55,790
+le contexte économique des médias en disant que c'est un secteur économique à la rentabilité faible,
+
+390
+00:33:55,790 --> 00:34:00,720
+ce qu'on veut bien n'entendent parce que ça corrobore un un certain nombre de de témoignages qu'on a eu jusqu'à présent de,
+
+391
+00:34:00,720 --> 00:34:05,010
+de, de personnes qui sont venus dans cette commission d'enquête, tous sauf un,
+
+392
+00:34:05,010 --> 00:34:11,320
+qui hier nous a dit, au contraire, chiffres à l'appui, que la rentabilité opérationnelle était forte dans dans
+
+393
+00:34:11,320 --> 00:34:15,750
+le le secteur des médias, il y a, elle,
+
+394
+00:34:15,750 --> 00:34:19,050
+Vincent Bolloré pour le nommer, qui,
+
+395
+00:34:19,050 --> 00:34:26,280
+qui nous a donné des chiffre sur la la marge de en moyenne en disant qu'il y avait 2 secteurs particulièrement rentable,
+
+396
+00:34:26,280 --> 00:34:29,650
+le luxe et les médias, l'automobile,
+
+397
+00:34:29,650 --> 00:34:36,010
+les cosmétiques intervenant loin derrière les chiffres sont assez étonnants et et ne correspondent pas à l'analyse que que
+
+398
+00:34:36,150 --> 00:34:39,970
+vous avez alors je ne vais pas vous demander de commenter des des chiffes qui ne sont, qui ne sont pas les vôtres,
+
+399
+00:34:39,970 --> 00:34:46,630
+mais est-ce qu'il y a une possibilité de de rendre l'activité médias financièrement rentable.
+
+400
+00:34:48,380 --> 00:34:52,220
+Alors je pense qu'il y a moyen de la rendre rentable, d'ailleurs, je vous l'ai dit tout à l'heure,
+
+401
+00:34:52,220 --> 00:34:58,460
+Les Échos sont actuellement à l'équilibre, donc on essaye de faire en sorte que le reste reviennent aussi à l'équilibre,
+
+402
+00:34:58,460 --> 00:35:03,190
+quant au fait que ce soit le 2ème, secteur le plus rentable après le luxe,
+
+403
+00:35:03,190 --> 00:35:10,080
+je pense que Vincent Bolloré a raison mais il fait référence à ces grosses sociétés mondiales qui
+
+404
+00:35:10,850 --> 00:35:17,480
+sont des sociétés de médias, alors si vous prenez le Facebook si vous prenez Microsoft
+
+405
+00:35:17,540 --> 00:35:23,330
+maintenant qui est en train de se développer, là-dedans, c'est des sociétés extraordinairement rentable et d'ailleurs une des questions,
+
+406
+00:35:23,330 --> 00:35:24,810
+on a vu à laquelle il serait intéressant.
+
+407
+00:35:26,710 --> 00:35:33,790
+Réfléchir c'est pourquoi ces sociétés là ont été créés aux États-Unis et pas en Europe,
+
+408
+00:35:33,790 --> 00:35:40,260
+je pense que c'est ça le problème plutôt que je pas interférer sur les débats du Sénat mais
+
+409
+00:35:40,280 --> 00:35:44,530
+plutôt de se concentrer sur les entreprises françaises qui existe actuellement.
+
+410
+00:35:45,770 --> 00:35:52,910
+Qui sont difficiles au niveau de leurs résultats qui sont aidés par des groupes financiers
+
+411
+00:35:53,490 --> 00:35:56,940
+capitalistes, alors on peut critiquer, on peut dire oui, enfin bref,
+
+412
+00:35:56,940 --> 00:36:00,790
+on peut leur prêter des arrière-pensées en ce qui concerne,
+
+413
+00:36:00,790 --> 00:36:04,230
+on n'a pas, mais bon, mais le problème de fond,
+
+414
+00:36:04,230 --> 00:36:09,550
+c'est quand même que l'Europe perd son Leadership depuis des années,
+
+415
+00:36:09,550 --> 00:36:15,470
+depuis le début des années 2000 pourquoi Facebook a été créée aux États-Unis pour y avait pas été en Europe,
+
+416
+00:36:15,470 --> 00:36:22,120
+c'est, c'est ça le vrai problème auquel il faudra réfléchir c'est peut-être dessus que votre
+
+417
+00:36:22,290 --> 00:36:28,550
+conseil à vous donner une réunion d'enquête sénatoriale pourrait être très intéressante,
+
+418
+00:36:28,550 --> 00:36:34,080
+je serais prêt à venir participe à nouveau si vous voulez, pourquoi on a raté ça,
+
+419
+00:36:34,080 --> 00:36:40,340
+qu'est ce qu'on n'a pas fait dans notre pays ou en Europe en général pour que des entreprises comme
+
+420
+00:36:40,340 --> 00:36:44,750
+ça se crée ici il y avait pas de raison que ça secret aux États-Unis,
+
+421
+00:36:44,750 --> 00:36:49,310
+alors maintenant il y a un peu plus de Start-Up, un peu plus, ça commence à s'accélérer,
+
+422
+00:36:49,310 --> 00:36:50,570
+et on est parti 20 ans après.
+
+423
+00:36:51,340 --> 00:36:57,650
+ça c'est un vrai sujet, mais c'est vrai que ce n'est pas tellement celui le sujet de de notre commission d'enquête quoi que notre problématique et
+
+424
+00:36:57,730 --> 00:37:03,910
+est aussi de, de, de faire en des des vrais leaders mondiaux dans dans le domaine des médias et qui qui
+
+425
+00:37:04,060 --> 00:37:10,270
+qu'soient d'origine française ou d'origine européenne et on voit bien qu'il y a d'ailleurs un un certain nombre de regroupements qui sont en train
+
+426
+00:37:10,270 --> 00:37:13,980
+de d'opérer ces ces ces dernières mois, ces derniers mois,
+
+427
+00:37:13,980 --> 00:37:18,850
+je pense à à TF1 et M6 par exemple et et l'argument des responsables de,
+
+428
+00:37:18,850 --> 00:37:22,610
+de, de, aider des responsables de TF1 est clairement celui que vous énoncez,
+
+429
+00:37:22,610 --> 00:37:24,980
+c'est-à-dire à faire émerger un un leader et je peux.
+
+430
+00:37:25,350 --> 00:37:27,140
+Je pense, nous, je pense qu'ils ont raison.
+
+431
+00:37:27,460 --> 00:37:28,010
+Sans doute.
+
+432
+00:37:28,710 --> 00:37:32,340
+ça, c'est mon avis, hein, je ne suis pas je dirais qu'il mais je pense qu'ils ont raison.
+
+433
+00:37:33,170 --> 00:37:39,610
+De ce point de vue, je voulais vous interroger parce que évidemment, compte tenu de la puissance de de votre groupe vous avez précisé la
+
+434
+00:37:39,680 --> 00:37:44,490
+la stratégie mais qui tu ne serais très assez prudente sur la la question des médias,
+
+435
+00:37:44,490 --> 00:37:48,010
+on peut en comprendre les raisons on on vous prête aussi beaucoup d'attention,
+
+436
+00:37:48,010 --> 00:37:52,390
+à tort ou à raison, donc, c'est, c'est le moment peut-être de de clarifier les choses,
+
+437
+00:37:52,390 --> 00:37:59,350
+on vous a, notamment, on a cité le nom de, de, de votre groupe sur l'acquisition d'M6 et puis
+
+438
+00:37:59,510 --> 00:38:05,970
+également sur le site du Figaro, est ce que c'est des des interrogations des strates
+
+439
+00:38:06,170 --> 00:38:10,000
+des des options que vous avez étudié auquel vous avez finalement renoncé.
+
+440
+00:38:10,010 --> 00:38:14,340
+Alors écoutez sur M6,
+
+441
+00:38:14,340 --> 00:38:20,650
+on n'a pas étudié le dossier, on nous, là on est nous a sollicités parce que compte tenu de la taille du
+
+442
+00:38:20,650 --> 00:38:25,960
+groupe, quand un gros dossier se présente,
+
+443
+00:38:25,960 --> 00:38:29,560
+on nous contacte, mais on ne l'a pas étudié quant au Figaro,
+
+444
+00:38:29,560 --> 00:38:33,970
+j'ai vu encore hier que le monde disait qu'on avait fait une offre,
+
+445
+00:38:33,970 --> 00:38:38,010
+et ça c'est quand même très étonnant ça vous monte quand même les limites de la presse.
+
+446
+00:38:42,540 --> 00:38:45,790
+Je leur ai dit à plusieurs reprises, hein,
+
+447
+00:38:45,790 --> 00:38:49,710
+je le confirme aujourd'hui sous serment et néanmoins il écrivait il continue :
+
+448
+00:38:49,710 --> 00:38:56,080
+écrire, c'est quand même étonnant, nous n'avons jamais fait d'autres au Figaro et c'est repris
+
+449
+00:38:56,180 --> 00:38:58,360
+systématiquement dans les orties comme celui que vous avez vu.
+
+450
+00:39:02,260 --> 00:39:06,070
+Non mais, ça, ça monte quand même les limites et vous voyez ma capacité d'influence est limité.
+
+451
+00:39:07,290 --> 00:39:11,180
+Ce ce qui montre aussi qu'il y a peut-être des coups à prendre quand on s'engage trop dans les médias.
+
+452
+00:39:11,910 --> 00:39:16,460
+Oui, oui, oui, oui, oui, bah, de toute façon si vous voulez, moi j'ai l'habitude aussi de me faire attaquer.
+
+453
+00:39:17,930 --> 00:39:24,010
+C'est la réussite d'un groupe économique en France, c'est pas forcément quelque chose qui est bien vu.
+
+454
+00:39:24,940 --> 00:39:25,560
+Je le regrette.
+
+455
+00:39:26,730 --> 00:39:27,050
+C'est dommage.
+
+456
+00:39:30,260 --> 00:39:36,730
+Certains autres pays font de ces groupes de héros bon en France pour rester
+
+457
+00:39:36,080 --> 00:39:37,840
+plutôt cachée.
+
+458
+00:39:38,490 --> 00:39:38,080
+Et.
+
+459
+00:39:40,820 --> 00:39:44,830
+On se fait critiquer quand ça marche bien, on se fait encore plus critique,
+
+460
+00:39:44,830 --> 00:39:51,450
+même si on emploie beaucoup de monde, même si le groupe en question embauche plus 10000 personnes par an en France,
+
+461
+00:39:51,450 --> 00:39:56,150
+même si on est le 1er contributeur aux impôts français les critiques que j'ai eu,
+
+462
+00:39:56,150 --> 00:39:58,450
+j'ai, j'ai eu des qu'on a fait la fondation nous évitons.
+
+463
+00:39:59,110 --> 00:40:04,140
+Vous avez peut-être pas suivi les critiques qu'on a eu pour ça,
+
+464
+00:40:04,140 --> 00:40:10,910
+je dis on faisait ça pour éviter l'impôt pour le faire, on a dépensé près de 800
+
+465
+00:40:10,910 --> 00:40:15,730
+millions, on fait des expositions, il y en a une en ce moment qu'il serait très bien,
+
+466
+00:40:15,730 --> 00:40:20,930
+bon, ça, c'est pas quelque chose qui est rentable non ce quelque chose qui coûte,
+
+467
+00:40:20,930 --> 00:40:26,730
+parce que pour faire venir une collection pareil des musées russes,
+
+468
+00:40:26,730 --> 00:40:31,120
+ça se fait pas tout seul, faut des contreparties,
+
+469
+00:40:31,120 --> 00:40:36,920
+bon, mais je pense que pour la France, c'est formidable, c'est la première fois qu'une collection comme ça est réuni à Paris,
+
+470
+00:40:36,920 --> 00:40:43,620
+vous voyez, néanmoins on est critiqué quand j'ai fait un don pour restreindre reconstruire
+
+471
+00:40:44,910 --> 00:40:49,050
+Notre-Dame je pensais là je me dis, là,
+
+472
+00:40:49,050 --> 00:40:53,580
+tout le monde a trouvé ça bien, non, non et beaucoup traité mais non,
+
+473
+00:40:53,580 --> 00:40:59,090
+il aurait mieux fait de donner ça aux impôts et que l'État le pays sur la non
+
+474
+00:40:59,090 --> 00:41:06,180
+mais je vous dis juste : il y a un état et peut-être que ça explique aussi pourquoi les
+
+475
+00:41:06,180 --> 00:41:10,110
+grands entrepreneurs potentiels, les jeunes,
+
+476
+00:41:10,110 --> 00:41:16,330
+les chercheurs etc devant cet environnement ont du mal à aboutir en
+
+477
+00:41:16,330 --> 00:41:22,820
+France, je dirais que si je peux me permettent, dans l'environnement politique quand je vois ce
+
+478
+00:41:22,820 --> 00:41:27,170
+à quoi les responsables politiques sont soumis en ce moment,
+
+479
+00:41:27,170 --> 00:41:30,760
+ça décourage pas mal évocation sentiment.
+
+480
+00:41:32,770 --> 00:41:36,630
+Vous avez autour de la table, des gens qui ont encore la vocation et ils vont le montrer d'ailleurs à travers la,
+
+481
+00:41:36,630 --> 00:41:37,690
+moi je vois leur.
+
+482
+00:41:38,220 --> 00:41:41,970
+Je connais déjà un certain nombre d'amis dans le secteur, c'est c'est le c'est difficile,
+
+483
+00:41:41,970 --> 00:41:47,920
+les maires des maires qui sont attaqués sans arrêt, ça ça ça décourage un peu quand même.
+
+484
+00:41:48,030 --> 00:41:52,650
+Je vais donner la parole, mes collègues maintenant pour une première pour leurs questions,
+
+485
+00:41:52,650 --> 00:41:53,220
+j'allais m'engueulait.
+
+486
+00:41:54,010 --> 00:42:00,320
+Merci président bonjour monsieur Arnault, si j'en juge par le nombre de photographes que qui ne
+
+487
+00:42:00,420 --> 00:42:06,150
+qui vous attendait ce matin et et si j'osais, je dirais que c'est un luxe de vous recevoir ici,
+
+488
+00:42:06,150 --> 00:42:12,680
+au Sénat, vous avez fait référence tout à l'heure à votre vision d'entrepreneurs et
+
+489
+00:42:12,680 --> 00:42:16,480
+à titre personnel, c'est bien celle-là que j'ai bien cherché ce matin et donc,
+
+490
+00:42:16,480 --> 00:42:22,660
+je crois, nous avons bien besoin au sein de la commission d'enquête vous votre réussite et celle du
+
+491
+00:42:22,660 --> 00:42:27,090
+groupe est totalement exceptionnelle et elle est française.
+
+492
+00:42:28,010 --> 00:42:34,540
+Vous l'avez dit, et croyez bien qu'un bon nombre de personnes en France en
+
+493
+00:42:34,540 --> 00:42:39,260
+ont conscience, elle ne tient pas au miracle,
+
+494
+00:42:39,260 --> 00:42:44,760
+elle tient à la fois au travail acharné à l'Intelligence et à la détermination,
+
+495
+00:42:44,760 --> 00:42:51,150
+vous avez donné d'ailleurs les 4 axes principaux de façon globale de votre stratégie et je crois
+
+496
+00:42:51,240 --> 00:42:57,580
+que, en cette période électorale, je pense qu'elle serait ces 4 axes
+
+497
+00:42:57,070 --> 00:43:03,350
+serait bon à rappeler à tous les candidats et candidates aux élections présidentielles,
+
+498
+00:43:03,350 --> 00:43:04,450
+la créativité.
+
+499
+00:43:06,040 --> 00:43:10,420
+La haute qualité, l'esprit d'entreprise,
+
+500
+00:43:10,420 --> 00:43:16,560
+l'engagement et vous avez même rajouté après ce à quoi nous sommes excessivement attachés au
+
+501
+00:43:16,570 --> 00:43:22,080
+Sénat la gestion décentralisée et Dieu sait si notre pays a du mal avec ça,
+
+502
+00:43:22,080 --> 00:43:28,960
+alors ma question, elle est relativement simple, hein, la concentration qui nous tient dans cette
+
+503
+00:43:29,000 --> 00:43:33,080
+commission d'enquête, c'est un sujet économique le pluralisme,
+
+504
+00:43:33,080 --> 00:43:40,630
+lui, c'est un sujet de démocratie alors comment à votre avis,
+
+505
+00:43:40,630 --> 00:43:44,430
+concilier la nécessaire recomposition du marché des médias.
+
+506
+00:43:45,820 --> 00:43:51,150
+Avec la non moins nécessaire préservation de ce pluralisme qui fait vivre la démocratie.
+
+507
+00:43:55,340 --> 00:43:59,360
+D'abord, on va dire qu'on est dans un pays où les médias sont libres.
+
+508
+00:44:00,660 --> 00:44:08,330
+Aujourd'hui, si on veut faire sortir le journaliste veut faire sortir un article négatif sur
+
+509
+00:44:08,350 --> 00:44:15,000
+le président de la République sur 1er ministre sur un
+
+510
+00:44:15,090 --> 00:44:21,430
+un responsable politique, un article négatif sur un dirigeant d'entreprise qui
+
+511
+00:44:21,490 --> 00:44:26,110
+peut le faire, évidemment il faut que ce soit anti-fondé ou avec des arguments,
+
+512
+00:44:26,110 --> 00:44:32,430
+il peut le faire, on est quand même dans un pays où la liberté de la presse et la liberté de la communication est
+
+513
+00:44:32,430 --> 00:44:35,240
+assurée, je pense que.
+
+514
+00:44:37,530 --> 00:44:44,510
+Il ne faut pas exagérer l'impact que pourraient avoir certaines opérations
+
+515
+00:44:44,510 --> 00:44:45,050
+de reproches.
+
+516
+00:44:45,150 --> 00:44:47,340
+Bon parler de.
+
+517
+00:44:48,090 --> 00:44:49,470
+TF1, de M6.
+
+518
+00:44:51,230 --> 00:44:56,560
+Vous parlez de d'autres intervenants,
+
+519
+00:44:56,560 --> 00:45:00,590
+je, je, je, je ne vois pas pourquoi.
+
+520
+00:45:01,580 --> 00:45:08,510
+De telles opérations pourraient changer la liberté qui
+
+521
+00:45:08,510 --> 00:45:12,140
+est fondamental, de la communication en France,
+
+522
+00:45:12,140 --> 00:45:18,190
+et l'esprit français, il y aurait de telles protestations de tels c'est ça,
+
+523
+00:45:18,190 --> 00:45:23,430
+ça ne marcherait pas et donc, à l'inverse,
+
+524
+00:45:23,430 --> 00:45:31,710
+si on crée beaucoup de réglementations complémentaires et la France est aussi un pays où,
+
+525
+00:45:31,710 --> 00:45:35,990
+peut-être, dans les affaires en général dans les entreprises,
+
+526
+00:45:35,990 --> 00:45:42,290
+les réglementations augmente, augmente tous les ans et deviennent doit être
+
+527
+00:45:42,320 --> 00:45:47,590
+un des champions des réglementations de tous ordres et ça,
+
+528
+00:45:47,590 --> 00:45:48,730
+ça n'est pas favorable.
+
+529
+00:45:51,060 --> 00:45:54,950
+à la prise d'initiative, au lancement d'entreprises,
+
+530
+00:45:54,950 --> 00:45:58,240
+donc je serais assez prudent, moi je ne peux pas vous dire ce qu'il faut faire,
+
+531
+00:45:58,240 --> 00:46:03,180
+mais je serais assez prudent de rajouter encore une couche de réglementation.
+
+532
+00:46:03,670 --> 00:46:04,590
+Complémentaires.
+
+533
+00:46:06,610 --> 00:46:14,250
+Non, parce que ça va, ça va freiner les initiatives alors je
+
+534
+00:46:14,320 --> 00:46:19,720
+je ne peux pas aller beaucoup plus loin parce que je peux vous dire quoi faire on ne sait pas,
+
+535
+00:46:19,720 --> 00:46:23,690
+c'est pas mon métier, encore une fois, les médias, c'est pas ma spécialité.
+
+536
+00:46:25,490 --> 00:46:30,040
+Est ce que ce que je pense qu'il faudrait essayer de se mettre en situation de de favoriser,
+
+537
+00:46:30,040 --> 00:46:37,010
+s'il doit y avoir des nouveaux médias, internet Eaton de favoriser leur leur apparition leur création leur développement à
+
+538
+00:46:37,010 --> 00:46:41,320
+partir de France ou d'Europe, c'est, c'est quand même ce qui manque,
+
+539
+00:46:41,320 --> 00:46:43,020
+parce qu'aujourd'hui moi je vois mes enfants.
+
+540
+00:46:43,990 --> 00:46:49,750
+Mais ils lisent pas les journaux, on ne pas la télé,
+
+541
+00:46:49,750 --> 00:46:51,090
+ils regardent leur écran donc.
+
+542
+00:46:52,840 --> 00:46:54,510
+L'âge des, des gens qui regardent la télé.
+
+543
+00:46:55,550 --> 00:46:57,030
+Arrête pas d'augmenter.
+
+544
+00:46:59,180 --> 00:47:03,080
+La publicité cité aujourd'hui, moi je vois dans notre groupe,
+
+545
+00:47:03,080 --> 00:47:10,330
+on a bougé complètement des médias traditionnels au média Internet et
+
+546
+00:47:10,340 --> 00:47:14,580
+les sommes maintenant on fait plus de la moitié des investissements et ça,
+
+547
+00:47:14,580 --> 00:47:21,630
+ça a changé en 10 ans sur les médias, internet au détriment des
+
+548
+00:47:21,770 --> 00:47:29,410
+magazines, certains d'ailleurs sont au bord de de la catastrophe économique donc,
+
+549
+00:47:29,410 --> 00:47:32,680
+avant de rajouter une nouvelle réglementation extrêmement contraignante je,
+
+550
+00:47:32,680 --> 00:47:35,350
+ce serait quand même un peu attention voilà.
+
+551
+00:47:35,980 --> 00:47:36,650
+Michel Laugier.
+
+552
+00:47:37,280 --> 00:47:43,760
+Merci monsieur le président, monsieur Arnaud bonjour, c'est vrai que dans l'ambiance
+
+553
+00:47:43,820 --> 00:47:48,630
+assez morose de la France actuellement, aggravée par la pandémie,
+
+554
+00:47:48,630 --> 00:47:55,020
+ça fait plaisir de recevoir ici les personnes qui font rayonner la France de manière plus
+
+555
+00:47:55,020 --> 00:48:00,290
+que positive dans le monde entier, justement,
+
+556
+00:48:00,290 --> 00:48:07,790
+cette commission d'enquête nous permet de recevoir beaucoup de grands noms de l'industrie française,
+
+557
+00:48:07,790 --> 00:48:11,620
+donc, Vincent Bolloré, Lagardère,
+
+558
+00:48:11,620 --> 00:48:15,130
+Xavier Niel, Patrick Drahi, vous-même, alors je trouve,
+
+559
+00:48:15,130 --> 00:48:19,570
+je voudrais savoir, vous l'avez un petit peu effleuré mais j'aimerais connaître vraiment qu'est-ce qui attire,
+
+560
+00:48:19,570 --> 00:48:23,360
+selon vous, les plus grands industriels dans les médias,
+
+561
+00:48:23,360 --> 00:48:28,180
+ça c'est ma 1ère question ben déjà ma question,
+
+562
+00:48:28,180 --> 00:48:32,630
+ça serait de vous avez parlé de changement d'usage,
+
+563
+00:48:32,630 --> 00:48:35,790
+on ne les surtout de même façon vous avez fait référence à vos enfants,
+
+564
+00:48:35,790 --> 00:48:39,580
+on écoute depuis la radio de la même façon, ne regarde depuis la télévision,
+
+565
+00:48:39,580 --> 00:48:44,040
+de la même de la même façon donc est-ce que,
+
+566
+00:48:44,040 --> 00:48:49,590
+aujourd'hui, vous avez de nouvelles ambitions,
+
+567
+00:48:49,590 --> 00:48:55,790
+le président l'font vous a interrogée sur M6 et sur le Figaro,
+
+568
+00:48:55,790 --> 00:49:02,070
+mais peut-être qu'il y a d'autres choses parce que vous êtes à cette réponse cela mais elle être d'autres ambitions vers d'autres
+
+569
+00:49:02,070 --> 00:49:06,930
+médias, ça c'est ma 2ème question est la troisième puisque vous l'avez évoqué plusieurs fois,
+
+570
+00:49:06,930 --> 00:49:11,620
+ce sont les grandes plateformes, vous avez dit planétaire,
+
+571
+00:49:11,620 --> 00:49:18,330
+vous n'avez pas dit, internationale, planétaire ben justement est-ce que vous ne serait pas intéressé pour créer une
+
+572
+00:49:18,330 --> 00:49:20,060
+plateforme planétaire.
+
+573
+00:49:22,340 --> 00:49:27,170
+Bon alors qu'est ce qui attire le les investisseurs dans les médias,
+
+574
+00:49:27,170 --> 00:49:31,480
+je pense que, souvent, c'est des propositions,
+
+575
+00:49:31,480 --> 00:49:33,250
+en tout cas en ce qui nous concerne, qui leur arrive.
+
+576
+00:49:34,670 --> 00:49:41,710
+On nous sollicite le débat, pourquoi vous voulez pas vous
+
+577
+00:49:41,790 --> 00:49:47,810
+aider dans telle ou telle situation, c'est ce qui s'est passé avec vous l'avez rappelé monsieur le président,
+
+578
+00:49:47,810 --> 00:49:56,420
+avec Arnaud Lagardère, c'est ce qui s'est passé récemment Kant mon ami Claude Perdriel devait
+
+579
+00:49:56,620 --> 00:50:00,610
+trouver quelqu'un qui a acheté la participation minoritaire,
+
+580
+00:50:00,610 --> 00:50:07,240
+c'est encore lui qui dirige complètement le challenge de la participation minoritaire détenue par Renault et préférerait
+
+581
+00:50:07,420 --> 00:50:12,880
+probablement que ce soit avec quelqu'un,
+
+582
+00:50:12,880 --> 00:50:16,340
+excellente relation que si M. réciproque donc.
+
+583
+00:50:16,540 --> 00:50:20,000
+C'est, c'est c'est chez nous, en tout cas c'est un long processus,
+
+584
+00:50:20,000 --> 00:50:24,780
+hein, on sait pas, c'est un long processus et et ça reste extrêmement petits.
+
+585
+00:50:25,490 --> 00:50:32,060
+Par rapport à l'ensemble du groupe, donc c'est pas quelque chose comme
+
+586
+00:50:33,030 --> 00:50:40,650
+nos recherches d'entreprise dans le développement externe mondial,
+
+587
+00:50:40,650 --> 00:50:44,060
+on a racheté certainement l'année dernière,
+
+588
+00:50:44,060 --> 00:50:50,180
+une entreprise américaine petit Tiffany qui prennent leurs
+
+589
+00:50:50,180 --> 00:50:54,760
+marques américaines, une des premières marques mondiales de joaillerie,
+
+590
+00:50:54,760 --> 00:50:58,490
+ça c'est un très gros investissement, mais non pour moi personnellement,
+
+591
+00:50:58,490 --> 00:51:06,570
+je constate beaucoup de temps à ces affaires-là et et le groupe beaucoup moins aux
+
+592
+00:51:06,580 --> 00:51:11,470
+autres opportunités dans les médias alors lesquelles on pourrait faire dans l'avenir,
+
+593
+00:51:11,470 --> 00:51:16,120
+ça dépend de celle qu'on va nous proposer pour l'instant,
+
+594
+00:51:16,120 --> 00:51:18,240
+je ne peux pas vous je pas vous répondre.
+
+595
+00:51:20,310 --> 00:51:23,470
+Ah pardon, vous m'entendez mal excusez-moi, oui,
+
+596
+00:51:23,470 --> 00:51:29,680
+c'est le masque, ça c'est le masque, c'est le problème du plus on m'donné un masque spécial la pression qui l'est
+
+597
+00:51:29,690 --> 00:51:32,540
+moins le le son se transmet moins.
+
+598
+00:51:34,590 --> 00:51:41,280
+Donc pour les la la suite d'une
+
+599
+00:51:41,280 --> 00:51:47,680
+manière générale, si vous voulez on on donne pas nos projets, alors je sais bien qu'on ait résultat semble tout à fait spéciale aujourd'hui mais
+
+600
+00:51:48,740 --> 00:51:52,380
+de même que devant mes, mes actionnaires, je, je, je, je ne donne pas le projet.
+
+601
+00:51:53,970 --> 00:51:54,330
+Voilà.
+
+602
+00:51:55,140 --> 00:52:01,290
+Mais en tout cas les 2, vous avez évoqué, ne figure pas dans la liste des projets alors
+
+603
+00:52:01,410 --> 00:52:08,120
+démarrer démarrer une une société,
+
+604
+00:52:08,120 --> 00:52:14,030
+c'est ce que je peux vous dire, c'est qu'on participe depuis longtemps dans toute une série de Start-Up,
+
+605
+00:52:14,030 --> 00:52:17,630
+je ne sais pas si vous le savez, vous savez peut-être pas, mais par exemple,
+
+606
+00:52:17,630 --> 00:52:22,040
+Netflix en 2000 j'ai ailleurs des actionnaires au départ,
+
+607
+00:52:22,040 --> 00:52:29,550
+l'autre réflexe, hein, on avait pratiquement dans mon groupe familial près de 20 % de de cette société et
+
+608
+00:52:29,570 --> 00:52:34,870
+d'ailleurs c'est très amusant parce que, à l'époque de Business model n'avait rien à voir,
+
+609
+00:52:34,870 --> 00:52:41,920
+il envoyer par la poste des petits DVD que vous Louillet pendant un mois et que vous leur renvoyez et
+
+610
+00:52:42,310 --> 00:52:46,630
+le fondateur m'avait expliqué mais maintenant avec le développement de l'Internet,
+
+611
+00:52:46,630 --> 00:52:54,770
+tout ça, on va faire de la vidéo Home demande, vous allez voir, ça va être le le nouveau système et ça a marché,
+
+612
+00:52:54,770 --> 00:52:58,440
+alors après, moi je ne peux pas, je ne peux pas faire ça,
+
+613
+00:52:58,440 --> 00:53:01,670
+je je peux participer aider.
+
+614
+00:53:02,140 --> 00:53:09,950
+Financée par mon groupe familial des créateurs qui
+
+615
+00:53:10,020 --> 00:53:12,740
+doivent avoir la flamme et l'idée.
+
+616
+00:53:13,960 --> 00:53:20,710
+Parce que ce qui compte dans une un lancement de startups comme ça à la fois l'idée et après c'est
+
+617
+00:53:20,710 --> 00:53:27,440
+la mise en oeuvre, c'est d'ailleurs, quand vous regardez Facebook c'est d'ailleurs assez étonnant de voir que,
+
+618
+00:53:27,440 --> 00:53:34,630
+à l'époque où ils ont Zuckerberg alors ce Facebook pas mal d'autres sociétés avaient
+
+619
+00:53:34,070 --> 00:53:41,230
+la même idée et se sont lancés en même temps et la seule qui ait marché vraiment c'est
+
+620
+00:53:41,040 --> 00:53:47,790
+Facebook parce que l'exécution était parfaite et c'est c'est donc dans les entreprises,
+
+621
+00:53:47,790 --> 00:53:51,030
+c'est la même chose dans les entreprises, il y a, il y a l'idée il y a,
+
+622
+00:53:51,030 --> 00:53:57,670
+il y a la créativité, il y a le le créateur génial mais après
+
+623
+00:53:57,710 --> 00:54:04,260
+il faut exécuter et si l'exécution est pas là ben ça a beaucoup moins de choses de de de fonctionner,
+
+624
+00:54:04,260 --> 00:54:11,040
+mais moi ça m'intéresse beaucoup et je regarde d'ailleurs des Start-Up on on est actionnaire actuellement de la
+
+625
+00:54:11,010 --> 00:54:17,890
+première, la plus grosse Licorne française, il s'appelle Black Market
+
+626
+00:54:18,040 --> 00:54:25,090
+et qui vont, qui vont de sur le disons le Net des téléphones reconditionnés,
+
+627
+00:54:25,090 --> 00:54:27,130
+qui en plus à côté écologique.
+
+628
+00:54:29,530 --> 00:54:33,810
+Non, non, mais ça c'est passionnant, c'est moi, ça m'a, ça m'intéresse énormément,
+
+629
+00:54:33,810 --> 00:54:35,930
+mais je vous garantis pas de faire un Facebook francs sur.
+
+630
+00:54:38,150 --> 00:54:38,870
+Monique de Marco.
+
+631
+00:54:39,830 --> 00:54:46,040
+Et merci pour toutes ces précisions monsieur Arnault et pour votre bénéficie seulement avec Black Market,
+
+632
+00:54:46,040 --> 00:54:52,530
+c'est-à-dire une entreprise que qu'on peut apprécier par sa volonté justement travaillé travailler sur le recyclage mais là ne sont pas mes questions,
+
+633
+00:54:52,530 --> 00:54:55,760
+je souhaitais rebondir sur 2 questions qu'a posées,
+
+634
+00:54:55,760 --> 00:55:02,440
+David Assouline, celle concernant la transaction de votre groupe LVMH moyennant la condamnation pour
+
+635
+00:55:02,440 --> 00:55:05,860
+espionnage sur le journal Fakir, un constat :
+
+636
+00:55:05,860 --> 00:55:12,670
+aucun des journaux dont vous êtes propriétaire comme Les Échos, Le Parisien non relayé cette information peut-on
+
+637
+00:55:12,770 --> 00:55:16,780
+considérer ceci comme une forme de d'auto-censure ou un non-événement,
+
+638
+00:55:16,780 --> 00:55:17,970
+c'est ma première question.
+
+639
+00:55:19,440 --> 00:55:23,430
+Ma 2ème question votre groupe Les Échos-le Parisien qui est aussi,
+
+640
+00:55:23,430 --> 00:55:26,890
+propriété de LVMH, a capté en 2019,
+
+641
+00:55:26,890 --> 00:55:32,520
+24 % des aides directes à la presse, vous critiquez souvent l'intervention de l'État,
+
+642
+00:55:32,520 --> 00:55:35,890
+le service public et les emplois publics, néanmoins,
+
+643
+00:55:35,890 --> 00:55:42,390
+votre groupe se taille la part du lion pourrait-on dire dans les aides publiques sur sur les sur la presse,
+
+644
+00:55:42,390 --> 00:55:45,980
+n'y voyez pas une contradiction : telle est ma question.
+
+645
+00:55:48,450 --> 00:55:52,260
+Concernant les aides, je crois que j'ai répondu,
+
+646
+00:55:52,260 --> 00:55:53,310
+si vous voulez les aides.
+
+647
+00:55:54,970 --> 00:56:01,850
+Elles sont réparties en fonction de chaque titre d'une certaine méthode
+
+648
+00:56:03,870 --> 00:56:09,720
+on peut le critiquer ça, bon, c'est pas à moi de régler le problème et je ne suis pas.
+
+649
+00:56:11,950 --> 00:56:17,670
+Quant au au fait que les journaux du groupe non pas cité.
+
+650
+00:56:19,230 --> 00:56:22,420
+Accord transactionnel qui a été, c'est ça la question, bon,
+
+651
+00:56:22,420 --> 00:56:27,080
+ça j'en sais rien, franchement, je ne sais pas ce c'est quand même un non-événement,
+
+652
+00:56:27,080 --> 00:56:30,610
+en plus, moi, je ne sais pas il faut poser la question, on a dit ça,
+
+653
+00:56:30,610 --> 00:56:33,940
+ça a dû être pris dans d'autres journaux, je ne sais pas, mais en tout cas.
+
+654
+00:56:35,310 --> 00:56:39,020
+Je suis pas occupé de ça, je n'ai pas je,
+
+655
+00:56:39,020 --> 00:56:42,080
+je, je n'ai absolument pas de commentaire à faire là-dessus.
+
+656
+00:56:46,390 --> 00:56:47,680
+Évelyne Renaud Garabédian.
+
+657
+00:56:48,520 --> 00:56:56,770
+Merci monsieur le président, monsieur Arnault oui je vous êtes à la tête du plus grand groupe industriel
+
+658
+00:56:56,770 --> 00:57:03,010
+de luxe dans le monde, que vous avez construit patiemment avec comme tous
+
+659
+00:57:03,010 --> 00:57:09,540
+capitaines d'industrie, une vision d'en arriver à terme à ce que vous souhaitiez vous
+
+660
+00:57:09,540 --> 00:57:13,570
+avez bâti un empire de la culture française qui rayonne dans le monde,
+
+661
+00:57:13,570 --> 00:57:18,060
+je vous avoue que moi j'en suis très fier, malheureusement en France,
+
+662
+00:57:18,060 --> 00:57:25,640
+la réussite n'est pas toujours où je dirais même rarement vu d'un bon oeil et encore moins admiré ou
+
+663
+00:57:25,640 --> 00:57:32,090
+cité comme exemple de commission, aujourd'hui elle porte sur les Liens entre la
+
+664
+00:57:32,090 --> 00:57:37,060
+concentration des médias et la démocratie, moi j'ai une question simple à vous poser,
+
+665
+00:57:37,060 --> 00:57:43,860
+est ce que vous pensez que vous ne seriez pas attaquer de la même manière si vous
+
+666
+00:57:43,930 --> 00:57:50,350
+n'aviez pas des activités dans les médias ou bien pensez-vous qu'il s'agit tout simplement d'un
+
+667
+00:57:50,350 --> 00:57:52,960
+argument supplémentaire, merci de votre réponse.
+
+668
+00:57:55,620 --> 00:58:01,020
+Non, je pense que je suis critiqué, malheureusement,
+
+669
+00:58:01,020 --> 00:58:06,890
+en contrepartie de la réussite du groupe les médias au niveau de la réussite économique,
+
+670
+00:58:06,890 --> 00:58:10,060
+encore une fois il y contribue pour une somme négative,
+
+671
+00:58:10,060 --> 00:58:16,810
+donc c'est la la critique malheureusement et elle n'est pas général non plus,
+
+672
+00:58:16,810 --> 00:58:23,620
+faut pas exagérer, mais dans toute une série d'interventions de de responsables politiques
+
+673
+00:58:23,850 --> 00:58:25,140
+vous en citer tout à l'heure.
+
+674
+00:58:27,440 --> 00:58:32,720
+C'est, c'est, pour eux ou presque mauvais hein,
+
+675
+00:58:32,720 --> 00:58:39,680
+de voir la réussite d'une entreprise française, vous savez qu'aujourd'hui LVMH est la première entreprise européenne
+
+676
+00:58:40,780 --> 00:58:44,650
+à l'échelle mondiale, d'ailleurs, ce n'est pas non plus énorme,
+
+677
+00:58:44,650 --> 00:58:50,170
+hein, on est plus petit que les géants dont on parle, les Facebook et compagnie,
+
+678
+00:58:50,170 --> 00:58:56,510
+mais c'est une réussite économique qui
+
+679
+00:58:56,590 --> 00:59:02,120
+est en France, qui s'appuie sur la création d'emplois,
+
+680
+00:59:02,120 --> 00:59:07,410
+qui s'appuie sur le développement de l'artisanat,
+
+681
+00:59:07,410 --> 00:59:14,060
+on a un travail pour la formation des artisans français on a institut des métiers d'excellence qui forme des
+
+682
+00:59:14,670 --> 00:59:19,970
+milliers d'artisans pour essayer de conserver ce métier en France,
+
+683
+00:59:19,970 --> 00:59:26,060
+voilà tout ça c'est extrêmement positif c'est reconnues comme telles par une bonne partie de
+
+684
+00:59:26,060 --> 00:59:29,090
+l'opinion, mais c'est vrai que les critiques.
+
+685
+00:59:32,820 --> 00:59:37,760
+Sont dérangés par les succès français d'une certaine façon,
+
+686
+00:59:37,760 --> 00:59:41,710
+alors est-ce que le fait d'avoir des médias augmente ou pas les critiques,
+
+687
+00:59:41,710 --> 00:59:43,090
+on a vu, c'est un peu indifférent je pense voyez.
+
+688
+00:59:47,020 --> 00:59:49,810
+Julien Bargeton qui est derrière son écran.
+
+689
+00:59:50,430 --> 00:59:52,440
+Julien Bargeton.
+
+690
+00:59:53,130 --> 00:59:59,060
+Bonjour, bonjour à toutes et à tous, viendra le temps sénateur de Paris, merci monsieur Arnaud de votre présence,
+
+691
+00:59:59,060 --> 01:00:04,130
+félicitations pour la fondation et les les très belles expositions qu'elle organise,
+
+692
+01:00:04,130 --> 01:00:08,380
+c'est un plus énorme pour la capitale de la France,
+
+693
+01:00:08,380 --> 01:00:14,520
+alors en en octobre dernier la la société des journalistes des Échos a demandé au directeur de la
+
+694
+01:00:14,670 --> 01:00:20,370
+rédaction, à ce que la mention, propriétaire des Échos soit systématiquement apposée quand sont cités,
+
+695
+01:00:20,370 --> 01:00:26,520
+votre groupe LVMH et Holding ou ses filiales ces règles qui proviennent d'une charte éthique adopté il
+
+696
+01:00:26,520 --> 01:00:33,060
+y a une dizaine d'années, manque parfois de visibilité que pensez-vous de ce type de chars que fait votre groupe pour
+
+697
+01:00:33,090 --> 01:00:39,890
+les rendre plus lisibles, trouvez-vous normal qu'on indique à chaque fois vos fonctions lorsque vous êtes cité dans
+
+698
+01:00:39,920 --> 01:00:44,870
+dans un article, et de même pour Le Parisien, que vous possédez depuis 2015,
+
+699
+01:00:44,870 --> 01:00:48,870
+qui ne sait pas lui doté ce type de telle sorte,
+
+700
+01:00:48,870 --> 01:00:52,940
+est ce que vous pensez que il serait plus simple,
+
+701
+01:00:52,940 --> 01:00:58,220
+plus lisible, hé bien à chaque fois que vous êtes mentionné pour éviter les débats que qui ont été cités dans,
+
+702
+01:00:58,220 --> 01:01:04,610
+dans, dans cette commission que tout simplement, on rappelle que vous êtes propriétaire de telle
+
+703
+01:01:04,610 --> 01:01:11,770
+ou telle journal au moment où vous êtes cités s'est fait parfois pour certains propriétaires dans certains journaux mais pas systématiquement,
+
+704
+01:01:11,770 --> 01:01:14,260
+que pensez-vous de ce sujet merci beaucoup.
+
+705
+01:01:16,940 --> 01:01:23,390
+Surtout, Monsieur le Sénateur, que c'est appliqué même aux Parisiens et que même aujourd'hui dans
+
+706
+01:01:23,390 --> 01:01:24,660
+le Parisien, quand on parle.
+
+707
+01:01:25,730 --> 01:01:31,540
+De du groupe LVMH ou de mois ou des projets,
+
+708
+01:01:31,540 --> 01:01:36,190
+il y a toujours une mention, propriétaire du Parisien,
+
+709
+01:01:36,190 --> 01:01:39,850
+moi je, je n'ai pas d'exemples en tête que ça n'ait pas été fait,
+
+710
+01:01:39,850 --> 01:01:45,710
+vous voyez, donc je suis d'accord avec ça, je trouve ça normal et je pense que c'est fait.
+
+711
+01:01:48,040 --> 01:01:49,010
+Sylvie Robert.
+
+712
+01:01:50,850 --> 01:01:57,060
+Oui, merci, monsieur le Président, bonjour, bonjour Arnaud alors je vais continuer donc
+
+713
+01:01:58,210 --> 01:02:02,550
+sur ces phénomènes de concentration qui ne sont pas nouveaux un peu c'est pas depuis hier,
+
+714
+01:02:02,550 --> 01:02:09,030
+on sait depuis avant-hier, mais effectivement si cette commission d'enquête c'est s'est mises en place et que ce
+
+715
+01:02:09,030 --> 01:02:13,420
+sont des phénomènes qui prennent de l'ampleur et qui peuvent à un moment,
+
+716
+01:02:13,420 --> 01:02:19,410
+interrogé sur la question, mes collègues l'ont dit, du pluralisme ou de la démocratie,
+
+717
+01:02:19,410 --> 01:02:25,670
+on a vu donc déjà beaucoup d'auditions que nous avons effectué des motivations qui sont
+
+718
+01:02:25,740 --> 01:02:29,240
+des motivations d'ordre économique, très clairement,
+
+719
+01:02:29,240 --> 01:02:33,070
+d'autres des motivations d'ordre peut-être idéologique, pouvoir politique,
+
+720
+01:02:33,070 --> 01:02:38,990
+vous nous avez dit moi ce qui était important par rapport au aux valeurs du groupe,
+
+721
+01:02:38,990 --> 01:02:43,840
+c'est de pouvoir répondre aux propositions que l'on m'a fait pour sauver,
+
+722
+01:02:43,840 --> 01:02:48,520
+je le dis, sauver, je ne sais pas s'il faut employer ce terme, les fleurons de de la,
+
+723
+01:02:48,520 --> 01:02:55,010
+de notre culture, on va dire française et parallèlement et et et c'est un un sujet
+
+724
+01:02:55,090 --> 01:03:01,450
+très important dans ce contexte, l'évolution des usages des grandes plateformes font qu'à un moment,
+
+725
+01:03:01,450 --> 01:03:07,080
+on s'interroge sur ce qui va se passer demain et je voudrais du coup vous poser 2
+
+726
+01:03:07,080 --> 01:03:14,110
+questions très simples : est ce que, et vous l'avez dit un dans notre audition je demande pas un avis
+
+727
+01:03:15,360 --> 01:03:18,850
+tout de suite sur la question de de la fusion, TF1,
+
+728
+01:03:18,850 --> 01:03:21,720
+M6, mais vous avez dit, je pense qu'ils ont raison.
+
+729
+01:03:25,050 --> 01:03:30,580
+ça m'amène à vous poser une question et vous pensez qu'aujourd'hui il faut encore plus concentré.
+
+730
+01:03:32,110 --> 01:03:35,740
+Donc, pour pouvoir parce que c'est quand même ça,
+
+731
+01:03:35,740 --> 01:03:41,460
+être en capacité de lutter ou en tout cas par rapport à cette 2 grandes plateformes numériques,
+
+732
+01:03:41,460 --> 01:03:43,870
+est ce qu'on en a encore les capacités.
+
+733
+01:03:45,110 --> 01:03:50,480
+Ou parce que c'est une des motivations qui qui qui qui était annoncé,
+
+734
+01:03:50,480 --> 01:03:55,150
+c'est-à-dire que, face à face à ce contexte-là, il faut devenir de plus en plus gros et,
+
+735
+01:03:55,150 --> 01:03:58,360
+du coup, est ce que vous, vous ne pensez que c'est,
+
+736
+01:03:58,360 --> 01:04:04,550
+c'est c'est ça a du sens et du coup ma 2ème question est-ce qu'au contraire,
+
+737
+01:04:04,550 --> 01:04:08,240
+parce que ces phénomènes, interroge, questionne sur ces questions de pluralisme,
+
+738
+01:04:08,240 --> 01:04:14,890
+il ne faudrait pas peut-être inventer un autre modèle qui permettrait justement parce
+
+739
+01:04:14,910 --> 01:04:18,490
+qu'on a toujours et étaient attachés à la question de la diversité dans notre pays,
+
+740
+01:04:18,490 --> 01:04:21,510
+on le voit dans d'autres dans d'autres domaines, d'ailleurs,
+
+741
+01:04:21,510 --> 01:04:25,810
+hein, je pense à la musique par exemple, est ce qu'il ne faudrait pas,
+
+742
+01:04:25,810 --> 01:04:31,950
+au contraire, et là, du coup, en tant que législateur, c'est important pour nous de de vous entendre,
+
+743
+01:04:31,950 --> 01:04:39,040
+inventer un autre modèle qui permettrait non pas de concentrer mais de travailler sur des seuils de travailler sur des garanties qui
+
+744
+01:04:39,090 --> 01:04:45,520
+existe déjà, hein, mais d'aller au-delà pour pouvoir ou alors des participations qui soit un
+
+745
+01:04:45,530 --> 01:04:51,950
+peu différente, en fait le modèle économique de la presse aujourd'hui, qui permettrait de donner une valeur ajoutée à
+
+746
+01:04:51,950 --> 01:04:56,450
+ce contexte qui, vous l'avez dit, n'est pas ni français ni européen,
+
+747
+01:04:56,450 --> 01:05:02,220
+mais américain, voire même et sur lequel on a quand même du mal aujourd'hui à lutter,
+
+748
+01:05:02,220 --> 01:05:02,050
+merci.
+
+749
+01:05:05,440 --> 01:05:09,870
+écoutez, moi je pense que, effectivement,
+
+750
+01:05:09,870 --> 01:05:17,070
+le problème de la télévision, c'est l'apparition d'une concurrence internationale
+
+751
+01:05:18,860 --> 01:05:25,950
+disait planétaire de toutes ces création relativement
+
+752
+01:05:25,950 --> 01:05:32,670
+récente YouTube Netflix etc qui exerce une concurrence
+
+753
+01:05:33,260 --> 01:05:38,580
+très forte par rapport à la télévision classique.
+
+754
+01:05:41,120 --> 01:05:44,150
+Quel est l'inconvénient d'une concentration.
+
+755
+01:05:46,730 --> 01:05:50,420
+Et que le sont davantage l'inconvénient que vous envisagez,
+
+756
+01:05:50,420 --> 01:05:57,640
+j'imagine, c'est au niveau de la communication de
+
+757
+01:05:57,680 --> 01:06:04,430
+tout ce qui concerne les les journaux télévisés etc qui seraient
+
+758
+01:06:04,430 --> 01:06:04,960
+regroupés.
+
+759
+01:06:07,390 --> 01:06:13,890
+Savoir quand même que, aujourd'hui, je ne suis pas là pour défendre TF1 j'ai j'ai absolument pas
+
+760
+01:06:13,890 --> 01:06:19,180
+parler aux gens, TF1 mais c'est TF1 sur ce plan-là,
+
+761
+01:06:19,180 --> 01:06:25,710
+même si le niveau d'âge téléspectateur augmente régulier.
+
+762
+01:06:25,890 --> 01:06:26,050
+Non.
+
+763
+01:06:27,580 --> 01:06:34,470
+Ils sont quand même en tête très très nettement et que je crois que M6 sur la partie communication,
+
+764
+01:06:34,470 --> 01:06:35,220
+ils sont pas.
+
+765
+01:06:35,960 --> 01:06:42,190
+Extraordinairement fort, donc l'union faisant la force,
+
+766
+01:06:42,190 --> 01:06:43,450
+en matière économique.
+
+767
+01:06:44,040 --> 01:06:47,870
+Pour lutter contre ces nouvelles plateformes.
+
+768
+01:06:49,180 --> 01:06:55,460
+Je pense qu'ils sont mieux de réunir leurs leurs efforts plutôt que d'avoir 2
+
+769
+01:06:55,960 --> 01:06:58,390
+entités séparées et.
+
+770
+01:07:00,730 --> 01:07:05,410
+La télévision aujourd'hui ce qui intéresse le plus,
+
+771
+01:07:05,410 --> 01:07:06,240
+me semble-t-il.
+
+772
+01:07:06,690 --> 01:07:07,110
+Quand même.
+
+773
+01:07:07,880 --> 01:07:10,660
+C'est le sport et les films.
+
+774
+01:07:12,830 --> 01:07:17,050
+Et pour faire ça, il faut des moyens de plus en plus gros,
+
+775
+01:07:17,050 --> 01:07:23,760
+justement parce que Amazon est ce qu'on veut laisser Amazon diffusé de manière exclusive
+
+776
+01:07:24,050 --> 01:07:30,440
+les matchs de foot français c'est pas peut-être est-ce que la Formule 1 qui reprend de
+
+777
+01:07:30,440 --> 01:07:31,090
+l'intérêt.
+
+778
+01:07:31,850 --> 01:07:36,160
+Doit être diffusée en dehors de en France,
+
+779
+01:07:36,160 --> 01:07:43,110
+en dehors des des chaînes françaises, donc plus un groupe télévision
+
+780
+01:07:43,330 --> 01:07:44,160
+a les moyens.
+
+781
+01:07:44,750 --> 01:07:49,940
+D'investir plus il il a les moyens de faire face à cette à cette concurrence,
+
+782
+01:07:49,940 --> 01:07:52,070
+là, moi je raisonne comme ça, sans connaître vraiment.
+
+783
+01:07:52,390 --> 01:07:55,090
+Sujet : je me suis jamais intéressé tellement la télévision, je vous l'ai dit tout à l'heure,
+
+784
+01:07:55,090 --> 01:07:57,370
+même si ce est pas regarder le dossier.
+
+785
+01:07:57,780 --> 01:08:04,630
+Bon, mais c'est ça un réflexe l'entrepreneur et
+
+786
+01:08:04,890 --> 01:08:06,170
+les craintes que vous avez.
+
+787
+01:08:09,410 --> 01:08:13,920
+Il y a quand même de moins en moins de 2 jeunes moi je vois mes enfants ici aujourd'hui.
+
+788
+01:08:16,290 --> 01:08:17,760
+Il regarde pas le journal télévisé.
+
+789
+01:08:19,070 --> 01:08:24,340
+Et donc d'ici 25 ans qui va regarder je suis usé c'est pas.
+
+790
+01:08:24,580 --> 01:08:24,710
+Hein.
+
+791
+01:08:27,520 --> 01:08:32,640
+Donc tout ça ça il ne faut pas non plus.
+
+792
+01:08:34,380 --> 01:08:38,640
+Se laisser trop marquée par un syndrome.
+
+793
+01:08:40,740 --> 01:08:44,710
+Problème : qui a trait là vous avez raison,
+
+794
+01:08:44,710 --> 01:08:51,560
+la démocratie, mais la démocratie en France quand même, on est un pays de grande liberté d'expression,
+
+795
+01:08:51,560 --> 01:08:52,040
+me semble-t-il.
+
+796
+01:08:55,220 --> 01:08:55,850
+Bernard Fiolet.
+
+797
+01:08:58,370 --> 01:09:05,020
+Merci monsieur Arnault pour vos vos explications donc vous comprenez que nous
+
+798
+01:09:05,020 --> 01:09:08,370
+nous interrogeons sur le le problème de la concentration des médias,
+
+799
+01:09:08,370 --> 01:09:14,060
+avec le risque qu'il encourt pour la pluralité de l'information et la
+
+800
+01:09:14,680 --> 01:09:21,080
+2ème chose c'est pour la défense de cette et et permettre la poursuite de la liberté de
+
+801
+01:09:21,390 --> 01:09:27,090
+création en France et et du rayonnement de la culture française alors vous,
+
+802
+01:09:27,090 --> 01:09:32,330
+vous nous dites intervenir un peu par mécénat, on dit que ça peut c'est un un,
+
+803
+01:09:32,330 --> 01:09:36,510
+un domaine des médias qui peut être profitable,
+
+804
+01:09:36,510 --> 01:09:42,140
+mais pour gagner comme ça des parts de marché, enfin pour conquérir le monde,
+
+805
+01:09:42,140 --> 01:09:45,550
+est ce que on peut continuer,
+
+806
+01:09:45,550 --> 01:09:48,870
+voilà à défendre il y à faire vivre une culture française ou bien au contraire,
+
+807
+01:09:48,870 --> 01:09:55,730
+pour répondre aux demandes d'une clientèle s'internationaliser et finalement diluer
+
+808
+01:09:56,060 --> 01:10:02,350
+notre culture dans une culture mondialisée, vous qui connaissez bien ça avec le luxe est
+
+809
+01:10:02,390 --> 01:10:09,410
+ce que vous pensez que la culture française, elle peut résister à à justement
+
+810
+01:10:09,410 --> 01:10:16,330
+à cette dilution dans dans des groupes qui pourrait rivaliser avec les grands
+
+811
+01:10:16,410 --> 01:10:22,920
+groupes mondiaux ou au contraire est-ce qu'on va pas qu'est ce qu'il faudrait faire pour qu'on puisse garder c'est-à-dire est-ce que simplement ça
+
+812
+01:10:22,920 --> 01:10:30,790
+doit passer par du mécénat pour continuer à faire vivre notre culture et nos particularités françaises
+
+813
+01:10:30,940 --> 01:10:31,680
+et européennes bien.
+
+814
+01:10:32,360 --> 01:10:39,330
+Mais la la culture française, il est évident qu'il faut que les médias français participent
+
+815
+01:10:39,750 --> 01:10:46,890
+à son développement et d'ailleurs je crois que c'est le cas aujourd'hui, Canal Plus par exemple financent énormément
+
+816
+01:10:46,920 --> 01:10:55,020
+de de films français et que toute cette activité-là contribue au
+
+817
+01:10:55,020 --> 01:11:01,940
+développement de la culture française, maintenant c'est aussi difficile de
+
+818
+01:11:01,980 --> 01:11:08,270
+faire face au succès énorme film américain que on
+
+819
+01:11:08,270 --> 01:11:15,050
+voit partout et on ne peut pas les interdire, on ne peut pas faire comme certains pays qui limitent la production
+
+820
+01:11:15,620 --> 01:11:22,140
+à leurs propres créations, donc il y a également une question de
+
+821
+01:11:22,150 --> 01:11:26,710
+concurrence des créations et dans nos métiers,
+
+822
+01:11:26,710 --> 01:11:32,880
+c'est la même chose, on promeut mondialement des marques françaises,
+
+823
+01:11:32,880 --> 01:11:39,060
+qui ont un appel extraordinaire sur la clientèle internationale aux
+
+824
+01:11:39,060 --> 01:11:46,130
+États-Unis, en Chine, au Japon, mais quelques fois sont
+
+825
+01:11:46,250 --> 01:11:50,920
+créées par des créateurs qui travaillent avec nous et qui ne sont pas forcément français,
+
+826
+01:11:50,920 --> 01:11:54,230
+la créatrice de de Christian Dior, actuellement,
+
+827
+01:11:54,230 --> 01:12:00,730
+est une Italienne donc mais elle défend de manière formidable la marque Christian Dior
+
+828
+01:12:01,080 --> 01:12:09,680
+et arrive à lui faire atteindre un degré de désirabilité dans le monde exceptionnel donc,
+
+829
+01:12:09,680 --> 01:12:10,450
+et on avait là.
+
+830
+01:12:11,930 --> 01:12:12,010
+Et.
+
+831
+01:12:13,620 --> 01:12:20,140
+Un autre créateur chez Dior, qui était aussi non français qui était un Anglais qui s'appelait John
+
+832
+01:12:20,240 --> 01:12:25,290
+Galliano, qui lui aussi avait apporté un souffle créatif formidables,
+
+833
+01:12:25,290 --> 01:12:29,930
+donc la culture française et elle est restée et Dior,
+
+834
+01:12:29,930 --> 01:12:36,210
+c'est une marque française, s'il faut, c'est arriver arriver à faire ça maintenant au niveau.
+
+835
+01:12:38,460 --> 01:12:39,270
+De la culture.
+
+836
+01:12:40,560 --> 01:12:40,970
+Pur.
+
+837
+01:12:41,880 --> 01:12:47,020
+Littéraire si cinématographique, c'est probablement plus difficile.
+
+838
+01:12:47,590 --> 01:12:49,750
+à cause de la langue.
+
+839
+01:12:50,890 --> 01:12:52,860
+Et d'ailleurs en Europe, il faudrait essayer de.
+
+840
+01:12:53,640 --> 01:12:53,850
+Trouve.
+
+841
+01:12:55,070 --> 01:13:01,820
+Développer un peu l'usage de la langue française, qui devait être la langue normalement utilisé à Bruxelles et,
+
+842
+01:13:01,820 --> 01:13:05,850
+maintenant, tout se passe en anglais, alors que les Anglais sont sortis,
+
+843
+01:13:05,850 --> 01:13:07,260
+on passe au sujet.
+
+844
+01:13:11,070 --> 01:13:17,080
+Oui bonjour monsieur, monsieur Arnault d'abord une remarque préalable à l'adresse de mes collègues,
+
+845
+01:13:17,080 --> 01:13:22,620
+parce que ça c'est déjà dit hier quand on a reçu Monsieur Bolloré,
+
+846
+01:13:22,620 --> 01:13:26,460
+il y a pas les Français qui aiment la réussite française et ceux qui l'aiment pas,
+
+847
+01:13:26,460 --> 01:13:30,530
+moi je vous croise pas tous les matins des Français qui n'aime pas la réussite française,
+
+848
+01:13:30,530 --> 01:13:37,230
+mais peut-être qu'il y en a beaucoup que vous en croisez beaucoup mais personnellement je ne crois pas beaucoup de ce type-là,
+
+849
+01:13:37,230 --> 01:13:44,110
+par contre, c'est vrai qu'en France il y a une passion de l'égalité et que quand des gens gagnent énormément d'argent
+
+850
+01:13:44,360 --> 01:13:50,040
+et que d'autres ont du mal à vivre, bon il y a une attention française à cette question,
+
+851
+01:13:50,040 --> 01:13:56,370
+il y a des gens qui peuvent aimer la réussite française et penser que ça se résume pas au CAC 40 qui peuvent aimer la réussite française
+
+852
+01:13:56,520 --> 01:14:00,360
+et penser que monsieur Arnault devraient payer bout de solidarité sur la fortune,
+
+853
+01:14:00,360 --> 01:14:02,970
+c'est pas tout ça n'est pas contradictoire.
+
+854
+01:14:04,020 --> 01:14:05,090
+C'est pas non mais la question de la commission d'enquête.
+
+855
+01:14:06,420 --> 01:14:13,370
+Non, mais puisque ça fait plusieurs fois qu'on entend ces ces remarques et que notre audition est retransmise
+
+856
+01:14:13,560 --> 01:14:20,190
+ce n'est pas inutile quand même de mettre les points sur les pays sur cette question une remarque
+
+857
+01:14:20,240 --> 01:14:24,660
+aussi préalable vous avez à plusieurs reprises, ça a été abordé balayé d'Anvers,
+
+858
+01:14:24,660 --> 01:14:30,980
+demain, la question de la condamnation enfin de pas de la condamnation de la convention judiciaire que vous avez signé avec la
+
+859
+01:14:30,980 --> 01:14:37,630
+justice, on ne peut quand même s'étonner puisque vous avez l'air sûr de vous sur
+
+860
+01:14:38,050 --> 01:14:44,950
+l'innocence de votre groupe de payer quand même 10 millions d'euros pour éteindre une procédure judiciaire
+
+861
+01:14:44,950 --> 01:14:49,290
+10 millions d'euros, c'est quand même beaucoup d'argent, évidemment, on n'a pas vous et moi,
+
+862
+01:14:49,290 --> 01:14:53,440
+exactement le même rapport à ce que représente 10 millions d'euros,
+
+863
+01:14:53,440 --> 01:14:58,240
+mais c'est quand même beaucoup d'argent, donc si vous étiez si sûre de vous,
+
+864
+01:14:58,240 --> 01:15:02,080
+pourquoi avoir accepté l'extension de cette procédure judiciaire,
+
+865
+01:15:02,080 --> 01:15:08,250
+on peut quand même son s'en étonner ensuite je voudrais venir sur la
+
+866
+01:15:08,250 --> 01:15:11,630
+question de de la concentration,
+
+867
+01:15:11,630 --> 01:15:17,460
+le problème monsieur Arnault, c'est que vous n'êtes pas seul à être propriétaires de grands journaux et finalement,
+
+868
+01:15:17,460 --> 01:15:18,870
+vous êtes très peu nombreux aujourd'hui.
+
+869
+01:15:20,350 --> 01:15:23,860
+Vous monsieur Bolloré, monsieur Drahi,
+
+870
+01:15:23,860 --> 01:15:29,340
+monsieur Niel, donc en fait quelques grandes fortunes quand on fait le compte,
+
+871
+01:15:29,340 --> 01:15:35,730
+possède l'essentiel aujourd'hui du paysage médiatique français et et c'est là qu'il y a un sujet qui
+
+872
+01:15:35,770 --> 01:15:42,010
+nous amène à à débattre de la question de la concentration, donc en fait les règles dans ce monde-là se
+
+873
+01:15:42,010 --> 01:15:46,720
+font avec une influence importante,
+
+874
+01:15:46,720 --> 01:15:52,530
+2 de ses propriétaires, la vous ne pouvez pas dire par exemple que renvoyer comme ça,
+
+875
+01:15:52,530 --> 01:15:59,320
+la question des aides à la presse parce que compte quand on discute de savoir s'il faut réformer les aides à la presse les
+
+876
+01:15:59,320 --> 01:16:05,540
+journaux que vous possédez donnent leur avis sur cette question et si tous les journaux possédés par ces grands
+
+877
+01:16:05,640 --> 01:16:09,950
+groupes donnent le même avis, c'est à dire, il ne faut pas réformer les aides à la presse, elles ne sont pas réformées,
+
+878
+01:16:09,950 --> 01:16:16,220
+or aujourd'hui, elles sont profondément inégalitaire et on pourrait effectivement imaginer nos 3 et d'ailleurs il
+
+879
+01:16:16,220 --> 01:16:20,540
+y a d'autres qui ont existé, par exemple, on a créé à une époque,
+
+880
+01:16:20,540 --> 01:16:27,780
+une aide au quotidien à Fribourg aux sources publicitaire, elle est aujourd'hui très faible alors
+
+881
+01:16:27,780 --> 01:16:34,820
+qu'on sait que la publicité est une arme économique très importante pour l'existence ou la non-existence des journaux,
+
+882
+01:16:34,820 --> 01:16:38,030
+donc oui, vous avez un avis sur ces questions-là,
+
+883
+01:16:38,030 --> 01:16:44,150
+vous avez un avis à travers l'éthique que vous possédez aujourd'hui et vous avez de l'influence à travers les types que vous possédez sur la
+
+884
+01:16:44,220 --> 01:16:50,950
+question des aides à la presse sur la question de : faut-il ou non renforcer les lois anti-concentration :
+
+885
+01:16:50,950 --> 01:16:57,910
+faut-il ou non réformer la répartition de la publicité qui fait vivre ou fait mourir des
+
+886
+01:16:57,910 --> 01:17:02,320
+titres de presse aujourd'hui, donc vous êtes un acteur de cette question,
+
+887
+01:17:02,320 --> 01:17:08,690
+vous ne pouvez pas juste dire parce que on vous voit défiler les a représente donc nous dites ben moi je suis un tout petit
+
+888
+01:17:08,690 --> 01:17:13,990
+acteur de tout ça Monsieur Bolloré, nous a dit hier qui vraiment tout petit,
+
+889
+01:17:13,990 --> 01:17:17,920
+petit, vous êtes tous tout petit, mais le problème c'est qu'au total,
+
+890
+01:17:17,920 --> 01:17:24,030
+vous êtes 4 ou 5 à tout posséder donc vous ne pouvez pas dire que les décisions qui sont prises dans ce secteur,
+
+891
+01:17:24,030 --> 01:17:27,340
+vous n'y êtes pour rien, donc, effectivement,
+
+892
+01:17:27,340 --> 01:17:34,570
+nous nous pensons enfin nous sommes un certain nombre à penser que il faudrait sûrement se pencher sur les règles actuelles parce
+
+893
+01:17:34,580 --> 01:17:40,810
+que nous voyons le paysage se rétrécir le paysage démocratique se rétrécir et ça n'est pas le fait de
+
+894
+01:17:40,850 --> 01:17:44,320
+mettre en cause l'éthique que vous possédez, mais au total, le paysage se rétrécit,
+
+895
+01:17:44,320 --> 01:17:50,610
+le nombre de otites se rétrécit, les questions de pluralisme sont sans cesse posée et par de très loin la confiance des
+
+896
+01:17:50,730 --> 01:17:53,950
+citoyens s'érode, donc il faut changer les règles,
+
+897
+01:17:53,950 --> 01:18:00,670
+et vous ne pouvez pas juste nous dire faites confiance à quelques grands champions qui vont résout tous les problèmes effectivement
+
+898
+01:18:00,670 --> 01:18:07,080
+les problèmes le mécénat comme vous avez dit ne suffira pas à faire vivre durablement le pluralisme de
+
+899
+01:18:07,110 --> 01:18:08,850
+la presse, voilà ce qui nous préoccupe ici.
+
+900
+01:18:12,010 --> 01:18:13,760
+Si vous voulez réagir ou pas.
+
+901
+01:18:15,770 --> 01:18:18,560
+Bon, monsieur Laurent a posé plusieurs questions.
+
+902
+01:18:20,920 --> 01:18:24,910
+Très brièvement sur il a dit :
+
+903
+01:18:24,910 --> 01:18:31,630
+vous avez beaucoup d'argent etc comme vous et vous faire remarquer
+
+904
+01:18:32,030 --> 01:18:36,520
+que l'essentiel de ce qui est recouvert par ce terme,
+
+905
+01:18:36,520 --> 01:18:43,080
+ce sont les actions du groupe LVMH, et comme ce groupe grâce à tous ces employées,
+
+906
+01:18:43,080 --> 01:18:46,830
+ces 175000 employées dans plus de 40000 en France,
+
+907
+01:18:46,830 --> 01:18:50,250
+dont plus de 5 et 10000 recrutés tous les ans,
+
+908
+01:18:50,250 --> 01:18:56,490
+avec 100 sites industriels, vous savez que vous êtes attentifs à ça sans suite de manufacture artisanale en
+
+909
+01:18:56,490 --> 01:19:03,770
+France 500 sous-traitants bon grâce à la réussite de toutes ces équipes qui
+
+910
+01:19:03,860 --> 01:19:08,450
+est travail de 40 ans, ces actions ont beaucoup monté.
+
+911
+01:19:09,940 --> 01:19:16,320
+Mais c'est pas sur mon compte en banque, c'est des actions qui Servent à l'outil industriel,
+
+912
+01:19:16,320 --> 01:19:21,340
+donc il ne faut pas confondre celui qui a gagné au Loto et qui peut aller dépenser,
+
+913
+01:19:21,340 --> 01:19:25,060
+il en industriels comme moi qu'il y a des actions veulent faire,
+
+914
+01:19:25,060 --> 01:19:29,360
+c'est vrai, le total mais elles sont là,
+
+915
+01:19:29,360 --> 01:19:34,540
+ils sont inamovibles, je ne peux pas les utiliser pour mes dépenses personnelles,
+
+916
+01:19:34,540 --> 01:19:41,090
+j'ai, elles sont parties de l'actif industriel de la France et probablement plus
+
+917
+01:19:41,090 --> 01:19:46,860
+belle entreprise de notre pays et qui d'ailleurs fait la fierté de ses employées,
+
+918
+01:19:46,860 --> 01:19:54,640
+vous qui êtes attaché aux ouvriers etc vous savez très bien que une
+
+919
+01:19:54,080 --> 01:20:01,810
+employée qui rentre chez Vuitton pour elle, ces formidables elle un salaire supérieur à
+
+920
+01:20:01,810 --> 01:20:08,110
+ceux qui sont payés dans son environnement et là un travail tout à fait intéressant et c'est un monde
+
+921
+01:20:08,510 --> 01:20:15,870
+extraordinairement valorisant d'ailleurs, on construit des des ateliers régulièrement
+
+922
+01:20:15,980 --> 01:20:19,460
+voilà donc oui vous dire comme vous savez,
+
+923
+01:20:19,460 --> 01:20:22,830
+ce ce terme richesse oui d'accord,
+
+924
+01:20:22,830 --> 01:20:26,890
+ça vaut de l'argent, mais c'est un outil industriel,
+
+925
+01:20:26,890 --> 01:20:32,430
+c'est pas de l'argent sur un compte en mois alors les 2 millions qu'on a payé,
+
+926
+01:20:32,430 --> 01:20:34,110
+d'abord, je l'ai rappelé tout à l'heure.
+
+927
+01:20:36,360 --> 01:20:37,920
+ça c'est.
+
+928
+01:20:38,670 --> 01:20:43,420
+Demande qui nous a été faite par la justice,
+
+929
+01:20:43,420 --> 01:20:44,550
+alors pourquoi on accepté.
+
+930
+01:20:46,520 --> 01:20:53,240
+Nous avons été dans papier qui a été signé reconnu non coupable.
+
+931
+01:20:54,570 --> 01:20:56,130
+Mais si on ne faisait pas ça.
+
+932
+01:20:57,610 --> 01:20:59,170
+On était embarqué dans un procès.
+
+933
+01:21:00,460 --> 01:21:06,780
+Par ricochet, monsieur Ruffin, tous ces gens-là se serait amusé à mettre dans ce procès,
+
+934
+01:21:06,780 --> 01:21:10,520
+qu'on aurait probablement en serait sorti, on ne s'attendait.
+
+935
+01:21:11,110 --> 01:21:15,320
+Ses mots, laissez-moi terminer, il n'y aura pas de jugement, vous avez éteint la procédure judiciaire.
+
+936
+01:21:16,210 --> 01:21:17,040
+Jamais, c'est moi, laissez-moi.
+
+937
+01:21:17,150 --> 01:21:19,090
+Alors juste se laisser finir m'expliquer la logique.
+
+938
+01:21:20,060 --> 01:21:24,850
+Ce procès aurait duré plusieurs années pendant plusieurs années,
+
+939
+01:21:24,850 --> 01:21:25,810
+le nom du groupe.
+
+940
+01:21:26,990 --> 01:21:33,440
+On été mêlé à une histoire ce n'pas exactement lesquels alors
+
+941
+01:21:33,480 --> 01:21:40,710
+qui qui qui qui, elle, continue de procédures et on a effectivement préféré éviter
+
+942
+01:21:40,710 --> 01:21:47,030
+ça, éviter d'avoir le nom du groupe traîner dans de procédure judiciaire pendant
+
+943
+01:21:47,130 --> 01:21:53,670
+plusieurs années alors qu'on n'avait rien à se reprocher et on a accepté à la demande du juge de payer cette somme,
+
+944
+01:21:53,670 --> 01:21:59,860
+voilà et qui est, qu'est ce qu'il est le seul du groupe était abordable et
+
+945
+01:22:00,050 --> 01:22:05,280
+c'est tout, j'ai pour éviter de quelque sorte abîmée,
+
+946
+01:22:05,280 --> 01:22:05,830
+un petit peu.
+
+947
+01:22:05,940 --> 01:22:11,110
+L'image du groupe dans un procès, bon alors après tout sur la concentration,
+
+948
+01:22:11,110 --> 01:22:14,370
+tout ça, c'est vrai que on peut,
+
+949
+01:22:14,370 --> 01:22:18,080
+on peut en discuter, concentration,
+
+950
+01:22:18,080 --> 01:22:22,780
+moi je pense que les les actionnaires aujourd'hui,
+
+951
+01:22:22,780 --> 01:22:23,920
+ils sont très utiles.
+
+952
+01:22:24,620 --> 01:22:29,970
+à l'avenir de de des médias dont ils sont propriétaires,
+
+953
+01:22:29,970 --> 01:22:34,310
+en particulier nos médias, qu'est ce qu'on essaye de faire,
+
+954
+01:22:34,310 --> 01:22:41,810
+je pense que Pierre Louette a dû vous l'expliquez, on vous l'avez auditionné, on essaye de les transformer dans le monde numérique pour
+
+955
+01:22:41,830 --> 01:22:48,480
+justement arriver à concurrencer ce cette concurrence énorme délai des
+
+956
+01:22:48,480 --> 01:22:51,790
+médias américains et pour faire ça,
+
+957
+01:22:51,790 --> 01:22:57,780
+ça nécessite beaucoup de moyens et et on arrive petit à petit,
+
+958
+01:22:57,780 --> 01:23:01,970
+quand on est à arriver au au quotidien au au Parisien.
+
+959
+01:23:03,480 --> 01:23:05,060
+Le quasiment pas d'abonnés numériques.
+
+960
+01:23:07,760 --> 01:23:11,970
+Après près de 40000 abonnés et ça augmente très vite et,
+
+961
+01:23:11,970 --> 01:23:18,040
+et c'est ça qu'il faut développer, mais ça, ça coûte beaucoup d'argent et et les abonnés numériques fera
+
+962
+01:23:18,090 --> 01:23:21,470
+comme vous le savez, ça rapporte beaucoup moins ceux qui achète le journal.
+
+963
+01:23:23,750 --> 01:23:24,070
+Vincent Capo Canellas.
+
+964
+01:23:25,820 --> 01:23:29,270
+Merci monsieur le président merci, monsieur Arnaud de votre de votre éclairage,
+
+965
+01:23:29,270 --> 01:23:32,510
+faut d'abord rappeler que l'objet de la commission d'enquête, je l'ai sous les yeux,
+
+966
+01:23:32,510 --> 01:23:38,740
+c'est de mettre en lumière les processus ayant permis aux pouvant aboutir à une concentration dans les médias en
+
+967
+01:23:38,740 --> 01:23:45,020
+France et d'évaluer l'impact de cette concentration sur la démocratie, je le dis parce qu'on a abordé de-ci de-là un certain nombre de questions
+
+968
+01:23:45,220 --> 01:23:51,390
+de procédure qui semble-t-il sont closes qui me semble un peu étranger à l'objet qui est celui
+
+969
+01:23:51,430 --> 01:23:54,220
+de votre présence, je voudrais rappeler que.
+
+970
+01:23:55,240 --> 01:24:01,840
+On on est nombreux à être conscient que nous avons besoin d'investisseurs et que nous avons besoin de capitaines d'industrie et je crois votre groupe
+
+971
+01:24:01,990 --> 01:24:05,830
+fait rayonner la la France alors ceci posé dans les médias,
+
+972
+01:24:05,830 --> 01:24:09,580
+particulièrement, il y a le sujet qui est celui de la commission d'enquête,
+
+973
+01:24:09,580 --> 01:24:13,640
+c'est-à-dire la concentration dont on nous dit depuis lundi,
+
+974
+01:24:13,640 --> 01:24:16,950
+puisqu'on a eu un professeur d'université, on a eu un de vos collègues,
+
+975
+01:24:16,950 --> 01:24:22,650
+investisseurs, on comprend que la concentration, j'ai effectivement un sujet qui peut avoir une utilité,
+
+976
+01:24:22,650 --> 01:24:29,410
+notamment pour résister face aux géants d'internet et pour promouvoir le les valeurs démocratiques
+
+977
+01:24:29,520 --> 01:24:36,460
+françaises à l'étranger, alors comment on règle ça parce que en France on a un peu peur de la concentration et
+
+978
+01:24:36,560 --> 01:24:42,670
+tout le monde nous dit effectivement bah si vous regardez, on n'est pas très gros bon mais est-ce
+
+979
+01:24:42,670 --> 01:24:48,970
+qu'il y a pas un une amélioration à conduire pour faire que certes il y a eu de la concentration mais que
+
+980
+01:24:49,050 --> 01:24:52,070
+sur la question de des rédactions, l'indépendance,
+
+981
+01:24:52,070 --> 01:24:55,980
+etc, est ce qu'on peut pas apporter une Pierre qui donne une garantie,
+
+982
+01:24:55,980 --> 01:24:59,610
+vous savez, ça c'est un peu la première question et 2ème question tout à l'heure,
+
+983
+01:24:59,610 --> 01:25:06,090
+vous avez un peu ce qui ce sujet comment vous voyez la capacité collective de la France à résister face aux géants d'Internet
+
+984
+01:25:06,250 --> 01:25:07,290
+qu'est ce qu'il, qu'est ce qui nous manque.
+
+985
+01:25:15,030 --> 01:25:17,000
+Sur la première partie-t-on.
+
+986
+01:25:17,170 --> 01:25:19,030
+Que comment.
+
+987
+01:25:19,850 --> 01:25:24,370
+Comment faire, c'est difficile, moi je ne suis pas législateur je,
+
+988
+01:25:24,370 --> 01:25:30,710
+je, j'ai du mal, c'est ce que je pense, si vous voulez, c'est que chaque journal chaque média
+
+989
+01:25:30,930 --> 01:25:31,810
+a quand même une ligne.
+
+990
+01:25:34,530 --> 01:25:41,150
+Et cette ligne il faut quelque part par exemple le
+
+991
+01:25:42,000 --> 01:25:47,180
+Les Échos : Les Échos, c'est un journal économique qui est.
+
+992
+01:25:49,960 --> 01:25:54,030
+Défenseurs ou un illustrateur de l'économie de marché.
+
+993
+01:25:56,030 --> 01:26:02,580
+Et en tant qu'actionnaire, c'est une ligne à laquelle on a adhéré après ce sont les une
+
+994
+01:26:02,670 --> 01:26:04,460
+action qui qui qui la mettent en 9.
+
+995
+01:26:05,750 --> 01:26:07,920
+Le Parisien, c'est un journal.
+
+996
+01:26:08,740 --> 01:26:16,720
+Je dirais populaire plutôt général.
+
+997
+01:26:18,510 --> 01:26:24,740
+Qui est globalement un journal de nature à assez sont triste mais assez
+
+998
+01:26:24,940 --> 01:26:31,220
+oecuménique dans lequel les électeurs s'intéresse essentiellement faut
+
+999
+01:26:31,240 --> 01:26:37,480
+quand même le savoir, au sport et au fait divers d'ailleurs leur parti fait
+
+1000
+01:26:37,530 --> 01:26:43,540
+divers et très bien fait, je sais pas si vous avez lu récemment les articles sur les différents assassinats,
+
+1001
+01:26:43,540 --> 01:26:47,810
+tous les profs procès c'est c'est très très bien fait,
+
+1002
+01:26:47,810 --> 01:26:51,860
+bon ok, ce que je veux dire par là c'est que en tant qu'actionnaire.
+
+1003
+01:26:53,840 --> 01:26:57,270
+Moi, ça, ça me va très bien après le journal, irresponsable,
+
+1004
+01:26:57,270 --> 01:27:04,020
+ce que ce que ce qu'il faut éviter ceux qui se mettent dans une situation où l'actionnaire
+
+1005
+01:27:04,070 --> 01:27:09,830
+se trouve parce que c'est pas les nouvelles réglementations éventuels sont trop.
+
+1006
+01:27:14,780 --> 01:27:21,530
+Compliqué ou trop se mettent dans la situation où la
+
+1007
+01:27:21,530 --> 01:27:21,860
+ligne.
+
+1008
+01:27:25,260 --> 01:27:31,380
+Par exemple, si demain on se on se trouvait avec un
+
+1009
+01:27:31,430 --> 01:27:33,240
+Parisien qui devient un journal.
+
+1010
+01:27:35,390 --> 01:27:39,910
+Sur un extrême, ou sur un autre, il faut que l'actionnaire puisse réagir.
+
+1011
+01:27:41,710 --> 01:27:44,490
+J'ai pas envie d'avoir un journal qui deviennent.
+
+1012
+01:27:46,880 --> 01:27:48,080
+Financer un journal qui.
+
+1013
+01:27:48,290 --> 01:27:49,670
+Vienne-le.
+
+1014
+01:27:52,350 --> 01:28:00,410
+Le support de l'extrême droite, ou de l'extrême gauche et et s'il y a une indépendance absolue,
+
+1015
+01:28:00,410 --> 01:28:04,370
+totale, on sait jamais, donc il faut quand même qu'on puisse réagir à un moment ou un autre,
+
+1016
+01:28:04,370 --> 01:28:11,280
+de même, si je prends un exemple stupide mais si le Pare si le Les Échos demain devait
+
+1017
+01:28:11,350 --> 01:28:18,840
+défendre l'économie marxiste qui ne plaît peut-être monsieur c'est rien mais bon,
+
+1018
+01:28:18,840 --> 01:28:23,290
+ce serait quand même, ce serait quand même extrêmement gêné, hein,
+
+1019
+01:28:23,290 --> 01:28:28,350
+bon, c'est bien, il faut quand même qu'il y a des garde-fous,
+
+1020
+01:28:28,350 --> 01:28:31,870
+j'ai dit pas qu'il ne faut rien changer, mais je pense qu'il y a aucun a des gardes.
+
+1021
+01:28:32,170 --> 01:28:35,330
+Et des garde-fous, pardon, excusez-moi, oui, je suis, vous m'avez.
+
+1022
+01:28:35,490 --> 01:28:36,040
+Pour vous, on vous a bien entendu.
+
+1023
+01:28:36,640 --> 01:28:42,780
+Excusez-moi, oui, oui, c'est c'est ce masque, c'était bon enfin voilà et
+
+1024
+01:28:42,810 --> 01:28:45,570
+alors la 2ème question c'était sur le.
+
+1025
+01:28:46,930 --> 01:28:50,980
+Comment faire pour et résister et qui nous manque la France.
+
+1026
+01:28:52,000 --> 01:28:56,230
+Les géants d'Internet pour l'instant, je pense que la seule façon de résister c'est.
+
+1027
+01:28:56,060 --> 01:29:03,080
+Justement de renforcer ce qu'ils peuvent le faire, c'est-à-dire de de d'augmenter la présence Internet
+
+1028
+01:29:03,970 --> 01:29:09,380
+de tous ces médias et que les Français investissent dans des Stars.
+
+1029
+01:29:09,470 --> 01:29:15,990
+Top en espérant que la prochaine la prochaine vague en en soit
+
+1030
+01:29:16,020 --> 01:29:20,060
+on dit soit vraiment associée parce qu'on a raté la précédente,
+
+1031
+01:29:20,060 --> 01:29:23,480
+là il y en a une nouvelle avec le métavers et Les NFT là,
+
+1032
+01:29:23,480 --> 01:29:27,010
+vous avez suivi ça bien sûr bon et celui d'être là-dedans.
+
+1033
+01:29:29,760 --> 01:29:29,990
+J'ai.
+
+1034
+01:29:30,850 --> 01:29:37,890
+Dans votre intervention à l'instant, vous avez fait une référence à un actionnaire qui se trouveraient dans une situation où la ligne éditoriale d'un d'un
+
+1035
+01:29:37,890 --> 01:29:44,180
+média je je ne sais pas si vous faisiez référence à à à un média en
+
+1036
+01:29:44,190 --> 01:29:50,510
+particulier, j'ai bien compris, ce n'était pas est ce que vous contrôlez mais cette remarque est parfois faite sur ses News,
+
+1037
+01:29:50,510 --> 01:29:57,630
+à propos de ses News, le fait qu'il y a eu un changement de ligne éditoriale avec un une orientation politique
+
+1038
+01:29:57,660 --> 01:30:04,290
+plus marquée non pas de commenter l'orientation que ses 12 mais est-ce que si ce cas de figure se
+
+1039
+01:30:04,480 --> 01:30:09,930
+se se révélait c'est-à-dire que quelqu'un qui utilise en fait un média pour faire passer des,
+
+1040
+01:30:09,930 --> 01:30:16,770
+des, des, des lignes politiques extrêmes, est ce que vous comprendriez que le régulateur intervienne
+
+1041
+01:30:16,770 --> 01:30:19,020
+de manière plus marquée qu'il ne le fait jusqu'à présent.
+
+1042
+01:30:21,230 --> 01:30:27,610
+Je pense qu'il faut faire tout ça avec une grande prudence parce que ça peut aller dans un sens ou dans un autre et
+
+1043
+01:30:27,640 --> 01:30:34,260
+se révéler aussi contre-productif, il faut faire attention, moi je vous donner un exemple théorique hein
+
+1044
+01:30:34,330 --> 01:30:38,030
+de de ce qui pourrait arriver, et dans le sens,
+
+1045
+01:30:38,030 --> 01:30:45,390
+il faut quand même que l'actionnaire puisse réagir actionnaire ne soit pas mis point avec une
+
+1046
+01:30:45,050 --> 01:30:51,870
+rédaction qui d'un seul coup des raisons diverses complètement divergé sans pouvoir rien
+
+1047
+01:30:51,960 --> 01:30:55,680
+dire vous voyez, c'est, c'est quand même,
+
+1048
+01:30:55,680 --> 01:31:01,880
+si, si, demain, je ne vais pas faire ça, mais je je financer moi un journal un jeu lancé moi-même un journal on étant à
+
+1049
+01:31:01,880 --> 01:31:08,320
+la tête du journal, bon c'est autre chose, non je je ferai les choses mais la
+
+1050
+01:31:09,830 --> 01:31:16,490
+la direction et est complètement données de manière indépendante,
+
+1051
+01:31:16,490 --> 01:31:21,880
+une équipe, c'est, c'est le cas actuellement, hein Pierre Louette, il gère tout ça je vois rarement,
+
+1052
+01:31:21,880 --> 01:31:22,710
+il a dû vous le dire.
+
+1053
+01:31:25,320 --> 01:31:27,230
+Dernière question de du rapporteur.
+
+1054
+01:31:31,730 --> 01:31:35,910
+Oui bon beaucoup de choses ont été dites et changer sur le fond,
+
+1055
+01:31:35,910 --> 01:31:42,570
+c'est aussi l'occasion d'avoir des échanges à avec des industriels sur sur
+
+1056
+01:31:42,930 --> 01:31:47,210
+l'économie d'un secteur donc le débat,
+
+1057
+01:31:47,210 --> 01:31:52,920
+franchement c'est n'est pas de considérer que parce que l'on pose des questions.
+
+1058
+01:31:56,630 --> 01:32:04,080
+N'exerce un droit aussi de critiques, cela veut dire que l'on n'essaye de dévaloriser
+
+1059
+01:32:04,130 --> 01:32:07,920
+ou de critiquer de façon systémique,
+
+1060
+01:32:07,920 --> 01:32:13,040
+on va dire une réussite française, je suis très très fier quand.
+
+1061
+01:32:16,170 --> 01:32:19,870
+Des sociétés des innovations des créations,
+
+1062
+01:32:19,870 --> 01:32:23,830
+des sportifs, des artistes français rayonnent dans le monde,
+
+1063
+01:32:23,830 --> 01:32:30,270
+et quand je me promène dans le monde, je suis très heureux qu'on dise du bien de telle ou telle chose que l'on fait plutôt
+
+1064
+01:32:30,340 --> 01:32:37,740
+que l'inverse, et d'ailleurs faut arrêter aussi la petite musique que
+
+1065
+01:32:37,790 --> 01:32:44,040
+il y a qu'en France qu'on critique comme ça ailleurs, ils sont très fiers de il y a des gens qui critique aux
+
+1066
+01:32:44,040 --> 01:32:50,610
+États-Unis leur fleuron toute la journée, c'est, c'est le propre des démocraties et les seuls endroits où on critique pas d'ailleurs les
+
+1067
+01:32:50,610 --> 01:32:54,000
+puissants du pays on va dire qu'il soit économique ou politique,
+
+1068
+01:32:54,000 --> 01:32:57,930
+ce sont dans dans les dictatures ou dans les régimes très autoritaires,
+
+1069
+01:32:57,930 --> 01:33:01,440
+donc voilà, il y a pas de, de, de, en tous les cas,
+
+1070
+01:33:01,440 --> 01:33:08,650
+nous ici, on est plutôt dans une réflexion sur ouverte sur
+
+1071
+01:33:08,850 --> 01:33:15,690
+comment réussir à faire qu'il puisse y avoir un secteur de l'audiovisuel de
+
+1072
+01:33:15,690 --> 01:33:22,670
+la presse, même de la création puisque l'audiovisuel touche pas seulement à l'information qui puisse être puissant
+
+1073
+01:33:22,720 --> 01:33:28,020
+dans un monde très dur de concurrence notamment avec le numérique,
+
+1074
+01:33:28,020 --> 01:33:31,020
+qui est arrivé, les plateformes tout en gardant,
+
+1075
+01:33:31,020 --> 01:33:38,850
+justement, ce qui est une force et une fierté française à un système démocratique de
+
+1076
+01:33:38,960 --> 01:33:45,410
+d'une presse très diverses d'un audiovisuel avec une régulation qui justement faisait que
+
+1077
+01:33:45,550 --> 01:33:52,150
+la la la, on, on, on, on essaie de faire vivre dans la cour qui est nos
+
+1078
+01:33:52,230 --> 01:33:57,450
+principes constitutionnels de la liberté, l'indépendance et et le pluralisme des médias,
+
+1079
+01:33:57,450 --> 01:34:04,070
+donc c'est c'est un c'est vraiment là-dessus qu'on travaille, c'est comment concilier et faire en sorte que dans un univers
+
+1080
+01:34:04,250 --> 01:34:08,090
+où la tendance est à la concentration parce que il y a les géants du Net,
+
+1081
+01:34:08,090 --> 01:34:15,730
+hé bien on ne ne n'écrase pas cette diversité ce pluralisme qui
+
+1082
+01:34:16,080 --> 01:34:20,290
+passe par du foisonnement par des petites entités aussi qui peuvent,
+
+1083
+01:34:20,290 --> 01:34:26,890
+qui doit pouvoir vivre par des niches, etc, et pas par des monopoles qui était l'ancien
+
+1084
+01:34:26,890 --> 01:34:31,460
+système de l'ORTF, donc voilà,
+
+1085
+01:34:31,460 --> 01:34:39,090
+cette mise au point ensuite une le 2ème remarque et une question,
+
+1086
+01:34:39,090 --> 01:34:45,030
+je, je, je suis très étonné de de ce que vous nous avez répondu à monsieur Pierre Laurent et à moi-même,
+
+1087
+01:34:45,030 --> 01:34:45,840
+je je.
+
+1088
+01:34:47,640 --> 01:34:52,550
+Voilà, on laissera juge les uns les autres mais quand même une commission d'enquête,
+
+1089
+01:34:52,550 --> 01:34:57,830
+c'est important ce que ce que l'on peut dire, je lis le le compte-rendu du monde,
+
+1090
+01:34:57,830 --> 01:35:01,240
+alors peut-être s'il y avait eu un démenti de votre part,
+
+1091
+01:35:01,240 --> 01:35:08,030
+je comprendrais, mais qui dit cette enquête a notamment mis au milieu en lumière la surveillance etc et
+
+1092
+01:35:08,040 --> 01:35:12,770
+puis dit textuellement :
+
+1093
+01:35:12,770 --> 01:35:19,540
+le groupe de Bernard Arnault reconnaît ainsi l'effet et accepte de rêver aux traits de régler au Trésor public une
+
+1094
+01:35:19,550 --> 01:35:23,430
+amende de 10 millions d'euros coûte extinction de l'action, bon, donc vous,
+
+1095
+01:35:23,430 --> 01:35:27,000
+vous avez dit absolument l'inverse pour vous vous maintenez cette inverse.
+
+1096
+01:35:30,050 --> 01:35:32,360
+Le micro, monsieur Arnault parce que sinon on ne va pas vous entendre.
+
+1097
+01:35:35,350 --> 01:35:42,130
+Oui c'est, c'est la 2ème erreur de ce journal que vous que l'on a noté aujourd'hui non c'est c'est c'est faux,
+
+1098
+01:35:42,130 --> 01:35:45,390
+on n'a absolument pas reconnu de culpabilité dans ce cette chose-là, mais lisez,
+
+1099
+01:35:45,390 --> 01:35:46,110
+lisez le dos.
+
+1100
+01:35:46,260 --> 01:35:52,370
+Bon je, je, je, je, je, je n'ai pas dit culpabilité et moi je ne dis rien d'ailleurs parce que j'ai pas enquêter,
+
+1101
+01:35:52,370 --> 01:35:58,080
+c'est le journal qui dit oui, le reconnaît ainsi les effet voilà oui oui oui connaît
+
+1102
+01:35:58,940 --> 01:36:05,580
+ainsi les faits et d'ailleurs, ensuite tout le reste y compris de des déclarations de vos représentants à
+
+1103
+01:36:05,580 --> 01:36:08,620
+l'audience, vont dans ce sens de dire que,
+
+1104
+01:36:08,620 --> 01:36:12,080
+y compris le ménage a été fait dans la maison,
+
+1105
+01:36:12,080 --> 01:36:14,000
+ce sont des faits anciens oui et c'est.
+
+1106
+01:36:14,880 --> 01:36:21,050
+C'est bien ça, c'est bien ça le il n'y a aucune culpabilité de du groupe LVMH,
+
+1107
+01:36:21,050 --> 01:36:25,050
+et c'est la raison pour laquelle on a signé ce document à la demande de la justice.
+
+1108
+01:36:26,650 --> 01:36:30,950
+Ensuite, alors là, là, ma question, elle est la suivante :
+
+1109
+01:36:30,950 --> 01:36:35,740
+qui est pour une précision parce que je, je, je l'ai posé de façon peut-être un peu,
+
+1110
+01:36:35,740 --> 01:36:42,420
+vous avez dit en gros que vous êtes rentré dans le secteur de
+
+1111
+01:36:42,420 --> 01:36:50,120
+la presse, à des moments où des titres était en difficulté et qu'on vous le demander en
+
+1112
+01:36:51,040 --> 01:36:56,780
+je pense qu'au printemps dernier,
+
+1113
+01:36:56,780 --> 01:36:59,590
+c'est vous qui avait fait une promesse de rachat.
+
+1114
+01:37:03,350 --> 01:37:10,840
+Une proposition pardon de rachat pour le JDD et pour
+
+1115
+01:37:10,890 --> 01:37:15,230
+Paris Match, vous me confirmez stock pareil il y a un loup ni dans la presse,
+
+1116
+01:37:15,230 --> 01:37:19,970
+donc on a l'occasion de vous posez-les et les questions directement,
+
+1117
+01:37:19,970 --> 01:37:23,870
+alors qu'il y avait une négociation avec monsieur Bolloré je jamais.
+
+1118
+01:37:24,450 --> 01:37:31,040
+Mais j'ai qu'ils allaient me Jacky mes équipes ont probablement examiner différentes choses mais
+
+1119
+01:37:31,840 --> 01:37:33,410
+on n'a jamais fait une proposition non.
+
+1120
+01:37:35,020 --> 01:37:41,740
+Même précisément, on dit que vous avez fait une proposition d'de 80 millions donc ça vous ne confirmez pas
+
+1121
+01:37:41,930 --> 01:37:42,160
+non.
+
+1122
+01:37:44,940 --> 01:37:47,280
+Une question question.
+
+1123
+01:37:47,990 --> 01:37:54,260
+Merci messieurs, merci d'avoir répondu à, à nos questions et de nous avoir donné votre vision de ce
+
+1124
+01:37:54,030 --> 01:37:55,680
+paysage des médias.
+
