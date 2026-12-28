@@ -1,0 +1,2358 @@
+{
+ "engine": "motion",
+ "ready": true,
+ "crf": 22,
+ "music": [
+  {
+   "p": 1,
+   "mood": "calm"
+  },
+  {
+   "p": 3,
+   "mood": "tense"
+  },
+  {
+   "p": 6,
+   "mood": "build"
+  },
+  {
+   "p": 7,
+   "mood": "calm"
+  },
+  {
+   "p": 11,
+   "mood": "build"
+  },
+  {
+   "p": 18,
+   "mood": "calm"
+  },
+  {
+   "p": 21,
+   "mood": "build"
+  },
+  {
+   "p": 28,
+   "mood": "dark"
+  },
+  {
+   "p": 33,
+   "mood": "tense"
+  },
+  {
+   "p": 42,
+   "mood": "peak"
+  },
+  {
+   "p": 45,
+   "mood": "tense"
+  },
+  {
+   "p": 53,
+   "mood": "dark"
+  },
+  {
+   "p": 57,
+   "mood": "calm"
+  },
+  {
+   "p": 60,
+   "mood": "peak"
+  },
+  {
+   "p": 66,
+   "mood": "tense"
+  },
+  {
+   "p": 71,
+   "mood": "dark"
+  },
+  {
+   "p": 79,
+   "mood": "build"
+  },
+  {
+   "p": 82,
+   "mood": "calm"
+  }
+ ],
+ "palette": [
+  [
+   1,
+   [
+    255,
+    212,
+    0
+   ]
+  ],
+  [
+   7,
+   [
+    180,
+    170,
+    160
+   ]
+  ],
+  [
+   21,
+   [
+    255,
+    212,
+    0
+   ]
+  ],
+  [
+   33,
+   [
+    214,
+    178,
+    120
+   ]
+  ],
+  [
+   45,
+   [
+    255,
+    140,
+    40
+   ]
+  ],
+  [
+   53,
+   [
+    200,
+    30,
+    40
+   ]
+  ],
+  [
+   60,
+   [
+    255,
+    212,
+    0
+   ]
+  ],
+  [
+   66,
+   [
+    240,
+    236,
+    228
+   ]
+  ],
+  [
+   71,
+   [
+    200,
+    30,
+    40
+   ]
+  ],
+  [
+   79,
+   [
+    255,
+    212,
+    0
+   ]
+  ]
+ ],
+ "shorts": [
+  {
+   "key": "taxi",
+   "title": "A taxi driver\\Ncreated LVMH",
+   "from": 10,
+   "to": 15,
+   "cover": "clips:taxi:5",
+   "hook_line": "\"I know *Dior*\"",
+   "hook": "A New York taxi driver did not know the French president. But he knew Christian Dior. That answer built the biggest luxury empire on Earth."
+  },
+  {
+   "key": "franc",
+   "title": "He bought Dior\\Nfor one franc",
+   "from": 21,
+   "to": 32,
+   "cover": "real:dior:0",
+   "hook_line": "*One* franc",
+   "hook": "In nineteen eighty four, Bernard Arnault bought a bankrupt empire for one franc. Inside it was Christian Dior."
+  },
+  {
+   "key": "wolf",
+   "title": "The wolf\\Nin cashmere",
+   "from": 34,
+   "to": 41,
+   "cover": "real:vuitton:6",
+   "hook_line": "He was *invited* in",
+   "hook": "The boss of Louis Vuitton invited Bernard Arnault in to help him. Two years later, Arnault threw him out."
+  },
+  {
+   "key": "hermes",
+   "title": "LVMH's secret\\Nstake in Hermès",
+   "from": 46,
+   "to": 51,
+   "cover": "real:hermes:0",
+   "hook_line": "*17%* in secret",
+   "hook": "One morning in twenty ten, the Hermès family found out that LVMH secretly owned seventeen percent of their company."
+  },
+  {
+   "key": "notredame",
+   "title": "Notre-Dame:\\Ntwice as much",
+   "from": 53,
+   "to": 59,
+   "cover": "real:notredame:1",
+   "hook_line": "Twice *as much*",
+   "hook": "When Notre-Dame burned, his rival gave one hundred million euros. The next morning, Bernard Arnault gave twice as much."
+  },
+  {
+   "key": "loss",
+   "title": "He lost\\N$62 billion",
+   "from": 71,
+   "to": 81,
+   "cover": "clips:stockdown:1",
+   "hook_line": "*-$62* billion",
+   "hook": "This year, Bernard Arnault lost more money than anyone on Earth. More than sixty two billion dollars."
+  }
+ ],
+ "outro": 16,
+ "channel": "Hidden Empires",
+ "parallax": true,
+ "theme": {
+  "accent": [
+   200,
+   30,
+   40
+  ],
+  "gold": [
+   255,
+   212,
+   0
+  ],
+  "bg": [
+   10,
+   6,
+   6
+  ],
+  "glows": [
+   [
+    120,
+    18,
+    14
+   ],
+   [
+    90,
+    72,
+    10
+   ],
+   [
+    50,
+    14,
+    14
+   ]
+  ]
+ },
+ "title": "The Man Who Bought Dior for One Franc Just Lost $62 Billion",
+ "titles": [
+  "The Man Who Bought Dior for One Franc Just Lost $62 Billion"
+ ],
+ "description": "In 1984, Bernard Arnault bought a bankrupt French empire for one symbolic franc. Inside it was Christian Dior. He became the richest person on the planet. And in 2026, he lost more money than anyone else on Earth.\n\nThe hidden story of Bernard Arnault: the New York taxi driver, the Terminator, the LVMH takeover, the wolf in cashmere, the secret Hermès stake, the Belgian passport, Notre-Dame, Tiffany, the Senate hearing, and the worst year of his career.\n\nSources: Forbes, Bloomberg Billionaires Index, LVMH 2025 results, Fortune, Business of Fashion, AFP, UPI (1989), RTÉ, French Senate (Jan. 20, 2022).",
+ "tags": [
+  "Bernard Arnault",
+  "LVMH",
+  "Christian Dior",
+  "Louis Vuitton",
+  "wolf in cashmere",
+  "Hermès",
+  "Tiffany",
+  "richest man",
+  "billionaire",
+  "luxury",
+  "business documentary",
+  "Forbes"
+ ],
+ "thumbnails": [],
+ "scenes": [
+  {
+   "p": 1,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:dior:0",
+     "big": "1984",
+     "cues": {
+      "big": "nineteen eighty four"
+     }
+    },
+    {
+     "words": [
+      "One",
+      "*franc.*"
+     ],
+     "size": 190,
+     "style": "stamp",
+     "cues": {
+      "w0": "for one franc"
+     },
+     "at": "for one franc"
+    },
+    {
+     "img": true,
+     "pick": "real:dior:5",
+     "big": "Christian Dior",
+     "cues": {
+      "big": "Christian Dior"
+     },
+     "at": "Inside it was"
+    }
+   ]
+  },
+  {
+   "p": 2,
+   "shots": [
+    {
+     "clip": "clips:paris:0",
+     "start": 1,
+     "big": "Richest person on the planet",
+     "cues": {
+      "big": "richest person on the planet"
+     }
+    }
+   ]
+  },
+  {
+   "p": 3,
+   "shots": [
+    {
+     "clip": "clips:stockdown:1",
+     "start": 1,
+     "big": "This year...",
+     "cues": {
+      "big": "this year"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 62,
+      "prefix": "-$",
+      "suffix": "B",
+      "kicker": "Lost in 2026",
+      "sub": "Forbes, March to December"
+     },
+     "cues": {
+      "count": "More than sixty billion dollars"
+     },
+     "pick": "clips:storm:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "More than sixty"
+    }
+   ]
+  },
+  {
+   "p": 4,
+   "shots": [
+    {
+     "words": [
+      "Bernard",
+      "*Arnault*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "His name is Bernard Arnault"
+     }
+    },
+    {
+     "words": [
+      "The wolf",
+      "*in cashmere*"
+     ],
+     "size": 160,
+     "style": "stamp",
+     "cues": {
+      "w0": "the wolf in cashmere"
+     },
+     "at": "In France, they"
+    }
+   ]
+  },
+  {
+   "p": 5,
+   "shots": [
+    {
+     "clip": "clips:construction:1",
+     "start": 1,
+     "big": "A construction engineer",
+     "cues": {
+      "big": "a construction engineer"
+     }
+    },
+    {
+     "clip": "clips:office:5",
+     "start": 1,
+     "big": "Why did rivals fear him?",
+     "cues": {
+      "big": "fear him so much"
+     },
+     "at": "Why did his"
+    },
+    {
+     "clip": "clips:storm:0",
+     "start": 1,
+     "big": "What is happening now?",
+     "cues": {
+      "big": "his fortune right now"
+     },
+     "at": "And what is"
+    }
+   ]
+  },
+  {
+   "p": 6,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "Bernard Arnault",
+      "kicker": "The hidden story of"
+     },
+     "pick": "real:vuitton:1",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 7,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "Roubaix",
+      "kicker": "Chapter 1"
+     },
+     "pick": "clips:factory:3",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 8,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1949,
+       1971,
+       1981,
+       1984,
+       1989,
+       2010,
+       2019,
+       2022,
+       2026
+      ],
+      "from": 1949,
+      "focus": 1949,
+      "caption": "March 5, 1949"
+     },
+     "cues": {
+      "move": "March fifth"
+     }
+    },
+    {
+     "words": [
+      "Mother: pianist.",
+      "*Father: builder.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "His mother was a pianist",
+      "w1": "construction company"
+     },
+     "at": "His mother was"
+    }
+   ]
+  },
+  {
+   "p": 9,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:polytechnique:1",
+     "big": "École Polytechnique",
+     "cues": {
+      "big": "École Polytechnique"
+     },
+     "style": "lower"
+    },
+    {
+     "timeline": {
+      "years": [
+       1949,
+       1971,
+       1981,
+       1984,
+       1989,
+       2010,
+       2019,
+       2022,
+       2026
+      ],
+      "from": 1949,
+      "focus": 1971,
+      "caption": "1971"
+     },
+     "cues": {
+      "move": "nineteen seventy one"
+     },
+     "at": "He graduated in"
+    }
+   ]
+  },
+  {
+   "p": 10,
+   "shots": [
+    {
+     "words": [
+      "That same",
+      "*year...*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "that same year"
+     }
+    }
+   ]
+  },
+  {
+   "p": 11,
+   "shots": [
+    {
+     "clip": "clips:taxi:0",
+     "start": 1,
+     "big": "First trip to New York",
+     "cues": {
+      "big": "first trip to New York"
+     }
+    }
+   ]
+  },
+  {
+   "p": 12,
+   "shots": [
+    {
+     "clip": "clips:taxi:5",
+     "start": 1,
+     "big": "A taxi",
+     "cues": {
+      "big": "he jumped into a taxi"
+     }
+    },
+    {
+     "words": [
+      "\"I love",
+      "*France\"*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "He said he loved France"
+     },
+     "at": "He said he"
+    }
+   ]
+  },
+  {
+   "p": 13,
+   "shots": [
+    {
+     "clip": "clips:taxi:1",
+     "start": 1,
+     "big": "Do you know the French president?",
+     "cues": {
+      "big": "who the president of France is"
+     }
+    }
+   ]
+  },
+  {
+   "p": 14,
+   "shots": [
+    {
+     "words": [
+      "\"No.\""
+     ],
+     "size": 200,
+     "cues": {
+      "w0": "No, he said"
+     }
+    },
+    {
+     "words": [
+      "\"But I know",
+      "*Christian Dior.\"*"
+     ],
+     "size": 140,
+     "style": "stamp",
+     "cues": {
+      "w0": "But I know Christian Dior"
+     },
+     "at": "But I know"
+    }
+   ]
+  },
+  {
+   "p": 15,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:dior:1",
+     "big": "A brand lives for decades",
+     "cues": {
+      "big": "live for decades"
+     }
+    }
+   ]
+  },
+  {
+   "p": 16,
+   "shots": [
+    {
+     "clip": "clips:construction:4",
+     "start": 1,
+     "big": "Building houses",
+     "cues": {
+      "big": "building houses"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:palmbeach:3",
+     "big": "Holiday homes",
+     "cues": {
+      "big": "Holiday homes"
+     },
+     "at": "Holiday homes"
+    }
+   ]
+  },
+  {
+   "p": 17,
+   "shots": [
+    {
+     "words": [
+      "1978:",
+      "*the boss*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "nineteen seventy eight",
+      "w1": "running the whole company"
+     }
+    }
+   ]
+  },
+  {
+   "p": 18,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1949,
+       1971,
+       1981,
+       1984,
+       1989,
+       2010,
+       2019,
+       2022,
+       2026
+      ],
+      "from": 1971,
+      "focus": 1981,
+      "caption": "1981"
+     },
+     "cues": {
+      "move": "nineteen eighty one"
+     }
+    },
+    {
+     "clip": "clips:taxi:3",
+     "start": 1,
+     "big": "He left for America",
+     "cues": {
+      "big": "moved his family to the United States"
+     },
+     "at": "He packed his"
+    }
+   ]
+  },
+  {
+   "p": 19,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:palmbeach:0",
+     "big": "Florida",
+     "cues": {
+      "big": "apartments in Florida"
+     }
+    },
+    {
+     "clip": "clips:office:1",
+     "start": 1,
+     "big": "Buy. Cut. Sell.",
+     "cues": {
+      "big": "sold what they did not need"
+     },
+     "at": "He watched how"
+    }
+   ]
+  },
+  {
+   "p": 20,
+   "shots": [
+    {
+     "words": [
+      "Learning.",
+      "*Waiting.*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "He was learning",
+      "w1": "he was waiting"
+     }
+    }
+   ]
+  },
+  {
+   "p": 21,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "One franc",
+      "kicker": "Chapter 2"
+     },
+     "pick": "real:dior:0",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 22,
+   "shots": [
+    {
+     "clip": "clips:factory:0",
+     "start": 1,
+     "big": "Boussac: the king of cotton",
+     "cues": {
+      "big": "the king of cotton"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:bonmarche:3",
+     "label": "Le Bon Marché, Paris",
+     "move": "push",
+     "at": "The famous Paris"
+    }
+   ]
+  },
+  {
+   "p": 23,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:dior:5",
+     "big": "Christian Dior",
+     "cues": {
+      "big": "Christian Dior"
+     },
+     "style": "lower"
+    }
+   ]
+  },
+  {
+   "p": 24,
+   "shots": [
+    {
+     "clip": "clips:factory:1",
+     "start": 1,
+     "big": "Bankrupt",
+     "cues": {
+      "big": "collapsed into bankruptcy"
+     }
+    },
+    {
+     "words": [
+      "Thousands",
+      "*of jobs at risk*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "Thousands of jobs",
+      "w1": "at risk"
+     },
+     "at": "Thousands of jobs"
+    }
+   ]
+  },
+  {
+   "p": 25,
+   "shots": [
+    {
+     "words": [
+      "35 years",
+      "*old*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "only thirty five"
+     }
+    },
+    {
+     "clip": "clips:money:5",
+     "start": 1,
+     "big": "Lazard + family money",
+     "cues": {
+      "big": "his family's money on the table"
+     },
+     "at": "But he came"
+    }
+   ]
+  },
+  {
+   "p": 26,
+   "shots": [
+    {
+     "screen": "fortune_franc",
+     "cues": {
+      "mark": "one symbolic franc"
+     }
+    },
+    {
+     "words": [
+      "1",
+      "*franc*"
+     ],
+     "size": 230,
+     "style": "stamp",
+     "cues": {
+      "w0": "for the whole group"
+     },
+     "at": "for the whole"
+    }
+   ]
+  },
+  {
+   "p": 27,
+   "shots": [
+    {
+     "words": [
+      "A saviour?",
+      "*Wrong.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "found a saviour",
+      "w1": "It was wrong"
+     }
+    }
+   ]
+  },
+  {
+   "p": 28,
+   "shots": [
+    {
+     "clip": "clips:storm:3",
+     "start": 1,
+     "big": "He took it apart",
+     "cues": {
+      "big": "He took it apart"
+     }
+    }
+   ]
+  },
+  {
+   "p": 29,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 9000,
+      "suffix": "",
+      "kicker": "Jobs cut in two years",
+      "sub": "1984-1986"
+     },
+     "cues": {
+      "count": "around nine thousand workers"
+     },
+     "pick": "clips:factory:4",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "words": [
+      "Sold. Sold.",
+      "*Sold.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "He sold the diaper business",
+      "w1": "most of the textile factories"
+     },
+     "at": "He sold the"
+    }
+   ]
+  },
+  {
+   "p": 30,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:bonmarche:2",
+     "big": "Le Bon Marché",
+     "cues": {
+      "big": "Le Bon Marché"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:dior:2",
+     "big": "And Dior",
+     "cues": {
+      "big": "And Christian Dior"
+     },
+     "at": "And Christian Dior"
+    }
+   ]
+  },
+  {
+   "p": 31,
+   "shots": [
+    {
+     "words": [
+      "\"My promise:",
+      "*profit.\"*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "he had promised to save jobs",
+      "w1": "make the company profitable"
+     }
+    },
+    {
+     "clip": "clips:money:1",
+     "start": 1,
+     "big": "Profitable again",
+     "cues": {
+      "big": "making money again"
+     },
+     "at": "By nineteen eighty"
+    }
+   ]
+  },
+  {
+   "p": 32,
+   "shots": [
+    {
+     "words": [
+      "The",
+      "*Terminator.*"
+     ],
+     "size": 190,
+     "style": "stamp",
+     "cues": {
+      "w0": "The Terminator"
+     }
+    }
+   ]
+  },
+  {
+   "p": 33,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "The wolf",
+      "kicker": "Chapter 3"
+     },
+     "pick": "real:vuitton:6",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 34,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:vuitton:2",
+     "big": "Louis Vuitton",
+     "cues": {
+      "big": "Louis Vuitton, the trunk maker"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:moet:0",
+     "label": "Moët & Chandon cellars, Épernay",
+     "move": "left",
+     "at": "And Moët Hennessy"
+    },
+    {
+     "words": [
+      "*LVMH*"
+     ],
+     "size": 230,
+     "style": "stamp",
+     "cues": {
+      "w0": "Together they became LVMH"
+     },
+     "at": "Together they became"
+    }
+   ]
+  },
+  {
+   "p": 35,
+   "shots": [
+    {
+     "clip": "clips:office:2",
+     "start": 1,
+     "big": "The bosses fight",
+     "cues": {
+      "big": "started to fight"
+     }
+    },
+    {
+     "words": [
+      "Henry Racamier",
+      "*invites him in*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "Henry Racamier",
+      "w1": "invited a young investor in"
+     },
+     "at": "Henry Racamier, who"
+    }
+   ]
+  },
+  {
+   "p": 36,
+   "shots": [
+    {
+     "words": [
+      "Bernard",
+      "*Arnault.*"
+     ],
+     "size": 180,
+     "cues": {
+      "w0": "Bernard Arnault"
+     }
+    }
+   ]
+  },
+  {
+   "p": 37,
+   "shots": [
+    {
+     "words": [
+      "A huge",
+      "*mistake.*"
+     ],
+     "size": 180,
+     "style": "stamp",
+     "cues": {
+      "w0": "a huge mistake"
+     }
+    }
+   ]
+  },
+  {
+   "p": 38,
+   "shots": [
+    {
+     "clip": "clips:stockdown:1",
+     "start": 6,
+     "big": "Buying shares",
+     "cues": {
+      "big": "buying LVMH shares"
+     }
+    },
+    {
+     "clip": "clips:office:3",
+     "start": 1,
+     "big": "He turned on Racamier",
+     "cues": {
+      "big": "the man who had invited him"
+     },
+     "at": "And then, he"
+    }
+   ]
+  },
+  {
+   "p": 39,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 43.5,
+      "suffix": "%",
+      "kicker": "Arnault's stake in LVMH",
+      "sub": "January 1989"
+     },
+     "cues": {
+      "count": "forty three and a half percent"
+     },
+     "pick": "real:vuitton:4",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "timeline": {
+      "years": [
+       1949,
+       1971,
+       1981,
+       1984,
+       1989,
+       2010,
+       2019,
+       2022,
+       2026
+      ],
+      "from": 1984,
+      "focus": 1989,
+      "caption": "Jan. 13, 1989"
+     },
+     "cues": {
+      "move": "January thirteenth"
+     },
+     "at": "On January thirteenth"
+    }
+   ]
+  },
+  {
+   "p": 40,
+   "shots": [
+    {
+     "clip": "clips:court:5",
+     "start": 1,
+     "big": "To court",
+     "cues": {
+      "big": "fought back in court"
+     }
+    },
+    {
+     "screen": "upi_racamier",
+     "cues": {
+      "mark": "the company his own family had built"
+     },
+     "at": "He lost"
+    }
+   ]
+  },
+  {
+   "p": 41,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:vuitton:6",
+     "big": "The wolf in cashmere",
+     "cues": {
+      "big": "the wolf in cashmere"
+     }
+    },
+    {
+     "words": [
+      "Elegant outside.",
+      "*Ruthless inside.*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "Elegant on the outside",
+      "w1": "Ruthless underneath"
+     },
+     "at": "Elegant on the"
+    }
+   ]
+  },
+  {
+   "p": 42,
+   "shots": [
+    {
+     "clip": "clips:luxury:3",
+     "start": 1,
+     "big": "The buying machine",
+     "cues": {
+      "big": "he used it to buy"
+     }
+    }
+   ]
+  },
+  {
+   "p": 43,
+   "shots": [
+    {
+     "words": [
+      "Givenchy. Celine.",
+      "*Kenzo. Sephora.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "Givenchy",
+      "w1": "Sephora"
+     }
+    },
+    {
+     "words": [
+      "Fendi. Bulgari.",
+      "*Loro Piana.*"
+     ],
+     "size": 120,
+     "cues": {
+      "w0": "Fendi",
+      "w1": "Loro Piana"
+     },
+     "at": "Fendi"
+    }
+   ]
+  },
+  {
+   "p": 44,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 75,
+      "suffix": "+",
+      "kicker": "LVMH houses",
+      "sub": "Fashion, wine, jewels, perfume"
+     },
+     "cues": {
+      "count": "more than seventy five houses"
+     },
+     "pick": "clips:luxury:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "clip": "clips:fashion:0",
+     "start": 1,
+     "big": "Star designers. Big stores.",
+     "cues": {
+      "big": "Open spectacular stores"
+     },
+     "at": "Take a famous"
+    },
+    {
+     "words": [
+      "Never",
+      "*sell cheap.*"
+     ],
+     "size": 160,
+     "style": "stamp",
+     "cues": {
+      "w0": "never, ever sell cheap"
+     },
+     "at": "And never, ever"
+    }
+   ]
+  },
+  {
+   "p": 45,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "Hermès",
+      "kicker": "Chapter 4"
+     },
+     "pick": "real:hermes:0",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 46,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1949,
+       1971,
+       1981,
+       1984,
+       1989,
+       2010,
+       2019,
+       2022,
+       2026
+      ],
+      "from": 1989,
+      "focus": 2010,
+      "caption": "October 2010"
+     },
+     "cues": {
+      "move": "October twenty ten"
+     }
+    },
+    {
+     "clip": "clips:newspaper:0",
+     "start": 1,
+     "big": "A shock",
+     "cues": {
+      "big": "woke up to a shock"
+     },
+     "at": "the luxury world"
+    }
+   ]
+  },
+  {
+   "p": 47,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 17,
+      "suffix": "%",
+      "kicker": "LVMH's secret stake in Hermès",
+      "sub": "Revealed October 2010"
+     },
+     "cues": {
+      "count": "about seventeen percent"
+     },
+     "pick": "real:hermes:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 48,
+   "shots": [
+    {
+     "clip": "clips:stockdown:1",
+     "start": 9,
+     "big": "Equity swaps",
+     "cues": {
+      "big": "called equity swaps"
+     }
+    },
+    {
+     "words": [
+      "Then: real",
+      "*shares.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "almost overnight",
+      "w1": "into real shares"
+     },
+     "at": "Then, almost overnight"
+    }
+   ]
+  },
+  {
+   "p": 49,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:hermes:0",
+     "big": "Attacked in secret",
+     "cues": {
+      "big": "attacked in secret"
+     }
+    }
+   ]
+  },
+  {
+   "p": 50,
+   "shots": [
+    {
+     "screen": "iw_amf",
+     "cues": {
+      "mark": "eight million euros"
+     }
+    },
+    {
+     "words": [
+      "€8 million",
+      "*record fine*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "a record at the time"
+     },
+     "at": "a record at"
+    }
+   ]
+  },
+  {
+   "p": 51,
+   "shots": [
+    {
+     "words": [
+      "The wolf",
+      "*lost this one.*"
+     ],
+     "size": 150,
+     "style": "stamp",
+     "cues": {
+      "w0": "The wolf had lost this one"
+     }
+    }
+   ]
+  },
+  {
+   "p": 52,
+   "shots": [
+    {
+     "clip": "clips:paris:3",
+     "start": 1,
+     "big": "He kept hunting",
+     "cues": {
+      "big": "he kept hunting"
+     }
+    }
+   ]
+  },
+  {
+   "p": 53,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "France vs Arnault",
+      "kicker": "Chapter 5"
+     },
+     "pick": "real:senat:0",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 54,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:brussels:0",
+     "big": "A Belgian passport?",
+     "cues": {
+      "big": "Belgian nationality"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 75,
+      "suffix": "%",
+      "kicker": "Planned top tax rate",
+      "sub": "France, 2012"
+     },
+     "cues": {
+      "count": "seventy five percent tax"
+     },
+     "pick": "clips:money:4",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "At that moment"
+    }
+   ]
+  },
+  {
+   "p": 55,
+   "shots": [
+    {
+     "clip": "clips:newspaper:3",
+     "start": 1,
+     "big": "Libération, front page",
+     "cues": {
+      "big": "on its front page"
+     }
+    },
+    {
+     "words": [
+      "\"Get lost,",
+      "*rich idiot\"*"
+     ],
+     "size": 150,
+     "style": "stamp",
+     "cues": {
+      "w0": "Get lost, rich idiot"
+     },
+     "at": "The headline was"
+    }
+   ]
+  },
+  {
+   "p": 56,
+   "shots": [
+    {
+     "clip": "clips:court:0",
+     "start": 1,
+     "big": "He sued",
+     "cues": {
+      "big": "Arnault sued the newspaper"
+     }
+    },
+    {
+     "words": [
+      "April 2013:",
+      "*request withdrawn*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "withdrew his request"
+     },
+     "at": "And in April"
+    }
+   ]
+  },
+  {
+   "p": 57,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1949,
+       1971,
+       1981,
+       1984,
+       1989,
+       2010,
+       2019,
+       2022,
+       2026
+      ],
+      "from": 2010,
+      "focus": 2019,
+      "caption": "April 2019"
+     },
+     "cues": {
+      "move": "April twenty nineteen"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:notredame:1",
+     "big": "Notre-Dame de Paris",
+     "cues": {
+      "big": "Notre-Dame de Paris burn"
+     },
+     "at": "the whole world"
+    }
+   ]
+  },
+  {
+   "p": 58,
+   "shots": [
+    {
+     "words": [
+      "Pinault:",
+      "*€100 million*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "the Pinault family",
+      "w1": "one hundred million euros"
+     }
+    },
+    {
+     "screen": "rte_notredame",
+     "cues": {
+      "mark": "the Arnault family and LVMH answered"
+     },
+     "at": "The next morning"
+    },
+    {
+     "words": [
+      "Arnault:",
+      "*€200 million*"
+     ],
+     "size": 150,
+     "style": "stamp",
+     "cues": {
+      "w0": "Two hundred million euros",
+      "w1": "Twice as much"
+     },
+     "at": "Two hundred million"
+    }
+   ]
+  },
+  {
+   "p": 59,
+   "shots": [
+    {
+     "words": [
+      "Number one.",
+      "*Always.*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "he wanted to be number one"
+     }
+    }
+   ]
+  },
+  {
+   "p": 60,
+   "shots": [
+    {
+     "screen": "rte_tiffany",
+     "cues": {
+      "mark": "fifteen point eight billion dollars"
+     }
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 15.8,
+      "prefix": "$",
+      "suffix": "B",
+      "kicker": "Tiffany & Co.",
+      "sub": "Biggest deal in luxury"
+     },
+     "cues": {
+      "count": "fifteen point eight billion dollars"
+     },
+     "pick": "clips:jewelry:3",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "It bought the"
+    }
+   ]
+  },
+  {
+   "p": 61,
+   "shots": [
+    {
+     "clip": "clips:court:5",
+     "start": 6,
+     "big": "LVMH tried to walk away",
+     "cues": {
+      "big": "tried to walk away"
+     }
+    },
+    {
+     "words": [
+      "$425 million",
+      "*cheaper*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "four hundred and twenty five million dollars"
+     },
+     "at": "And in the"
+    }
+   ]
+  },
+  {
+   "p": 62,
+   "shots": [
+    {
+     "clip": "clips:paris:4",
+     "start": 1,
+     "big": "The top of the world",
+     "cues": {
+      "big": "the top of the world"
+     }
+    }
+   ]
+  },
+  {
+   "p": 63,
+   "shots": [
+    {
+     "timeline": {
+      "years": [
+       1949,
+       1971,
+       1981,
+       1984,
+       1989,
+       2010,
+       2019,
+       2022,
+       2026
+      ],
+      "from": 2019,
+      "focus": 2022,
+      "caption": "December 2022"
+     },
+     "cues": {
+      "move": "December twenty twenty two"
+     }
+    },
+    {
+     "words": [
+      "Richest person",
+      "*on Earth*"
+     ],
+     "size": 150,
+     "style": "stamp",
+     "cues": {
+      "w0": "passed Elon Musk",
+      "w1": "the richest person on the planet"
+     },
+     "at": "Bernard Arnault passed"
+    }
+   ]
+  },
+  {
+   "p": 64,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 200,
+      "prefix": "$",
+      "suffix": "B+",
+      "kicker": "Arnault's fortune",
+      "sub": "2023"
+     },
+     "cues": {
+      "count": "above two hundred billion dollars"
+     },
+     "pick": "clips:paris:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "img": true,
+     "pick": "real:lvmh_hq:0",
+     "big": "Europe's most valuable company",
+     "cues": {
+      "big": "most valuable company in Europe"
+     },
+     "at": "LVMH became the"
+    }
+   ]
+  },
+  {
+   "p": 65,
+   "shots": [
+    {
+     "words": [
+      "5 children.",
+      "*All inside.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "His five children",
+      "w1": "work inside the empire"
+     }
+    },
+    {
+     "img": true,
+     "pick": "real:dior:5",
+     "big": "Delphine runs Dior",
+     "cues": {
+      "big": "Delphine runs Dior"
+     },
+     "at": "His daughter Delphine"
+    },
+    {
+     "words": [
+      "Who takes",
+      "*the crown?*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Who will take the crown"
+     },
+     "at": "Everyone in Paris"
+    }
+   ]
+  },
+  {
+   "p": 66,
+   "shots": [
+    {
+     "clip": "clips:storm:5",
+     "start": 1,
+     "big": "Questions",
+     "cues": {
+      "big": "brings questions too"
+     }
+    }
+   ]
+  },
+  {
+   "p": 67,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:senat:0",
+     "big": "The French Senate",
+     "cues": {
+      "big": "a French Senate committee"
+     }
+    },
+    {
+     "clip": "clips:newspaper:0",
+     "start": 6,
+     "big": "LVMH owns newspapers",
+     "cues": {
+      "big": "owns several of them"
+     },
+     "at": "LVMH owns several"
+    }
+   ]
+  },
+  {
+   "p": 68,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:senat:1",
+     "big": "Under oath",
+     "cues": {
+      "big": "swear to tell the truth"
+     }
+    }
+   ]
+  },
+  {
+   "p": 69,
+   "shots": [
+    {
+     "quote": "We are criticised even though we employ a lot of people, even though we are the biggest contributor of taxes in France.",
+     "by": "Bernard Arnault, French Senate hearing, Jan. 20, 2022",
+     "cues": {
+      "w0": "He said, we are criticised"
+     }
+    }
+   ]
+  },
+  {
+   "p": 70,
+   "shots": [
+    {
+     "words": [
+      "A national",
+      "*champion?*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "a national champion"
+     }
+    },
+    {
+     "words": [
+      "Too much",
+      "*power?*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "too much power"
+     },
+     "at": "To his critics"
+    },
+    {
+     "clip": "clips:paris:5",
+     "start": 1,
+     "big": "Nothing like it in France",
+     "cues": {
+      "big": "built anything like it"
+     },
+     "at": "Both sides agree"
+    }
+   ]
+  },
+  {
+   "p": 71,
+   "shots": [
+    {
+     "words": [
+      "The",
+      "*twist.*"
+     ],
+     "size": 190,
+     "style": "stamp",
+     "cues": {
+      "w0": "the twist"
+     }
+    }
+   ]
+  },
+  {
+   "p": 72,
+   "shots": [
+    {
+     "hf": "chapter",
+     "data": {
+      "title": "2026",
+      "kicker": "Chapter 6"
+     },
+     "pick": "clips:storm:1",
+     "sfx": [
+      [
+       "riser",
+       -1.3,
+       0.7
+      ],
+      [
+       "impact",
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "p": 73,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 28,
+      "prefix": "-",
+      "suffix": "%",
+      "kicker": "LVMH shares, Q1 2026",
+      "sub": "Worst quarter ever"
+     },
+     "cues": {
+      "count": "fell twenty eight percent"
+     },
+     "pick": "clips:stockdown:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "words": [
+      "Worse than",
+      "*2008 and 2020*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "Worse than the financial crisis",
+      "w1": "Worse than the pandemic"
+     },
+     "at": "Worse than the"
+    }
+   ]
+  },
+  {
+   "p": 74,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:vuitton:3",
+     "big": "Sales slowed in China",
+     "cues": {
+      "big": "slowed in China"
+     }
+    },
+    {
+     "clip": "clips:storm:3",
+     "start": 6,
+     "big": "Is the boom over?",
+     "cues": {
+      "big": "the luxury boom was over"
+     },
+     "at": "And investors started"
+    }
+   ]
+  },
+  {
+   "p": 75,
+   "shots": [
+    {
+     "screen": "gcn_top10",
+     "cues": {
+      "mark": "ten richest people in the world"
+     }
+    },
+    {
+     "words": [
+      "Out of",
+      "*the top 10*"
+     ],
+     "size": 170,
+     "style": "stamp",
+     "cues": {
+      "w0": "dropped out"
+     },
+     "at": "Arnault dropped out"
+    }
+   ]
+  },
+  {
+   "p": 76,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 171,
+      "prefix": "$",
+      "suffix": "B",
+      "kicker": "Forbes, March 2026",
+      "sub": "Arnault family"
+     },
+     "cues": {
+      "count": "one hundred and seventy one billion dollars"
+     },
+     "pick": "clips:money:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 109,
+      "prefix": "$",
+      "suffix": "B",
+      "kicker": "Forbes, December 2026",
+      "sub": "Arnault family"
+     },
+     "cues": {
+      "count": "around one hundred and nine billion"
+     },
+     "pick": "clips:storm:0",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ],
+     "at": "to around one"
+    }
+   ]
+  },
+  {
+   "p": 77,
+   "shots": [
+    {
+     "words": [
+      "-$62 billion"
+     ],
+     "size": 180,
+     "style": "stamp",
+     "cues": {
+      "w0": "sixty two billion dollars gone"
+     }
+    },
+    {
+     "words": [
+      "$200 million",
+      "*a day*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "two hundred million dollars a day"
+     },
+     "at": "Around two hundred"
+    }
+   ]
+  },
+  {
+   "p": 78,
+   "shots": [
+    {
+     "clip": "clips:money:3",
+     "start": 1,
+     "big": "Biggest loser on Earth",
+     "cues": {
+      "big": "no one on Earth lost more money"
+     }
+    }
+   ]
+  },
+  {
+   "p": 79,
+   "shots": [
+    {
+     "words": [
+      "Don't feel",
+      "*too sorry*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "do not feel too sorry for him"
+     }
+    }
+   ]
+  },
+  {
+   "p": 80,
+   "shots": [
+    {
+     "hf": "hero_number",
+     "data": {
+      "value": 100,
+      "prefix": "$",
+      "suffix": "B+",
+      "kicker": "Still worth",
+      "sub": "Arnault family"
+     },
+     "cues": {
+      "count": "more than one hundred billion dollars"
+     },
+     "pick": "real:vuitton:1",
+     "sfx": [
+      [
+       "impact",
+       "count",
+       0.9
+      ]
+     ]
+    },
+    {
+     "words": [
+      "€80.8B sales",
+      "*€10.9B profit*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "eighty billion euros",
+      "w1": "eleven billion euros in profit"
+     },
+     "at": "LVMH still made"
+    },
+    {
+     "words": [
+      "211,000+",
+      "*employees*"
+     ],
+     "size": 160,
+     "cues": {
+      "w0": "two hundred and eleven thousand people"
+     },
+     "at": "It still employs"
+    }
+   ]
+  },
+  {
+   "p": 81,
+   "shots": [
+    {
+     "img": true,
+     "pick": "real:dior:0",
+     "big": "77 years old. Still the boss.",
+     "cues": {
+      "big": "still running it"
+     }
+    }
+   ]
+  },
+  {
+   "p": 82,
+   "shots": [
+    {
+     "words": [
+      "The real",
+      "*secret?*"
+     ],
+     "size": 170,
+     "cues": {
+      "w0": "the real secret"
+     }
+    }
+   ]
+  },
+  {
+   "p": 83,
+   "shots": [
+    {
+     "clip": "clips:taxi:5",
+     "start": 6,
+     "big": "That taxi ride",
+     "cues": {
+      "big": "that taxi ride"
+     }
+    },
+    {
+     "words": [
+      "Presidents come",
+      "*and go.*"
+     ],
+     "size": 150,
+     "cues": {
+      "w0": "Presidents come and go"
+     },
+     "at": "Presidents come and"
+    },
+    {
+     "words": [
+      "*Dior stays.*"
+     ],
+     "size": 200,
+     "style": "stamp",
+     "cues": {
+      "w0": "Dior stays"
+     },
+     "at": "Dior stays"
+    }
+   ]
+  },
+  {
+   "p": 84,
+   "shots": [
+    {
+     "clip": "clips:storm:0",
+     "start": 4,
+     "big": "The worst year of his life",
+     "cues": {
+      "big": "worst year of his life"
+     }
+    }
+   ]
+  },
+  {
+   "p": 85,
+   "shots": [
+    {
+     "words": [
+      "Finished?",
+      "*Or about to strike?*"
+     ],
+     "size": 130,
+     "cues": {
+      "w0": "Is the wolf in cashmere finished",
+      "w1": "about to strike again"
+     }
+    },
+    {
+     "clip": "clips:paris:2",
+     "start": 1,
+     "big": "Which empire next?",
+     "cues": {
+      "big": "which empire we should uncover next"
+     },
+     "at": "And tell us"
+    },
+    {
+     "words": [
+      "Subscribe:",
+      "*Hidden Empires*"
+     ],
+     "size": 140,
+     "cues": {
+      "w0": "subscribe to Hidden Empires"
+     },
+     "at": "If you enjoyed"
+    }
+   ]
+  }
+ ]
+}
