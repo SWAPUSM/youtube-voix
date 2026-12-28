@@ -4,14 +4,14 @@ on:
     inputs:
       url:
         required: true
+      pattern:
+        required: false
+        default: "mp4|m3u8"
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          curl -sSL -A "Mozilla/5.0" "${{ inputs.url }}" -o page.html -w "HTTP %{http_code} %{url_effective}\n" || true
+          curl -sSL -A "Mozilla/5.0" "${{ inputs.url }}" -o page.html -w "HTTP %{http_code} %{url_effective} %{content_type}\n" || true
           wc -c page.html
-          grep -oiE '(href|src|data-[a-z-]+)="[^"]*(video|mp4|m3u8|Arnault|arnault)[^"]*"' page.html | sort -u | head -80
-          grep -oiE 'https?://[^"'"'"' ]*\.(mp4|m3u8)[^"'"'"' ]*' page.html | sort -u | head -20
-          grep -oiE '(mp4|m3u8|download|telecharg)[^"<> ]{0,200}' page.html | sort -u | head -40
-          grep -oiE '"(file|src|url|source)"\s*:\s*"[^"]+"' page.html | head -20
+          grep -oiE '.{0,160}(${{ inputs.pattern }}).{0,160}' page.html | sort -u | head -60
