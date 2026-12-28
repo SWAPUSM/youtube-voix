@@ -94,5 +94,21 @@
    1440,
    1600
   ]
+ },
+ "upi_racamier": {
+  "file": "upi_racamier.png",
+  "url": "https://www.upi.com/Archives/1989/11/14/Racamier-fired-by-Vuitton/6017627022800/",
+  "domain": "upi.com",
+  "h1": [
+   147,
+   260.1875,
+   805.5,
+   296.1875
+  ],
+  "mark": [],
+  "size": [
+   1440,
+   1600
+  ]
  }
 }

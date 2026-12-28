@@ -327,12 +327,348 @@
    "thumb": "https://api.openverse.org/v1/images/b71207e3-ae28-4669-8683-da8cfeb44847/thumb/"
   }
  ],
- "palmbeach": [],
- "dior": [],
- "dior2": [],
- "boussac": [],
- "bonmarche": [],
- "vuitton": [],
+ "palmbeach": [
+  {
+   "id": "openverse:9259bb2b-d613-47ef-8332-fd96b3f7fd55",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/La_Querida_in_Palm_Beach%2C_Florida.jpg",
+   "title": "La Querida in Palm Beach, Florida",
+   "author": "12george1",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=154798098",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/9259bb2b-d613-47ef-8332-fd96b3f7fd55/thumb/"
+  },
+  {
+   "id": "openverse:1ffa1510-69e7-4236-a20e-34ac96e9ec78",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Lake_Worth_lagoon_-_part_of_the_Intracoastal_Waterway%2C_West_Palm_Beach%2C_Florida_-_panoramio_%282%29.jpg",
+   "title": "Lake Worth lagoon - part of the Intracoastal Waterway, West Palm Beach, Florida - panoramio (2)",
+   "author": "David Broad",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=57092957",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/1ffa1510-69e7-4236-a20e-34ac96e9ec78/thumb/"
+  },
+  {
+   "id": "openverse:f5aa2f9b-2d2c-44cd-9f30-674d1adcae82",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_old_Biltmore_on_Palm_Beach%2C_Lake_Worth_%2C_West_Palm_Beach%2C_Florida_-_panoramio_%281%29.jpg",
+   "title": "The old Biltmore on Palm Beach, Lake Worth , West Palm Beach, Florida - panoramio (1)",
+   "author": "David Broad",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=57093133",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/f5aa2f9b-2d2c-44cd-9f30-674d1adcae82/thumb/"
+  },
+  {
+   "id": "openverse:d4e257db-a991-483b-898d-b7e11ad5ca1f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Palm_Beach%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "title": "Palm Beach, Florida",
+   "author": "Quintin Soloviev",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/204808222",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/d4e257db-a991-483b-898d-b7e11ad5ca1f/thumb/"
+  },
+  {
+   "id": "openverse:4b44df6f-7585-4109-a558-3dde4fe48b1d",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sailfish_Marina_on_Singer_Island%2C_Lake_Worth%2C_West_Palm_Beach%2C_Florida_-_panoramio.jpg",
+   "title": "Sailfish Marina on Singer Island, Lake Worth, West Palm Beach, Florida - panoramio",
+   "author": "David Broad",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=57093182",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/4b44df6f-7585-4109-a558-3dde4fe48b1d/thumb/"
+  },
+  {
+   "id": "openverse:154a8a2a-3774-4f9f-911b-67ce2e8b6a9c",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Cyanocitta_cristata_semplei%2C_Palm_Beach%2C_Florida_01.jpg",
+   "title": "Cyanocitta cristata semplei, Palm Beach, Florida 01",
+   "author": "courtharding",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=154299389",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/154a8a2a-3774-4f9f-911b-67ce2e8b6a9c/thumb/"
+  },
+  {
+   "id": "openverse:f2585d1a-46e2-499a-bb66-a624f7d2865b",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/A_parking_garage_that_is_not_an_eyesore%2C_Clematis_Street%2C_West_Palm_Beach%2C_Florida.jpg",
+   "title": "A parking garage that is not an eyesore, Clematis Street, West Palm Beach, Florida",
+   "author": "Sharon Hahn Darlin",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=106571017",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/f2585d1a-46e2-499a-bb66-a624f7d2865b/thumb/"
+  },
+  {
+   "id": "openverse:7c1e6f22-c1b2-4db2-a3f4-a22d70f761ca",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Lake_Worth_lagoon_-_part_of_the_Intracoastal_Waterway%2C_West_Palm_Beach%2C_Florida_-_panoramio_%283%29.jpg",
+   "title": "Lake Worth lagoon - part of the Intracoastal Waterway, West Palm Beach, Florida - panoramio (3)",
+   "author": "David Broad",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=57092963",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/7c1e6f22-c1b2-4db2-a3f4-a22d70f761ca/thumb/"
+  }
+ ],
+ "dior": [
+  {
+   "id": "commons:File:Christian Dior, 30 Avenue Montaigne, Paris 2016.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Christian_Dior%2C_30_Avenue_Montaigne%2C_Paris_2016.jpg/3840px-Christian_Dior%2C_30_Avenue_Montaigne%2C_Paris_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Christian Dior, 30 Avenue Montaigne, Paris 2016.jpg",
+   "author": "Frédéric BISSON from Rouen, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Dior,_30_Avenue_Montaigne,_Paris_2016.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Vitrine Christian Dior avenue Montaigne 003.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Vitrine_Christian_Dior_avenue_Montaigne_003.jpg/3840px-Vitrine_Christian_Dior_avenue_Montaigne_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Vitrine Christian Dior avenue Montaigne 003.jpg",
+   "author": "Frédéric BISSON from Rouen, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitrine_Christian_Dior_avenue_Montaigne_003.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Vitrine Christian Dior avenue Montaigne 004.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Vitrine_Christian_Dior_avenue_Montaigne_004.jpg/3840px-Vitrine_Christian_Dior_avenue_Montaigne_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Vitrine Christian Dior avenue Montaigne 004.jpg",
+   "author": "Frédéric BISSON from Rouen, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitrine_Christian_Dior_avenue_Montaigne_004.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Vitrine Christian Dior avenue Montaigne 002.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Vitrine_Christian_Dior_avenue_Montaigne_002.jpg/3840px-Vitrine_Christian_Dior_avenue_Montaigne_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Vitrine Christian Dior avenue Montaigne 002.jpg",
+   "author": "Frédéric BISSON from Rouen, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitrine_Christian_Dior_avenue_Montaigne_002.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Vitrine Christian Dior avenue Montaigne 001.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Vitrine_Christian_Dior_avenue_Montaigne_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Vitrine Christian Dior avenue Montaigne 001.jpg",
+   "author": "Frédéric BISSON from Rouen, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitrine_Christian_Dior_avenue_Montaigne_001.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Christian Dior, 30 Avenue Montaigne, Paris 2009.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Christian_Dior%2C_30_Avenue_Montaigne%2C_Paris_2009.jpg/3840px-Christian_Dior%2C_30_Avenue_Montaigne%2C_Paris_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Christian Dior, 30 Avenue Montaigne, Paris 2009.jpg",
+   "author": "Thomas van de Weerd",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Dior,_30_Avenue_Montaigne,_Paris_2009.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "openverse:181e2a75-e450-4954-b7c4-5f37940906b6",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Vitrine_Christian_Dior_avenue_Montaigne_002.jpg",
+   "title": "File:Vitrine Christian Dior avenue Montaigne 002.jpg",
+   "author": "Frédéric BISSON from Rouen, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=53156585",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/181e2a75-e450-4954-b7c4-5f37940906b6/thumb/"
+  },
+  {
+   "id": "openverse:e9ec7f9f-dd17-401c-b24a-3eb9b6724915",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Vitrine_Christian_Dior_avenue_Montaigne_001.jpg",
+   "title": "File:Vitrine Christian Dior avenue Montaigne 001.jpg",
+   "author": "Frédéric BISSON from Rouen, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=53156582",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/e9ec7f9f-dd17-401c-b24a-3eb9b6724915/thumb/"
+  }
+ ],
+ "dior2": [
+  {
+   "id": "openverse:bb458f2c-7209-439f-bfa1-f0637191ccbb",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/House_of_Dior_Seoul_%282019%29.jpg",
+   "title": "House of Dior Seoul (2019)",
+   "author": "Seoul Institute",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=150843176",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/bb458f2c-7209-439f-bfa1-f0637191ccbb/thumb/"
+  },
+  {
+   "id": "openverse:31ff0904-4d06-4032-80e4-b56a49c54620",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Fabulous_Fashion_PMA%2895%29.jpg",
+   "title": "Fabulous Fashion PMA(95)",
+   "author": "Regan Vercruysse",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=78012240",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/31ff0904-4d06-4032-80e4-b56a49c54620/thumb/"
+  }
+ ],
+ "boussac": [
+  {
+   "id": "openverse:ce494bdd-d29a-46c4-b23e-f6daada353e9",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Fanny_Heldy_et_Marcel_Boussac_tombe.jpg",
+   "title": "Fanny Heldy et Marcel Boussac tombe",
+   "author": "ManoSolo13241324",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=185111434",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/ce494bdd-d29a-46c4-b23e-f6daada353e9/thumb/"
+  }
+ ],
+ "bonmarche": [
+  {
+   "id": "commons:File:Le Bon Marché, Paris 10 December 2016 03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Le_Bon_March%C3%A9%2C_Paris_10_December_2016_03.jpg/3840px-Le_Bon_March%C3%A9%2C_Paris_10_December_2016_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Le Bon Marché, Paris 10 December 2016 03.jpg",
+   "author": "Guilhem Vellut from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Bon_March%C3%A9,_Paris_10_December_2016_03.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Le Bon Marché, Paris 10 December 2016 02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Le_Bon_March%C3%A9%2C_Paris_10_December_2016_02.jpg/3840px-Le_Bon_March%C3%A9%2C_Paris_10_December_2016_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Le Bon Marché, Paris 10 December 2016 02.jpg",
+   "author": "Guilhem Vellut from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Bon_March%C3%A9,_Paris_10_December_2016_02.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Le Bon Marché, Paris 10 December 2016 01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Le_Bon_March%C3%A9%2C_Paris_10_December_2016_01.jpg/3840px-Le_Bon_March%C3%A9%2C_Paris_10_December_2016_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Le Bon Marché, Paris 10 December 2016 01.jpg",
+   "author": "Guilhem Vellut from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Bon_March%C3%A9,_Paris_10_December_2016_01.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Le Bon Marché, Paris 3 November 2008 - panoramio.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Le_Bon_March%C3%A9%2C_Paris_3_November_2008_-_panoramio.jpg/3840px-Le_Bon_March%C3%A9%2C_Paris_3_November_2008_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Le Bon Marché, Paris 3 November 2008 - panoramio.jpg",
+   "author": "hiro449944",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Bon_March%C3%A9,_Paris_3_November_2008_-_panoramio.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Carte des environs de Paris, dressée spécialement pour les magasins du Bon Marché, 1943 - Gallica.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Carte_des_environs_de_Paris%2C_dress%C3%A9e_sp%C3%A9cialement_pour_les_magasins_du_Bon_March%C3%A9%2C_1943_-_Gallica.jpg/3840px-Carte_des_environs_de_Paris%2C_dress%C3%A9e_sp%C3%A9cialement_pour_les_magasins_du_Bon_March%C3%A9%2C_1943_-_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Carte des environs de Paris, dressée spécialement pour les magasins du Bon Marché, 1943 - Gallica.jpg",
+   "author": "Chaix & Le Bon Marché",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Carte_des_environs_de_Paris,_dress%C3%A9e_sp%C3%A9cialement_pour_les_magasins_du_Bon_March%C3%A9,_1943_-_Gallica.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Paris - Le Bon Marché (29573701111).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Paris_-_Le_Bon_March%C3%A9_%2829573701111%29.jpg/3840px-Paris_-_Le_Bon_March%C3%A9_%2829573701111%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Paris - Le Bon Marché (29573701111).jpg",
+   "author": "Fred Romero from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Le_Bon_March%C3%A9_(29573701111).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "openverse:5590bf8b-9a32-4dfe-9bfb-42d3037e8282",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Le_Bon_March%C3%A9%2C_Paris_3_November_2008_-_panoramio.jpg",
+   "title": "Le Bon Marché, Paris 3 November 2008 - panoramio",
+   "author": "hiro449944",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=56734756",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/5590bf8b-9a32-4dfe-9bfb-42d3037e8282/thumb/"
+  },
+  {
+   "id": "openverse:1043fd31-361b-4607-bba2-33dbccc78ec9",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Le_Bon_March%C3%A9%2C_Paris_10_December_2016_01.jpg",
+   "title": "Le Bon Marché, Paris 10 December 2016 01",
+   "author": "Guilhem Vellut from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=54005764",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/1043fd31-361b-4607-bba2-33dbccc78ec9/thumb/"
+  }
+ ],
+ "vuitton": [
+  {
+   "id": "commons:File:Louis Vuitton, Champs-Elysées 2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Louis_Vuitton%2C_Champs-Elys%C3%A9es_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Louis Vuitton, Champs-Elysées 2.jpg",
+   "author": "jean-louis zimmermann",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton,_Champs-Elys%C3%A9es_2.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Louis Vuitton Maison Champs Élysées (25110701838).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Louis_Vuitton_Maison_Champs_%C3%89lys%C3%A9es_%2825110701838%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Louis Vuitton Maison Champs Élysées (25110701838).jpg",
+   "author": "Ninara from Helsinki, Finland",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton_Maison_Champs_%C3%89lys%C3%A9es_(25110701838).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Boutique Louis Vuitton, 101 avenue des Champs-Élysées, Paris 8e 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Boutique_Louis_Vuitton%2C_101_avenue_des_Champs-%C3%89lys%C3%A9es%2C_Paris_8e_2.jpg/3840px-Boutique_Louis_Vuitton%2C_101_avenue_des_Champs-%C3%89lys%C3%A9es%2C_Paris_8e_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Boutique Louis Vuitton, 101 avenue des Champs-Élysées, Paris 8e 2.jpg",
+   "author": "Polymagou",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boutique_Louis_Vuitton,_101_avenue_des_Champs-%C3%89lys%C3%A9es,_Paris_8e_2.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Boutique Louis Vuitton, 101 avenue des Champs-Élysées, Paris 8e 1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Boutique_Louis_Vuitton%2C_101_avenue_des_Champs-%C3%89lys%C3%A9es%2C_Paris_8e_1.jpg/3840px-Boutique_Louis_Vuitton%2C_101_avenue_des_Champs-%C3%89lys%C3%A9es%2C_Paris_8e_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Boutique Louis Vuitton, 101 avenue des Champs-Élysées, Paris 8e 1.jpg",
+   "author": "Polymagou",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boutique_Louis_Vuitton,_101_avenue_des_Champs-%C3%89lys%C3%A9es,_Paris_8e_1.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Louis Vuitton flagship store at Avenue des Champs-Élysées (22288053650).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Louis_Vuitton_flagship_store_at_Avenue_des_Champs-%C3%89lys%C3%A9es_%2822288053650%29.jpg/3840px-Louis_Vuitton_flagship_store_at_Avenue_des_Champs-%C3%89lys%C3%A9es_%2822288053650%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Louis Vuitton flagship store at Avenue des Champs-Élysées (22288053650).jpg",
+   "author": "Jorge Láscar from Melbourne, Australia",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton_flagship_store_at_Avenue_des_Champs-%C3%89lys%C3%A9es_(22288053650).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Louis-Vuitton-Paris.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Louis-Vuitton-Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Louis-Vuitton-Paris.jpg",
+   "author": "Sparkx 11 at English Wikipedia",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis-Vuitton-Paris.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Louis Vuitton,Avenue des Champs Elysées,(Christmas) Paris - panoramio.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Louis_Vuitton%2CAvenue_des_Champs_Elys%C3%A9es%2C%28Christmas%29_Paris_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Louis Vuitton,Avenue des Champs Elysées,(Christmas) Paris - panoramio.jpg",
+   "author": "ktanaka",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton,Avenue_des_Champs_Elys%C3%A9es,(Christmas)_Paris_-_panoramio.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Louis Vuitton store at Terminal 1 at Changi Singapore 2025.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Louis_Vuitton_store_at_Terminal_1_at_Changi_Singapore_2025.jpg/3840px-Louis_Vuitton_store_at_Terminal_1_at_Changi_Singapore_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Louis Vuitton store at Terminal 1 at Changi Singapore 2025.jpg",
+   "author": "Vadelmavene",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton_store_at_Terminal_1_at_Changi_Singapore_2025.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
  "lvmh_hq": [],
  "moet": [
   {
@@ -428,9 +764,101 @@
    "source": "Wikimedia Commons"
   }
  ],
- "notredame": [],
+ "notredame": [
+  {
+   "id": "commons:File:Vitrail Notre-Dame de Paris 191208 04 Fuite en Egypte.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Vitrail_Notre-Dame_de_Paris_191208_04_Fuite_en_Egypte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Vitrail Notre-Dame de Paris 191208 04 Fuite en Egypte.jpg",
+   "author": "Vassil",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitrail_Notre-Dame_de_Paris_191208_04_Fuite_en_Egypte.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Notre Dame, Paris, France, ca. 1890-1900.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Notre_Dame%2C_Paris%2C_France%2C_ca._1890-1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "Notre Dame, Paris, France, ca. 1890-1900.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Notre_Dame,_Paris,_France,_ca._1890-1900.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
  "tiffany": [],
- "fondation": [],
+ "fondation": [
+  {
+   "id": "commons:File:Fondation Louis Vuitton 5.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Fondation_Louis_Vuitton_5.jpg/3840px-Fondation_Louis_Vuitton_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Fondation Louis Vuitton 5.jpg",
+   "author": "Moktarama",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fondation_Louis_Vuitton_5.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:XVALA at the Louis Vuitton Foundation in Paris, France.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/XVALA_at_the_Louis_Vuitton_Foundation_in_Paris%2C_France.jpg/3840px-XVALA_at_the_Louis_Vuitton_Foundation_in_Paris%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "XVALA at the Louis Vuitton Foundation in Paris, France.jpg",
+   "author": "Meme Ranch",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:XVALA_at_the_Louis_Vuitton_Foundation_in_Paris,_France.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Fondation Louis Vuitton from forest.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Fondation_Louis_Vuitton_from_forest.jpg/3840px-Fondation_Louis_Vuitton_from_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Fondation Louis Vuitton from forest.jpg",
+   "author": "Gerda Arendt",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fondation_Louis_Vuitton_from_forest.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Fondation Louis Vuitton, peacock picking.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Fondation_Louis_Vuitton%2C_peacock_picking.jpg/3840px-Fondation_Louis_Vuitton%2C_peacock_picking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Fondation Louis Vuitton, peacock picking.jpg",
+   "author": "Gerda Arendt",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fondation_Louis_Vuitton,_peacock_picking.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Fondation Louis Vuitton, Henri Matisse, Marguerite lisant.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Fondation_Louis_Vuitton%2C_Henri_Matisse%2C_Marguerite_lisant.jpg/3840px-Fondation_Louis_Vuitton%2C_Henri_Matisse%2C_Marguerite_lisant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Fondation Louis Vuitton, Henri Matisse, Marguerite lisant.jpg",
+   "author": "Gerda Arendt",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fondation_Louis_Vuitton,_Henri_Matisse,_Marguerite_lisant.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Fondation Louis Vuitton, Gustave Fayet design.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fondation_Louis_Vuitton%2C_Gustave_Fayet_design.jpg/3840px-Fondation_Louis_Vuitton%2C_Gustave_Fayet_design.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Fondation Louis Vuitton, Gustave Fayet design.jpg",
+   "author": "Gerda Arendt",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fondation_Louis_Vuitton,_Gustave_Fayet_design.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:Paris - Avenue du Mahatma Gandhi - Fondation Louis Vuitton - Plaque Entrée administration.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Paris_-_Avenue_du_Mahatma_Gandhi_-_Fondation_Louis_Vuitton_-_Plaque_Entr%C3%A9e_administration.jpg/3840px-Paris_-_Avenue_du_Mahatma_Gandhi_-_Fondation_Louis_Vuitton_-_Plaque_Entr%C3%A9e_administration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "Paris - Avenue du Mahatma Gandhi - Fondation Louis Vuitton - Plaque Entrée administration.jpg",
+   "author": "Romainbehar",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Avenue_du_Mahatma_Gandhi_-_Fondation_Louis_Vuitton_-_Plaque_Entr%C3%A9e_administration.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:View of Paris from Fondation Louis Vuitton.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/View_of_Paris_from_Fondation_Louis_Vuitton.jpg/3840px-View_of_Paris_from_Fondation_Louis_Vuitton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "View of Paris from Fondation Louis Vuitton.jpg",
+   "author": "Gerda Arendt",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_Paris_from_Fondation_Louis_Vuitton.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
  "senat": [],
  "brussels": [],
  "paris": [
