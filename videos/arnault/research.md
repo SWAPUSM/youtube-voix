@@ -1,5 +1,5 @@
 # Bernard Arnault — recherche sourcée (28 déc. 2026)
-Titres proposés : "The Man Who Bought Dior for One Franc Just Lost $62 Billion" / "He Bought Dior for One Franc. It Became a $100 Billion Fortune."
+Titre validé par Teddy (28 déc.) : "The Man Who Bought Dior for One Franc Just Lost $62 Billion"
 
 - Né le 5 mars 1949 à Roubaix ; mère pianiste (Marie-Josèphe Savinel) ; père Jean Arnault, Ferret-Savinel fondée par le grand-père (Wikipedia, Leaders League, lex.dk).
 - Polytechnique 1971, entre dans l'entreprise familiale ; la pousse vers l'immobilier (résidences de vacances) ; PDG 1978 (encyclopedia.com, Majalla).
