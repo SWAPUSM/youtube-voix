@@ -1,0 +1,25 @@
+{
+ "metadata": {
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "notredame",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/arnault/short_notredame.mp4",
+   "due": "2027-01-07T19:00:00.000Z",
+   "title": "Notre-Dame: He Gave Twice as Much",
+   "text": "His rival pledged €100 million to rebuild Notre-Dame. The next morning, Bernard Arnault pledged €200 million. Full story on YouTube: Hidden Empires.\n\n#notredame #bernardarnault #paris #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 67800
+  }
+ ]
+}

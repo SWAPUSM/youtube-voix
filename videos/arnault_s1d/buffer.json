@@ -1,0 +1,25 @@
+{
+ "metadata": {
+  "instagram": {
+   "type": "reel",
+   "shouldShareToFeed": true
+  },
+  "tiktok": {
+   "title": "{title}"
+  }
+ },
+ "posts": [
+  {
+   "key": "loss",
+   "url": "https://raw.githubusercontent.com/SWAPUSM/hidden-empires-media/main/arnault/short_loss.mp4",
+   "due": "2027-01-08T19:00:00.000Z",
+   "title": "He Lost $62 Billion This Year",
+   "text": "According to Forbes, Bernard Arnault lost more money than anyone on Earth in 2026: more than $62 billion. Full story on YouTube: Hidden Empires.\n\n#bernardarnault #lvmh #forbes #money #hiddenempires",
+   "services": [
+    "instagram",
+    "tiktok"
+   ],
+   "thumb_ms": 86900
+  }
+ ]
+}
