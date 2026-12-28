@@ -1,0 +1,63 @@
+# Credits images
+
+Images sous licence libre (domaine public, CC0 ou CC BY).
+
+Carte : Natural Earth (domaine public). Musique et bruitages : crees pour cette video.
+
+- "Christian Dior, 30 Avenue Montaigne, Paris 2016.jpg" by Frédéric BISSON from Rouen, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Christian_Dior,_30_Avenue_Montaigne,_Paris_2016.jpg
+- "Christian Dior, 30 Avenue Montaigne, Paris 2009.jpg" by Thomas van de Weerd (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Christian_Dior,_30_Avenue_Montaigne,_Paris_2009.jpg
+- "arc de triomphe, paris, france, architecture, cityscape, skyline, travel, europe" by TungArt7 (Pixabay License), Pixabay: https://pixabay.com/videos/id-203403/
+- "stock market, smartphone, touchscreen, finger, scrolling, stock price, financial" by Peterroyce (Pixabay License), Pixabay: https://pixabay.com/videos/id-191304/
+- "construction, building, workers, hardhat, skyscraper, scaffolding, concrete, arc" by chuduyen215 (Pixabay License), Pixabay: https://pixabay.com/videos/id-42923/
+- "business, presentation, chart, data, analytics, meeting, colleague, professional" by isuruzampa (Pixabay License), Pixabay: https://pixabay.com/videos/id-268230/
+- "storm, cloud, dark, landscape, mountain, overcast, dramatic, atmospheric, thunde" by 46851258 (Pixabay License), Pixabay: https://pixabay.com/videos/id-278750/
+- "Louis Vuitton Maison Champs Élysées (25110701838).jpg" by Ninara from Helsinki, Finland (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Louis_Vuitton_Maison_Champs_%C3%89lys%C3%A9es_(25110701838).jpg
+- "new york, taxi cabs, street, traffic, evening, dusk, dawn, road, cars, jam, blur" by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-129/
+- "new york, nyc, city, urban, manhattan, architecture, usa, skyline, buildings, am" by guardiola86 (Pixabay License), Pixabay: https://pixabay.com/videos/id-26115/
+- "traffic, street, motion blur, bokeh, road traffic, car, taxi, yellow taxi, bus, " by Coverr-Free-Footage (Pixabay License), Pixabay: https://pixabay.com/videos/id-3184/
+- "Vitrine Christian Dior avenue Montaigne 003.jpg" by Frédéric BISSON from Rouen, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Vitrine_Christian_Dior_avenue_Montaigne_003.jpg
+- "construction site, excavation, foundation, excavator, tower crane, concrete slab" by LadislavBur (Pixabay License), Pixabay: https://pixabay.com/videos/id-52888/
+- "Palm Beach, Florida" by Quintin Soloviev (CC BY 4.0), wikimedia: https://commons.wikimedia.org/wiki/Special:Redirect/page/204808222
+- "road, traffic, car, taxi, pedestrian, city, urban, night, intersection, crosswal" by ForYouMuchMore (Pixabay License), Pixabay: https://pixabay.com/videos/id-87444/
+- "La Querida in Palm Beach, Florida" by 12george1 (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=154798098
+- "business, cooperation, communication, handshake, corporate, meeting, agreement, " by huchideng0769 (Pixabay License), Pixabay: https://pixabay.com/videos/id-46285/
+- "textile, factory, worker, woman, spinning-machine, yarn, thread, bobbin, textile" by EqualStock (Pixabay License), Pixabay: https://pixabay.com/videos/id-262484/
+- "Le Bon Marché, Paris 3 November 2008 - panoramio.jpg" by hiro449944 (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Le_Bon_March%C3%A9,_Paris_3_November_2008_-_panoramio.jpg
+- "textile, factory, worker, weaving, loom, fabric, machine, machinery, manufacturi" by EqualStock (Pixabay License), Pixabay: https://pixabay.com/videos/id-265356/
+- "money, man, counting, dollars, cash, wealth, investment, luxury, finance, bills," by RoyBuri (Pixabay License), Pixabay: https://pixabay.com/videos/id-109146/
+- "fortune.com" by fortune.com (screenshot (commentary)), Screenshot: https://fortune.com/europe/2024/12/11/bernard-arnault-one-franc-dior-deal-lvmh/
+- "tornado, storm, field, twister, funnel, weather, extreme-weather, storm-chasing," by eyesonjason (Pixabay License), Pixabay: https://pixabay.com/videos/id-22070/
+- "Le Bon Marché, Paris 10 December 2016 01.jpg" by Guilhem Vellut from Paris, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Le_Bon_March%C3%A9,_Paris_10_December_2016_01.jpg
+- "Vitrine Christian Dior avenue Montaigne 004.jpg" by Frédéric BISSON from Rouen, France (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Vitrine_Christian_Dior_avenue_Montaigne_004.jpg
+- "money, cash, US dollar, banknote, hundred-dollar bill, counting, hand, wooden ta" by Hassas_Arts (Pixabay License), Pixabay: https://pixabay.com/videos/id-50628/
+- "Louis Vuitton,Avenue des Champs Elysées,(Christmas) Paris - panoramio.jpg" by ktanaka (CC BY 3.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Louis_Vuitton,Avenue_des_Champs_Elys%C3%A9es,(Christmas)_Paris_-_panoramio.jpg
+- "Boutique Louis Vuitton, 101 avenue des Champs-Élysées, Paris 8e 2.jpg" by Polymagou (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Boutique_Louis_Vuitton,_101_avenue_des_Champs-%C3%89lys%C3%A9es,_Paris_8e_2.jpg
+- "85 moet et chandon cave2.jpg" by G.Garitan (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:85_moet_et_chandon_cave2.jpg
+- "teamwork, team, meeting, presentation, presenter, office, business, collaboratio" by DespiertaYa (Pixabay License), Pixabay: https://pixabay.com/videos/id-273922/
+- "handshake, business, cooperation, agreement, partnership, deal, communication, c" by huchideng0769 (Pixabay License), Pixabay: https://pixabay.com/videos/id-46284/
+- "Louis Vuitton flagship store at Avenue des Champs-Élysées (22288053650).jpg" by Jorge Láscar from Melbourne, Australia (CC BY 2.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Louis_Vuitton_flagship_store_at_Avenue_des_Champs-%C3%89lys%C3%A9es_(22288053650).jpg
+- "gavel, judge, justice, law, courtroom, verdict, judgment, legal, court, decision" by Eaktas06 (Pixabay License), Pixabay: https://pixabay.com/videos/id-162047/
+- "upi.com" by upi.com (screenshot (commentary)), Screenshot: https://www.upi.com/Archives/1989/11/14/Racamier-fired-by-Vuitton/6017627022800/
+- "shopping mall, atrium, escalator, shopper, retail store, department store, shopp" by wcw6900 (Pixabay License), Pixabay: https://pixabay.com/videos/id-24114/
+- "fashion-show, model, fashion, runway, avant-garde, clothing, designer-fashion, c" by dianakuehn30010 (Pixabay License), Pixabay: https://pixabay.com/videos/id-25245/
+- "Hermès, 24 rue du Faubourg-Saint-Honoré, Paris 8e 3-1.jpg" by Polymagou (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Herm%C3%A8s,_24_rue_du_Faubourg-Saint-Honor%C3%A9,_Paris_8e_3-1.jpg
+- "newspaper, newsstand, newspaper-rack, journalism, media, news, print, publicatio" by mrpixel000 (Pixabay License), Pixabay: https://pixabay.com/videos/id-99856/
+- "Hermès, 24 rue du Faubourg-Saint-Honoré, Paris 8e 4-3.jpg" by Polymagou (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Herm%C3%A8s,_24_rue_du_Faubourg-Saint-Honor%C3%A9,_Paris_8e_4-3.jpg
+- "industryweek.com" by industryweek.com (screenshot (commentary)), Screenshot: https://www.industryweek.com/governance-risk-amp-compliance/french-regulators-fine-lvmh-hermes-stake
+- "Arc de Triomphe, Paris, France, landmark, monument, aerial view, drone, cityscap" by TungArt7 (Pixabay License), Pixabay: https://pixabay.com/videos/id-203401/
+- "Palais du Luxembourg, Paris (38453204755) (cropped)" by xiquinhosilva from Cacau (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=125110908
+- "Grand place Brussels" by Vase Petrovski (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=6922349
+- "printing, newspaper, press, machines, factory, production, ink, paper, industria" by cozzene (Pixabay License), Pixabay: https://pixabay.com/videos/id-390572/
+- "courthouse, government, justice, law, architecture, historic, landmark, Indiana," by Sapphoto (Pixabay License), Pixabay: https://pixabay.com/videos/id-72883/
+- "Notre Dame, Paris, France, ca. 1890-1900.jpg" by Unknown authorUnknown author (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Notre_Dame,_Paris,_France,_ca._1890-1900.jpg
+- "rte.ie" by rte.ie (screenshot (commentary)), Screenshot: https://www.rte.ie/news/business/2019/0416/1042851-notre-dame-fire
+- "rte.ie" by rte.ie (screenshot (commentary)), Screenshot: https://www.rte.ie/news/business/2021/0107/1188279-tiffany-lmvh-deal
+- "Paris, France, capital city, aerial view, cityscape, Seine River, Trocadéro, Pal" by zephylwer0 (Pixabay License), Pixabay: https://pixabay.com/videos/id-282563/
+- "File:Christian Dior, 30 Avenue Montaigne, Paris 2016.jpg" by Frédéric BISSON from Rouen, France (CC BY 2.0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=53156620
+- "storm, cloud, dark cloud, storm cloud, rain, rain shaft, thunderstorm, storm fro" by DancingSky (Pixabay License), Pixabay: https://pixabay.com/videos/id-220131/
+- "Façade latérale du Palais du Luxembourg" by Dinkum (CC0), wikimedia: https://commons.wikimedia.org/w/index.php?curid=25654674
+- "Paris, France, aerial view, cityscape, Les Invalides, golden dome, landmark, arc" by zephylwer0 (Pixabay License), Pixabay: https://pixabay.com/videos/id-282562/
+- "Boutique Louis Vuitton, 101 avenue des Champs-Élysées, Paris 8e 1.jpg" by Polymagou (CC BY 4.0), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Boutique_Louis_Vuitton,_101_avenue_des_Champs-%C3%89lys%C3%A9es,_Paris_8e_1.jpg
+- "globalcosmeticsnews.com" by globalcosmeticsnews.com (screenshot (commentary)), Screenshot: https://www.globalcosmeticsnews.com/bernard-arnault-drops-out-of-worlds-top-10-richest-as-lvmh-faces-luxury-slowdown/
+- "money, currency, dollar, cash, finance, banknotes, counting, wealth, investment," by rashed7671 (Pixabay License), Pixabay: https://pixabay.com/videos/id-172891/
+- "Paris, France, capital, city, aerial view, cityscape, Seine River, river, bridge" by zephylwer0 (Pixabay License), Pixabay: https://pixabay.com/videos/id-282564/
