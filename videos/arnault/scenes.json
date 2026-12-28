@@ -162,7 +162,7 @@
   {
    "key": "taxi",
    "title": "A taxi driver\\Ncreated LVMH",
-   "from": 10,
+   "from": 7,
    "to": 15,
    "cover": "clips:taxi:5",
    "hook_line": "\"I know *Dior*\"",
@@ -189,8 +189,8 @@
   {
    "key": "hermes",
    "title": "LVMH's secret\\Nstake in Hermès",
-   "from": 46,
-   "to": 51,
+   "from": 45,
+   "to": 52,
    "cover": "real:hermes:0",
    "hook_line": "*17%* in secret",
    "hook": "One morning in twenty ten, the Hermès family found out that LVMH secretly owned seventeen percent of their company."
@@ -504,13 +504,12 @@
    "p": 9,
    "shots": [
     {
-     "img": true,
-     "pick": "real:polytechnique:1",
+     "clip": "clips:paris:2",
+     "start": 1,
      "big": "École Polytechnique",
      "cues": {
       "big": "École Polytechnique"
-     },
-     "style": "lower"
+     }
     },
     {
      "timeline": {
@@ -863,9 +862,11 @@
    "p": 26,
    "shots": [
     {
-     "screen": "fortune_franc",
+     "clip": "clips:money:4",
+     "start": 1,
+     "big": "One symbolic franc",
      "cues": {
-      "mark": "one symbolic franc"
+      "big": "one symbolic franc"
      }
     },
     {
@@ -1204,9 +1205,13 @@
      }
     },
     {
-     "screen": "upi_racamier",
+     "words": [
+      "Racamier:",
+      "*pushed out*"
+     ],
+     "size": 150,
      "cues": {
-      "mark": "the company his own family had built"
+      "w0": "the company his own family had built"
      },
      "at": "He lost"
     }
@@ -2072,9 +2077,11 @@
    "p": 75,
    "shots": [
     {
-     "screen": "gcn_top10",
+     "clip": "clips:stockdown:1",
+     "start": 4,
+     "big": "September 2026",
      "cues": {
-      "mark": "ten richest people in the world"
+      "big": "In September"
      }
     },
     {

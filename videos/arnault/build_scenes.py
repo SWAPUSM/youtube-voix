@@ -130,7 +130,7 @@ P[6] = [chapter("Bernard Arnault", "The hidden story of", pick="vuitton:1")]
 P[7] = [chapter("Roubaix", "Chapter 1", pick="clips:factory:3")]
 P[8] = [tl(YEARS, 1949, 1949, "March 5, 1949", cues={"move": "March fifth"}),
         words(["Mother: pianist.", "*Father: builder.*"], at="His mother was", cues=["His mother was a pianist", "construction company"], size=130)]
-P[9] = [real("polytechnique:1", big="École Polytechnique", cues={"big": "École Polytechnique"}, style="lower"),
+P[9] = [clip("paris:2", 1, big="École Polytechnique", cues={"big": "École Polytechnique"}),
         tl(YEARS, 1949, 1971, "1971", at="He graduated in", cues={"move": "nineteen seventy one"})]
 P[10] = [words(["That same", "*year...*"], cues=["that same year"], size=170)]
 P[11] = [clip("taxi:0", 1, big="First trip to New York", cues={"big": "first trip to New York"})]
@@ -157,7 +157,7 @@ P[24] = [clip("factory:1", 1, big="Bankrupt", cues={"big": "collapsed into bankr
          words(["Thousands", "*of jobs at risk*"], at="Thousands of jobs", cues=["Thousands of jobs", "at risk"], size=140)]
 P[25] = [words(["35 years", "*old*"], cues=["only thirty five"], size=170),
          clip("money:5", 1, at="But he came", big="Lazard + family money", cues={"big": "his family's money on the table"})]
-P[26] = [screen("fortune_franc", mark="one symbolic franc"),
+P[26] = [clip("money:4", 1, big="One symbolic franc", cues={"big": "one symbolic franc"}),
          words(["1", "*franc*"], at="for the whole", cues=["for the whole group"], size=230, style="stamp")]
 P[27] = [words(["A saviour?", "*Wrong.*"], cues=["found a saviour", "It was wrong"], size=160)]
 P[28] = [clip("storm:3", 1, big="He took it apart", cues={"big": "He took it apart"})]
@@ -182,7 +182,7 @@ P[38] = [clip("stockdown:1", 6, big="Buying shares", cues={"big": "buying LVMH s
 P[39] = [hero(43.5, "forty three and a half percent", pick="vuitton:4", suffix="%", kicker="Arnault's stake in LVMH", sub="January 1989"),
          tl(YEARS, 1984, 1989, "Jan. 13, 1989", at="On January thirteenth", cues={"move": "January thirteenth"})]
 P[40] = [clip("court:5", 1, big="To court", cues={"big": "fought back in court"}),
-         screen("upi_racamier", at="He lost", mark="the company his own family had built")]
+         words(["Racamier:", "*pushed out*"], at="He lost", cues=["the company his own family had built"], size=150)]
 P[41] = [real("vuitton:6", big="The wolf in cashmere", cues={"big": "the wolf in cashmere"}),
          words(["Elegant outside.", "*Ruthless inside.*"], at="Elegant on the", cues=["Elegant on the outside", "Ruthless underneath"], size=130)]
 P[42] = [clip("luxury:3", 1, big="The buying machine", cues={"big": "he used it to buy"})]
@@ -247,7 +247,7 @@ P[73] = [hero(28, "fell twenty eight percent", pick="clips:stockdown:1", prefix=
          words(["Worse than", "*2008 and 2020*"], at="Worse than the", cues=["Worse than the financial crisis", "Worse than the pandemic"], size=140)]
 P[74] = [real("vuitton:3", big="Sales slowed in China", cues={"big": "slowed in China"}),
          clip("storm:3", 6, at="And investors started", big="Is the boom over?", cues={"big": "the luxury boom was over"})]
-P[75] = [screen("gcn_top10", mark="ten richest people in the world"),
+P[75] = [clip("stockdown:1", 4, big="September 2026", cues={"big": "In September"}),
          words(["Out of", "*the top 10*"], at="Arnault dropped out", cues=["dropped out"], size=170, style="stamp")]
 P[76] = [hero(171, "one hundred and seventy one billion dollars", pick="clips:money:0", prefix="$", suffix="B", kicker="Forbes, March 2026", sub="Arnault family"),
          hero(109, "around one hundred and nine billion", at="to around one", pick="clips:storm:0", prefix="$", suffix="B", kicker="Forbes, December 2026", sub="Arnault family")]
@@ -280,7 +280,7 @@ MUSIC = [{"p": 1, "mood": "calm"}, {"p": 3, "mood": "tense"}, {"p": 6, "mood": "
          {"p": 79, "mood": "build"}, {"p": 82, "mood": "calm"}]
 
 SHORTS = [
-    {"key": "taxi", "title": "A taxi driver\\Ncreated LVMH", "from": 10, "to": 15, "cover": "clips:taxi:5",
+    {"key": "taxi", "title": "A taxi driver\\Ncreated LVMH", "from": 7, "to": 15, "cover": "clips:taxi:5",
      "hook_line": "\"I know *Dior*\"",
      "hook": "A New York taxi driver did not know the French president. But he knew Christian Dior. That answer built the biggest luxury empire on Earth."},
     {"key": "franc", "title": "He bought Dior\\Nfor one franc", "from": 21, "to": 32, "cover": "real:dior:0",
@@ -289,7 +289,7 @@ SHORTS = [
     {"key": "wolf", "title": "The wolf\\Nin cashmere", "from": 34, "to": 41, "cover": "real:vuitton:6",
      "hook_line": "He was *invited* in",
      "hook": "The boss of Louis Vuitton invited Bernard Arnault in to help him. Two years later, Arnault threw him out."},
-    {"key": "hermes", "title": "LVMH's secret\\Nstake in Hermès", "from": 46, "to": 51, "cover": "real:hermes:0",
+    {"key": "hermes", "title": "LVMH's secret\\Nstake in Hermès", "from": 45, "to": 52, "cover": "real:hermes:0",
      "hook_line": "*17%* in secret",
      "hook": "One morning in twenty ten, the Hermès family found out that LVMH secretly owned seventeen percent of their company."},
     {"key": "notredame", "title": "Notre-Dame:\\Ntwice as much", "from": 53, "to": 59, "cover": "real:notredame:1",
