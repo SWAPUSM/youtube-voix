@@ -1,0 +1,82 @@
+{
+ "accent": [
+  200,
+  30,
+  40
+ ],
+ "gold": [
+  255,
+  212,
+  0
+ ],
+ "handle": "@thehiddenempirestv",
+ "carousels": [
+  {
+   "key": "arnault_wolf",
+   "due": "2027-01-01T15:00:00.000Z",
+   "caption": "He bought Dior for one franc. He became the richest man on Earth. And in 2026, he lost $62 billion. Swipe for the hidden story of Bernard Arnault 🐺\n\nFull story on YouTube: Hidden Empires.\n\n#bernardarnault #lvmh #dior #luxury #business #hiddenempires",
+   "slides": [
+    {
+     "kind": "cover",
+     "photo": "real:dior:0",
+     "kicker": "The hidden empire of Bernard Arnault",
+     "title": "He bought Dior for *one franc*",
+     "size": 130
+    },
+    {
+     "kind": "fact",
+     "photo": "clips:taxi:5",
+     "n": "1",
+     "kicker": "1971",
+     "title": "\"I know *Christian Dior*\"",
+     "body": "A New York taxi driver didn't know the French president. But he knew <b>Dior</b>."
+    },
+    {
+     "kind": "fact",
+     "photo": "real:bonmarche:3",
+     "n": "2",
+     "kicker": "1984",
+     "title": "One franc. *9,000 jobs cut.*",
+     "body": "He bought bankrupt Boussac, sold almost everything, and kept <b>Dior and Le Bon Marché</b>."
+    },
+    {
+     "kind": "fact",
+     "photo": "real:vuitton:6",
+     "n": "3",
+     "kicker": "1989",
+     "title": "The wolf *in cashmere*",
+     "body": "Invited into LVMH to help, he took <b>43.5%</b> and pushed out the boss of Louis Vuitton."
+    },
+    {
+     "kind": "fact",
+     "photo": "real:hermes:0",
+     "n": "4",
+     "kicker": "2010",
+     "title": "17% of Hermès, *in secret*",
+     "body": "LVMH revealed a hidden stake. A record <b>€8 million fine</b> followed in 2013."
+    },
+    {
+     "kind": "fact",
+     "photo": "real:notredame:1",
+     "n": "5",
+     "kicker": "2019",
+     "title": "Notre-Dame: *twice as much*",
+     "body": "His rival pledged €100 million. The next morning, Arnault and LVMH pledged <b>€200 million</b>."
+    },
+    {
+     "kind": "fact",
+     "photo": "clips:storm:0",
+     "n": "6",
+     "kicker": "2026",
+     "title": "-$62 billion. *The worst year.*",
+     "body": "Forbes: from $171 billion in March to about <b>$109 billion</b> in December."
+    },
+    {
+     "kind": "end",
+     "photo": "real:vuitton:1",
+     "title": "Presidents come and go. *Dior stays.*"
+    }
+   ]
+  }
+ ]
+}
