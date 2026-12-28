@@ -669,7 +669,88 @@
    "source": "Wikimedia Commons"
   }
  ],
- "lvmh_hq": [],
+ "lvmh_hq": [
+  {
+   "id": "openverse:e72323d6-dbad-465e-be56-602fe917bfe4",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Christian_Dior%2C_30_Avenue_Montaigne%2C_Paris_2016.jpg",
+   "title": "File:Christian Dior, 30 Avenue Montaigne, Paris 2016.jpg",
+   "author": "Frédéric BISSON from Rouen, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=53156620",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/e72323d6-dbad-465e-be56-602fe917bfe4/thumb/"
+  },
+  {
+   "id": "openverse:d3b1b3f3-6e92-4e26-98de-b88938333dde",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Harry_Winston%2C_29_Avenue_Montaigne%2C_Paris_2009.jpg",
+   "title": "Harry Winston, 29 Avenue Montaigne, Paris 2009",
+   "author": "Elliott Brown",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=28872735",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/d3b1b3f3-6e92-4e26-98de-b88938333dde/thumb/"
+  },
+  {
+   "id": "openverse:db4dd773-7e1d-40e9-ba8a-05f0d6708c3a",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Relais_Plaza_25_avenue_Montaigne_Paris.jpg",
+   "title": "Relais Plaza 25 avenue Montaigne Paris",
+   "author": "CVB",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=152916282",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/db4dd773-7e1d-40e9-ba8a-05f0d6708c3a/thumb/"
+  },
+  {
+   "id": "openverse:5735720c-ba1f-4ec3-a763-f887a077c137",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Christian_Dior%2C_30_Avenue_Montaigne%2C_Paris_2009.jpg",
+   "title": "Christian Dior, 30 Avenue Montaigne, Paris 2009",
+   "author": "Thomas van de Weerd",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=28902671",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/5735720c-ba1f-4ec3-a763-f887a077c137/thumb/"
+  },
+  {
+   "id": "openverse:f5cc03db-f5ad-443f-999a-ab8748f9d53a",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Avenue_Montaigne%2C_Paris%2C_illuminated.jpg",
+   "title": "Avenue Montaigne, Paris, illuminated",
+   "author": "Gerda Arendt",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=157136627",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/f5cc03db-f5ad-443f-999a-ab8748f9d53a/thumb/"
+  },
+  {
+   "id": "openverse:6ca1a819-e572-4970-9bb7-16a731fda3a5",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Theatre_des_Champs_Elysees_-_Avenue_Montaigne%2C_Paris_%283769605979%29.jpg",
+   "title": "Theatre des Champs Elysees - Avenue Montaigne, Paris (3769605979)",
+   "author": "Elliott Brown from Birmingham, United Kingdom",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=101290273",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/6ca1a819-e572-4970-9bb7-16a731fda3a5/thumb/"
+  },
+  {
+   "id": "openverse:5211ea34-ae40-489e-b069-de4b3c099819",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Harry_Winston_-_29_Avenue_Montaigne_-_Paris_%283769594987%29.jpg",
+   "title": "Harry Winston - 29 Avenue Montaigne - Paris (3769594987)",
+   "author": "Elliott Brown from Birmingham, United Kingdom",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=101290312",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/5211ea34-ae40-489e-b069-de4b3c099819/thumb/"
+  },
+  {
+   "id": "openverse:3db60858-1d6f-4a63-9a55-fc4f3af150e2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Theatre_des_Champs_Elysees_-_Avenue_Montaigne%2C_Paris_-_Bas_Relief_%283770403564%29.jpg",
+   "title": "Theatre des Champs Elysees - Avenue Montaigne, Paris - Bas Relief (3770403564)",
+   "author": "Elliott Brown from Birmingham, United Kingdom",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=101290284",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/3db60858-1d6f-4a63-9a55-fc4f3af150e2/thumb/"
+  }
+ ],
  "moet": [
   {
    "id": "commons:File:85 moet et chandon cave2.jpg",
@@ -784,7 +865,44 @@
    "source": "Wikimedia Commons"
   }
  ],
- "tiffany": [],
+ "tiffany": [
+  {
+   "id": "commons:File:New York City, 17 May 08 (2502371522).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/New_York_City%2C_17_May_08_%282502371522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "New York City, 17 May 08 (2502371522).jpg",
+   "author": "Jazz Guy from New Jersey, United States",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City,_17_May_08_(2502371522).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:New York City, 17 May 08 (2502425412).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/New_York_City%2C_17_May_08_%282502425412%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "New York City, 17 May 08 (2502425412).jpg",
+   "author": "Jazz Guy from New Jersey, United States",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City,_17_May_08_(2502425412).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:New York City Snow Day, Christmas Day 2008 (3137376794).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/New_York_City_Snow_Day%2C_Christmas_Day_2008_%283137376794%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "title": "New York City Snow Day, Christmas Day 2008 (3137376794).jpg",
+   "author": "Jazz Guy from New Jersey, United States",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City_Snow_Day,_Christmas_Day_2008_(3137376794).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "id": "commons:File:New York City, Midtown Manhattan, New York Public Library, Stephen A. Schwarzman Building, 1897-1911. 5th Avenue (2011).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/New_York_City%2C_Midtown_Manhattan%2C_New_York_Public_Library%2C_Stephen_A._Schwarzman_Building%2C_1897-1911._5th_Avenue_%282011%29.jpg/3840px-New_York_City%2C_Midtown_Manhattan%2C_New_York_Public_Library%2C_Stephen_A._Schwarzman_Building%2C_1897-1911._5th_Avenue_%282011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "title": "New York City, Midtown Manhattan, New York Public Library, Stephen A. Schwarzman Building, 1897-1911. 5th Avenue (2011).jpg",
+   "author": "(vincent desjardins) from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:New_York_City,_Midtown_Manhattan,_New_York_Public_Library,_Stephen_A._Schwarzman_Building,_1897-1911._5th_Avenue_(2011).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
  "fondation": [
   {
    "id": "commons:File:Fondation Louis Vuitton 5.jpg",
@@ -859,8 +977,170 @@
    "source": "Wikimedia Commons"
   }
  ],
- "senat": [],
- "brussels": [],
+ "senat": [
+  {
+   "id": "openverse:c9475c06-f949-4959-b2b2-2d29fe4c388b",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Palais_du_Luxembourg%2C_Paris_%2838453204755%29_%28cropped%29.jpg",
+   "title": "Palais du Luxembourg, Paris (38453204755) (cropped)",
+   "author": "xiquinhosilva from Cacau",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=125110908",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/c9475c06-f949-4959-b2b2-2d29fe4c388b/thumb/"
+  },
+  {
+   "id": "openverse:6022aa8b-7fe8-4f09-81d5-645bfb60512f",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Fa%C3%A7ade_lat%C3%A9rale_du_Palais_du_Luxembourg.jpg",
+   "title": "Façade latérale du Palais du Luxembourg",
+   "author": "Dinkum",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=25654674",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/6022aa8b-7fe8-4f09-81d5-645bfb60512f/thumb/"
+  },
+  {
+   "id": "openverse:877f5b98-f43a-4ff5-bbfa-d462169303c1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Garden_facade_of_the_Palais_du_Luxembourg%2C_Paris_25_July_2015.jpg",
+   "title": "Garden facade of the Palais du Luxembourg, Paris 25 July 2015",
+   "author": "Daniel X. O'Neil from USA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=41980517",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/877f5b98-f43a-4ff5-bbfa-d462169303c1/thumb/"
+  },
+  {
+   "id": "openverse:ccd96ac2-a201-4490-8bb5-107fc80cc888",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Clock_of_Palais_du_Luxembourg%2C_Paris_29_September_2012.jpg",
+   "title": "Clock of Palais du Luxembourg, Paris 29 September 2012",
+   "author": "artonthefly",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=27822021",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/ccd96ac2-a201-4490-8bb5-107fc80cc888/thumb/"
+  },
+  {
+   "id": "openverse:5e255955-3778-4ffd-9772-4689141d516d",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Garden_facade_of_the_Palais_du_Luxembourg%2C_Paris_27_September_2013_001.jpg",
+   "title": "Garden facade of the Palais du Luxembourg, Paris 27 September 2013 001",
+   "author": "Michael Costa",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=52483014",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/5e255955-3778-4ffd-9772-4689141d516d/thumb/"
+  },
+  {
+   "id": "openverse:30581913-4fc5-47d4-8fd4-27f347123d07",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Agrandissement_du_palais_du_Luxembourg%2C_palais_de_la_Chambre_des_pairs%2C_15_juin_1836%2C_ND95%281%29.jpg",
+   "title": "Agrandissement du palais du Luxembourg, palais de la Chambre des pairs, 15 juin 1836, ND95(1)",
+   "author": "Bovy, Antoine (Genève, 14–12–1795 - Genève, 18–09–1877), graveur en médailles - Médailleur",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=135978624",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/30581913-4fc5-47d4-8fd4-27f347123d07/thumb/"
+  },
+  {
+   "id": "openverse:d3434592-7584-49ba-94ce-0cf12f2a2c6c",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Palais_du_Luxembourg._C%C3%B4t%C3%A9_jardin._Paris_Mus%C3%A9es_20230620123700.jpg",
+   "title": "Palais du Luxembourg. Côté jardin. Paris Musées 20230620123700",
+   "author": "Benoist, Philippe (Genève, en 1813 - en 1905), dessinateur-lithographe",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=133341070",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/d3434592-7584-49ba-94ce-0cf12f2a2c6c/thumb/"
+  },
+  {
+   "id": "openverse:ac9c4552-c160-4fab-b4fb-1766712c75c0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Gezicht_op_het_Palais_du_Luxembourg_en_tuin_in_Parijs_Paris_-_Le_Palais_du_Luxembourg_%28titel_op_object%29%2C_RP-F-F00873-32.jpg",
+   "title": "Gezicht op het Palais du Luxembourg en tuin in Parijs Paris - Le Palais du Luxembourg (titel op object), RP-F-F00873-32",
+   "author": "Rijksmuseum",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=85876059",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/ac9c4552-c160-4fab-b4fb-1766712c75c0/thumb/"
+  }
+ ],
+ "brussels": [
+  {
+   "id": "openverse:a2b6d36d-b9fd-4f39-a481-ae2ef9f23693",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Grand_place_Brussels.jpg",
+   "title": "Grand place Brussels",
+   "author": "Vase Petrovski",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=6922349",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/a2b6d36d-b9fd-4f39-a481-ae2ef9f23693/thumb/"
+  },
+  {
+   "id": "openverse:69a92799-abce-46c7-9e87-595e6f9a86da",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Flickr_-_%E2%80%A6trialsanderrors_-_La_Grand-Place%2C_Brussels%2C_Belgium%2C_ca._1895.jpg",
+   "title": "File:Flickr - …trialsanderrors - La Grand-Place, Brussels, Belgium, ca. 1895.jpg",
+   "author": "…trialsanderrors",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=11159359",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/69a92799-abce-46c7-9e87-595e6f9a86da/thumb/"
+  },
+  {
+   "id": "openverse:3f1c1f94-4199-4f86-b152-edd7114d0880",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Grand_Place_%40_Brussels_%288177764181%29.jpg",
+   "title": "Grand Place @ Brussels (8177764181)",
+   "author": "Guilhem Vellut from Annecy, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=148526596",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/3f1c1f94-4199-4f86-b152-edd7114d0880/thumb/"
+  },
+  {
+   "id": "openverse:a29e4e02-981e-45cb-8328-533560bfb32c",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL2dldHR5MTA5MXFhLWltYWdlLmpwZw.jpg",
+   "title": "Grand Place, Brussels Cundall Fleming",
+   "author": "thegetty",
+   "license": "CC0",
+   "page": "https://www.rawpixel.com/image/14322328/grand-place-brussels-cundall-and-fleming",
+   "source": "rawpixel",
+   "thumb": "https://api.openverse.org/v1/images/a29e4e02-981e-45cb-8328-533560bfb32c/thumb/"
+  },
+  {
+   "id": "openverse:08470e71-e06b-4785-b4c4-1ed093b5e4d0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Grand_Place%2CBrussels._Belgium._Town_Hall_is_on_left_of_Picture._-_panoramio.jpg",
+   "title": "Grand Place,Brussels. Belgium. Town Hall is on left of Picture. - panoramio",
+   "author": "Pastor Sam",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=52541756",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/08470e71-e06b-4785-b4c4-1ed093b5e4d0/thumb/"
+  },
+  {
+   "id": "openverse:e8ce8901-cd96-4e0b-9483-62f314ee17ee",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Grand_Place_%40_Brussels_%288177001975%29.jpg",
+   "title": "Grand Place @ Brussels (8177001975)",
+   "author": "Guilhem Vellut from Annecy, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=148523008",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/e8ce8901-cd96-4e0b-9483-62f314ee17ee/thumb/"
+  },
+  {
+   "id": "openverse:c23a0025-9a2a-4abd-a60f-efdb01a2b24c",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Grand_Place_%40_Brussels_%288177786214%29.jpg",
+   "title": "Grand Place @ Brussels (8177786214)",
+   "author": "Guilhem Vellut from Annecy, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=148526589",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/c23a0025-9a2a-4abd-a60f-efdb01a2b24c/thumb/"
+  },
+  {
+   "id": "openverse:a768f048-ad16-4b9a-8673-304124e2b100",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Grand_Place%2C_Brussels._Belgium._-_panoramio_-_Pastor_Sam_%282%29.jpg",
+   "title": "Grand Place, Brussels. Belgium. - panoramio - Pastor Sam (2)",
+   "author": "Pastor Sam",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/w/index.php?curid=52541450",
+   "source": "wikimedia",
+   "thumb": "https://api.openverse.org/v1/images/a768f048-ad16-4b9a-8673-304124e2b100/thumb/"
+  }
+ ],
  "paris": [
   {
    "id": "commons:File:Auto's op de Champs-Elysées, met op de achtergrond de verlichte showroom van Cit, Bestanddeelnr 191-0378.jpg",
