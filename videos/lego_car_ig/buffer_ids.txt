@@ -1,1 +1,2 @@
 instagram lego_bankrupt 6b2ec47e73b72b98a4cd77bf
+ECHEC Buffer 29/12 (erreur reseau Instagram). Repost 30/12 refuse : limite 10 posts programmes atteinte (Buffer gratuit). A reposter des qu'une place se libere.
